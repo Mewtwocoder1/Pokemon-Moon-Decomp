@@ -1,0 +1,1107 @@
+start	end exclusive	bytes	status	field	evidence
+0x00596008	0x0059600b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00596010	0x00596013	3	identified	pointer slot to ARM instruction at 0x0031f760	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00596018	0x0059601b	3	identified	pointer slot to ARM instruction at 0x0031f7dc	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00596020	0x00596023	3	identified	pointer slot to ARM instruction at 0x0031f9c8	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00596028	0x0059602b	3	identified	pointer slot to ARM instruction at 0x0031f958	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00596030	0x00596033	3	identified	pointer slot to ARM instruction at 0x0031fa1c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00596038	0x0059603c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00596040	0x00596041	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00596214	0x00596218	4	identified	ASCII string bytes or terminator	full printable sequence with a terminating NUL and a reader, string provider, or aligned boundary
+0x0059683e	0x00596843	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00596884	0x00596886	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059719e	0x005971a0	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597234	0x00597238	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059741c	0x00597420	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597a6f	0x00597a76	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597a76	0x00597a92	28	encoding	14 little-endian halfword values in the referenced table	linked setup at 0x0048d468 and the next independent table address at 0x00597a92
+0x00597c48	0x00597c4c	4	encoding	leading 32-bit numeric field in a font descriptor	descriptor stride 12 at 0x002f6468
+0x00597c4c	0x00597c50	4	identified	pointer to font rectangle records	font descriptor indexed at 0x002f6470 points into the rectangle table
+0x00597c50	0x00597c54	4	encoding	trailing 32-bit numeric field in a font descriptor	descriptor stride 12 at 0x002f6468
+0x00597c54	0x00597c58	4	encoding	leading 32-bit numeric field in a font descriptor	descriptor stride 12 at 0x002f6468
+0x00597c58	0x00597c5c	4	identified	pointer to font rectangle records	font descriptor indexed at 0x002f6470 points into the rectangle table
+0x00597c5c	0x00597c5d	1	encoding	trailing 32-bit numeric field in a font descriptor	descriptor stride 12 at 0x002f6468
+0x00597ca8	0x00597cac	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597cc0	0x00597cc4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597cd0	0x00597cd4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597dae	0x00597daf	1	identified	pointer slot to ARM instruction at 0x00140034	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00597db5	0x00597db6	1	identified	pointer slot to ARM instruction at 0x00400100	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00597dcc	0x00597dd3	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597e4c	0x00597e4d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597e83	0x00597e84	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597ea8	0x00597eac	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597eae	0x00597eb3	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597ec0	0x00597ec7	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597ed4	0x00597edb	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597ee8	0x00597eef	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597efc	0x00597f03	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f0d	0x00597f0e	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f16	0x00597f17	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f21	0x00597f22	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f2a	0x00597f2b	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f35	0x00597f36	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f3e	0x00597f3f	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f49	0x00597f4a	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f52	0x00597f53	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f5d	0x00597f5e	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f66	0x00597f67	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f71	0x00597f72	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f7a	0x00597f7b	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f85	0x00597f86	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f8e	0x00597f8f	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597f99	0x00597f9a	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597fa2	0x00597fa3	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597fad	0x00597fae	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597fb6	0x00597fb7	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597fc1	0x00597fc2	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597fca	0x00597fcb	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597fd5	0x00597fd6	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597fde	0x00597fdf	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597fe9	0x00597fea	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597ff2	0x00597ff3	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00597ffd	0x00597ffe	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598006	0x00598007	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598011	0x00598012	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059801a	0x0059801b	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598025	0x00598027	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598145	0x00598146	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059814d	0x0059814e	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598160	0x00598161	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598168	0x00598169	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598174	0x00598179	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005981ac	0x005981ad	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005981b4	0x005981b9	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005981c0	0x005981c4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005981e5	0x005981e6	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005981ed	0x005981ee	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005981f8	0x005981fd	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598308	0x00598309	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059830e	0x00598310	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059831c	0x0059831d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598322	0x00598324	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598328	0x0059832d	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598336	0x00598340	10	encoding	binary32 numeric lanes in aligned configuration data	small signed float values on 4-byte lanes adjacent to other linked numeric fields
+0x00598340	0x00598355	21	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598368	0x0059836d	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059839c	0x0059839d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005983c0	0x005983c1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005983e4	0x005983e5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598408	0x00598409	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059842c	0x0059842d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598450	0x00598451	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598474	0x00598475	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598480	0x00598498	24	encoding	six aligned small integer words preceding the ID map	adjacent IDs and 32-bit value spacing
+0x00598498	0x005984b8	32	identified	eight IDs passed to 0x004995f4 during initialization	linked indexed reader at 0x002ea878
+0x005984b8	0x005984d8	32	identified	two four-slot signed selector maps for owner field +0x71	linked indexed reader at 0x00301640
+0x005984d8	0x005984e8	16	identified	four float values copied to the +0x24 argument word	linked indexed reader at 0x003034cc
+0x005984e8	0x005984f8	16	identified	four scalar factors selected for the VFP calculation	linked indexed reader at 0x00303508
+0x0059855c	0x00598561	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598569	0x0059856b	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598570	0x00598571	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598594	0x00598595	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005985c4	0x005985c5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059863a	0x0059863b	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059864c	0x00598651	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00598659	0x0059865c	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005994c0	0x005994c4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005994d0	0x005994d1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005994d8	0x005994dc	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005994e4	0x005994e9	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005994f0	0x005994f4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cc38	0x0059cc39	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cc40	0x0059cc45	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cc4c	0x0059cc51	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cc58	0x0059cc59	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cc68	0x0059cc69	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cc70	0x0059cc71	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cc90	0x0059cc91	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cca8	0x0059cca9	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059ccb0	0x0059ccb1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059ccc0	0x0059ccc4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cccc	0x0059ccd1	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059ccd8	0x0059ccdb	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cce0	0x0059cce5	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059ccec	0x0059ccef	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059ccf4	0x0059ccf5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cd00	0x0059cd03	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cd08	0x0059cd09	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cd14	0x0059cd17	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cd1c	0x0059cd21	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cd28	0x0059cd2b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cd30	0x0059cd31	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cd3c	0x0059cd41	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cd48	0x0059cd51	9	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cd56	0x0059cd6c	22	encoding	binary32 numeric lanes in aligned configuration data	small signed float values on 4-byte lanes adjacent to other linked numeric fields
+0x0059cd6c	0x0059cd71	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059cd76	0x0059cd8c	22	encoding	binary32 numeric lanes in aligned configuration data	small signed float values on 4-byte lanes adjacent to other linked numeric fields
+0x0059cd8c	0x0059cd90	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059e390	0x0059e398	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059eadb	0x0059eadc	1	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x0059ebe7	0x0059ebe8	1	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x0059ecd4	0x0059ece3	15	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059f0c4	0x0059f0cc	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0059f0cc	0x0059f12c	96	identified	25-word lookup template used for threshold selection	0x0039b8fc–0x0039b954 copies the word tables and 0x0039b95c compares one selected value
+0x0059f134	0x0059f140	12	identified	three word-sized argument values in the indexed array	0x003a4e50 loads one word and passes it as r2
+0x0059f140	0x0059f19c	92	encoding	indexed record array with halfword fields	linked base setup at 0x0049d42c and 0x0049d4e0
+0x0059f19c	0x0059f1a2	6	identified	24 byte-sized selector results	0x003f3c18 bounds the index and 0x003f3c20 reads the result
+0x005a4018	0x005a4019	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a4249	0x005a424a	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a4250	0x005a4251	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a4258	0x005a4259	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a42d8	0x005a42e2	10	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a42e6	0x005a42e7	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a42f8	0x005a42fb	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a434c	0x005a4350	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a4389	0x005a438c	3	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x005a6625	0x005a6628	3	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x005a663c	0x005a663d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a6dfc	0x005a6dff	3	identified	pointer slot to ARM instruction at 0x0042cfb8	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6e05	0x005a6e07	2	identified	pointer slot to ARM instruction at 0x0042d100	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6e0c	0x005a6e0f	3	identified	pointer slot to ARM instruction at 0x0042cf28	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6e14	0x005a6e17	3	identified	pointer slot to ARM instruction at 0x0042d0d0	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6e1c	0x005a6e1f	3	identified	pointer slot to ARM instruction at 0x0042d180	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6e24	0x005a6e27	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a6e4c	0x005a6e4f	3	identified	pointer slot to ARM instruction at 0x0042c3b4	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6e54	0x005a6e57	3	identified	pointer slot to ARM instruction at 0x0042c860	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6e5c	0x005a6e5f	3	identified	pointer slot to ARM instruction at 0x0042c998	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6e64	0x005a6e67	3	identified	pointer slot to ARM instruction at 0x0042c288	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6e84	0x005a6e87	3	identified	pointer slot to ARM instruction at 0x0042c904	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6e8c	0x005a6e8f	3	identified	pointer slot to ARM instruction at 0x0042c254	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005a6ee4	0x005a6f1c	56	identified	15 word-sized allowed IDs compared against the first key	0x0042e218 and 0x0042e228–0x0042e24c check indices 0 through 14
+0x005a6f1c	0x005a6f34	24	identified	12 halfword filters compared against the second key	0x0042e25c–0x0042e27c checks six pairs to choose the return value
+0x005a6f34	0x005a6f3e	10	identified	two rows of eight halfword results for the digit selector	0x003ee1e4 uses a 16-byte row stride and 0x003ee1ec reads the halfword
+0x005a6f42	0x005a6f54	18	identified	two rows of eight halfword results for the digit selector	0x003ee1e4 uses a 16-byte row stride and 0x003ee1ec reads the halfword
+0x005a6f54	0x005a6f55	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a6f78	0x005a6f79	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a6fc3	0x005a6fc4	1	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x005a70dc	0x005a70dd	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a7118	0x005a711c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005a7142	0x005a7148	6	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ac7a4	0x005ac7a8	4	encoding	paired VFP scalar constants	linked reader at 0x003e8264 addresses the pair
+0x005ac7a8	0x005ac7ac	4	identified	byte selector map for packed state fields	indexed state transformation based at 0x003e6558
+0x005ac7ac	0x005ac7bc	16	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ac7bc	0x005ac7c5	9	identified	byte selector map for packed state fields	indexed state transformation based at 0x003e6620
+0x005ac7c5	0x005ac7cd	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ac7e4	0x005ac7e5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ac7e9	0x005ac7ea	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ac82d	0x005ac834	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ac838	0x005ac848	16	identified	overlapping ordinal maps passed to receiver slot +0x2c	0x003e3454 indexes from ordinal 0 and 0x003e3470 from ordinal 2
+0x005ac848	0x005ac8d0	136	encoding	67 little-endian halfword values followed by 0xffff	even alignment, consecutive low halfwords and the terminal sentinel before the next independently read object
+0x005aca6f	0x005acb29	186	identified	186-entry byte lookup from input ID to remapped ID	0x0041e79c bounds ID to 186 and 0x0041e7a8 returns the indexed byte
+0x005acb29	0x005acb2c	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005acb2c	0x005acb2d	1	encoding	first lane of a four-word VFP load	0x00163798 loads s0 through s3 together from 0x005acb2c
+0x005acb34	0x005acb3c	8	encoding	first lane of a four-word VFP load	0x00163798 loads s0 through s3 together from 0x005acb2c
+0x005acb3c	0x005acb40	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005acdf2	0x005acdf7	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005adc68	0x005adc6c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005adc78	0x005adc7b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005adc80	0x005adc83	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005adc88	0x005adc8b	3	identified	pointer slot to ARM instruction at 0x00238464	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005adcb8	0x005adcbb	3	identified	pointer slot to ARM instruction at 0x001f94b0	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005adcc0	0x005adcc3	3	identified	pointer slot to ARM instruction at 0x001f95ec	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005adcc8	0x005adccb	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005adce8	0x005adceb	3	identified	pointer slot to ARM instruction at 0x0019d810	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005adcf8	0x005adcfb	3	identified	pointer slot to ARM instruction at 0x001d6548	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005add00	0x005add03	3	identified	pointer slot to ARM instruction at 0x001d5f4c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005add08	0x005add0b	3	identified	pointer slot to ARM instruction at 0x001d5e84	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005add10	0x005add13	3	identified	pointer slot to ARM instruction at 0x0019b1e8	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005add18	0x005add1b	3	identified	pointer slot to ARM instruction at 0x001d62dc	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005add20	0x005add23	3	identified	pointer slot to ARM instruction at 0x001f936c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005add28	0x005add2b	3	identified	pointer slot to ARM instruction at 0x001d2ae4	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005add30	0x005add33	3	identified	pointer slot to ARM instruction at 0x001d3320	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005addf0	0x005addf3	3	identified	pointer slot to ARM instruction at 0x0018d790	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005addf8	0x005addfb	3	identified	pointer slot to ARM instruction at 0x0018d7d4	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ade00	0x005ade03	3	identified	pointer slot to ARM instruction at 0x0021e324	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ade40	0x005ade60	32	identified	four eight-byte parameters appended to two digest states	callers at 0x00193b34 and 0x00193b50 pass bases and base-minus-8 pointers; 0x00187e78 and 0x00187e90 pass lengths of eight
+0x005af260	0x005af274	20	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005afbec	0x005afbf3	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005afc2a	0x005afc2f	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005afc58	0x005afc5b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005afc92	0x005afc97	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005afc9c	0x005afc9f	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b0c00	0x005b0c04	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b0f86	0x005b0f88	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b0f88	0x005b0f8b	3	identified	pointer slot to NUL-terminated string at 0x00640025	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b11a6	0x005b11ac	6	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b1928	0x005b1929	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b1930	0x005b1935	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b193c	0x005b1941	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b1964	0x005b1965	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b1990	0x005b1991	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b1998	0x005b199d	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b19b0	0x005b19b1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b19b8	0x005b19bc	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b1b40	0x005b1b43	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b1b7c	0x005b1b80	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b1b88	0x005b1b8b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b1b98	0x005b1b9b	3	identified	pointer slot to ARM instruction at 0x002236ac	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1be0	0x005b1be3	3	identified	pointer slot to ARM instruction at 0x00212a6c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1bf0	0x005b1bf3	3	identified	pointer slot to ARM instruction at 0x001b3860	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1c10	0x005b1c13	3	identified	pointer slot to ARM instruction at 0x002131f0	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1c18	0x005b1c1b	3	identified	pointer slot to ARM instruction at 0x00213110	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1c20	0x005b1c23	3	identified	pointer slot to ARM instruction at 0x0054be1c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1c28	0x005b1c2b	3	identified	pointer slot to ARM instruction at 0x0054c17c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1c38	0x005b1c3b	3	identified	pointer slot to ARM instruction at 0x0054bbbc	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1c48	0x005b1c4b	3	identified	pointer slot to ARM instruction at 0x0054cea4	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1c50	0x005b1c53	3	identified	pointer slot to ARM instruction at 0x0054d204	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1c60	0x005b1c63	3	identified	pointer slot to ARM instruction at 0x0054cc20	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1c80	0x005b1c83	3	identified	pointer slot to ARM instruction at 0x0054dd3c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b1ca0	0x005b1ca3	3	identified	pointer slot to ARM instruction at 0x0054e834	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005b241d	0x005b2424	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b2428	0x005b242d	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b5ae8	0x005b5ae9	1	identified	low byte of baseline JPEG frame width (640)	JPEG marker lengths and layouts at 0x005b5ae0 and 0x005b5b00; encoder copies frame template bytes at 0x00269df4–0x00269e18
+0x005b5ae9	0x005b5aea	1	identified	baseline JPEG frame component count (3)	JPEG marker lengths and layouts at 0x005b5ae0 and 0x005b5b00; encoder copies frame template bytes at 0x00269df4–0x00269e18
+0x005b5aea	0x005b5af3	9	identified	three JPEG frame component records (ID, H/V sampling factors, quantization table ID)	JPEG marker lengths and layouts at 0x005b5ae0 and 0x005b5b00; encoder copies frame template bytes at 0x00269df4–0x00269e18
+0x005b5af3	0x005b5af5	2	identified	JPEG DQT marker	JPEG marker lengths and layouts at 0x005b5ae0 and 0x005b5b00; encoder copies frame template bytes at 0x00269df4–0x00269e18
+0x005b5af5	0x005b5af7	2	identified	big-endian JPEG DQT segment length (132)	JPEG marker lengths and layouts at 0x005b5ae0 and 0x005b5b00; encoder copies frame template bytes at 0x00269df4–0x00269e18
+0x005b5b0c	0x005b5b0d	1	identified	JPEG scan spectral selection end (63)	JPEG marker lengths and layouts at 0x005b5ae0 and 0x005b5b00; encoder copies frame template bytes at 0x00269df4–0x00269e18
+0x005b5b0d	0x005b5b0e	1	identified	JPEG scan successive approximation high/low (both zero)	JPEG marker lengths and layouts at 0x005b5ae0 and 0x005b5b00; encoder copies frame template bytes at 0x00269df4–0x00269e18
+0x005b5b0e	0x005b5b10	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b5d80	0x005b5d81	1	identified	little-endian bit-position mask used when packing a byte	0x0026a06c loads mask by bit position, 0x0026a070 ORs it into the accumulator, and 0x0026a098 writes the packed byte
+0x005b5d85	0x005b5d88	3	identified	little-endian bit-position mask used when packing a byte	0x0026a06c loads mask by bit position, 0x0026a070 ORs it into the accumulator, and 0x0026a098 writes the packed byte
+0x005b5da0	0x005b5da2	2	identified	little-endian bit-position mask used when packing a byte	0x0026a06c loads mask by bit position, 0x0026a070 ORs it into the accumulator, and 0x0026a098 writes the packed byte
+0x005b6e14	0x005b6e18	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b6e20	0x005b6e24	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b6e40	0x005b6e44	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7ec8	0x005b7ecd	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7edc	0x005b7edd	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7ee1	0x005b7ee4	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7ef0	0x005b7ef1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7ef5	0x005b7ef8	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f04	0x005b7f05	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f09	0x005b7f0c	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f18	0x005b7f19	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f1d	0x005b7f20	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f2c	0x005b7f2d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f31	0x005b7f34	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f40	0x005b7f41	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f45	0x005b7f48	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f54	0x005b7f55	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f59	0x005b7f5c	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f68	0x005b7f69	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f6d	0x005b7f70	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f7c	0x005b7f7d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f81	0x005b7f84	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f90	0x005b7f91	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7f95	0x005b7f9e	9	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7fb0	0x005b7fb2	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7fcc	0x005b7fcd	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7fd1	0x005b7fd4	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7fe0	0x005b7fe1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b7fe5	0x005b7fe8	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b80b4	0x005b80d8	36	encoding	repeated signed -4 virtual-table prefix slots	adjacent vtable address records mapped_pointer_slots_5b7ff4 and mapped_pointer_slots_5b80d8
+0x005b8170	0x005b8198	40	encoding	repeated signed -4 virtual-table prefix slots	adjacent vtable address records mapped_pointer_slots_5b8144 and mapped_pointer_slots_5b819c
+0x005b8198	0x005b819c	4	identified	vtable offset-to-top (-4)	signed word immediately before known RTTI and a mapped method pointer
+0x005b81fd	0x005b8200	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b86f4	0x005b86f9	5	identified	layout index remap bytes	layout selector table referenced at 0x00348f4c
+0x005b86f9	0x005b8701	8	identified	layout index remap bytes	layout selector table referenced at 0x00348ef4
+0x005b8701	0x005b8709	8	identified	layout index remap bytes	layout selector table referenced at 0x00349510
+0x005b8709	0x005b8711	8	identified	layout index remap bytes	layout selector table referenced at 0x0034952c
+0x005b8711	0x005b871e	13	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b872e	0x005b8731	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b873b	0x005b8759	30	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b8769	0x005b876c	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b878f	0x005b8794	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b87b2	0x005b87b4	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b87b4	0x005b87c8	20	identified	indexed multiplier words for the allocation extent	0x003476ec fetches an indexed value and the following MUL applies it
+0x005b87c8	0x005b87d8	16	identified	indexed multiplier words for the allocation extent	0x003477a0 fetches an indexed value and the following MUL applies it
+0x005b87d8	0x005b87dd	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b87ed	0x005b87f0	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b87fa	0x005b8808	14	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b9208	0x005b9209	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b9306	0x005b930a	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b950a	0x005b951c	18	identified	MSB and LSB bit masks for bit counts 0–8	two nine-byte closed-form mask sequences referenced from 0x0035b780 and 0x0035b7e4
+0x005b9855	0x005b9856	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b9856	0x005b9858	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9858	0x005b9859	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9859	0x005b985a	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b985a	0x005b985c	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b985c	0x005b985d	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b985d	0x005b985e	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b985e	0x005b9860	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9860	0x005b9861	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9861	0x005b9862	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b9862	0x005b9864	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9864	0x005b9865	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9865	0x005b9866	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b9866	0x005b9868	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9868	0x005b9869	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9869	0x005b986a	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b986a	0x005b986c	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b986c	0x005b986d	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b986d	0x005b986e	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b986e	0x005b9870	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9870	0x005b9871	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9871	0x005b9872	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b9872	0x005b9874	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9874	0x005b9875	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9875	0x005b9876	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b9876	0x005b9878	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9878	0x005b9879	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9879	0x005b987a	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b987a	0x005b987c	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b987c	0x005b987d	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b987d	0x005b987e	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b987e	0x005b9880	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9880	0x005b9881	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9881	0x005b9882	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b9882	0x005b9884	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9884	0x005b9885	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9885	0x005b9886	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b9886	0x005b9888	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9888	0x005b9889	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9889	0x005b988a	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b988a	0x005b988c	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b988c	0x005b988d	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b988d	0x005b988e	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b988e	0x005b9890	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9890	0x005b9891	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9891	0x005b9892	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b9892	0x005b9894	2	identified	16-bit lookup key	0x0031b25c and 0x0031b274 compare the halfword
+0x005b9894	0x005b9895	1	identified	mapped byte value in range 1–17	0x0031b264 and 0x0031b284 return this field
+0x005b9895	0x005b9896	1	identified	zero byte unused by both map readers	4-byte indexed stride and two-byte key plus byte result
+0x005b9896	0x005b989a	4	identified	per-slot selector for virtual release versus direct heap free	0x002fb314 reads four bytes through the base in the literal at 0x002fb388; 0x002fb31c branches on value 1
+0x005b989a	0x005b989c	2	open	field meaning open	two bytes between the four release selectors and the indexed word table
+0x005b989c	0x005b98b5	25	identified	seven indexed values passed as the first argument to 0x003f0d08	0x002d5914 loads the indexed word before the call
+0x005b98b9	0x005b98c0	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b98c4	0x005b98c8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b98d0	0x005b98d6	6	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b98dc	0x005b98e0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b9ad4	0x005b9ad8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b9ae0	0x005b9ae5	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b9b74	0x005b9b81	13	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b9b86	0x005b9b8d	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005b9b92	0x005b9bac	26	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ba1fe	0x005ba205	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ba43c	0x005ba440	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ba440	0x005ba44f	15	identified	NUL-terminated UTF-8 label >ICHI 名前：	literal loaded at 0x00422e24 after StrBuf::GetPtr; complete UTF-8 string ends at 0x005ba44e
+0x005ba460	0x005ba463	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ba6e8	0x005ba6e9	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ba6f4	0x005ba6fb	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ba704	0x005ba70c	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ba778	0x005ba77b	3	identified	pointer slot to ARM instruction at 0x003a9f50	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ba780	0x005ba783	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005bed92	0x005bed96	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005bed9e	0x005bedbb	29	identified	first byte threshold lookup indexed by the two 12–48 filter parameters	0x001571cc–0x001571ec bounds both indices, 0x0015720c and 0x00157218 load the first thresholds; paired second table starts at 0x005bedbb
+0x005befe5	0x005befec	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005bfa40	0x005bfa43	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005bfa50	0x005bfa53	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005bfa58	0x005bfa5b	3	identified	pointer slot to ARM instruction at 0x001bf0f4	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfa60	0x005bfa63	3	identified	pointer slot to ARM instruction at 0x001bfa78	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfa68	0x005bfa6b	3	identified	pointer slot to ARM instruction at 0x001bdd6c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfa70	0x005bfa73	3	identified	pointer slot to ARM instruction at 0x001bdd24	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfa78	0x005bfa7b	3	identified	pointer slot to ARM instruction at 0x001bdf84	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfa80	0x005bfa83	3	identified	pointer slot to ARM instruction at 0x001be630	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfa89	0x005bfa8b	2	identified	pointer slot to ARM instruction at 0x001bb800	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfa90	0x005bfa93	3	identified	pointer slot to ARM instruction at 0x001befb8	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfa98	0x005bfa9b	3	identified	pointer slot to ARM instruction at 0x001bf0f4	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfaa0	0x005bfaa3	3	identified	pointer slot to ARM instruction at 0x001befa4	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfaa8	0x005bfaab	3	identified	pointer slot to ARM instruction at 0x001bba54	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfcd0	0x005bfcd3	3	identified	pointer slot to ARM instruction at 0x001d74b4	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfd10	0x005bfd13	3	identified	pointer slot to ARM instruction at 0x001f5f7c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfd18	0x005bfd1b	3	identified	pointer slot to ARM instruction at 0x001f6070	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfd20	0x005bfd23	3	identified	pointer slot to ARM instruction at 0x001efc88	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfd28	0x005bfd2b	3	identified	pointer slot to ARM instruction at 0x001ef408	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfd30	0x005bfd33	3	identified	pointer slot to ARM instruction at 0x001a5070	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfd38	0x005bfd3b	3	identified	pointer slot to ARM instruction at 0x001d8e60	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005bfd58	0x005bfd5b	3	identified	pointer slot to ARM instruction at 0x001d88f8	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005c0df8	0x005c0dfb	3	identified	pointer slot to NUL-terminated string at 0x00640025	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005c0e00	0x005c0e03	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c20f6	0x005c20f8	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c21c0	0x005c21c4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c2812	0x005c2814	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c2b4e	0x005c2b50	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c2e68	0x005c2e6c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4960	0x005c4961	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4990	0x005c4991	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c49a8	0x005c49a9	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c49ae	0x005c49b5	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c49ba	0x005c49bd	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c49c1	0x005c49c6	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c49da	0x005c49db	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c49df	0x005c49e0	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c49f0	0x005c49f1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c49f7	0x005c49f8	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4a0f	0x005c4a2c	29	identified	descending high-byte bit-mask words	eight consecutive single-bit masks from bit 31 through bit 24
+0x005c4a89	0x005c4a8a	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4aa0	0x005c4aa4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4c20	0x005c4c21	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4c78	0x005c4c79	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4c94	0x005c4c95	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4cd8	0x005c4cd9	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4cf8	0x005c4cfd	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4d14	0x005c4d19	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4d20	0x005c4d21	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4d34	0x005c4d39	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4d58	0x005c4d59	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4d70	0x005c4d73	3	identified	pointer slot to ARM instruction at 0x00148818	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005c4d78	0x005c4d79	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4d80	0x005c4d81	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4d88	0x005c4d8b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4d90	0x005c4d93	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4d98	0x005c4d99	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4da0	0x005c4da1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4db4	0x005c4db7	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4dc4	0x005c4dc5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4dcc	0x005c4dcf	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4e74	0x005c4e78	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4e78	0x005c4e7b	3	identified	pointer slot to ARM instruction at 0x00167b68	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005c4e8a	0x005c4e8c	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4ee6	0x005c4ee8	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4f0d	0x005c4f0e	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c4f12	0x005c4f16	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c50dd	0x005c50e4	7	identified	seven byte-sized JPEG template selector values	same base is referenced at 0x0026c0a0, 0x0026c17c and 0x0026f318
+0x005c50e4	0x005c50ec	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c513b	0x005c5141	6	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c5146	0x005c5147	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c514b	0x005c514f	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c5163	0x005c5164	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c526e	0x005c5272	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c53e7	0x005c53ee	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c5580	0x005c5582	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005c5582	0x005c5583	1	identified	ASCII string bytes or terminator	full printable sequence with a terminating NUL and a reader, string provider, or aligned boundary
+0x005c5594	0x005c5598	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbb38	0x005cbb3c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbb64	0x005cbb83	31	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbb88	0x005cbb8b	3	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbb90	0x005cbb93	3	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbbaa	0x005cbbab	1	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbbb0	0x005cbbb3	3	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbbb8	0x005cbbbb	3	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbbca	0x005cbbcb	1	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbbd0	0x005cbbd3	3	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbbd8	0x005cbbdb	3	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbbe0	0x005cbbe3	3	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbbe8	0x005cbbfc	20	identified	fixed-length descriptor initialization template	0x002c6778 passes copy length 152 and 0x002c6780 copies from this base
+0x005cbc5c	0x005cbc64	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbc68	0x005cbc6b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbc78	0x005cbc80	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe20	0x005cbe23	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe30	0x005cbe33	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe40	0x005cbe44	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe58	0x005cbe5b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe5f	0x005cbe64	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe70	0x005cbe73	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe78	0x005cbe7b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe80	0x005cbe83	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe88	0x005cbe8b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe90	0x005cbe93	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbe98	0x005cbe9b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbea0	0x005cbea3	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbea8	0x005cbeab	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbeb0	0x005cbeb4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbf7c	0x005cbf84	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbf94	0x005cbf9c	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbfac	0x005cbfb4	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbfc4	0x005cbfcd	9	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbfdc	0x005cbfe5	9	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cbff4	0x005cc001	13	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc008	0x005cc014	12	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc01a	0x005cc01b	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc022	0x005cc044	34	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc04a	0x005cc054	10	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc0cb	0x005cc0cc	1	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x005cc0d0	0x005cc0d3	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc0d8	0x005cc0db	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc0e0	0x005cc0e3	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc0e8	0x005cc0eb	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc0f0	0x005cc0f3	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc0f8	0x005cc0fb	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc100	0x005cc103	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc108	0x005cc10b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc110	0x005cc113	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc118	0x005cc11b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc120	0x005cc123	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cc128	0x005cc12c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005cecf2	0x005cecf8	6	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ced35	0x005ced38	3	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x005ced48	0x005ced4d	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ced56	0x005ced58	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d312a	0x005d312b	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d3150	0x005d3151	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d3156	0x005d3158	2	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x005d5fb0	0x005d5fb4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d8544	0x005d8548	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d8f2c	0x005d8f2d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d8f70	0x005d8f71	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d8f75	0x005d8f78	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d8fa8	0x005d8faa	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d9000	0x005d9004	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d901c	0x005d901e	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d901e	0x005d9020	2	identified	UTF-16LE string bytes or terminator	full printable sequence with a terminating NUL and a reader, string provider, or aligned boundary
+0x005d9d80	0x005d9d87	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d9d94	0x005d9d9b	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005d9dd0	0x005d9dd4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005da296	0x005da298	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005da3b8	0x005da3bc	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005da584	0x005da586	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005da586	0x005da587	1	identified	ASCII string bytes or terminator	full printable sequence with a terminating NUL and a reader, string provider, or aligned boundary
+0x005da5d7	0x005da5dc	5	identified	Base64 input classification and digit decode table	all 64 alphabet bytes map to values 0 through 63 and = has distinct padding code 0xfd
+0x005da5f9	0x005da629	48	identified	Base64 input classification and digit decode table	all 64 alphabet bytes map to values 0 through 63 and = has distinct padding code 0xfd
+0x005da62f	0x005da649	26	identified	Base64 input classification and digit decode table	all 64 alphabet bytes map to values 0 through 63 and = has distinct padding code 0xfd
+0x005e667a	0x005e667c	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec63c	0x005ec63d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec644	0x005ec645	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec650	0x005ec655	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec65c	0x005ec65d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec668	0x005ec66d	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec674	0x005ec675	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec680	0x005ec685	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec68c	0x005ec68d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec698	0x005ec69d	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec6a4	0x005ec6a5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec6b0	0x005ec6b5	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec6c4	0x005ec6c5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec6d4	0x005ec6d5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec6ec	0x005ec6ed	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec704	0x005ec705	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec71c	0x005ec71d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec734	0x005ec735	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec75c	0x005ec75f	3	identified	pointer slot to ARM instruction at 0x002c5f78	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ec764	0x005ec767	3	identified	pointer slot to ARM instruction at 0x002c5f40	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ec76c	0x005ec76f	3	identified	pointer slot to ARM instruction at 0x002c5ff8	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ec7c4	0x005ec7cc	8	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec7d0	0x005ec7d4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec918	0x005ec919	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec940	0x005ec941	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec945	0x005ec94b	6	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec95a	0x005ec95b	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec960	0x005ec964	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec9a8	0x005ec9af	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ec9b4	0x005ec9b7	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ede0a	0x005ede0c	2	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x005ede27	0x005ede30	9	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ede48	0x005ede4b	3	identified	pointer slot to ARM instruction at 0x002ba004	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ede78	0x005ede7b	3	identified	pointer slot to ARM instruction at 0x002ba284	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ede88	0x005ede8b	3	identified	pointer slot to ARM instruction at 0x002ba0a0	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ede90	0x005ede93	3	identified	pointer slot to ARM instruction at 0x002ba0a8	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ede98	0x005ede9b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005edeb8	0x005edebb	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ee2ba	0x005ee2c1	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ee2d4	0x005ee2d5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ee2e4	0x005ee2e5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005eeae8	0x005eeae9	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005eeaf0	0x005eeaf4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005eeafc	0x005eeb02	6	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005eeb08	0x005eeb0c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ef5ac	0x005ef5ad	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ef5b4	0x005ef5bd	9	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ef5c9	0x005ef5ca	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ef8cc	0x005ef8d0	4	identified	word-sized match key	0x005338ec–0x005338f8 selects an 8-byte record and compares its first word
+0x005ef8d0	0x005ef8d4	4	identified	pointer to string compared when the key matches	0x00533904 passes the record field to the string comparison at 0x00100c78
+0x005ef8d4	0x005ef8d8	4	identified	word-sized match key	0x005338ec–0x005338f8 selects an 8-byte record and compares its first word
+0x005ef8d8	0x005ef8dc	4	identified	pointer to string compared when the key matches	0x00533904 passes the record field to the string comparison at 0x00100c78
+0x005ef8dc	0x005ef8e0	4	identified	word-sized match key	0x005338ec–0x005338f8 selects an 8-byte record and compares its first word
+0x005ef8e0	0x005ef8e4	4	identified	pointer to string compared when the key matches	0x00533904 passes the record field to the string comparison at 0x00100c78
+0x005ef8e4	0x005ef8e8	4	identified	word-sized match key	0x005338ec–0x005338f8 selects an 8-byte record and compares its first word
+0x005ef8e8	0x005ef8eb	3	identified	pointer to string compared when the key matches	0x00533904 passes the record field to the string comparison at 0x00100c78
+0x005ef8fc	0x005ef8ff	3	identified	pointer slot to ARM instruction at 0x0052f880	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x005ef908	0x005ef909	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ef90d	0x005ef910	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ef954	0x005ef955	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005ef959	0x005ef95c	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005f2b50	0x005f2b51	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005f2b76	0x005f2b81	11	identified	12-byte parameter template selected for mode 0x10001	0x00142738–0x00142740 selects this exact address and its two neighboring templates have the same size
+0x005f2b81	0x005f2bc1	64	identified	bit-step lookup with leading value 6 and 31 trailing-zero-count steps	0x00142838 selects the base used by the indexed byte load at 0x0014289c, and positive entries equal 1 + ctz(index)
+0x005f2bc1	0x005f2bc4	3	identified	three all-ones alignment bytes	lookup ends at 0x005f2bc1 and the aligned pointer table begins at 0x005f2bc4
+0x005f2bd8	0x005f2bd9	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005f2d00	0x005f2d04	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005f2dbc	0x005f2dc0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x005f2dc7	0x005f2dd0	9	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0060ee30	0x0060ee34	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x0060efa0	0x0060efc8	40	encoding	repeated signed -4 virtual-table prefix slots	adjacent vtable address records virtual_method_60ef9c and vtable_header_60efd0
+0x00613ecc	0x00613ed0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00614e20	0x00614e24	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x006150a4	0x006150a8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x006162b0	0x006162b4	4	identified	vtable offset-to-top (-92)	signed word immediately before known RTTI and a mapped method pointer
+0x00616320	0x00616324	4	identified	vtable offset-to-top (-4)	signed word immediately before known RTTI and a mapped method pointer
+0x00616788	0x0061678c	4	identified	vtable offset-to-top (-80)	signed word immediately before known RTTI and a mapped method pointer
+0x00616834	0x00616838	4	identified	vtable offset-to-top (-68)	signed word immediately before known RTTI and a mapped method pointer
+0x006168ac	0x006168b0	4	identified	vtable offset-to-top (-80)	signed word immediately before known RTTI and a mapped method pointer
+0x00616c2c	0x00616c30	4	identified	vtable offset-to-top (-132)	signed word immediately before known RTTI and a mapped method pointer
+0x00616d44	0x00616d48	4	identified	vtable offset-to-top (-128)	signed word immediately before known RTTI and a mapped method pointer
+0x0061718c	0x00617190	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x00617208	0x0061720c	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x00617bc8	0x00617bcc	4	identified	vtable offset-to-top (-128)	signed word immediately before known RTTI and a mapped method pointer
+0x006186d4	0x006186d8	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x006186f4	0x006186f8	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618724	0x00618728	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618778	0x0061877c	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618804	0x00618808	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618814	0x00618818	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00618834	0x00618838	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618838	0x0061883c	4	identified	pointer slot to defined initialized object at 0x005f7008	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00618840	0x00618844	4	identified	pointer slot to ARM instruction at 0x004b2c34	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00618844	0x00618848	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00618868	0x0061886c	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618878	0x0061887c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061889c	0x006188a0	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x006188e4	0x006188e8	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x006188e8	0x006188ec	4	identified	pointer slot to defined initialized object at 0x005f7038	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00618918	0x0061891c	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618928	0x0061892c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00618984	0x00618988	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x006189d0	0x006189d4	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618a10	0x00618a14	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618a20	0x00618a24	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00618a40	0x00618a44	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618a50	0x00618a54	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00618a74	0x00618a78	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618a84	0x00618a88	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00618a88	0x00618a8c	4	identified	vtable offset-to-top (-124)	signed word immediately before known RTTI and a mapped method pointer
+0x00618abc	0x00618ac0	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618acc	0x00618ad0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00618b00	0x00618b04	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618c5c	0x00618c60	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618c6c	0x00618c70	4	identified	pointer slot to ARM instruction at 0x004b3fc0	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00618c70	0x00618c74	4	identified	vtable offset-to-top (-44)	signed word immediately before known RTTI and a mapped method pointer
+0x00618ca0	0x00618ca4	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618cd4	0x00618cd8	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618ce8	0x00618cec	4	identified	vtable offset-to-top (-44)	signed word immediately before known RTTI and a mapped method pointer
+0x00618d18	0x00618d1c	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618d5c	0x00618d60	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618d6c	0x00618d70	4	identified	pointer slot to ARM instruction at 0x004b3ff0	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x00618d70	0x00618d74	4	identified	vtable offset-to-top (-44)	signed word immediately before known RTTI and a mapped method pointer
+0x00618da0	0x00618da4	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618e10	0x00618e14	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618e54	0x00618e58	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618e68	0x00618e6c	4	identified	vtable offset-to-top (-44)	signed word immediately before known RTTI and a mapped method pointer
+0x00618efc	0x00618f00	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618f10	0x00618f14	4	identified	vtable offset-to-top (-44)	signed word immediately before known RTTI and a mapped method pointer
+0x00618f40	0x00618f44	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00618fe0	0x00618fe4	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00619248	0x0061924c	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x0061927c	0x00619280	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x006192b4	0x006192b8	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x006192c4	0x006192c8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x006192e8	0x006192ec	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x0061931c	0x00619320	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00619350	0x00619354	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00619384	0x00619388	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x006193b8	0x006193bc	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x006193ec	0x006193f0	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00619420	0x00619424	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x00619488	0x0061948c	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x006194bc	0x006194c0	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x0061aabc	0x0061aabf	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061aad0	0x0061aad3	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061aae4	0x0061aae8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061ac08	0x0061ac0b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061ac1c	0x0061ac1f	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061ac30	0x0061ac33	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061ac44	0x0061ac48	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061ade8	0x0061adec	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061b1a0	0x0061b1a4	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061b41c	0x0061b420	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x0061b47c	0x0061b480	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x0061b768	0x0061b76c	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x0061bf78	0x0061bf7f	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061bf84	0x0061bf8f	11	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061bf94	0x0061bf9f	11	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061bfa4	0x0061bfb0	12	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061c3b4	0x0061c3b8	4	identified	vtable offset-to-top (-28)	signed word immediately before known RTTI and a mapped method pointer
+0x0061c59c	0x0061c5a0	4	identified	vtable offset-to-top (-8)	signed word immediately before known RTTI and a mapped method pointer
+0x0061c680	0x0061c684	4	identified	vtable offset-to-top (-4)	signed word immediately before known RTTI and a mapped method pointer
+0x0061c6ec	0x0061c6f0	4	identified	vtable offset-to-top (-4)	signed word immediately before known RTTI and a mapped method pointer
+0x0061c788	0x0061c78c	4	identified	vtable offset-to-top (-4)	signed word immediately before known RTTI and a mapped method pointer
+0x0061c83c	0x0061c840	4	identified	vtable offset-to-top (-4)	signed word immediately before known RTTI and a mapped method pointer
+0x0061c988	0x0061c98c	4	identified	vtable offset-to-top (-20)	signed word immediately before known RTTI and a mapped method pointer
+0x0061d788	0x0061d78c	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061d7bc	0x0061d7c0	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061d814	0x0061d818	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061d850	0x0061d854	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061d85c	0x0061d860	4	identified	vtable offset-to-top (-32)	signed word immediately before known RTTI and a mapped method pointer
+0x0061d914	0x0061d918	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061d958	0x0061d95c	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061d98c	0x0061d990	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061da08	0x0061da0c	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061da60	0x0061da64	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061da94	0x0061da98	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061dac8	0x0061dacc	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061db9c	0x0061dba0	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061dbf4	0x0061dbf8	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061dc4c	0x0061dc50	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061dc80	0x0061dc84	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061dcb4	0x0061dcb8	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061dd0c	0x0061dd10	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061dd40	0x0061dd44	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061dd74	0x0061dd78	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061ddd0	0x0061ddd4	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061de14	0x0061de18	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061de48	0x0061de4c	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061de7c	0x0061de80	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061deb4	0x0061deb8	4	identified	vtable offset-to-top (-24)	signed word immediately before known RTTI and a mapped method pointer
+0x0061dff4	0x0061dff8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061ed90	0x0061ed94	4	identified	vtable offset-to-top (-160)	signed word immediately before known RTTI and a mapped method pointer
+0x0061ef70	0x0061ef74	4	identified	vtable offset-to-top (-128)	signed word immediately before known RTTI and a mapped method pointer
+0x0061f438	0x0061f43c	4	identified	vtable offset-to-top (-4)	signed word immediately before known RTTI and a mapped method pointer
+0x0061f49c	0x0061f4a0	4	identified	vtable offset-to-top (-4)	signed word immediately before known RTTI and a mapped method pointer
+0x0061f514	0x0061f518	4	identified	vtable offset-to-top (-4)	signed word immediately before known RTTI and a mapped method pointer
+0x0061f5e0	0x0061f5e4	4	identified	vtable offset-to-top (-4)	signed word immediately before known RTTI and a mapped method pointer
+0x0061f7ec	0x0061f7ee	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061f80c	0x0061f80e	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061f840	0x0061f841	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0061ff27	0x0061ff29	2	identified	NUL-terminated BOSS attribute selector string I	pointer table at 0x0063e5f4 is indexed by CreateXYBossAttribute1 at 0x0045b26c and the selected string is passed to snprintf
+0x0061ff29	0x0061ff2b	2	identified	NUL-terminated BOSS attribute selector string J	pointer table at 0x0063e5f4 is indexed by CreateXYBossAttribute1 at 0x0045b26c and the selected string is passed to snprintf
+0x0061ff2b	0x0061ff2e	3	identified	NUL-terminated BOSS attribute selector string KO	pointer table at 0x0063e5f4 is indexed by CreateXYBossAttribute1 at 0x0045b26c and the selected string is passed to snprintf
+0x0061ff2e	0x0061ff31	3	identified	NUL-terminated BOSS attribute selector string JP	pointer table at 0x0063e5f4 is indexed by CreateXYBossAttribute1 at 0x0045b26c and the selected string is passed to snprintf
+0x0061ff31	0x0061ff34	3	identified	NUL-terminated BOSS attribute selector string EU	pointer table at 0x0063e5f4 is indexed by CreateXYBossAttribute1 at 0x0045b26c and the selected string is passed to snprintf
+0x00620c76	0x00620c79	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x006269ee	0x006269f1	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00627110	0x00627112	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00627112	0x00627113	1	encoding	zero byte adjacent to a SHA algorithm OID in the digest registry	embedded DER OIDs start at 0x00627113, 0x0062711f, 0x0062712b and 0x00627137; zero bytes sit outside the OID TLVs
+0x00627113	0x0062711e	11	identified	DER SHA-256 algorithm OID	DER OID TLV 2.16.840.1.101.3.4.2.1
+0x0062711e	0x0062711f	1	encoding	zero byte adjacent to a SHA algorithm OID in the digest registry	embedded DER OIDs start at 0x00627113, 0x0062711f, 0x0062712b and 0x00627137; zero bytes sit outside the OID TLVs
+0x0062711f	0x0062712a	11	identified	DER SHA-384 algorithm OID	DER OID TLV 2.16.840.1.101.3.4.2.2
+0x0062712a	0x0062712b	1	encoding	zero byte adjacent to a SHA algorithm OID in the digest registry	embedded DER OIDs start at 0x00627113, 0x0062711f, 0x0062712b and 0x00627137; zero bytes sit outside the OID TLVs
+0x0062712b	0x00627136	11	identified	DER SHA-512 algorithm OID	DER OID TLV 2.16.840.1.101.3.4.2.3
+0x00627136	0x00627137	1	encoding	zero byte adjacent to a SHA algorithm OID in the digest registry	embedded DER OIDs start at 0x00627113, 0x0062711f, 0x0062712b and 0x00627137; zero bytes sit outside the OID TLVs
+0x00627137	0x0062713e	7	identified	DER SHA-1 algorithm OID	DER OID TLV 1.3.14.3.2.26
+0x0062713e	0x0062713f	1	encoding	zero byte adjacent to a SHA algorithm OID in the digest registry	embedded DER OIDs start at 0x00627113, 0x0062711f, 0x0062712b and 0x00627137; zero bytes sit outside the OID TLVs
+0x006273b3	0x006273b8	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x006273b8	0x006273ec	52	identified	NUL-terminated UTF-16LE label ending with fullwidth punctuation	consecutive UTF-16LE fields in multilingual string pool
+0x006353de	0x006353ec	14	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x006354f0	0x006354fc	12	encoding	three-word record with constant 0x43 and signed -8 tail	repeated adjacent little-endian fields in the runtime metadata pool
+0x006354fc	0x0063550a	14	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063550a	0x0063550c	2	identified	packed pointer slot to ARM instruction at 0x00100000	three consecutive address fields in the same byte alignment phase
+0x0063550c	0x00635518	12	encoding	three-word record with constant 0x43 and signed -8 tail	repeated adjacent little-endian fields in the runtime metadata pool
+0x0063551c	0x00635528	12	encoding	three-word record with constant 0x43 and signed -8 tail	repeated adjacent little-endian fields in the runtime metadata pool
+0x0063dcf0	0x0063dcf1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063df8c	0x0063df8f	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063dfae	0x0063dfbc	14	encoding	binary32 numeric lanes in aligned configuration data	small signed float values on 4-byte lanes adjacent to other linked numeric fields
+0x0063dfbc	0x0063dfc0	4	identified	pointer slot to NUL-terminated string at 0x0061f990	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0063dfc0	0x0063dfc3	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e028	0x0063e02a	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e1c8	0x0063e1cc	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e1ec	0x0063e1f1	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e1f8	0x0063e1fc	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e204	0x0063e211	13	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e218	0x0063e21c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e224	0x0063e22d	9	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e2dc	0x0063e2dd	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e314	0x0063e319	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e330	0x0063e331	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e33c	0x0063e33d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e350	0x0063e351	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e356	0x0063e358	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e374	0x0063e375	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e37a	0x0063e37c	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e3e2	0x0063e414	50	encoding	binary32 numeric lanes in aligned configuration data	small signed float values on 4-byte lanes adjacent to other linked numeric fields
+0x0063e414	0x0063e419	5	identified	packed pointer slot to ARM instruction at 0x0042be00	three consecutive address fields in the same byte alignment phase
+0x0063e419	0x0063e425	12	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e42a	0x0063e434	10	encoding	binary32 numeric lanes in aligned configuration data	small signed float values on 4-byte lanes adjacent to other linked numeric fields
+0x0063e434	0x0063e43a	6	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e43a	0x0063e43e	4	identified	packed pointer slot to ARM instruction at 0x00140000	three consecutive address fields in the same byte alignment phase
+0x0063e43e	0x0063e441	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e44a	0x0063e44c	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e48e	0x0063e492	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e4a6	0x0063e4aa	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e4be	0x0063e4c2	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e5f4	0x0063e633	63	identified	format string pointer	0x0045b26c indexes a pointer passed as the format to Thumb snprintf at 0x00100294
+0x0063e6ba	0x0063e6bc	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e6c0	0x0063e6c3	3	identified	pointer slot to NUL-terminated string at 0x0061ffc7	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0063e70d	0x0063e715	8	identified	signed byte mapping from input character to index, with -1 for no match	signed byte lookup at 0x003ee3cc uses a code-unit-biased base
+0x0063e71c	0x0063e72a	14	identified	signed byte mapping from input character to index, with -1 for no match	signed byte lookup at 0x003ee3cc uses a code-unit-biased base
+0x0063e72a	0x0063e733	9	identified	signed byte mapping from input character to index, with -1 for no match	signed byte lookup at 0x003ee3a0 uses a code-unit-biased base
+0x0063e73a	0x0063e748	14	identified	signed byte mapping from input character to index, with -1 for no match	signed byte lookup at 0x003ee3a0 uses a code-unit-biased base
+0x0063e760	0x0063e761	1	identified	first signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d0 and 0x003ee2d4
+0x0063e761	0x0063e762	1	identified	second signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d8 and 0x003ee2dc
+0x0063e762	0x0063e763	1	identified	signed result byte for the matching pair	the matched record returns its third byte at 0x003ee2e0
+0x0063e763	0x0063e764	1	identified	first signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d0 and 0x003ee2d4
+0x0063e764	0x0063e765	1	identified	second signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d8 and 0x003ee2dc
+0x0063e765	0x0063e766	1	identified	signed result byte for the matching pair	the matched record returns its third byte at 0x003ee2e0
+0x0063e766	0x0063e767	1	identified	first signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d0 and 0x003ee2d4
+0x0063e767	0x0063e768	1	identified	second signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d8 and 0x003ee2dc
+0x0063e768	0x0063e769	1	identified	signed result byte for the matching pair	the matched record returns its third byte at 0x003ee2e0
+0x0063e769	0x0063e76a	1	identified	first signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d0 and 0x003ee2d4
+0x0063e76a	0x0063e76b	1	identified	second signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d8 and 0x003ee2dc
+0x0063e76b	0x0063e76c	1	identified	signed result byte for the matching pair	the matched record returns its third byte at 0x003ee2e0
+0x0063e76c	0x0063e76d	1	identified	first signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d0 and 0x003ee2d4
+0x0063e76d	0x0063e76e	1	identified	second signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d8 and 0x003ee2dc
+0x0063e76e	0x0063e76f	1	identified	signed result byte for the matching pair	the matched record returns its third byte at 0x003ee2e0
+0x0063e76f	0x0063e770	1	identified	first signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d0 and 0x003ee2d4
+0x0063e770	0x0063e771	1	identified	second signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d8 and 0x003ee2dc
+0x0063e771	0x0063e772	1	identified	signed result byte for the matching pair	the matched record returns its third byte at 0x003ee2e0
+0x0063e772	0x0063e773	1	identified	first signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d0 and 0x003ee2d4
+0x0063e773	0x0063e774	1	identified	second signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d8 and 0x003ee2dc
+0x0063e774	0x0063e775	1	identified	signed result byte for the matching pair	the matched record returns its third byte at 0x003ee2e0
+0x0063e775	0x0063e776	1	identified	first signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d0 and 0x003ee2d4
+0x0063e776	0x0063e777	1	identified	second signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d8 and 0x003ee2dc
+0x0063e777	0x0063e778	1	identified	signed result byte for the matching pair	the matched record returns its third byte at 0x003ee2e0
+0x0063e778	0x0063e779	1	identified	first signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d0 and 0x003ee2d4
+0x0063e779	0x0063e77a	1	identified	second signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d8 and 0x003ee2dc
+0x0063e77a	0x0063e77b	1	identified	signed result byte for the matching pair	the matched record returns its third byte at 0x003ee2e0
+0x0063e77b	0x0063e77c	1	identified	first signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d0 and 0x003ee2d4
+0x0063e77c	0x0063e77d	1	identified	second signed key byte in a three-byte lookup record	linked comparisons at 0x003ee2d8 and 0x003ee2dc
+0x0063e77d	0x0063e77e	1	identified	signed result byte for the matching pair	the matched record returns its third byte at 0x003ee2e0
+0x0063e77e	0x0063e780	2	encoding	all-ones boundary bytes after the triple records	two 0xff bytes before the aligned field at 0x0063e780
+0x0063e7a4	0x0063e7a8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e7d0	0x0063e7d5	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e7dc	0x0063e7e1	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e7e8	0x0063e7ed	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e7f4	0x0063e7f9	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e800	0x0063e805	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e80c	0x0063e811	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e818	0x0063e81d	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e824	0x0063e825	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e890	0x0063e894	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0063e908	0x0063e90c	4	identified	32-bit field dress-up archive ID entries	GetDressUpArcIdListField at 0x003ed670 returns 0x0063e8f8; conversion at 0x003e6714 selects the second 15-word row at +0x3c
+0x0063e958	0x0063e970	24	identified	32-bit field dress-up archive ID entries	GetDressUpArcIdListField at 0x003ed670 returns 0x0063e8f8; conversion at 0x003e6714 selects the second 15-word row at +0x3c
+0x0063e970	0x0063e979	9	identified	nine per-slot flags requiring a present dress-up item	0x003e666c tests each flag; if set and the corresponding mapped signed item is negative, 0x003e668c restores the default parameters
+0x0063e979	0x0063e97c	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647dfe	0x00647e01	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647e14	0x00647e19	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647e25	0x00647e28	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647e2c	0x00647e30	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647e78	0x00647e7c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647ec8	0x00647ec9	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647ecf	0x00647ed0	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647edc	0x00647ee0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647f28	0x00647f2c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647f50	0x00647f5b	11	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647faf	0x00647fb4	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00647fb8	0x00647fbc	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x006482f4	0x00648304	16	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00651630	0x00651631	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0065f0f0	0x0065f0f4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0065f0fd	0x0065f10c	15	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0065f144	0x0065f147	3	identified	pointer slot to ARM instruction at 0x00344110	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc38	0x0065fc3b	3	identified	pointer slot to ARM instruction at 0x003a89d4	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc40	0x0065fc43	3	identified	pointer slot to ARM instruction at 0x003a8a8c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc48	0x0065fc4b	3	identified	pointer slot to ARM instruction at 0x003a8b2c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc50	0x0065fc53	3	identified	pointer slot to ARM instruction at 0x003a8808	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc58	0x0065fc5b	3	identified	pointer slot to ARM instruction at 0x003a8ec8	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc60	0x0065fc63	3	identified	pointer slot to ARM instruction at 0x003a8704	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc68	0x0065fc6b	3	identified	pointer slot to ARM instruction at 0x003a858c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc70	0x0065fc73	3	identified	pointer slot to ARM instruction at 0x003a8f04	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc78	0x0065fc7b	3	identified	pointer slot to ARM instruction at 0x0049fd6c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc80	0x0065fc83	3	identified	pointer slot to ARM instruction at 0x003a8e7c	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc88	0x0065fc8b	3	identified	pointer slot to ARM instruction at 0x003a8790	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc90	0x0065fc93	3	identified	pointer slot to ARM instruction at 0x003a8ad4	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fc98	0x0065fc9b	3	identified	pointer slot to ARM instruction at 0x003a8cdc	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fca1	0x0065fca3	2	identified	pointer slot to ARM instruction at 0x003a8b00	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0065fca8	0x0065fcab	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0065fce0	0x0065fce5	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0065fd34	0x0065fd38	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0065fd50	0x0065fd54	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0065fd70	0x0065fd74	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066a9d1	0x0066a9d8	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066a9e0	0x0066a9e4	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066aa1c	0x0066aa1d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066ada0	0x0066ada1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066aef8	0x0066aefc	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066af10	0x0066af14	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066af14	0x0066af18	4	identified	pointer slot to ARM instruction at 0x005372d8	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0066af30	0x0066af33	3	identified	pointer slot to ARM instruction at 0x00538454	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0066af90	0x0066af93	3	identified	pointer slot to ARM instruction at 0x005375f8	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0066b133	0x0066b134	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066b1a0	0x0066b1a2	2	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066b1d6	0x0066b1db	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066b360	0x0066b364	4	identified	24-byte descriptor payload size field	repeated pointer and length pairs with 24-byte target record spacing
+0x0066b364	0x0066b368	4	identified	initialized descriptor payload pointer or null slot	8- and 16-byte record indexing in 0x002c4340–0x002c4360 and table-local pointers
+0x0066b368	0x0066b36c	4	identified	24-byte descriptor payload size field	repeated pointer and length pairs with 24-byte target record spacing
+0x0066b36c	0x0066b370	4	identified	initialized descriptor payload pointer or null slot	8- and 16-byte record indexing in 0x002c4340–0x002c4360 and table-local pointers
+0x0066b370	0x0066b371	1	identified	24-byte descriptor payload size field	repeated pointer and length pairs with 24-byte target record spacing
+0x0066b378	0x0066b37c	4	identified	24-byte descriptor payload size field	repeated pointer and length pairs with 24-byte target record spacing
+0x0066b37c	0x0066b380	4	identified	initialized descriptor payload pointer or null slot	8- and 16-byte record indexing in 0x002c4340–0x002c4360 and table-local pointers
+0x0066b380	0x0066b384	4	identified	24-byte descriptor payload size field	repeated pointer and length pairs with 24-byte target record spacing
+0x0066b384	0x0066b388	4	identified	initialized descriptor payload pointer or null slot	8- and 16-byte record indexing in 0x002c4340–0x002c4360 and table-local pointers
+0x0066b388	0x0066b38c	4	identified	24-byte descriptor payload size field	repeated pointer and length pairs with 24-byte target record spacing
+0x0066b38c	0x0066b390	4	identified	initialized descriptor payload pointer or null slot	8- and 16-byte record indexing in 0x002c4340–0x002c4360 and table-local pointers
+0x0066b390	0x0066b394	4	identified	24-byte descriptor payload size field	repeated pointer and length pairs with 24-byte target record spacing
+0x0066b394	0x0066b398	4	identified	initialized descriptor payload pointer or null slot	8- and 16-byte record indexing in 0x002c4340–0x002c4360 and table-local pointers
+0x0066b398	0x0066b39c	4	identified	24-byte descriptor payload size field	repeated pointer and length pairs with 24-byte target record spacing
+0x0066b39c	0x0066b3a0	4	identified	initialized descriptor payload pointer or null slot	8- and 16-byte record indexing in 0x002c4340–0x002c4360 and table-local pointers
+0x0066b3a0	0x0066b3a4	4	identified	24-byte descriptor payload size field	repeated pointer and length pairs with 24-byte target record spacing
+0x0066b3a4	0x0066b3a8	4	identified	initialized descriptor payload pointer or null slot	8- and 16-byte record indexing in 0x002c4340–0x002c4360 and table-local pointers
+0x0066b3a8	0x0066b3a9	1	identified	24-byte descriptor payload size field	repeated pointer and length pairs with 24-byte target record spacing
+0x0066b3b0	0x0066b3b1	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066b3b8	0x0066b3b9	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066b495	0x0066b496	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066b5b4	0x0066b5b8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066b6d0	0x0066b6d5	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066b6dc	0x0066b6df	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d744	0x0066d748	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d75c	0x0066d75d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d770	0x0066d771	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d778	0x0066d77b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d788	0x0066d789	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d790	0x0066d793	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d7a4	0x0066d7a5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d7b0	0x0066d7b9	9	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d7c0	0x0066d7c3	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d7c8	0x0066d7cd	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d7d4	0x0066d7d7	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d7dc	0x0066d7dd	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d7e4	0x0066d7e7	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d7f4	0x0066d7f5	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d7fc	0x0066d7ff	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d810	0x0066d813	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d824	0x0066d825	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d82c	0x0066d82f	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d854	0x0066d855	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d85c	0x0066d85f	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d86c	0x0066d86d	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d874	0x0066d877	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d888	0x0066d889	1	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d88d	0x0066d893	6	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d898	0x0066d89d	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d8a8	0x0066d8b1	9	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d8b8	0x0066d8bb	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d8c0	0x0066d8c5	5	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d8cc	0x0066d8cf	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d8dc	0x0066d8df	3	identified	pointer slot to ARM instruction at 0x001481a0	32-bit aligned address with a linked reader or at least two adjacent pointer slots
+0x0066d8e4	0x0066d8e8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d8ec	0x0066d8f0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d948	0x0066d94c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066d960	0x0066d964	4	identified	numeric error ID for NONE (10001)	third word in 12-byte error catalog record at 0x0066d958
+0x0066d96c	0x0066d970	4	identified	numeric error ID for FAILED (10002)	third word in 12-byte error catalog record at 0x0066d964
+0x0066d970	0x0066d974	4	identified	error name pointer (IO)	12-byte error catalog record points to ASCII at 0x00626f16
+0x0066d974	0x0066d978	4	identified	error message pointer (IO error)	12-byte error catalog record points to ASCII at 0x00626e11
+0x0066d978	0x0066d97c	4	identified	numeric error ID for IO (10003)	third word in 12-byte error catalog record at 0x0066d970
+0x0066d984	0x0066d988	4	identified	numeric error ID for PROTOCOL (10004)	third word in 12-byte error catalog record at 0x0066d97c
+0x0066d990	0x0066d994	4	identified	numeric error ID for EOF (10005)	third word in 12-byte error catalog record at 0x0066d988
+0x0066d99c	0x0066d9a0	4	identified	numeric error ID for ALLOC_FAILURE (10006)	third word in 12-byte error catalog record at 0x0066d994
+0x0066d9a8	0x0066d9ac	4	identified	numeric error ID for EVAL_RESTRICTION (10007)	third word in 12-byte error catalog record at 0x0066d9a0
+0x0066d9b4	0x0066d9b8	4	identified	numeric error ID for EVAL_EXPIRED (10008)	third word in 12-byte error catalog record at 0x0066d9ac
+0x0066d9c0	0x0066d9c4	4	identified	numeric error ID for NOT_FOUND (10009)	third word in 12-byte error catalog record at 0x0066d9b8
+0x0066d9cc	0x0066d9d0	4	identified	numeric error ID for NOT_AVAILABLE (10010)	third word in 12-byte error catalog record at 0x0066d9c4
+0x0066d9d8	0x0066d9dc	4	identified	numeric error ID for NOT_IMPLEMENTED (10011)	third word in 12-byte error catalog record at 0x0066d9d0
+0x0066d9e4	0x0066d9e8	4	identified	numeric error ID for NOT_SUPPORTED (10012)	third word in 12-byte error catalog record at 0x0066d9dc
+0x0066d9f0	0x0066d9f4	4	identified	numeric error ID for INVALID_STATE (10013)	third word in 12-byte error catalog record at 0x0066d9e8
+0x0066d9fc	0x0066da00	4	identified	numeric error ID for INIT_NOT_CALLED (10014)	third word in 12-byte error catalog record at 0x0066d9f4
+0x0066da08	0x0066da0c	4	identified	numeric error ID for SHOULD_NOT_HAVE_BEEN_CALLED (10015)	third word in 12-byte error catalog record at 0x0066da00
+0x0066da14	0x0066da18	4	identified	numeric error ID for METHOD_UNDEFINED (10016)	third word in 12-byte error catalog record at 0x0066da0c
+0x0066da20	0x0066da24	4	identified	numeric error ID for BUFFER_TOO_SMALL (10017)	third word in 12-byte error catalog record at 0x0066da18
+0x0066da2c	0x0066da30	4	identified	numeric error ID for NULL_ARG (10018)	third word in 12-byte error catalog record at 0x0066da24
+0x0066da38	0x0066da3c	4	identified	numeric error ID for BAD_VALUE (10019)	third word in 12-byte error catalog record at 0x0066da30
+0x0066da44	0x0066da48	4	identified	numeric error ID for BAD_RANGE (10020)	third word in 12-byte error catalog record at 0x0066da3c
+0x0066da50	0x0066da54	4	identified	numeric error ID for BAD_FORMAT (10021)	third word in 12-byte error catalog record at 0x0066da48
+0x0066da5c	0x0066da60	4	identified	numeric error ID for BAD_TYPE (10022)	third word in 12-byte error catalog record at 0x0066da54
+0x0066da68	0x0066da6c	4	identified	numeric error ID for BAD_DATA (10023)	third word in 12-byte error catalog record at 0x0066da60
+0x0066da74	0x0066da78	4	identified	numeric error ID for BAD_LENGTH (10024)	third word in 12-byte error catalog record at 0x0066da6c
+0x0066da80	0x0066da84	4	identified	numeric error ID for RCOM_LIBRARY_NOT_SUPPORTED (10025)	third word in 12-byte error catalog record at 0x0066da78
+0x0066da8c	0x0066da90	4	identified	numeric error ID for DENIED (10026)	third word in 12-byte error catalog record at 0x0066da84
+0x0066da98	0x0066da9c	4	identified	numeric error ID for AUTHENTICATION_REQUIRED (10027)	third word in 12-byte error catalog record at 0x0066da90
+0x0066daa4	0x0066daa8	4	identified	numeric error ID for MODULE_LOAD_FAILED (10037)	third word in 12-byte error catalog record at 0x0066da9c
+0x0066dab0	0x0066dab4	4	identified	numeric error ID for INTERNAL_ERROR (10048)	third word in 12-byte error catalog record at 0x0066daa8
+0x0066dabc	0x0066dac0	4	identified	numeric error ID for BUFFER_TOO_SMALL_DEPRECATED (10049)	third word in 12-byte error catalog record at 0x0066dab4
+0x0066dac8	0x0066dacc	4	identified	numeric error ID for NULL_ARG_DEPRECATED (10050)	third word in 12-byte error catalog record at 0x0066dac0
+0x0066dad4	0x0066dad8	4	identified	numeric error ID for BAD_VALUE_DEPRECATED (10051)	third word in 12-byte error catalog record at 0x0066dacc
+0x0066dae0	0x0066dae4	4	identified	numeric error ID for BAD_RANGE_DEPRECATED (10052)	third word in 12-byte error catalog record at 0x0066dad8
+0x0066daec	0x0066daf0	4	identified	numeric error ID for BAD_FORMAT_DEPRECATED (10053)	third word in 12-byte error catalog record at 0x0066dae4
+0x0066daf8	0x0066dafc	4	identified	numeric error ID for BAD_TYPE_DEPRECATED (10054)	third word in 12-byte error catalog record at 0x0066daf0
+0x0066db04	0x0066db08	4	identified	numeric error ID for BAD_DATA_DEPRECATED (10055)	third word in 12-byte error catalog record at 0x0066dafc
+0x0066db10	0x0066db14	4	identified	numeric error ID for BAD_LENGTH_DEPRECATED (10076)	third word in 12-byte error catalog record at 0x0066db08
+0x0066db1c	0x0066db20	4	identified	numeric error ID for INVALID_STATE_DEPRECATED (10077)	third word in 12-byte error catalog record at 0x0066db14
+0x0066db28	0x0066db2c	4	identified	numeric error ID for INIT_NOT_CALLED_DEPRECATED (10078)	third word in 12-byte error catalog record at 0x0066db20
+0x0066db34	0x0066db38	4	identified	numeric error ID for SHOULD_NOT_HAVE_BEEN_CALLED_DEPRECATED (10079)	third word in 12-byte error catalog record at 0x0066db2c
+0x0066db40	0x0066db44	4	identified	numeric error ID for METHOD_UNDEFINED_DEPRECATED (10091)	third word in 12-byte error catalog record at 0x0066db38
+0x0066db74	0x0066db77	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066db8d	0x0066db90	3	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x0066dbb5	0x0066dbb8	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066dbd2	0x0066dbd5	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e334	0x0066e338	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e3bc	0x0066e3c0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e3c4	0x0066e3c8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e3cc	0x0066e3d0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e3d4	0x0066e3d8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e3dc	0x0066e3e0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e3e4	0x0066e3e8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e3ec	0x0066e3f0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e3f4	0x0066e3f8	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e3fc	0x0066e400	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e404	0x0066e408	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e40c	0x0066e410	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e414	0x0066e418	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e41c	0x0066e420	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e424	0x0066e428	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e42c	0x0066e430	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e434	0x0066e438	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e43c	0x0066e440	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e444	0x0066e448	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e44c	0x0066e450	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e454	0x0066e458	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e45c	0x0066e460	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e464	0x0066e468	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e46c	0x0066e470	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e474	0x0066e478	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e47c	0x0066e480	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e484	0x0066e488	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e48c	0x0066e490	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e494	0x0066e498	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e49c	0x0066e4a0	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e574	0x0066e578	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e639	0x0066e643	10	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e658	0x0066e65b	3	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e66c	0x0066e670	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0066e8e4	0x0066e8e8	4	identified	callback pointer to getter returning 0x0067182c	table getter at 0x00145bbc and 0x00145bc8; target 0x00145934 loads its fixed pointer into r0 and returns
+0x0066e8e8	0x0066e8ec	4	identified	callback pointer to getter returning 0x0067191c	table getter at 0x00145bbc and 0x00145bc8; target 0x00145958 loads its fixed pointer into r0 and returns
+0x0066e8ec	0x0066e8ef	3	identified	callback pointer to getter returning 0x006718cc	table getter at 0x00145bbc and 0x00145bc8; target 0x00145970 loads its fixed pointer into r0 and returns
+0x0066e900	0x0066e904	4	identified	callback pointer to getter returning 0x00671818	table getter at 0x00145bbc and 0x00145bc8; target 0x00145940 loads its fixed pointer into r0 and returns
+0x0066e904	0x0066e907	3	identified	callback pointer to getter returning 0x006718b8	table getter at 0x00145bbc and 0x00145bc8; target 0x00145988 loads its fixed pointer into r0 and returns
+0x0066e90c	0x0066e910	4	identified	callback pointer to getter returning 0x006718e0	table getter at 0x00145bbc and 0x00145bc8; target 0x00145910 loads its fixed pointer into r0 and returns
+0x0066e910	0x0066e913	3	identified	callback pointer to getter returning 0x00671890	table getter at 0x00145bbc and 0x00145bc8; target 0x0014597c loads its fixed pointer into r0 and returns
+0x0066e918	0x0066e91c	4	identified	callback pointer to getter returning 0x006718e0	table getter at 0x00145bbc and 0x00145bc8; target 0x00145910 loads its fixed pointer into r0 and returns
+0x0066e91c	0x0066e91f	3	identified	callback pointer to getter returning 0x00671890	table getter at 0x00145bbc and 0x00145bc8; target 0x0014597c loads its fixed pointer into r0 and returns
+0x0066e924	0x0066e928	4	identified	callback pointer to getter returning 0x006718f4	table getter at 0x00145bbc and 0x00145bc8; target 0x00145904 loads its fixed pointer into r0 and returns
+0x0066e928	0x0066e92c	4	identified	callback pointer to getter returning 0x0067191c	table getter at 0x00145bbc and 0x00145bc8; target 0x00145958 loads its fixed pointer into r0 and returns
+0x0066e92c	0x0066e92f	3	identified	callback pointer to getter returning 0x006718a4	table getter at 0x00145bbc and 0x00145bc8; target 0x00145964 loads its fixed pointer into r0 and returns
+0x0066e934	0x0066e938	4	identified	callback pointer to getter returning 0x006718f4	table getter at 0x00145bbc and 0x00145bc8; target 0x00145904 loads its fixed pointer into r0 and returns
+0x0066e938	0x0066e93c	4	identified	callback pointer to getter returning 0x0067191c	table getter at 0x00145bbc and 0x00145bc8; target 0x00145958 loads its fixed pointer into r0 and returns
+0x0066e93c	0x0066e93f	3	identified	callback pointer to getter returning 0x006718cc	table getter at 0x00145bbc and 0x00145bc8; target 0x00145970 loads its fixed pointer into r0 and returns
+0x0066e944	0x0066e948	4	identified	callback pointer to getter returning 0x00671868	table getter at 0x00145bbc and 0x00145bc8; target 0x001459ac loads its fixed pointer into r0 and returns
+0x0066e948	0x0066e94b	3	identified	callback pointer to getter returning 0x00671890	table getter at 0x00145bbc and 0x00145bc8; target 0x0014597c loads its fixed pointer into r0 and returns
+0x0066e950	0x0066e954	4	identified	callback pointer to getter returning 0x0067187c	table getter at 0x00145bbc and 0x00145bc8; target 0x001459a0 loads its fixed pointer into r0 and returns
+0x0066e954	0x0066e958	4	identified	callback pointer to getter returning 0x0067191c	table getter at 0x00145bbc and 0x00145bc8; target 0x00145958 loads its fixed pointer into r0 and returns
+0x0066e958	0x0066e95b	3	identified	callback pointer to getter returning 0x006718a4	table getter at 0x00145bbc and 0x00145bc8; target 0x00145964 loads its fixed pointer into r0 and returns
+0x0066e960	0x0066e964	4	identified	callback pointer to getter returning 0x00671868	table getter at 0x00145bbc and 0x00145bc8; target 0x001459ac loads its fixed pointer into r0 and returns
+0x0066e964	0x0066e967	3	identified	callback pointer to getter returning 0x006718b8	table getter at 0x00145bbc and 0x00145bc8; target 0x00145988 loads its fixed pointer into r0 and returns
+0x0066e96c	0x0066e970	4	identified	callback pointer to getter returning 0x0067187c	table getter at 0x00145bbc and 0x00145bc8; target 0x001459a0 loads its fixed pointer into r0 and returns
+0x0066e970	0x0066e974	4	identified	callback pointer to getter returning 0x0067191c	table getter at 0x00145bbc and 0x00145bc8; target 0x00145958 loads its fixed pointer into r0 and returns
+0x0066e974	0x0066e977	3	identified	callback pointer to getter returning 0x006718cc	table getter at 0x00145bbc and 0x00145bc8; target 0x00145970 loads its fixed pointer into r0 and returns
+0x0066ea3c	0x0066ea40	4	identified	callback pointer to getter returning 0x006717f0	table getter at 0x001459b8–0x001459f4; target 0x001458ec loads its fixed pointer into r0 and returns
+0x0066ea40	0x0066ea44	4	identified	callback pointer to getter returning 0x0067182c	table getter at 0x001459b8–0x001459f4; target 0x00145934 loads its fixed pointer into r0 and returns
+0x0066ea44	0x0066ea47	3	identified	callback pointer to getter returning 0x006718a4	table getter at 0x001459b8–0x001459f4; target 0x00145964 loads its fixed pointer into r0 and returns
+0x0066ea4c	0x0066ea50	4	identified	callback pointer to getter returning 0x006717f0	table getter at 0x001459b8–0x001459f4; target 0x001458ec loads its fixed pointer into r0 and returns
+0x0066ea50	0x0066ea54	4	identified	callback pointer to getter returning 0x0067182c	table getter at 0x001459b8–0x001459f4; target 0x00145934 loads its fixed pointer into r0 and returns
+0x0066ea54	0x0066ea58	4	identified	callback pointer to getter returning 0x0067191c	table getter at 0x001459b8–0x001459f4; target 0x00145958 loads its fixed pointer into r0 and returns
+0x0066ea58	0x0066ea5b	3	identified	callback pointer to getter returning 0x006718a4	table getter at 0x001459b8–0x001459f4; target 0x00145964 loads its fixed pointer into r0 and returns
+0x0066ea60	0x0066ea64	4	identified	callback pointer to getter returning 0x0067182c	table getter at 0x001459b8–0x001459f4; target 0x00145934 loads its fixed pointer into r0 and returns
+0x0066ea64	0x0066ea67	3	identified	callback pointer to getter returning 0x006718a4	table getter at 0x001459b8–0x001459f4; target 0x00145964 loads its fixed pointer into r0 and returns
+0x0066ea6c	0x0066ea70	4	identified	callback pointer to getter returning 0x0067182c	table getter at 0x001459b8–0x001459f4; target 0x00145934 loads its fixed pointer into r0 and returns
+0x0066ea70	0x0066ea74	4	identified	callback pointer to getter returning 0x0067191c	table getter at 0x001459b8–0x001459f4; target 0x00145958 loads its fixed pointer into r0 and returns
+0x0066ea74	0x0066ea77	3	identified	callback pointer to getter returning 0x006718a4	table getter at 0x001459b8–0x001459f4; target 0x00145964 loads its fixed pointer into r0 and returns
+0x0066ea7c	0x0066ea80	4	identified	callback pointer to getter returning 0x00671804	table getter at 0x001459b8–0x001459f4; target 0x001458f8 loads its fixed pointer into r0 and returns
+0x0066ea80	0x0066ea84	4	identified	callback pointer to getter returning 0x00671818	table getter at 0x001459b8–0x001459f4; target 0x00145940 loads its fixed pointer into r0 and returns
+0x0066ea84	0x0066ea87	3	identified	callback pointer to getter returning 0x00671890	table getter at 0x001459b8–0x001459f4; target 0x0014597c loads its fixed pointer into r0 and returns
+0x0066ea8c	0x0066ea90	4	identified	callback pointer to getter returning 0x006717dc	table getter at 0x001459b8–0x001459f4; target 0x0014594c loads its fixed pointer into r0 and returns
+0x0066ea90	0x0066ea94	4	identified	callback pointer to getter returning 0x00671818	table getter at 0x001459b8–0x001459f4; target 0x00145940 loads its fixed pointer into r0 and returns
+0x0066ea94	0x0066ea97	3	identified	callback pointer to getter returning 0x00671890	table getter at 0x001459b8–0x001459f4; target 0x0014597c loads its fixed pointer into r0 and returns
+0x0066ea9c	0x0066eaa0	4	identified	callback pointer to getter returning 0x00671854	table getter at 0x001459b8–0x001459f4; target 0x00145928 loads its fixed pointer into r0 and returns
+0x0066eaa0	0x0066eaa3	3	identified	callback pointer to getter returning 0x00671890	table getter at 0x001459b8–0x001459f4; target 0x0014597c loads its fixed pointer into r0 and returns
+0x0066eaa8	0x0066eaac	4	identified	callback pointer to getter returning 0x00671840	table getter at 0x001459b8–0x001459f4; target 0x0014591c loads its fixed pointer into r0 and returns
+0x0066eaac	0x0066eaaf	3	identified	callback pointer to getter returning 0x006718a4	table getter at 0x001459b8–0x001459f4; target 0x00145964 loads its fixed pointer into r0 and returns
+0x0066eab4	0x0066eab8	4	identified	callback pointer to getter returning 0x00671840	table getter at 0x001459b8–0x001459f4; target 0x0014591c loads its fixed pointer into r0 and returns
+0x0066eab8	0x0066eabc	4	identified	callback pointer to getter returning 0x0067191c	table getter at 0x001459b8–0x001459f4; target 0x00145958 loads its fixed pointer into r0 and returns
+0x0066eabc	0x0066eabf	3	identified	callback pointer to getter returning 0x006718a4	table getter at 0x001459b8–0x001459f4; target 0x00145964 loads its fixed pointer into r0 and returns
+0x0066eac4	0x0066eac8	4	identified	callback pointer to getter returning 0x00671908	table getter at 0x001459b8–0x001459f4; target 0x00145994 loads its fixed pointer into r0 and returns
+0x0066eac8	0x0066eacb	3	identified	callback pointer to getter returning 0x006718a4	table getter at 0x001459b8–0x001459f4; target 0x00145964 loads its fixed pointer into r0 and returns
+0x0066ead0	0x0066ead4	4	identified	callback pointer to getter returning 0x00671908	table getter at 0x001459b8–0x001459f4; target 0x00145994 loads its fixed pointer into r0 and returns
+0x0066ead4	0x0066ead8	4	identified	callback pointer to getter returning 0x0067191c	table getter at 0x001459b8–0x001459f4; target 0x00145958 loads its fixed pointer into r0 and returns
+0x0066ead8	0x0066eadb	3	identified	callback pointer to getter returning 0x006718a4	table getter at 0x001459b8–0x001459f4; target 0x00145964 loads its fixed pointer into r0 and returns
+0x0066eae0	0x0066eae4	4	identified	callback pointer to getter returning 0x00671908	table getter at 0x001459b8–0x001459f4; target 0x00145994 loads its fixed pointer into r0 and returns
+0x0066eae4	0x0066eae7	3	identified	callback pointer to getter returning 0x00671890	table getter at 0x001459b8–0x001459f4; target 0x0014597c loads its fixed pointer into r0 and returns
+0x0066eaec	0x0066eaf0	4	identified	callback pointer to getter returning 0x006717dc	table getter at 0x001459b8–0x001459f4; target 0x0014594c loads its fixed pointer into r0 and returns
+0x0066eaf0	0x0066eaf4	4	identified	callback pointer to getter returning 0x00671908	table getter at 0x001459b8–0x001459f4; target 0x00145994 loads its fixed pointer into r0 and returns
+0x0066eaf4	0x0066eaf7	3	identified	callback pointer to getter returning 0x00671890	table getter at 0x001459b8–0x001459f4; target 0x0014597c loads its fixed pointer into r0 and returns
+0x00671730	0x00671734	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x0067173d	0x00671740	3	identified	alignment bytes before a directly referenced word-aligned object	short gap with one fill byte value and a linked reader at the aligned boundary
+0x00671778	0x0067177c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00671795	0x0067179c	7	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00671850	0x00671854	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00671864	0x00671868	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00671930	0x00671934	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00671948	0x0067194c	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00671d30	0x00671d34	4	open	field meaning open	bounded bytes in the image, with no validated field meaning
+0x00671e20	0x00671e24	4	open	field meaning open	bounded bytes in the image, with no validated field meaning

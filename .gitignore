@@ -1,0 +1,38 @@
+# Game dumps, executable images, and extracted content
+code.bin
+decrypted.cci
+*.[bB][iI][nN]
+*.[cC][cC][iI]
+*.[cC][iI][aA]
+*.[cC][xX][iI]
+*.[cC][fF][aA]
+*.[nN][cC][cC][hH]
+*.[nN][cC][sS][dD]
+*.3[dD][sS]
+*.3[dD][zZ]
+*.[cC][rR][oO]
+*.[cC][rR][sS]
+*.[eE][xX][eE][fF][sS]
+*.[rR][oO][mM][fF][sS]
+*.[sS][aA][vV]
+[Ee][Xx][Ee][Ff][Ss]/
+[Rr][Oo][Mm][Ff][Ss]/
+*.reference.dis
+
+# Generated builds and local toolchains
+/build/
+/.tools/
+*.o
+*.a
+*.elf
+*.map
+*.d
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+*.swp
