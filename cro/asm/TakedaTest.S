@@ -1,0 +1,14 @@
+#include "layout.inc"
+
+@ Original CRO digests for header, code, metadata, and initialized data.
+    .word 0x4644f16e, 0x03c29921, 0x947b3ad6, 0x07a42d05
+    .word 0xe1c0a47f, 0xceaa541e, 0x352b6f3b, 0x76d40a92
+    .word 0x7fd0fd70, 0xe5cf8b47, 0xce0fa62f, 0x730efa6b
+    .word 0x49b21102, 0x2fed7b23, 0xd15eafdd, 0x2a0c3561
+    .word 0x70d37e8a, 0x1033b719, 0x10024df9, 0x7b22ed6b
+    .word 0x7b1e1a69, 0xc57c519f, 0x9bc90354, 0x745b2a35
+    .word 0x98613fdf, 0xdb2fa904, 0x2d195740, 0x48d73dc4
+    .word 0xdc8a77ea, 0x8c49bc52, 0xc02405e8, 0x1911b814
+
+#define MODULE_NAME "TakedaTest"
+#include "control_only.inc"

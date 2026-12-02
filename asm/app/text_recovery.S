@@ -162,6 +162,7 @@ text_sub_4a75d0:
 
 /* VA 0x004a79c4, file offset 0x3a79c4. */
 .section .text.text_sub_4a79c4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a79c4
 .type text_sub_4a79c4, %function
 text_sub_4a79c4:
@@ -185,6 +186,7 @@ text_sub_4a79c4:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0000ffff
 .size text_sub_4a79c4, . - text_sub_4a79c4
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004a7a18, file offset 0x3a7a18. */
@@ -634,6 +636,7 @@ text_sub_4a82f0:
 
 /* VA 0x004a8334, file offset 0x3a8334. */
 .section .text.text_sub_4a8334, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a8334
 .type text_sub_4a8334, %function
 text_sub_4a8334:
@@ -645,6 +648,7 @@ text_sub_4a8334:
     .inst 0xe12fff1e @ bx	lr
     .word 0x20110911
 .size text_sub_4a8334, . - text_sub_4a8334
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004a835c, file offset 0x3a835c. */
@@ -730,6 +734,7 @@ text_savedata_my_status_is_my_pokemon_4a847c:
 
 /* VA 0x004a8540, file offset 0x3a8540. */
 .section .text.text_sub_4a8540, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a8540
 .type text_sub_4a8540, %function
 text_sub_4a8540:
@@ -743,6 +748,7 @@ text_sub_4a8540:
     .inst 0xe2830006 @ add	r0, r3, #6
     .inst 0xeafab867 @ b	0x356704
 .size text_sub_4a8540, . - text_sub_4a8540
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x004a8758, file offset 0x3a8758. */
@@ -1483,6 +1489,7 @@ text_sub_4aa370:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004aa514, file offset 0x3aa514. */
 .section .text.text_sub_4aa514, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4aa514
 .type text_sub_4aa514, %function
 text_sub_4aa514:
@@ -1501,10 +1508,12 @@ text_sub_4aa514:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4aa514, . - text_sub_4aa514
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004aa58c, file offset 0x3aa58c. */
 .section .text.text_net_app_lib_ui_net_app_menu_cursor_can_destroy_4aa58c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_menu_cursor_can_destroy_4aa58c
 .type text_net_app_lib_ui_net_app_menu_cursor_can_destroy_4aa58c, %function
 text_net_app_lib_ui_net_app_menu_cursor_can_destroy_4aa58c:
@@ -1516,6 +1525,7 @@ text_net_app_lib_ui_net_app_menu_cursor_can_destroy_4aa58c:
     .inst 0xeaf8fd65 @ b	0x2e9b3c
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_ui_net_app_menu_cursor_can_destroy_4aa58c, . - text_net_app_lib_ui_net_app_menu_cursor_can_destroy_4aa58c
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -1568,6 +1578,7 @@ text_net_app_lib_join_festa_join_festa_personal_data_get_pattern_4aa61c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004aa684, file offset 0x3aa684. */
 .section .text.text_sub_4aa684, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4aa684
 .type text_sub_4aa684, %function
 text_sub_4aa684:
@@ -1579,6 +1590,7 @@ text_sub_4aa684:
     .inst 0xeaf17939 @ b	0x108b84
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4aa684, . - text_sub_4aa684
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -1625,6 +1637,7 @@ text_net_app_lib_join_festa_join_festa_personal_data_is_ctr_friend_4aa6a8:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004aaa40, file offset 0x3aaa40. */
 .section .text.text_net_app_lib_join_festa_join_festa_personal_data_get_transfered_id_4aaa40, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_join_festa_personal_data_get_transfered_id_4aaa40
 .type text_net_app_lib_join_festa_join_festa_personal_data_get_transfered_id_4aaa40, %function
 text_net_app_lib_join_festa_join_festa_personal_data_get_transfered_id_4aaa40:
@@ -1633,6 +1646,7 @@ text_net_app_lib_join_festa_join_festa_personal_data_get_transfered_id_4aaa40:
     .inst 0xe1a00002 @ mov	r0, r2
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_join_festa_join_festa_personal_data_get_transfered_id_4aaa40, . - text_net_app_lib_join_festa_join_festa_personal_data_get_transfered_id_4aaa40
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -1928,6 +1942,7 @@ text_net_app_lib_join_festa_join_festa_personal_data_get_join_festa_friend_key_4
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004ab2c4, file offset 0x3ab2c4. */
 .section .text.text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_trade_invite_4ab2c4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_trade_invite_4ab2c4
 .type text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_trade_invite_4ab2c4, %function
 text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_trade_invite_4ab2c4:
@@ -1942,10 +1957,12 @@ text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_trade_invi
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_trade_invite_4ab2c4, . - text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_trade_invite_4ab2c4
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004ab2fc, file offset 0x3ab2fc. */
 .section .text.text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_battle_invite_4ab2fc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_battle_invite_4ab2fc
 .type text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_battle_invite_4ab2fc, %function
 text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_battle_invite_4ab2fc:
@@ -1960,10 +1977,12 @@ text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_battle_inv
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_battle_invite_4ab2fc, . - text_net_app_lib_join_festa_join_festa_personal_data_is_enable_packet_battle_invite_4ab2fc
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004ab370, file offset 0x3ab370. */
 .section .text.text_net_app_lib_join_festa_join_festa_personal_data_get_attraction_single_word_message_4ab370, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_join_festa_personal_data_get_attraction_single_word_message_4ab370
 .type text_net_app_lib_join_festa_join_festa_personal_data_get_attraction_single_word_message_4ab370, %function
 text_net_app_lib_join_festa_join_festa_personal_data_get_attraction_single_word_message_4ab370:
@@ -1981,10 +2000,12 @@ text_net_app_lib_join_festa_join_festa_personal_data_get_attraction_single_word_
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_net_app_lib_join_festa_join_festa_personal_data_get_attraction_single_word_message_4ab370, . - text_net_app_lib_join_festa_join_festa_personal_data_get_attraction_single_word_message_4ab370
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004ab408, file offset 0x3ab408. */
 .section .text.text_sub_4ab408, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4ab408
 .type text_sub_4ab408, %function
 text_sub_4ab408:
@@ -1994,10 +2015,12 @@ text_sub_4ab408:
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4ab408, . - text_sub_4ab408
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004ab418, file offset 0x3ab418. */
 .section .text.text_net_app_lib_join_festa_join_festa_personal_data_get_name_4ab418, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_join_festa_personal_data_get_name_4ab418
 .type text_net_app_lib_join_festa_join_festa_personal_data_get_name_4ab418, %function
 text_net_app_lib_join_festa_join_festa_personal_data_get_name_4ab418:
@@ -2008,9 +2031,11 @@ text_net_app_lib_join_festa_join_festa_personal_data_get_name_4ab418:
     .inst 0xeafaacb5 @ b	0x356704
 .size text_net_app_lib_join_festa_join_festa_personal_data_get_name_4ab418, . - text_net_app_lib_join_festa_join_festa_personal_data_get_name_4ab418
 #endif
+#endif
 
 /* VA 0x004ab434, file offset 0x3ab434. */
 .section .text.text_net_app_lib_join_festa_join_festa_personal_data_is_enable_4ab434, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_join_festa_personal_data_is_enable_4ab434
 .type text_net_app_lib_join_festa_join_festa_personal_data_is_enable_4ab434, %function
 text_net_app_lib_join_festa_join_festa_personal_data_is_enable_4ab434:
@@ -2024,9 +2049,11 @@ text_net_app_lib_join_festa_join_festa_personal_data_is_enable_4ab434:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_join_festa_join_festa_personal_data_is_enable_4ab434, . - text_net_app_lib_join_festa_join_festa_personal_data_is_enable_4ab434
+#endif
 
 /* VA 0x004ab480, file offset 0x3ab480. */
 .section .text.text_sub_4ab480, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4ab480
 .type text_sub_4ab480, %function
 text_sub_4ab480:
@@ -2035,6 +2062,7 @@ text_sub_4ab480:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4ab480, . - text_sub_4ab480
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x004ab4b8, file offset 0x3ab4b8. */
@@ -2545,6 +2573,7 @@ text_sub_4adf64:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004adfdc, file offset 0x3adfdc. */
 .section .text.text_sub_4adfdc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4adfdc
 .type text_sub_4adfdc, %function
 text_sub_4adfdc:
@@ -2556,10 +2585,12 @@ text_sub_4adfdc:
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4adfdc, . - text_sub_4adfdc
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004adff4, file offset 0x3adff4. */
 .section .text.text_sub_4adff4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4adff4
 .type text_sub_4adff4, %function
 text_sub_4adff4:
@@ -2570,6 +2601,7 @@ text_sub_4adff4:
     .inst 0xebf57371 @ bl	0x20add0
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4adff4, . - text_sub_4adff4
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -3144,6 +3176,7 @@ text_non_virtual_thunk_to_net_app_lib_join_festa_ui_join_festa_player_list_selec
 
 /* VA 0x004af79c, file offset 0x3af79c. */
 .section .text.text_sub_4af79c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4af79c
 .type text_sub_4af79c, %function
 text_sub_4af79c:
@@ -3156,6 +3189,7 @@ text_sub_4af79c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafcbf2a @ b	0x3df468
 .size text_sub_4af79c, . - text_sub_4af79c
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004af8d8, file offset 0x3af8d8. */
@@ -3182,6 +3216,7 @@ text_sub_4af8d8:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004af90c, file offset 0x3af90c. */
 .section .text.text_sub_4af90c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4af90c
 .type text_sub_4af90c, %function
 text_sub_4af90c:
@@ -3208,10 +3243,12 @@ text_sub_4af90c:
     .inst 0xeaf8c69c @ b	0x2e13d4
 .size text_sub_4af90c, . - text_sub_4af90c
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004afa28, file offset 0x3afa28. */
 .section .text.text_sub_4afa28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4afa28
 .type text_sub_4afa28, %function
 text_sub_4afa28:
@@ -3235,6 +3272,7 @@ text_sub_4afa28:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaf8c657 @ b	0x2e13d4
 .size text_sub_4afa28, . - text_sub_4afa28
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -3807,6 +3845,7 @@ text_sub_4b16d0:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004b172c, file offset 0x3b172c. */
 .section .text.text_sub_4b172c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b172c
 .type text_sub_4b172c, %function
 text_sub_4b172c:
@@ -3817,6 +3856,7 @@ text_sub_4b172c:
     .inst 0xebf2e8ea @ bl	0x16baec
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4b172c, . - text_sub_4b172c
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -3909,6 +3949,7 @@ text_sub_4b2004:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004b2094, file offset 0x3b2094. */
 .section .text.text_sub_4b2094, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b2094
 .type text_sub_4b2094, %function
 text_sub_4b2094:
@@ -3923,6 +3964,7 @@ text_sub_4b2094:
     .inst 0xeafc9186 @ b	0x3d66d4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4b2094, . - text_sub_4b2094
+#endif
 #endif
 
 /* VA 0x004b20bc, file offset 0x3b20bc. */
@@ -4216,6 +4258,7 @@ text_sub_4b3938:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004b3b7c, file offset 0x3b3b7c. */
 .section .text.text_sub_4b3b7c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b3b7c
 .type text_sub_4b3b7c, %function
 text_sub_4b3b7c:
@@ -4232,6 +4275,7 @@ text_sub_4b3b7c:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaf14ee0 @ b	0x107730
 .size text_sub_4b3b7c, . - text_sub_4b3b7c
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -4347,6 +4391,7 @@ text_sub_4b43d4:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004b443c, file offset 0x3b443c. */
 .section .text.text_sub_4b443c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b443c
 .type text_sub_4b443c, %function
 text_sub_4b443c:
@@ -4362,6 +4407,7 @@ text_sub_4b443c:
     .inst 0xe28dd014 @ add	sp, sp, #20
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_4b443c, . - text_sub_4b443c
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -4630,6 +4676,7 @@ text_sub_4b4b10:
 
 /* VA 0x004b4b24, file offset 0x3b4b24. */
 .section .text.text_sub_4b4b24, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b4b24
 .type text_sub_4b4b24, %function
 text_sub_4b4b24:
@@ -4641,9 +4688,11 @@ text_sub_4b4b24:
     .inst 0xe5801008 @ str	r1, [r0, #8]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4b4b24, . - text_sub_4b4b24
+#endif
 
 /* VA 0x004b4b40, file offset 0x3b4b40. */
 .section .text.text_sub_4b4b40, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b4b40
 .type text_sub_4b4b40, %function
 text_sub_4b4b40:
@@ -4653,9 +4702,11 @@ text_sub_4b4b40:
     .inst 0xe5801000 @ str	r1, [r0]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4b4b40, . - text_sub_4b4b40
+#endif
 
 /* VA 0x004b4b6c, file offset 0x3b4b6c. */
 .section .text.text_sub_4b4b6c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b4b6c
 .type text_sub_4b4b6c, %function
 text_sub_4b4b6c:
@@ -4666,9 +4717,11 @@ text_sub_4b4b6c:
     .inst 0xe1c010b4 @ strh	r1, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4b4b6c, . - text_sub_4b4b6c
+#endif
 
 /* VA 0x004b4b84, file offset 0x3b4b84. */
 .section .text.text_sub_4b4b84, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b4b84
 .type text_sub_4b4b84, %function
 text_sub_4b4b84:
@@ -4679,9 +4732,11 @@ text_sub_4b4b84:
     .inst 0xe5801004 @ str	r1, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4b4b84, . - text_sub_4b4b84
+#endif
 
 /* VA 0x004b4b9c, file offset 0x3b4b9c. */
 .section .text.text_sub_4b4b9c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b4b9c
 .type text_sub_4b4b9c, %function
 text_sub_4b4b9c:
@@ -4697,6 +4752,7 @@ text_sub_4b4b9c:
     .inst 0x03a00005 @ moveq	r0, #5
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4b4b9c, . - text_sub_4b4b9c
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x004b519c, file offset 0x3b519c. */
@@ -6645,6 +6701,7 @@ text_sub_52183c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x005218ac, file offset 0x4218ac. */
 .section .text.text_sub_5218ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5218ac
 .type text_sub_5218ac, %function
 text_sub_5218ac:
@@ -6658,6 +6715,7 @@ text_sub_5218ac:
     .inst 0xee100a10 @ vmov	r0, s0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_5218ac, . - text_sub_5218ac
+#endif
 #endif
 
 /* VA 0x005218d0, file offset 0x4218d0. */
@@ -7407,6 +7465,7 @@ text_sub_523160:
 
 /* VA 0x00523ebc, file offset 0x423ebc. */
 .section .text.text_nngx_is_stereo_vision_allowed_523ebc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nngx_is_stereo_vision_allowed_523ebc
 .type text_nngx_is_stereo_vision_allowed_523ebc, %function
 text_nngx_is_stereo_vision_allowed_523ebc:
@@ -7425,6 +7484,7 @@ text_nngx_is_stereo_vision_allowed_523ebc:
     .word 0x1ff81000
     .word 0x00000000
 .size text_nngx_is_stereo_vision_allowed_523ebc, . - text_nngx_is_stereo_vision_allowed_523ebc
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x00523fac, file offset 0x423fac. */
@@ -7755,6 +7815,7 @@ text_sub_524ee8:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00524eec, file offset 0x424eec. */
 .section .text.text_sub_524eec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_524eec
 .type text_sub_524eec, %function
 text_sub_524eec:
@@ -7764,6 +7825,7 @@ text_sub_524eec:
     .inst 0xebf54ca9 @ bl	0x2781a4
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_524eec, . - text_sub_524eec
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -7958,6 +8020,7 @@ text_sub_52511c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0052512c, file offset 0x42512c. */
 .section .text.text_sub_52512c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_52512c
 .type text_sub_52512c, %function
 text_sub_52512c:
@@ -7971,6 +8034,7 @@ text_sub_52512c:
     .inst 0xe5c01010 @ strb	r1, [r0, #16]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_52512c, . - text_sub_52512c
+#endif
 #endif
 
 #ifdef VERIFY_APP_ASSEMBLY
@@ -11306,6 +11370,7 @@ text_sub_52e014:
 
 /* VA 0x0052e588, file offset 0x42e588. */
 .section .text.text_sub_52e588, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_52e588
 .type text_sub_52e588, %function
 text_sub_52e588:
@@ -11326,6 +11391,7 @@ text_sub_52e588:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_52e588, . - text_sub_52e588
+#endif
 
 /* VA 0x0052e5c8, file offset 0x42e5c8. */
 .section .text.text_sub_52e5c8, "ax", %progbits
@@ -12079,6 +12145,7 @@ text_sub_5302ec:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00531954, file offset 0x431954. */
 .section .text.text_sub_531954, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_531954
 .type text_sub_531954, %function
 text_sub_531954:
@@ -12111,6 +12178,7 @@ text_sub_531954:
     .inst 0xe5846020 @ str	r6, [r4, #32]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_531954, . - text_sub_531954
+#endif
 #endif
 
 /* VA 0x005319c4, file offset 0x4319c4. */
@@ -13348,6 +13416,7 @@ text_sub_5345fc:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00534900, file offset 0x434900. */
 .section .text.text_sub_534900, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_534900
 .type text_sub_534900, %function
 text_sub_534900:
@@ -13357,6 +13426,7 @@ text_sub_534900:
     .inst 0xeaf0456f @ b	0x145ed0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_534900, . - text_sub_534900
+#endif
 #endif
 
 /* VA 0x00534a70, file offset 0x434a70. */
@@ -13489,6 +13559,7 @@ text_sub_534c34:
 
 /* VA 0x00535214, file offset 0x435214. */
 .section .text.text_sub_535214, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_535214
 .type text_sub_535214, %function
 text_sub_535214:
@@ -13501,6 +13572,7 @@ text_sub_535214:
     .inst 0xebfffdb8 @ bl	0x534914
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_535214, . - text_sub_535214
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x005358b0, file offset 0x4358b0. */
@@ -13660,6 +13732,7 @@ text_sub_535d8c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00535e24, file offset 0x435e24. */
 .section .text.text_sub_535e24, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_535e24
 .type text_sub_535e24, %function
 text_sub_535e24:
@@ -13674,6 +13747,7 @@ text_sub_535e24:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0066e63c
 .size text_sub_535e24, . - text_sub_535e24
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -14537,6 +14611,7 @@ text_net_app_lib_join_festa_join_festa_personal_data_get_update_elapsed_date_4aa
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004ab468, file offset 0x3ab468. */
 .section .text.text_net_app_lib_join_festa_join_festa_information_message_is_message_exist_4ab468, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_join_festa_information_message_is_message_exist_4ab468
 .type text_net_app_lib_join_festa_join_festa_information_message_is_message_exist_4ab468, %function
 text_net_app_lib_join_festa_join_festa_information_message_is_message_exist_4ab468:
@@ -14545,6 +14620,7 @@ text_net_app_lib_join_festa_join_festa_information_message_is_message_exist_4ab4
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_join_festa_join_festa_information_message_is_message_exist_4ab468, . - text_net_app_lib_join_festa_join_festa_information_message_is_message_exist_4ab468
+#endif
 #endif
 
 #ifdef VERIFY_APP_ASSEMBLY
@@ -14562,6 +14638,7 @@ text_net_app_lib_join_festa_join_festa_personal_data_manager_is_recruiter_visibl
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004ab49c, file offset 0x3ab49c. */
 .section .text.text_net_app_lib_join_festa_join_festa_personal_data_manager_is_full_4ab49c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_join_festa_personal_data_manager_is_full_4ab49c
 .type text_net_app_lib_join_festa_join_festa_personal_data_manager_is_full_4ab49c, %function
 text_net_app_lib_join_festa_join_festa_personal_data_manager_is_full_4ab49c:
@@ -14573,6 +14650,7 @@ text_net_app_lib_join_festa_join_festa_personal_data_manager_is_full_4ab49c:
     .inst 0x13a00000 @ movne	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_join_festa_join_festa_personal_data_manager_is_full_4ab49c, . - text_net_app_lib_join_festa_join_festa_personal_data_manager_is_full_4ab49c
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -15433,6 +15511,7 @@ text_mwmofastaudio_decoder_finalize_5205b4:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x005205cc, file offset 0x4205cc. */
 .section .text.text_mwmofastaudio_decoder_get_frame_5205cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_mwmofastaudio_decoder_get_frame_5205cc
 .type text_mwmofastaudio_decoder_get_frame_5205cc, %function
 text_mwmofastaudio_decoder_get_frame_5205cc:
@@ -15445,6 +15524,7 @@ text_mwmofastaudio_decoder_get_frame_5205cc:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_mwmofastaudio_decoder_get_frame_5205cc, . - text_mwmofastaudio_decoder_get_frame_5205cc
+#endif
 #endif
 
 #ifdef VERIFY_APP_ASSEMBLY
@@ -15580,6 +15660,7 @@ text_mwmoimaadpcm_decoder_finalize_520a94:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00520ab4, file offset 0x420ab4. */
 .section .text.text_mwmoimaadpcm_decoder_get_frame_520ab4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_mwmoimaadpcm_decoder_get_frame_520ab4
 .type text_mwmoimaadpcm_decoder_get_frame_520ab4, %function
 text_mwmoimaadpcm_decoder_get_frame_520ab4:
@@ -15592,6 +15673,7 @@ text_mwmoimaadpcm_decoder_get_frame_520ab4:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_mwmoimaadpcm_decoder_get_frame_520ab4, . - text_mwmoimaadpcm_decoder_get_frame_520ab4
+#endif
 #endif
 
 #ifdef VERIFY_APP_ASSEMBLY
@@ -15623,6 +15705,7 @@ text_mwmomobiclip_decoder_finalize_520d8c:
 
 /* VA 0x00520e94, file offset 0x420e94. */
 .section .text.text_mwmomobiclip_decoder_get_nb_pushed_frame_520e94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_mwmomobiclip_decoder_get_nb_pushed_frame_520e94
 .type text_mwmomobiclip_decoder_get_nb_pushed_frame_520e94, %function
 text_mwmomobiclip_decoder_get_nb_pushed_frame_520e94:
@@ -15641,6 +15724,7 @@ text_mwmomobiclip_decoder_get_nb_pushed_frame_520e94:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00674648
 .size text_mwmomobiclip_decoder_get_nb_pushed_frame_520e94, . - text_mwmomobiclip_decoder_get_nb_pushed_frame_520e94
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x00520ecc, file offset 0x420ecc. */
@@ -15754,6 +15838,7 @@ text_mwmomoflex_demuxer_flush_stream_5212b0:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0052136c, file offset 0x42136c. */
 .section .text.text_mwmomoflex_demuxer_get_stream_count_52136c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_mwmomoflex_demuxer_get_stream_count_52136c
 .type text_mwmomoflex_demuxer_get_stream_count_52136c, %function
 text_mwmomoflex_demuxer_get_stream_count_52136c:
@@ -15768,6 +15853,7 @@ text_mwmomoflex_demuxer_get_stream_count_52136c:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_mwmomoflex_demuxer_get_stream_count_52136c, . - text_mwmomoflex_demuxer_get_stream_count_52136c
+#endif
 #endif
 
 /* VA 0x00521404, file offset 0x421404. */
@@ -15902,6 +15988,7 @@ text_mwmomoflex_demuxer_get_stream_info_5214d8:
 
 /* VA 0x00521600, file offset 0x421600. */
 .section .text.text_mwmomoflex_demuxer_pop_stream_frame_521600, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_mwmomoflex_demuxer_pop_stream_frame_521600
 .type text_mwmomoflex_demuxer_pop_stream_frame_521600, %function
 text_mwmomoflex_demuxer_pop_stream_frame_521600:
@@ -15922,6 +16009,7 @@ text_mwmomoflex_demuxer_pop_stream_frame_521600:
     .inst 0x13a00000 @ movne	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_mwmomoflex_demuxer_pop_stream_frame_521600, . - text_mwmomoflex_demuxer_pop_stream_frame_521600
+#endif
 
 /* VA 0x00521640, file offset 0x421640. */
 .section .text.text_mwmomoflex_demuxer_read_packet_521640, "ax", %progbits
@@ -16934,6 +17022,7 @@ text_sub_53451c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x005347ec, file offset 0x4347ec. */
 .section .text.text_sub_5347ec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5347ec
 .type text_sub_5347ec, %function
 text_sub_5347ec:
@@ -16952,6 +17041,7 @@ text_sub_5347ec:
     .inst 0x1afffff9 @ bne	0x534808
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_5347ec, . - text_sub_5347ec
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -18064,6 +18154,7 @@ text_sub_538e48:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00538fa8, file offset 0x438fa8. */
 .section .text.text_sub_538fa8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_538fa8
 .type text_sub_538fa8, %function
 text_sub_538fa8:
@@ -18072,6 +18163,7 @@ text_sub_538fa8:
     .inst 0xeaf03e60 @ b	0x148938
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_538fa8, . - text_sub_538fa8
+#endif
 #endif
 
 /* VA 0x00539280, file offset 0x439280. */
@@ -18159,6 +18251,7 @@ text_sub_539344:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x005399a0, file offset 0x4399a0. */
 .section .text.text_sub_5399a0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5399a0
 .type text_sub_5399a0, %function
 text_sub_5399a0:
@@ -18170,6 +18263,7 @@ text_sub_5399a0:
     .inst 0xe585100c @ str	r1, [r5, #12]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_5399a0, . - text_sub_5399a0
+#endif
 #endif
 
 /* VA 0x005399bc, file offset 0x4399bc. */
@@ -18204,6 +18298,7 @@ text_sub_5399bc:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0053a068, file offset 0x43a068. */
 .section .text.text_sub_53a068, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_53a068
 .type text_sub_53a068, %function
 text_sub_53a068:
@@ -18227,6 +18322,7 @@ text_sub_53a068:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_53a068, . - text_sub_53a068
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -18414,6 +18510,7 @@ text_sub_53a0b4:
 
 /* VA 0x0053a36c, file offset 0x43a36c. */
 .section .text.text_sub_53a36c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_53a36c
 .type text_sub_53a36c, %function
 text_sub_53a36c:
@@ -18429,6 +18526,7 @@ text_sub_53a36c:
     .inst 0xe8bd8008 @ pop	{r3, pc}
     .word 0x005ee51c
 .size text_sub_53a36c, . - text_sub_53a36c
+#endif
 
 /* VA 0x0053a894, file offset 0x43a894. */
 .section .text.text_sub_53a894, "ax", %progbits
@@ -19570,6 +19668,7 @@ text_indirect_callback_entry_53ba5c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0053bb38, file offset 0x43bb38. */
 .section .text.text_sub_53bb38, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_53bb38
 .type text_sub_53bb38, %function
 text_sub_53bb38:
@@ -19596,6 +19695,7 @@ text_sub_53bb38:
     .inst 0xe5850030 @ str	r0, [r5, #48]	; 0x30
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_53bb38, . - text_sub_53bb38
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -20053,6 +20153,7 @@ text_sub_53e2dc:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0053e33c, file offset 0x43e33c. */
 .section .text.text_sub_53e33c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_53e33c
 .type text_sub_53e33c, %function
 text_sub_53e33c:
@@ -20069,6 +20170,7 @@ text_sub_53e33c:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaef24f0 @ b	0x107730
 .size text_sub_53e33c, . - text_sub_53e33c
+#endif
 #endif
 
 #ifdef VERIFY_APP_ASSEMBLY
@@ -20127,6 +20229,7 @@ text_sub_53e39c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0053e448, file offset 0x43e448. */
 .section .text.text_sub_53e448, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_53e448
 .type text_sub_53e448, %function
 text_sub_53e448:
@@ -20146,6 +20249,7 @@ text_sub_53e448:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaef24aa @ b	0x107730
 .size text_sub_53e448, . - text_sub_53e448
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -20876,6 +20980,7 @@ text_sub_53fab8:
 
 /* VA 0x0053fec0, file offset 0x43fec0. */
 .section .text.text_sub_53fec0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_53fec0
 .type text_sub_53fec0, %function
 text_sub_53fec0:
@@ -20892,6 +20997,7 @@ text_sub_53fec0:
     .inst 0xeaf0e997 @ b	0x17a54c
     .word 0x0060fd18
 .size text_sub_53fec0, . - text_sub_53fec0
+#endif
 
 /* VA 0x00540088, file offset 0x440088. */
 .section .text.text_sub_540088, "ax", %progbits
@@ -21257,6 +21363,7 @@ text_sub_5430ec:
 
 /* VA 0x005432c8, file offset 0x4432c8. */
 .section .text.text_sub_5432c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5432c8
 .type text_sub_5432c8, %function
 text_sub_5432c8:
@@ -21287,6 +21394,7 @@ text_sub_5432c8:
     .word 0x80010001
     .word 0x00010001
 .size text_sub_5432c8, . - text_sub_5432c8
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00543400, file offset 0x443400. */
@@ -21844,6 +21952,7 @@ text_sub_543d00:
 
 /* VA 0x00543d50, file offset 0x443d50. */
 .section .text.text_sub_543d50, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_543d50
 .type text_sub_543d50, %function
 text_sub_543d50:
@@ -21874,9 +21983,11 @@ text_sub_543d50:
     .word 0x80010001
     .word 0x00010001
 .size text_sub_543d50, . - text_sub_543d50
+#endif
 
 /* VA 0x00543e10, file offset 0x443e10. */
 .section .text.text_sub_543e10, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_543e10
 .type text_sub_543e10, %function
 text_sub_543e10:
@@ -21907,9 +22018,11 @@ text_sub_543e10:
     .word 0x80010001
     .word 0x00010001
 .size text_sub_543e10, . - text_sub_543e10
+#endif
 
 /* VA 0x00543ed0, file offset 0x443ed0. */
 .section .text.text_sub_543ed0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_543ed0
 .type text_sub_543ed0, %function
 text_sub_543ed0:
@@ -21940,6 +22053,7 @@ text_sub_543ed0:
     .word 0x80010001
     .word 0x00010001
 .size text_sub_543ed0, . - text_sub_543ed0
+#endif
 
 /* VA 0x0054434c, file offset 0x44434c. */
 .section .text.text_sub_54434c, "ax", %progbits
@@ -22042,6 +22156,7 @@ text_sub_5447ec:
 
 /* VA 0x00544868, file offset 0x444868. */
 .section .text.text_sub_544868, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_544868
 .type text_sub_544868, %function
 text_sub_544868:
@@ -22116,6 +22231,7 @@ text_sub_544868:
     .inst 0xeaf0d2c0 @ b	0x179480
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_544868, . - text_sub_544868
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00544990, file offset 0x444990. */
@@ -23778,6 +23894,7 @@ text_non_virtual_thunk_to_app_tool_message_menu_view_select_menu_4ac3e4:
 
 /* VA 0x004ac498, file offset 0x3ac498. */
 .section .text.text_non_virtual_thunk_to_app_tool_common_message_window_view_common_message_window_manipulator_on_event_4ac498, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_non_virtual_thunk_to_app_tool_common_message_window_view_common_message_window_manipulator_on_event_4ac498
 .type text_non_virtual_thunk_to_app_tool_common_message_window_view_common_message_window_manipulator_on_event_4ac498, %function
 text_non_virtual_thunk_to_app_tool_common_message_window_view_common_message_window_manipulator_on_event_4ac498:
@@ -23798,6 +23915,7 @@ text_non_virtual_thunk_to_app_tool_common_message_window_view_common_message_win
     .inst 0xe12fff12 @ bx	r2
     .inst 0xe12fff1e @ bx	lr
 .size text_non_virtual_thunk_to_app_tool_common_message_window_view_common_message_window_manipulator_on_event_4ac498, . - text_non_virtual_thunk_to_app_tool_common_message_window_view_common_message_window_manipulator_on_event_4ac498
+#endif
 
 /* VA 0x004ac800, file offset 0x3ac800. */
 .section .text.text_sub_4ac800, "ax", %progbits
@@ -24195,6 +24313,7 @@ text_sub_4ae664:
 
 /* VA 0x004ae7b8, file offset 0x3ae7b8. */
 .section .text.text_sub_4ae7b8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4ae7b8
 .type text_sub_4ae7b8, %function
 text_sub_4ae7b8:
@@ -24209,6 +24328,7 @@ text_sub_4ae7b8:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_sub_4ae7b8, . - text_sub_4ae7b8
+#endif
 
 /* VA 0x004ae844, file offset 0x3ae844. */
 .section .text.text_sub_4ae844, "ax", %progbits
@@ -24808,6 +24928,7 @@ text_sub_4b047c:
 
 /* VA 0x004b04e8, file offset 0x3b04e8. */
 .section .text.text_sub_4b04e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b04e8
 .type text_sub_4b04e8, %function
 text_sub_4b04e8:
@@ -24823,6 +24944,7 @@ text_sub_4b04e8:
     .inst 0xe5c40010 @ strb	r0, [r4, #16]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4b04e8, . - text_sub_4b04e8
+#endif
 
 /* VA 0x004b0514, file offset 0x3b0514. */
 .section .text.text_sub_4b0514, "ax", %progbits
@@ -25029,6 +25151,7 @@ text_sub_4b0a18:
 
 /* VA 0x004b10ac, file offset 0x3b10ac. */
 .section .text.text_sub_4b10ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b10ac
 .type text_sub_4b10ac, %function
 text_sub_4b10ac:
@@ -25043,6 +25166,7 @@ text_sub_4b10ac:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_sub_4b10ac, . - text_sub_4b10ac
+#endif
 
 /* VA 0x004b1250, file offset 0x3b1250. */
 .section .text.text_sub_4b1250, "ax", %progbits
@@ -25082,6 +25206,7 @@ text_sub_4b1250:
 
 /* VA 0x004b1344, file offset 0x3b1344. */
 .section .text.text_sub_4b1344, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b1344
 .type text_sub_4b1344, %function
 text_sub_4b1344:
@@ -25096,6 +25221,7 @@ text_sub_4b1344:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_sub_4b1344, . - text_sub_4b1344
+#endif
 
 /* VA 0x004b1744, file offset 0x3b1744. */
 .section .text.text_sub_4b1744, "ax", %progbits
@@ -25685,6 +25811,7 @@ text_sub_4b4ff8:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004b5158, file offset 0x3b5158. */
 .section .text.text_sub_4b5158, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b5158
 .type text_sub_4b5158, %function
 text_sub_4b5158:
@@ -25706,6 +25833,7 @@ text_sub_4b5158:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0065eec0
 .size text_sub_4b5158, . - text_sub_4b5158
+#endif
 #endif
 
 /* VA 0x004b72e4, file offset 0x3b72e4. */
@@ -26447,6 +26575,7 @@ text_sub_4b75e0:
 
 /* VA 0x004bc738, file offset 0x3bc738. */
 .section .text.text_sub_4bc738, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4bc738
 .type text_sub_4bc738, %function
 text_sub_4bc738:
@@ -26458,6 +26587,7 @@ text_sub_4bc738:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0066ad58
 .size text_sub_4bc738, . - text_sub_4bc738
+#endif
 
 /* VA 0x004bc754, file offset 0x3bc754. */
 .section .text.text_sub_4bc754, "ax", %progbits
@@ -27580,6 +27710,7 @@ text_sub_517d50:
 
 /* VA 0x00517f78, file offset 0x417f78. */
 .section .text.text_sub_517f78, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_517f78
 .type text_sub_517f78, %function
 text_sub_517f78:
@@ -27591,9 +27722,11 @@ text_sub_517f78:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0066ad80
 .size text_sub_517f78, . - text_sub_517f78
+#endif
 
 /* VA 0x00517f94, file offset 0x417f94. */
 .section .text.text_sub_517f94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_517f94
 .type text_sub_517f94, %function
 text_sub_517f94:
@@ -27614,6 +27747,7 @@ text_sub_517f94:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0066ad80
 .size text_sub_517f94, . - text_sub_517f94
+#endif
 
 /* VA 0x005181b8, file offset 0x4181b8. */
 .section .text.text_sub_5181b8, "ax", %progbits
@@ -31627,11 +31761,13 @@ text_mwmomobiclip_decoder_create_520c74:
 
 /* VA 0x004aa54c, file offset 0x3aa54c. */
 .section .text.festival_personal_state_query_thunk, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global festival_personal_state_query_thunk
 .type festival_personal_state_query_thunk, %function
 festival_personal_state_query_thunk:
     .inst 0xeafffff0 @ b	0x4aa514
 .size festival_personal_state_query_thunk, . - festival_personal_state_query_thunk
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004aaf30, file offset 0x3aaf30. */
@@ -31877,6 +32013,7 @@ text_sub_4ac974:
 
 /* VA 0x004b1ad8, file offset 0x3b1ad8. */
 .section .text.text_sub_4b1ad8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b1ad8
 .type text_sub_4b1ad8, %function
 text_sub_4b1ad8:
@@ -31893,6 +32030,7 @@ text_sub_4b1ad8:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaf9645b @ b	0x30ac78
 .size text_sub_4b1ad8, . - text_sub_4b1ad8
+#endif
 
 /* VA 0x004b7e28, file offset 0x3b7e28. */
 .section .text.text_sub_4b7e28, "ax", %progbits
@@ -33879,6 +34017,7 @@ text_mwmomoflex_demuxer_release_521728:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004ae7f8, file offset 0x3ae7f8. */
 .section .text.model_instance_post_draw_thunk, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global model_instance_post_draw_thunk
 .type model_instance_post_draw_thunk, %function
 model_instance_post_draw_thunk:
@@ -33893,6 +34032,7 @@ model_instance_post_draw_thunk:
     .inst 0xeaf9d30a @ b	0x323448
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size model_instance_post_draw_thunk, . - model_instance_post_draw_thunk
+#endif
 #endif
 
 /* VA 0x004b008c, file offset 0x3b008c. */
@@ -33932,6 +34072,7 @@ text_sub_4b008c:
 
 /* VA 0x004b4a60, file offset 0x3b4a60. */
 .section .text.text_sub_4b4a60, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b4a60
 .type text_sub_4b4a60, %function
 text_sub_4b4a60:
@@ -33948,6 +34089,7 @@ text_sub_4b4a60:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_4b4a60, . - text_sub_4b4a60
+#endif
 
 /* VA 0x004b61d8, file offset 0x3b61d8. */
 .section .text.text_hardfp_log10f_4b61d8, "ax", %progbits
@@ -34345,6 +34487,7 @@ text_sub_5170d8:
 
 /* VA 0x0051afa8, file offset 0x41afa8. */
 .section .text.text_gfl2_pawn_pawn_base_register_pawn_function_51afa8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_pawn_pawn_base_register_pawn_function_51afa8
 .type text_gfl2_pawn_pawn_base_register_pawn_function_51afa8, %function
 text_gfl2_pawn_pawn_base_register_pawn_function_51afa8:
@@ -34352,6 +34495,7 @@ text_gfl2_pawn_pawn_base_register_pawn_function_51afa8:
     .inst 0xe2800004 @ add	r0, r0, #4
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_gfl2_pawn_pawn_base_register_pawn_function_51afa8, . - text_gfl2_pawn_pawn_base_register_pawn_function_51afa8
+#endif
 
 /* VA 0x0051b8e4, file offset 0x41b8e4. */
 .section .text.text_sub_51b8e4, "ax", %progbits
@@ -36248,6 +36392,7 @@ text_nngx_gen_displaybuffers_522f80:
 
 /* VA 0x005230b8, file offset 0x4230b8. */
 .section .text.text_sub_5230b8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5230b8
 .type text_sub_5230b8, %function
 text_sub_5230b8:
@@ -36261,9 +36406,11 @@ text_sub_5230b8:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0065eec4
 .size text_sub_5230b8, . - text_sub_5230b8
+#endif
 
 /* VA 0x0052318c, file offset 0x42318c. */
 .section .text.text_nngx_get_vram_end_addr_52318c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nngx_get_vram_end_addr_52318c
 .type text_nngx_get_vram_end_addr_52318c, %function
 text_nngx_get_vram_end_addr_52318c:
@@ -36283,9 +36430,11 @@ text_nngx_get_vram_end_addr_52318c:
     .word 0x1f5fffff
     .word 0x1f2fffff
 .size text_nngx_get_vram_end_addr_52318c, . - text_nngx_get_vram_end_addr_52318c
+#endif
 
 /* VA 0x005231c8, file offset 0x4231c8. */
 .section .text.text_nngx_get_vram_start_addr_5231c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nngx_get_vram_start_addr_5231c8
 .type text_nngx_get_vram_start_addr_5231c8, %function
 text_nngx_get_vram_start_addr_5231c8:
@@ -36310,6 +36459,7 @@ text_nngx_get_vram_start_addr_5231c8:
     .word 0x1f300000
     .word 0x1f180000
 .size text_nngx_get_vram_start_addr_5231c8, . - text_nngx_get_vram_start_addr_5231c8
+#endif
 
 /* VA 0x00523218, file offset 0x423218. */
 .section .text.text_nngx_initialize_523218, "ax", %progbits
@@ -37586,6 +37736,7 @@ text_nngx_transfer_render_image_524758:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00524c48, file offset 0x424c48. */
 .section .text.text_sub_524c48, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_524c48
 .type text_sub_524c48, %function
 text_sub_524c48:
@@ -37675,6 +37826,7 @@ text_sub_524c48:
     .word 0x02004038
 .size text_sub_524c48, . - text_sub_524c48
 #endif
+#endif
 
 /* VA 0x00524ee4, file offset 0x424ee4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -37719,6 +37871,7 @@ text_sub_52500c:
 
 /* VA 0x0052506c, file offset 0x42506c. */
 .section .text.text_sub_52506c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_52506c
 .type text_sub_52506c, %function
 text_sub_52506c:
@@ -37731,6 +37884,7 @@ text_sub_52506c:
     .inst 0xeaef8cef @ b	0x108448
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_52506c, . - text_sub_52506c
+#endif
 
 /* VA 0x00525150, file offset 0x425150. */
 .section .text.text_sub_525150, "ax", %progbits
@@ -41752,6 +41906,7 @@ text_sub_534824:
 
 /* VA 0x00534914, file offset 0x434914. */
 .section .text.text_sub_534914, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_534914
 .type text_sub_534914, %function
 text_sub_534914:
@@ -41787,6 +41942,7 @@ text_sub_534914:
     .inst 0xe8bd80f0 @ pop	{r4, r5, r6, r7, pc}
     .word 0x0000271b
 .size text_sub_534914, . - text_sub_534914
+#endif
 
 /* VA 0x004b6688, file offset 0x3b6688. */
 .section .text.text_hardfp_powf_4b6688, "ax", %progbits
@@ -45898,6 +46054,7 @@ text_sub_549ea8:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054a268, file offset 0x44a268. */
 .section .text.text_sub_54a268, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54a268
 .type text_sub_54a268, %function
 text_sub_54a268:
@@ -45911,6 +46068,7 @@ text_sub_54a268:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54a268, . - text_sub_54a268
+#endif
 #endif
 
 /* VA 0x0054a28c, file offset 0x44a28c. */
@@ -45948,6 +46106,7 @@ text_sub_54a28c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054a3a8, file offset 0x44a3a8. */
 .section .text.text_sub_54a3a8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54a3a8
 .type text_sub_54a3a8, %function
 text_sub_54a3a8:
@@ -45961,6 +46120,7 @@ text_sub_54a3a8:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54a3a8, . - text_sub_54a3a8
+#endif
 #endif
 
 /* VA 0x0054a3cc, file offset 0x44a3cc. */
@@ -45998,6 +46158,7 @@ text_sub_54a3cc:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054a4e8, file offset 0x44a4e8. */
 .section .text.text_sub_54a4e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54a4e8
 .type text_sub_54a4e8, %function
 text_sub_54a4e8:
@@ -46011,6 +46172,7 @@ text_sub_54a4e8:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54a4e8, . - text_sub_54a4e8
+#endif
 #endif
 
 /* VA 0x0054a50c, file offset 0x44a50c. */
@@ -46048,6 +46210,7 @@ text_sub_54a50c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054a628, file offset 0x44a628. */
 .section .text.text_sub_54a628, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54a628
 .type text_sub_54a628, %function
 text_sub_54a628:
@@ -46061,6 +46224,7 @@ text_sub_54a628:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54a628, . - text_sub_54a628
+#endif
 #endif
 
 /* VA 0x0054a64c, file offset 0x44a64c. */
@@ -46098,6 +46262,7 @@ text_sub_54a64c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054a768, file offset 0x44a768. */
 .section .text.text_sub_54a768, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54a768
 .type text_sub_54a768, %function
 text_sub_54a768:
@@ -46111,6 +46276,7 @@ text_sub_54a768:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54a768, . - text_sub_54a768
+#endif
 #endif
 
 /* VA 0x0054a78c, file offset 0x44a78c. */
@@ -46148,6 +46314,7 @@ text_sub_54a78c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054a8a8, file offset 0x44a8a8. */
 .section .text.text_sub_54a8a8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54a8a8
 .type text_sub_54a8a8, %function
 text_sub_54a8a8:
@@ -46161,6 +46328,7 @@ text_sub_54a8a8:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54a8a8, . - text_sub_54a8a8
+#endif
 #endif
 
 /* VA 0x0054a8cc, file offset 0x44a8cc. */
@@ -46198,6 +46366,7 @@ text_sub_54a8cc:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054a9e8, file offset 0x44a9e8. */
 .section .text.text_sub_54a9e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54a9e8
 .type text_sub_54a9e8, %function
 text_sub_54a9e8:
@@ -46211,6 +46380,7 @@ text_sub_54a9e8:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54a9e8, . - text_sub_54a9e8
+#endif
 #endif
 
 /* VA 0x0054aa0c, file offset 0x44aa0c. */
@@ -46248,6 +46418,7 @@ text_sub_54aa0c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054ab28, file offset 0x44ab28. */
 .section .text.text_sub_54ab28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54ab28
 .type text_sub_54ab28, %function
 text_sub_54ab28:
@@ -46261,6 +46432,7 @@ text_sub_54ab28:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54ab28, . - text_sub_54ab28
+#endif
 #endif
 
 /* VA 0x0054ab4c, file offset 0x44ab4c. */
@@ -46298,6 +46470,7 @@ text_sub_54ab4c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054ac68, file offset 0x44ac68. */
 .section .text.text_sub_54ac68, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54ac68
 .type text_sub_54ac68, %function
 text_sub_54ac68:
@@ -46311,6 +46484,7 @@ text_sub_54ac68:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54ac68, . - text_sub_54ac68
+#endif
 #endif
 
 /* VA 0x0054ac8c, file offset 0x44ac8c. */
@@ -46348,6 +46522,7 @@ text_sub_54ac8c:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054ada8, file offset 0x44ada8. */
 .section .text.text_sub_54ada8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54ada8
 .type text_sub_54ada8, %function
 text_sub_54ada8:
@@ -46361,6 +46536,7 @@ text_sub_54ada8:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54ada8, . - text_sub_54ada8
+#endif
 #endif
 
 /* VA 0x0054adcc, file offset 0x44adcc. */
@@ -46452,6 +46628,7 @@ text_sub_54af24:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054b078, file offset 0x44b078. */
 .section .text.text_sub_54b078, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54b078
 .type text_sub_54b078, %function
 text_sub_54b078:
@@ -46465,6 +46642,7 @@ text_sub_54b078:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54b078, . - text_sub_54b078
+#endif
 #endif
 
 /* VA 0x0054b09c, file offset 0x44b09c. */
@@ -46552,6 +46730,7 @@ text_sub_54b1ec:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0054b338, file offset 0x44b338. */
 .section .text.text_sub_54b338, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54b338
 .type text_sub_54b338, %function
 text_sub_54b338:
@@ -46565,6 +46744,7 @@ text_sub_54b338:
     .inst 0xe5840008 @ str	r0, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_54b338, . - text_sub_54b338
+#endif
 #endif
 
 /* VA 0x0054b35c, file offset 0x44b35c. */
@@ -49037,6 +49217,7 @@ text_sub_550228:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00550440, file offset 0x450440. */
 .section .text.text_sub_550440, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_550440
 .type text_sub_550440, %function
 text_sub_550440:
@@ -49051,6 +49232,7 @@ text_sub_550440:
     .inst 0xe28dd014 @ add	sp, sp, #20
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_550440, . - text_sub_550440
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -50730,6 +50912,7 @@ text_sub_554ec4:
 
 /* VA 0x00554f3c, file offset 0x454f3c. */
 .section .text.text_sub_554f3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_554f3c
 .type text_sub_554f3c, %function
 text_sub_554f3c:
@@ -50746,6 +50929,7 @@ text_sub_554f3c:
     .inst 0xeaf6a6cf @ b	0x2feaa8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_554f3c, . - text_sub_554f3c
+#endif
 
 /* VA 0x00554f6c, file offset 0x454f6c. */
 .section .text.text_sub_554f6c, "ax", %progbits
@@ -51509,6 +51693,7 @@ text_sub_555a40:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00555c58, file offset 0x455c58. */
 .section .text.text_sub_555c58, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_555c58
 .type text_sub_555c58, %function
 text_sub_555c58:
@@ -51520,10 +51705,12 @@ text_sub_555c58:
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_555c58, . - text_sub_555c58
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00555c70, file offset 0x455c70. */
 .section .text.text_sub_555c70, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_555c70
 .type text_sub_555c70, %function
 text_sub_555c70:
@@ -51535,10 +51722,12 @@ text_sub_555c70:
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_555c70, . - text_sub_555c70
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00555c88, file offset 0x455c88. */
 .section .text.text_sub_555c88, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_555c88
 .type text_sub_555c88, %function
 text_sub_555c88:
@@ -51549,6 +51738,7 @@ text_sub_555c88:
     .inst 0xe5801000 @ str	r1, [r0]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_555c88, . - text_sub_555c88
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -51654,6 +51844,7 @@ text_sub_555cc4:
 
 /* VA 0x00555df4, file offset 0x455df4. */
 .section .text.text_sub_555df4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_555df4
 .type text_sub_555df4, %function
 text_sub_555df4:
@@ -51665,10 +51856,12 @@ text_sub_555df4:
     .inst 0xebffffad @ bl	0x555cc4
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_555df4, . - text_sub_555df4
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00555e10, file offset 0x455e10. */
 .section .text.text_sub_555e10, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_555e10
 .type text_sub_555e10, %function
 text_sub_555e10:
@@ -51679,10 +51872,12 @@ text_sub_555e10:
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_555e10, . - text_sub_555e10
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00555e24, file offset 0x455e24. */
 .section .text.text_sub_555e24, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_555e24
 .type text_sub_555e24, %function
 text_sub_555e24:
@@ -51694,10 +51889,12 @@ text_sub_555e24:
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_555e24, . - text_sub_555e24
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00555e3c, file offset 0x455e3c. */
 .section .text.text_sub_555e3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_555e3c
 .type text_sub_555e3c, %function
 text_sub_555e3c:
@@ -51709,9 +51906,11 @@ text_sub_555e3c:
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_555e3c, . - text_sub_555e3c
 #endif
+#endif
 
 /* VA 0x00555e54, file offset 0x455e54. */
 .section .text.text_sub_555e54, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_555e54
 .type text_sub_555e54, %function
 text_sub_555e54:
@@ -51722,6 +51921,7 @@ text_sub_555e54:
     .inst 0xe5801000 @ str	r1, [r0]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_555e54, . - text_sub_555e54
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00555e6c, file offset 0x455e6c. */
@@ -51776,6 +51976,7 @@ text_sub_555e90:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00555eec, file offset 0x455eec. */
 .section .text.text_sub_555eec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_555eec
 .type text_sub_555eec, %function
 text_sub_555eec:
@@ -51799,10 +52000,12 @@ text_sub_555eec:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_555eec, . - text_sub_555eec
 #endif
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00555f48, file offset 0x455f48. */
 .section .text.text_sub_555f48, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_555f48
 .type text_sub_555f48, %function
 text_sub_555f48:
@@ -51813,6 +52016,7 @@ text_sub_555f48:
     .inst 0xeb000214 @ bl	0x5567b0
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_555f48, . - text_sub_555f48
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -56254,6 +56458,7 @@ text_sub_55a4f8:
 
 /* VA 0x0055a638, file offset 0x45a638. */
 .section .text.text_sub_55a638, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_55a638
 .type text_sub_55a638, %function
 text_sub_55a638:
@@ -56273,6 +56478,7 @@ text_sub_55a638:
     .inst 0x1afffff6 @ bne	0x55a64c
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_55a638, . - text_sub_55a638
+#endif
 
 /* VA 0x0055a674, file offset 0x45a674. */
 .section .text.text_sub_55a674, "ax", %progbits
@@ -57029,6 +57235,7 @@ text_sub_55b0a4:
 
 /* VA 0x0055b1e4, file offset 0x45b1e4. */
 .section .text.text_sub_55b1e4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_55b1e4
 .type text_sub_55b1e4, %function
 text_sub_55b1e4:
@@ -57048,6 +57255,7 @@ text_sub_55b1e4:
     .inst 0x1afffff6 @ bne	0x55b1f8
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_55b1e4, . - text_sub_55b1e4
+#endif
 
 /* VA 0x0055b220, file offset 0x45b220. */
 .section .text.text_sub_55b220, "ax", %progbits
@@ -57552,6 +57760,7 @@ text_sub_55b87c:
 
 /* VA 0x0055b9bc, file offset 0x45b9bc. */
 .section .text.text_sub_55b9bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_55b9bc
 .type text_sub_55b9bc, %function
 text_sub_55b9bc:
@@ -57571,6 +57780,7 @@ text_sub_55b9bc:
     .inst 0x1afffff6 @ bne	0x55b9d0
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_55b9bc, . - text_sub_55b9bc
+#endif
 
 /* VA 0x0055b9f8, file offset 0x45b9f8. */
 .section .text.text_sub_55b9f8, "ax", %progbits
@@ -58228,6 +58438,7 @@ text_sub_55bd98:
 
 /* VA 0x0055c3f8, file offset 0x45c3f8. */
 .section .text.text_sub_55c3f8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_55c3f8
 .type text_sub_55c3f8, %function
 text_sub_55c3f8:
@@ -58247,6 +58458,7 @@ text_sub_55c3f8:
     .inst 0x1afffff6 @ bne	0x55c40c
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_55c3f8, . - text_sub_55c3f8
+#endif
 
 /* VA 0x0055c434, file offset 0x45c434. */
 .section .text.text_sub_55c434, "ax", %progbits
@@ -58997,6 +59209,7 @@ text_sub_55ce54:
 
 /* VA 0x0055cf8c, file offset 0x45cf8c. */
 .section .text.text_sub_55cf8c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_55cf8c
 .type text_sub_55cf8c, %function
 text_sub_55cf8c:
@@ -59016,6 +59229,7 @@ text_sub_55cf8c:
     .inst 0x1afffff6 @ bne	0x55cfa0
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_55cf8c, . - text_sub_55cf8c
+#endif
 
 /* VA 0x0055cfc8, file offset 0x45cfc8. */
 .section .text.text_sub_55cfc8, "ax", %progbits
@@ -59678,6 +59892,7 @@ text_sub_55d37c:
 
 /* VA 0x0055d9dc, file offset 0x45d9dc. */
 .section .text.text_sub_55d9dc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_55d9dc
 .type text_sub_55d9dc, %function
 text_sub_55d9dc:
@@ -59697,6 +59912,7 @@ text_sub_55d9dc:
     .inst 0x1afffff6 @ bne	0x55d9f0
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_55d9dc, . - text_sub_55d9dc
+#endif
 
 /* VA 0x0055da18, file offset 0x45da18. */
 .section .text.text_sub_55da18, "ax", %progbits
@@ -60444,6 +60660,7 @@ text_sub_55e42c:
 
 /* VA 0x0055e564, file offset 0x45e564. */
 .section .text.text_sub_55e564, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_55e564
 .type text_sub_55e564, %function
 text_sub_55e564:
@@ -60463,6 +60680,7 @@ text_sub_55e564:
     .inst 0x1afffff6 @ bne	0x55e578
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_55e564, . - text_sub_55e564
+#endif
 
 /* VA 0x0055e5a0, file offset 0x45e5a0. */
 .section .text.text_sub_55e5a0, "ax", %progbits
@@ -61117,6 +61335,7 @@ text_sub_55e938:
 
 /* VA 0x0055ef94, file offset 0x45ef94. */
 .section .text.text_sub_55ef94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_55ef94
 .type text_sub_55ef94, %function
 text_sub_55ef94:
@@ -61136,6 +61355,7 @@ text_sub_55ef94:
     .inst 0x1afffff6 @ bne	0x55efa8
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_55ef94, . - text_sub_55ef94
+#endif
 
 /* VA 0x0055efd0, file offset 0x45efd0. */
 .section .text.text_sub_55efd0, "ax", %progbits
@@ -67541,6 +67761,7 @@ text_sub_565f1c:
 
 /* VA 0x00566048, file offset 0x466048. */
 .section .text.text_sub_566048, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_566048
 .type text_sub_566048, %function
 text_sub_566048:
@@ -67560,6 +67781,7 @@ text_sub_566048:
     .inst 0x1afffff6 @ bne	0x56605c
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_566048, . - text_sub_566048
+#endif
 
 /* VA 0x00566084, file offset 0x466084. */
 .section .text.text_sub_566084, "ax", %progbits
@@ -68293,6 +68515,7 @@ text_sub_566a60:
 
 /* VA 0x00566b98, file offset 0x466b98. */
 .section .text.text_sub_566b98, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_566b98
 .type text_sub_566b98, %function
 text_sub_566b98:
@@ -68312,6 +68535,7 @@ text_sub_566b98:
     .inst 0x1afffff6 @ bne	0x566bac
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_566b98, . - text_sub_566b98
+#endif
 
 /* VA 0x00566bd4, file offset 0x466bd4. */
 .section .text.text_sub_566bd4, "ax", %progbits
@@ -69051,6 +69275,7 @@ text_sub_5675ac:
 
 /* VA 0x00567700, file offset 0x467700. */
 .section .text.text_sub_567700, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_567700
 .type text_sub_567700, %function
 text_sub_567700:
@@ -69070,6 +69295,7 @@ text_sub_567700:
     .inst 0x1afffff6 @ bne	0x567714
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_567700, . - text_sub_567700
+#endif
 
 /* VA 0x0056773c, file offset 0x46773c. */
 .section .text.text_sub_56773c, "ax", %progbits
@@ -69713,6 +69939,7 @@ text_sub_567aa8:
 
 /* VA 0x00568104, file offset 0x468104. */
 .section .text.text_sub_568104, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_568104
 .type text_sub_568104, %function
 text_sub_568104:
@@ -69732,6 +69959,7 @@ text_sub_568104:
     .inst 0x1afffff6 @ bne	0x568118
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_568104, . - text_sub_568104
+#endif
 
 /* VA 0x00568140, file offset 0x468140. */
 .section .text.text_sub_568140, "ax", %progbits
@@ -70467,6 +70695,7 @@ text_sub_568b08:
 
 /* VA 0x00568c5c, file offset 0x468c5c. */
 .section .text.text_sub_568c5c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_568c5c
 .type text_sub_568c5c, %function
 text_sub_568c5c:
@@ -70486,6 +70715,7 @@ text_sub_568c5c:
     .inst 0x1afffff6 @ bne	0x568c70
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_568c5c, . - text_sub_568c5c
+#endif
 
 /* VA 0x00568c98, file offset 0x468c98. */
 .section .text.text_sub_568c98, "ax", %progbits
@@ -70971,6 +71201,7 @@ text_sub_568c98:
 
 /* VA 0x00569404, file offset 0x469404. */
 .section .text.text_sub_569404, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_569404
 .type text_sub_569404, %function
 text_sub_569404:
@@ -70990,6 +71221,7 @@ text_sub_569404:
     .inst 0x1afffff6 @ bne	0x569418
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_569404, . - text_sub_569404
+#endif
 
 /* VA 0x00569440, file offset 0x469440. */
 .section .text.text_sub_569440, "ax", %progbits
@@ -71701,6 +71933,7 @@ text_sub_5697ac:
 
 /* VA 0x00569f18, file offset 0x469f18. */
 .section .text.text_sub_569f18, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_569f18
 .type text_sub_569f18, %function
 text_sub_569f18:
@@ -71720,6 +71953,7 @@ text_sub_569f18:
     .inst 0x1afffff6 @ bne	0x569f2c
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_569f18, . - text_sub_569f18
+#endif
 
 /* VA 0x00569f54, file offset 0x469f54. */
 .section .text.text_sub_569f54, "ax", %progbits
@@ -72450,6 +72684,7 @@ text_sub_56a91c:
 
 /* VA 0x0056aa5c, file offset 0x46aa5c. */
 .section .text.text_sub_56aa5c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_56aa5c
 .type text_sub_56aa5c, %function
 text_sub_56aa5c:
@@ -72469,6 +72704,7 @@ text_sub_56aa5c:
     .inst 0x1afffff6 @ bne	0x56aa70
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_56aa5c, . - text_sub_56aa5c
+#endif
 
 /* VA 0x0056aa98, file offset 0x46aa98. */
 .section .text.text_sub_56aa98, "ax", %progbits
@@ -73226,6 +73462,7 @@ text_sub_56b4d4:
 
 /* VA 0x0056b60c, file offset 0x46b60c. */
 .section .text.text_sub_56b60c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_56b60c
 .type text_sub_56b60c, %function
 text_sub_56b60c:
@@ -73245,6 +73482,7 @@ text_sub_56b60c:
     .inst 0x1afffff6 @ bne	0x56b620
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_56b60c, . - text_sub_56b60c
+#endif
 
 /* VA 0x0056b648, file offset 0x46b648. */
 .section .text.text_sub_56b648, "ax", %progbits
@@ -74077,6 +74315,7 @@ text_sub_56c188:
 
 /* VA 0x0056c2e8, file offset 0x46c2e8. */
 .section .text.text_sub_56c2e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_56c2e8
 .type text_sub_56c2e8, %function
 text_sub_56c2e8:
@@ -74096,6 +74335,7 @@ text_sub_56c2e8:
     .inst 0x1afffff6 @ bne	0x56c2fc
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_56c2e8, . - text_sub_56c2e8
+#endif
 
 /* VA 0x0056c324, file offset 0x46c324. */
 .section .text.text_sub_56c324, "ax", %progbits
@@ -74835,6 +75075,7 @@ text_sub_56c7d0:
 
 /* VA 0x0056cf3c, file offset 0x46cf3c. */
 .section .text.text_sub_56cf3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_56cf3c
 .type text_sub_56cf3c, %function
 text_sub_56cf3c:
@@ -74854,6 +75095,7 @@ text_sub_56cf3c:
     .inst 0x1afffff6 @ bne	0x56cf50
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_56cf3c, . - text_sub_56cf3c
+#endif
 
 /* VA 0x0056cf78, file offset 0x46cf78. */
 .section .text.text_sub_56cf78, "ax", %progbits
@@ -76232,6 +76474,7 @@ text_sub_56dd28:
 
 /* VA 0x0056e484, file offset 0x46e484. */
 .section .text.text_sub_56e484, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_56e484
 .type text_sub_56e484, %function
 text_sub_56e484:
@@ -76251,6 +76494,7 @@ text_sub_56e484:
     .inst 0x1afffff6 @ bne	0x56e498
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_56e484, . - text_sub_56e484
+#endif
 
 /* VA 0x0056e4c0, file offset 0x46e4c0. */
 .section .text.text_sub_56e4c0, "ax", %progbits
@@ -76966,6 +77210,7 @@ text_sub_56e83c:
 
 /* VA 0x0056efa8, file offset 0x46efa8. */
 .section .text.text_sub_56efa8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_56efa8
 .type text_sub_56efa8, %function
 text_sub_56efa8:
@@ -76985,6 +77230,7 @@ text_sub_56efa8:
     .inst 0x1afffff6 @ bne	0x56efbc
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_56efa8, . - text_sub_56efa8
+#endif
 
 /* VA 0x0056efe4, file offset 0x46efe4. */
 .section .text.text_sub_56efe4, "ax", %progbits
@@ -79630,6 +79876,7 @@ text_sub_571174:
 
 /* VA 0x005717d4, file offset 0x4717d4. */
 .section .text.text_sub_5717d4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5717d4
 .type text_sub_5717d4, %function
 text_sub_5717d4:
@@ -79649,6 +79896,7 @@ text_sub_5717d4:
     .inst 0x1afffff6 @ bne	0x5717e8
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_5717d4, . - text_sub_5717d4
+#endif
 
 /* VA 0x00571810, file offset 0x471810. */
 .section .text.text_sub_571810, "ax", %progbits
@@ -80941,6 +81189,7 @@ text_sub_5725a4:
 
 /* VA 0x00572c00, file offset 0x472c00. */
 .section .text.text_sub_572c00, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_572c00
 .type text_sub_572c00, %function
 text_sub_572c00:
@@ -80960,6 +81209,7 @@ text_sub_572c00:
     .inst 0x1afffff6 @ bne	0x572c14
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_572c00, . - text_sub_572c00
+#endif
 
 /* VA 0x00572c3c, file offset 0x472c3c. */
 .section .text.text_sub_572c3c, "ax", %progbits
@@ -81671,6 +81921,7 @@ text_sub_572fb8:
 
 /* VA 0x00573714, file offset 0x473714. */
 .section .text.text_sub_573714, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_573714
 .type text_sub_573714, %function
 text_sub_573714:
@@ -81690,6 +81941,7 @@ text_sub_573714:
     .inst 0x1afffff6 @ bne	0x573728
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_573714, . - text_sub_573714
+#endif
 
 /* VA 0x00573750, file offset 0x473750. */
 .section .text.text_sub_573750, "ax", %progbits
@@ -82401,6 +82653,7 @@ text_sub_573acc:
 
 /* VA 0x00574228, file offset 0x474228. */
 .section .text.text_sub_574228, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_574228
 .type text_sub_574228, %function
 text_sub_574228:
@@ -82420,6 +82673,7 @@ text_sub_574228:
     .inst 0x1afffff6 @ bne	0x57423c
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_574228, . - text_sub_574228
+#endif
 
 /* VA 0x00574264, file offset 0x474264. */
 .section .text.text_sub_574264, "ax", %progbits
@@ -83131,6 +83385,7 @@ text_sub_5745e0:
 
 /* VA 0x00574d3c, file offset 0x474d3c. */
 .section .text.text_sub_574d3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_574d3c
 .type text_sub_574d3c, %function
 text_sub_574d3c:
@@ -83150,6 +83405,7 @@ text_sub_574d3c:
     .inst 0x1afffff6 @ bne	0x574d50
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_574d3c, . - text_sub_574d3c
+#endif
 
 /* VA 0x00574d78, file offset 0x474d78. */
 .section .text.text_sub_574d78, "ax", %progbits
@@ -83797,6 +84053,7 @@ text_sub_5750f4:
 
 /* VA 0x00575750, file offset 0x475750. */
 .section .text.text_sub_575750, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_575750
 .type text_sub_575750, %function
 text_sub_575750:
@@ -83816,6 +84073,7 @@ text_sub_575750:
     .inst 0x1afffff6 @ bne	0x575764
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_575750, . - text_sub_575750
+#endif
 
 /* VA 0x0057578c, file offset 0x47578c. */
 .section .text.text_sub_57578c, "ax", %progbits
@@ -85637,6 +85895,7 @@ text_sub_577964:
 
 /* VA 0x00577a90, file offset 0x477a90. */
 .section .text.text_sub_577a90, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_577a90
 .type text_sub_577a90, %function
 text_sub_577a90:
@@ -85656,6 +85915,7 @@ text_sub_577a90:
     .inst 0x1afffff6 @ bne	0x577aa4
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_577a90, . - text_sub_577a90
+#endif
 
 /* VA 0x00577acc, file offset 0x477acc. */
 .section .text.text_sub_577acc, "ax", %progbits
@@ -86390,6 +86650,7 @@ text_sub_5784a4:
 
 /* VA 0x005785e4, file offset 0x4785e4. */
 .section .text.text_sub_5785e4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5785e4
 .type text_sub_5785e4, %function
 text_sub_5785e4:
@@ -86409,6 +86670,7 @@ text_sub_5785e4:
     .inst 0x1afffff6 @ bne	0x5785f8
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_5785e4, . - text_sub_5785e4
+#endif
 
 /* VA 0x00578620, file offset 0x478620. */
 .section .text.text_sub_578620, "ax", %progbits
@@ -87062,6 +87324,7 @@ text_sub_5789b4:
 
 /* VA 0x00579010, file offset 0x479010. */
 .section .text.text_sub_579010, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_579010
 .type text_sub_579010, %function
 text_sub_579010:
@@ -87081,6 +87344,7 @@ text_sub_579010:
     .inst 0x1afffff6 @ bne	0x579024
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_579010, . - text_sub_579010
+#endif
 
 /* VA 0x0057904c, file offset 0x47904c. */
 .section .text.text_sub_57904c, "ax", %progbits
@@ -87729,6 +87993,7 @@ text_sub_5793c8:
 
 /* VA 0x00579a28, file offset 0x479a28. */
 .section .text.text_sub_579a28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_579a28
 .type text_sub_579a28, %function
 text_sub_579a28:
@@ -87748,6 +88013,7 @@ text_sub_579a28:
     .inst 0x1afffff6 @ bne	0x579a3c
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_579a28, . - text_sub_579a28
+#endif
 
 /* VA 0x00579a64, file offset 0x479a64. */
 .section .text.text_sub_579a64, "ax", %progbits
@@ -88396,6 +88662,7 @@ text_sub_579de0:
 
 /* VA 0x0057a440, file offset 0x47a440. */
 .section .text.text_sub_57a440, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_57a440
 .type text_sub_57a440, %function
 text_sub_57a440:
@@ -88415,6 +88682,7 @@ text_sub_57a440:
     .inst 0x1afffff6 @ bne	0x57a454
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_57a440, . - text_sub_57a440
+#endif
 
 /* VA 0x0057a47c, file offset 0x47a47c. */
 .section .text.text_sub_57a47c, "ax", %progbits
@@ -89149,6 +89417,7 @@ text_sub_57ae54:
 
 /* VA 0x0057af94, file offset 0x47af94. */
 .section .text.text_sub_57af94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_57af94
 .type text_sub_57af94, %function
 text_sub_57af94:
@@ -89168,9 +89437,11 @@ text_sub_57af94:
     .inst 0x1afffff6 @ bne	0x57afa8
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_57af94, . - text_sub_57af94
+#endif
 
 /* VA 0x0057afd0, file offset 0x47afd0. */
 .section .text.text_sub_57afd0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_57afd0
 .type text_sub_57afd0, %function
 text_sub_57afd0:
@@ -89183,6 +89454,7 @@ text_sub_57afd0:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_sub_57afd0, . - text_sub_57afd0
+#endif
 
 /* VA 0x0057b1c8, file offset 0x47b1c8. */
 .section .text.text_sub_57b1c8, "ax", %progbits
@@ -92661,6 +92933,7 @@ text_sub_57fdec:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0057fe10, file offset 0x47fe10. */
 .section .text.text_sub_57fe10, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_57fe10
 .type text_sub_57fe10, %function
 text_sub_57fe10:
@@ -92676,6 +92949,7 @@ text_sub_57fe10:
     .inst 0xe5c45064 @ strb	r5, [r4, #100]	; 0x64
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_57fe10, . - text_sub_57fe10
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -92861,6 +93135,7 @@ text_small_state_reset_580014:
 
 /* VA 0x00580034, file offset 0x480034. */
 .section .text.text_sub_580034, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_580034
 .type text_sub_580034, %function
 text_sub_580034:
@@ -92879,6 +93154,7 @@ text_sub_580034:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x000007d8
 .size text_sub_580034, . - text_sub_580034
+#endif
 
 /* VA 0x0058006c, file offset 0x0048006c. */
 .section .text.text_small_reset_leaf_block_58006c, "ax", %progbits
@@ -99532,6 +99808,7 @@ text_sub_5887ec:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00588984, file offset 0x488984. */
 .section .text.text_sub_588984, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_588984
 .type text_sub_588984, %function
 text_sub_588984:
@@ -99550,6 +99827,7 @@ text_sub_588984:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_588984, . - text_sub_588984
+#endif
 #endif
 
 #ifdef VERIFY_APP_ASSEMBLY
@@ -99576,6 +99854,7 @@ text_sub_5889bc:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x005889ec, file offset 0x4889ec. */
 .section .text.text_sub_5889ec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5889ec
 .type text_sub_5889ec, %function
 text_sub_5889ec:
@@ -99592,6 +99871,7 @@ text_sub_5889ec:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_5889ec, . - text_sub_5889ec
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -99634,6 +99914,7 @@ text_sub_588a7c:
 
 /* VA 0x00588aa4, file offset 0x488aa4. */
 .section .text.text_sub_588aa4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_588aa4
 .type text_sub_588aa4, %function
 text_sub_588aa4:
@@ -99671,6 +99952,7 @@ text_sub_588aa4:
     .word 0x005c00e4
     .word 0xa0010004
 .size text_sub_588aa4, . - text_sub_588aa4
+#endif
 
 /* VA 0x00588b28, file offset 0x488b28. */
 .section .text.text_sub_588b28, "ax", %progbits
@@ -99712,6 +99994,7 @@ text_sub_588b28:
 
 /* VA 0x00588ba4, file offset 0x488ba4. */
 .section .text.text_sub_588ba4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_588ba4
 .type text_sub_588ba4, %function
 text_sub_588ba4:
@@ -99749,9 +100032,11 @@ text_sub_588ba4:
     .word 0x005c00e4
     .word 0xa0010004
 .size text_sub_588ba4, . - text_sub_588ba4
+#endif
 
 /* VA 0x00588c28, file offset 0x488c28. */
 .section .text.text_sub_588c28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_588c28
 .type text_sub_588c28, %function
 text_sub_588c28:
@@ -99789,9 +100074,11 @@ text_sub_588c28:
     .word 0x005c00e4
     .word 0xa0010004
 .size text_sub_588c28, . - text_sub_588c28
+#endif
 
 /* VA 0x00588cac, file offset 0x488cac. */
 .section .text.text_sub_588cac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_588cac
 .type text_sub_588cac, %function
 text_sub_588cac:
@@ -99829,9 +100116,11 @@ text_sub_588cac:
     .word 0x005c00e4
     .word 0xa0010004
 .size text_sub_588cac, . - text_sub_588cac
+#endif
 
 /* VA 0x00588d30, file offset 0x488d30. */
 .section .text.text_sub_588d30, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_588d30
 .type text_sub_588d30, %function
 text_sub_588d30:
@@ -99869,6 +100158,7 @@ text_sub_588d30:
     .word 0x005c00e4
     .word 0xa0010004
 .size text_sub_588d30, . - text_sub_588d30
+#endif
 
 /* VA 0x005890d4, file offset 0x4890d4. */
 .section .text.text_sub_5890d4, "ax", %progbits
@@ -100046,6 +100336,7 @@ text_sub_589360:
 
 /* VA 0x0058939c, file offset 0x48939c. */
 .section .text.text_sub_58939c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_58939c
 .type text_sub_58939c, %function
 text_sub_58939c:
@@ -100064,9 +100355,11 @@ text_sub_58939c:
     .inst 0xee000a81 @ vmla.f32	s0, s1, s2
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_58939c, . - text_sub_58939c
+#endif
 
 /* VA 0x005893d4, file offset 0x4893d4. */
 .section .text.text_sub_5893d4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5893d4
 .type text_sub_5893d4, %function
 text_sub_5893d4:
@@ -100085,6 +100378,7 @@ text_sub_5893d4:
     .inst 0xee000a81 @ vmla.f32	s0, s1, s2
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_5893d4, . - text_sub_5893d4
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x0058942c, file offset 0x48942c. */
@@ -108940,6 +109234,7 @@ text_sub_591794:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00591a00, file offset 0x491a00. */
 .section .text.text_sub_591a00, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_591a00
 .type text_sub_591a00, %function
 text_sub_591a00:
@@ -108952,6 +109247,7 @@ text_sub_591a00:
     .inst 0xe5801004 @ str	r1, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_591a00, . - text_sub_591a00
+#endif
 #endif
 
 /* VA 0x00591a20, file offset 0x491a20. */
@@ -110494,6 +110790,7 @@ text_sub_593084:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x005930c8, file offset 0x4930c8. */
 .section .text.text_sub_5930c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5930c8
 .type text_sub_5930c8, %function
 text_sub_5930c8:
@@ -110514,6 +110811,7 @@ text_sub_5930c8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_5930c8, . - text_sub_5930c8
+#endif
 #endif
 
 #ifndef OMIT_FITTING_SLICES
@@ -119071,6 +119369,7 @@ text_sub_4411b4:
 
 /* VA 0x00441578, file offset 0x341578. */
 .section .text.text_sub_441578, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_441578
 .type text_sub_441578, %function
 text_sub_441578:
@@ -119086,6 +119385,7 @@ text_sub_441578:
     .word 0x0061e3c4
     .word 0x000005e6
 .size text_sub_441578, . - text_sub_441578
+#endif
 
 /* VA 0x004415e8, file offset 0x3415e8. */
 .section .text.text_sub_4415e8, "ax", %progbits
@@ -119430,6 +119730,7 @@ text_sub_442910:
 
 /* VA 0x00442c60, file offset 0x342c60. */
 .section .text.text_sub_442c60, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_442c60
 .type text_sub_442c60, %function
 text_sub_442c60:
@@ -119454,6 +119755,7 @@ text_sub_442c60:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0061e444
 .size text_sub_442c60, . - text_sub_442c60
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00442ce4, file offset 0x342ce4. */
@@ -119625,6 +119927,7 @@ text_sub_442f5c:
 
 /* VA 0x00443410, file offset 0x343410. */
 .section .text.text_sub_443410, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_443410
 .type text_sub_443410, %function
 text_sub_443410:
@@ -119640,6 +119943,7 @@ text_sub_443410:
     .word 0x0061e460
     .word 0x00001a08
 .size text_sub_443410, . - text_sub_443410
+#endif
 
 /* VA 0x004435bc, file offset 0x3435bc. */
 .section .text.text_sub_4435bc, "ax", %progbits
@@ -119797,6 +120101,7 @@ text_savedata_game_time_set_date_443890:
 
 /* VA 0x0044396c, file offset 0x34396c. */
 .section .text.text_sub_44396c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_44396c
 .type text_sub_44396c, %function
 text_sub_44396c:
@@ -119817,6 +120122,7 @@ text_sub_44396c:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00001648
 .size text_sub_44396c, . - text_sub_44396c
+#endif
 
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x004439b4, file offset 0x3439b4. */
@@ -120141,6 +120447,7 @@ text_game_sys_game_data_first_save_cancel_444230:
 
 /* VA 0x00443920, file offset 0x343920. */
 .section .text.trainer_status_set_dress_up, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global trainer_status_set_dress_up
 .type trainer_status_set_dress_up, %function
 trainer_status_set_dress_up:
@@ -120152,6 +120459,7 @@ trainer_status_set_dress_up:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe49df014 @ ldr	pc, [sp], #20
 .size trainer_status_set_dress_up, . - trainer_status_set_dress_up
+#endif
 
 /* VA 0x00444310, file offset 0x344310. */
 .section .text.text_sub_444310, "ax", %progbits
@@ -122132,6 +122440,7 @@ text_sub_446fdc:
 
 /* VA 0x004470bc, file offset 0x3470bc. */
 .section .text.text_sub_4470bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4470bc
 .type text_sub_4470bc, %function
 text_sub_4470bc:
@@ -122147,9 +122456,11 @@ text_sub_4470bc:
     .inst 0xe5840014 @ str	r0, [r4, #20]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4470bc, . - text_sub_4470bc
+#endif
 
 /* VA 0x00447148, file offset 0x347148. */
 .section .text.text_sub_447148, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_447148
 .type text_sub_447148, %function
 text_sub_447148:
@@ -122172,6 +122483,7 @@ text_sub_447148:
     .inst 0xe12fff12 @ bx	r2
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_447148, . - text_sub_447148
+#endif
 
 /* VA 0x004472d4, file offset 0x3472d4. */
 .section .text.text_sub_4472d4, "ax", %progbits
@@ -122626,6 +122938,7 @@ text_sub_4477a8:
 
 /* VA 0x0044807c, file offset 0x34807c. */
 .section .text.text_sub_44807c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_44807c
 .type text_sub_44807c, %function
 text_sub_44807c:
@@ -122660,6 +122973,7 @@ text_sub_44807c:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_44807c, . - text_sub_44807c
+#endif
 
 /* VA 0x004488e4, file offset 0x3488e4. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_data_join_festa_player_data_4488e4, "ax", %progbits
@@ -123166,6 +123480,7 @@ text_sub_448fa0:
 #ifndef OMIT_FITTING_SLICES
 /* VA 0x00449010, file offset 0x349010. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_attraction_data_get_attraction_id_449010, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_ui_join_festa_attraction_data_get_attraction_id_449010
 .type text_net_app_lib_join_festa_ui_join_festa_attraction_data_get_attraction_id_449010, %function
 text_net_app_lib_join_festa_ui_join_festa_attraction_data_get_attraction_id_449010:
@@ -123183,6 +123498,7 @@ text_net_app_lib_join_festa_ui_join_festa_attraction_data_get_attraction_id_4490
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_net_app_lib_join_festa_ui_join_festa_attraction_data_get_attraction_id_449010, . - text_net_app_lib_join_festa_ui_join_festa_attraction_data_get_attraction_id_449010
+#endif
 #endif
 
 /* VA 0x00449044, file offset 0x349044. */
@@ -127051,6 +127367,7 @@ text_sub_44f534:
 
 /* VA 0x0044f774, file offset 0x34f774. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_attraction_list_manager_update_list_44f774, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_ui_join_festa_attraction_list_manager_update_list_44f774
 .type text_net_app_lib_join_festa_ui_join_festa_attraction_list_manager_update_list_44f774, %function
 text_net_app_lib_join_festa_ui_join_festa_attraction_list_manager_update_list_44f774:
@@ -127078,6 +127395,7 @@ text_net_app_lib_join_festa_ui_join_festa_attraction_list_manager_update_list_44
     .inst 0xe5c45075 @ strb	r5, [r4, #117]	; 0x75
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_net_app_lib_join_festa_ui_join_festa_attraction_list_manager_update_list_44f774, . - text_net_app_lib_join_festa_ui_join_festa_attraction_list_manager_update_list_44f774
+#endif
 
 /* VA 0x00449bc8, file offset 0x349bc8. */
 .section .text.festa_survey_lower_view_set_list, "ax", %progbits
@@ -128584,6 +128902,7 @@ text_net_app_lib_join_festa_ui_join_festa_attraction_info_upper_view_join_festa_
 
 /* VA 0x0045227c, file offset 0x35227c. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_back_button_45227c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_back_button_45227c
 .type text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_back_button_45227c, %function
 text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_back_button_45227c:
@@ -128600,9 +128919,11 @@ text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visibl
     .inst 0xe5c01044 @ strb	r1, [r0, #68]	; 0x44
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_back_button_45227c, . - text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_back_button_45227c
+#endif
 
 /* VA 0x004522ac, file offset 0x3522ac. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_info_button_4522ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_info_button_4522ac
 .type text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_info_button_4522ac, %function
 text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_info_button_4522ac:
@@ -128619,6 +128940,7 @@ text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visibl
     .inst 0xe5c01044 @ strb	r1, [r0, #68]	; 0x44
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_info_button_4522ac, . - text_net_app_lib_join_festa_ui_join_festa_player_list_lower_view_base_set_visible_info_button_4522ac
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x004522dc, file offset 0x3522dc. */
@@ -128957,6 +129279,7 @@ text_sub_452938:
 
 /* VA 0x00452aa8, file offset 0x352aa8. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_attraction_select_lower_view_set_entry_list_452aa8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_ui_join_festa_attraction_select_lower_view_set_entry_list_452aa8
 .type text_net_app_lib_join_festa_ui_join_festa_attraction_select_lower_view_set_entry_list_452aa8, %function
 text_net_app_lib_join_festa_ui_join_festa_attraction_select_lower_view_set_entry_list_452aa8:
@@ -128972,6 +129295,7 @@ text_net_app_lib_join_festa_ui_join_festa_attraction_select_lower_view_set_entry
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeafffeed @ b	0x45268c
 .size text_net_app_lib_join_festa_ui_join_festa_attraction_select_lower_view_set_entry_list_452aa8, . - text_net_app_lib_join_festa_ui_join_festa_attraction_select_lower_view_set_entry_list_452aa8
+#endif
 
 /* VA 0x00452fac, file offset 0x352fac. */
 .section .text.text_sub_452fac, "ax", %progbits
@@ -129118,6 +129442,7 @@ text_net_app_lib_join_festa_ui_join_festa_attraction_select_lower_view_join_fest
 
 /* VA 0x00453524, file offset 0x353524. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_player_info_upper_view_timer_icon_disable_453524, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_ui_join_festa_player_list_player_info_upper_view_timer_icon_disable_453524
 .type text_net_app_lib_join_festa_ui_join_festa_player_list_player_info_upper_view_timer_icon_disable_453524, %function
 text_net_app_lib_join_festa_ui_join_festa_player_list_player_info_upper_view_timer_icon_disable_453524:
@@ -129135,6 +129460,7 @@ text_net_app_lib_join_festa_ui_join_festa_player_list_player_info_upper_view_tim
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00000131
 .size text_net_app_lib_join_festa_ui_join_festa_player_list_player_info_upper_view_timer_icon_disable_453524, . - text_net_app_lib_join_festa_ui_join_festa_player_list_player_info_upper_view_timer_icon_disable_453524
+#endif
 
 /* VA 0x00453558, file offset 0x353558. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_player_info_upper_view_set_join_festa_player_data_453558, "ax", %progbits
@@ -130356,12 +130682,14 @@ text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_on_
 
 /* VA 0x00454be0, file offset 0x354be0. */
 .section .text.text_non_virtual_thunk_to_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_on_layout_pane_event_454be0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_non_virtual_thunk_to_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_on_layout_pane_event_454be0
 .type text_non_virtual_thunk_to_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_on_layout_pane_event_454be0, %function
 text_non_virtual_thunk_to_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_on_layout_pane_event_454be0:
     .inst 0xe24000c4 @ sub	r0, r0, #196	; 0xc4
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_non_virtual_thunk_to_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_on_layout_pane_event_454be0, . - text_non_virtual_thunk_to_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_on_layout_pane_event_454be0
+#endif
 
 /* VA 0x00454be8, file offset 0x354be8. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_on_layout_pane_event_454be8, "ax", %progbits
@@ -130747,6 +131075,7 @@ text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_set
 
 /* VA 0x00455124, file offset 0x355124. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_reset_pane_list_cursor_info_455124, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_reset_pane_list_cursor_info_455124
 .type text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_reset_pane_list_cursor_info_455124, %function
 text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_reset_pane_list_cursor_info_455124:
@@ -130764,6 +131093,7 @@ text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_res
     .inst 0xe5c0211e @ strb	r2, [r0, #286]	; 0x11e
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_reset_pane_list_cursor_info_455124, . - text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_reset_pane_list_cursor_info_455124
+#endif
 
 /* VA 0x00455158, file offset 0x355158. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_pane_list_item_select_listener_455158, "ax", %progbits
@@ -130824,19 +131154,23 @@ text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_pan
 
 /* VA 0x00455220, file offset 0x355220. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_draw_455220, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_draw_455220
 .type text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_draw_455220, %function
 text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_draw_455220:
     .inst 0xeafff481 @ b	0x45242c
 .size text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_draw_455220, . - text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_draw_455220
+#endif
 
 /* VA 0x00455224, file offset 0x355224. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_update_455224, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_update_455224
 .type text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_update_455224, %function
 text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_update_455224:
     .inst 0xeafff492 @ b	0x452474
 .size text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_update_455224, . - text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_update_455224
+#endif
 
 /* VA 0x00455228, file offset 0x355228. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_select_lower_view_base_set_list_455228, "ax", %progbits
@@ -130994,6 +131328,7 @@ text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_se
 
 /* VA 0x00455568, file offset 0x355568. */
 .section .text.text_sub_455568, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_455568
 .type text_sub_455568, %function
 text_sub_455568:
@@ -131034,6 +131369,7 @@ text_sub_455568:
     .inst 0xe28dd018 @ add	sp, sp, #24
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_455568, . - text_sub_455568
+#endif
 
 /* VA 0x004555f8, file offset 0x3555f8. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_set_message_black_filter_4555f8, "ax", %progbits
@@ -131127,6 +131463,7 @@ text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_se
 
 /* VA 0x004558f0, file offset 0x3558f0. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_set_message_menu_black_filter_4558f0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_set_message_menu_black_filter_4558f0
 .type text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_set_message_menu_black_filter_4558f0, %function
 text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_set_message_menu_black_filter_4558f0:
@@ -131182,6 +131519,7 @@ text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_se
     .inst 0xe3a02000 @ mov	r2, #0
     .inst 0xeaf9e1fa @ b	0x2ce1a8
 .size text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_set_message_menu_black_filter_4558f0, . - text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_set_message_menu_black_filter_4558f0
+#endif
 
 /* VA 0x004559bc, file offset 0x3559bc. */
 .section .text.text_net_app_lib_join_festa_ui_join_festa_player_list_message_menu_lower_view_set_message_yes_no_black_filter_4559bc, "ax", %progbits
@@ -131828,6 +132166,7 @@ text_net_app_lib_battle_video_player_video_data_manager_init_online_456698:
 
 /* VA 0x00456734, file offset 0x356734. */
 .section .text.text_net_app_lib_battle_video_player_video_data_manager_load_online_456734, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_battle_video_player_video_data_manager_load_online_456734
 .type text_net_app_lib_battle_video_player_video_data_manager_load_online_456734, %function
 text_net_app_lib_battle_video_player_video_data_manager_load_online_456734:
@@ -131836,6 +132175,7 @@ text_net_app_lib_battle_video_player_video_data_manager_load_online_456734:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00119cd1
 .size text_net_app_lib_battle_video_player_video_data_manager_load_online_456734, . - text_net_app_lib_battle_video_player_video_data_manager_load_online_456734
+#endif
 
 /* VA 0x00456744, file offset 0x356744. */
 .section .text.text_net_app_lib_battle_video_player_video_data_manager_wait_upload_456744, "ax", %progbits
@@ -133668,6 +134008,7 @@ text_net_app_lib_ui_net_app_qr_texture_net_app_qr_texture_458f40:
 
 /* VA 0x00458f9c, file offset 0x358f9c. */
 .section .text.text_net_app_lib_ui_net_app_qr_texture_net_app_qr_texture_458f9c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_qr_texture_net_app_qr_texture_458f9c
 .type text_net_app_lib_ui_net_app_qr_texture_net_app_qr_texture_458f9c, %function
 text_net_app_lib_ui_net_app_qr_texture_net_app_qr_texture_458f9c:
@@ -133681,15 +134022,18 @@ text_net_app_lib_ui_net_app_qr_texture_net_app_qr_texture_458f9c:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061ee4c
 .size text_net_app_lib_ui_net_app_qr_texture_net_app_qr_texture_458f9c, . - text_net_app_lib_ui_net_app_qr_texture_net_app_qr_texture_458f9c
+#endif
 
 /* VA 0x00458fc0, file offset 0x358fc0. */
 .section .text.text_non_virtual_thunk_to_net_app_lib_ui_net_app_cursor_view_on_key_action_458fc0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_non_virtual_thunk_to_net_app_lib_ui_net_app_cursor_view_on_key_action_458fc0
 .type text_non_virtual_thunk_to_net_app_lib_ui_net_app_cursor_view_on_key_action_458fc0, %function
 text_non_virtual_thunk_to_net_app_lib_ui_net_app_cursor_view_on_key_action_458fc0:
     .inst 0xe24000a0 @ sub	r0, r0, #160	; 0xa0
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_non_virtual_thunk_to_net_app_lib_ui_net_app_cursor_view_on_key_action_458fc0, . - text_non_virtual_thunk_to_net_app_lib_ui_net_app_cursor_view_on_key_action_458fc0
+#endif
 
 /* VA 0x00458fc8, file offset 0x358fc8. */
 .section .text.text_net_app_lib_ui_net_app_cursor_view_on_key_action_458fc8, "ax", %progbits
@@ -134068,6 +134412,7 @@ text_net_app_lib_ui_net_app_cursor_view_set_cusor_pos_panes_459454:
 
 /* VA 0x00459518, file offset 0x359518. */
 .section .text.text_net_app_lib_ui_net_app_cursor_view_cursor_move_to_index_459518, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_cursor_view_cursor_move_to_index_459518
 .type text_net_app_lib_ui_net_app_cursor_view_cursor_move_to_index_459518, %function
 text_net_app_lib_ui_net_app_cursor_view_cursor_move_to_index_459518:
@@ -134078,6 +134423,7 @@ text_net_app_lib_ui_net_app_cursor_view_cursor_move_to_index_459518:
     .inst 0xeafa6743 @ b	0x2f323c
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_ui_net_app_cursor_view_cursor_move_to_index_459518, . - text_net_app_lib_ui_net_app_cursor_view_cursor_move_to_index_459518
+#endif
 
 /* VA 0x00459530, file offset 0x359530. */
 .section .text.text_net_app_lib_ui_net_app_cursor_view_cursor_move_to_button_459530, "ax", %progbits
@@ -134172,6 +134518,7 @@ text_net_app_lib_ui_net_app_cursor_view_on_layout_pane_touch_trigger_event_4595d
 
 /* VA 0x00459624, file offset 0x359624. */
 .section .text.text_net_app_lib_ui_net_app_cursor_view_draw_459624, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_cursor_view_draw_459624
 .type text_net_app_lib_ui_net_app_cursor_view_draw_459624, %function
 text_net_app_lib_ui_net_app_cursor_view_draw_459624:
@@ -134184,9 +134531,11 @@ text_net_app_lib_ui_net_app_cursor_view_draw_459624:
     .inst 0xe12fff12 @ bx	r2
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_ui_net_app_cursor_view_draw_459624, . - text_net_app_lib_ui_net_app_cursor_view_draw_459624
+#endif
 
 /* VA 0x00459644, file offset 0x359644. */
 .section .text.text_net_app_lib_ui_net_app_cursor_view_update_459644, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_cursor_view_update_459644
 .type text_net_app_lib_ui_net_app_cursor_view_update_459644, %function
 text_net_app_lib_ui_net_app_cursor_view_update_459644:
@@ -134203,6 +134552,7 @@ text_net_app_lib_ui_net_app_cursor_view_update_459644:
     .inst 0xe12fff11 @ bx	r1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_net_app_lib_ui_net_app_cursor_view_update_459644, . - text_net_app_lib_ui_net_app_cursor_view_update_459644
+#endif
 
 /* VA 0x00459674, file offset 0x359674. */
 .section .text.text_net_app_lib_ui_net_app_cursor_view_net_app_cursor_view_459674, "ax", %progbits
@@ -134347,6 +134697,7 @@ text_sub_4597b4:
 
 /* VA 0x004598c8, file offset 0x3598c8. */
 .section .text.text_net_app_lib_ui_net_app_menu_cursor_create_4598c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_menu_cursor_create_4598c8
 .type text_net_app_lib_ui_net_app_menu_cursor_create_4598c8, %function
 text_net_app_lib_ui_net_app_menu_cursor_create_4598c8:
@@ -134362,6 +134713,7 @@ text_net_app_lib_ui_net_app_menu_cursor_create_4598c8:
     .inst 0xe28dd008 @ add	sp, sp, #8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_net_app_lib_ui_net_app_menu_cursor_create_4598c8, . - text_net_app_lib_ui_net_app_menu_cursor_create_4598c8
+#endif
 
 /* VA 0x004598f4, file offset 0x3598f4. */
 .section .text.text_net_app_lib_ui_net_app_menu_cursor_destroy_4598f4, "ax", %progbits
@@ -134392,6 +134744,7 @@ text_net_app_lib_ui_net_app_menu_cursor_destroy_4598f4:
 
 /* VA 0x00459944, file offset 0x359944. */
 .section .text.text_net_app_lib_ui_net_app_menu_cursor_net_app_menu_cursor_459944, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_menu_cursor_net_app_menu_cursor_459944
 .type text_net_app_lib_ui_net_app_menu_cursor_net_app_menu_cursor_459944, %function
 text_net_app_lib_ui_net_app_menu_cursor_net_app_menu_cursor_459944:
@@ -134411,6 +134764,7 @@ text_net_app_lib_ui_net_app_menu_cursor_net_app_menu_cursor_459944:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061ef00
 .size text_net_app_lib_ui_net_app_menu_cursor_net_app_menu_cursor_459944, . - text_net_app_lib_ui_net_app_menu_cursor_net_app_menu_cursor_459944
+#endif
 
 /* VA 0x00459980, file offset 0x359980. */
 .section .text.text_net_app_lib_ui_net_app_menu_cursor_net_app_menu_cursor_459980, "ax", %progbits
@@ -134498,6 +134852,7 @@ text_net_app_lib_ui_net_app_message_menu_show_message_with_list_menu_459b1c:
 
 /* VA 0x00459b50, file offset 0x359b50. */
 .section .text.text_net_app_lib_ui_net_app_message_menu_show_message_with_list_menu_459b50, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_message_menu_show_message_with_list_menu_459b50
 .type text_net_app_lib_ui_net_app_message_menu_show_message_with_list_menu_459b50, %function
 text_net_app_lib_ui_net_app_message_menu_show_message_with_list_menu_459b50:
@@ -134533,6 +134888,7 @@ text_net_app_lib_ui_net_app_message_menu_show_message_with_list_menu_459b50:
     .inst 0xecbd8b06 @ vpop	{d8-d10}
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_net_app_lib_ui_net_app_message_menu_show_message_with_list_menu_459b50, . - text_net_app_lib_ui_net_app_message_menu_show_message_with_list_menu_459b50
+#endif
 
 /* VA 0x00459bcc, file offset 0x359bcc. */
 .section .text.text_net_app_lib_ui_net_app_message_menu_net_app_message_menu_459bcc, "ax", %progbits
@@ -134562,6 +134918,7 @@ text_net_app_lib_ui_net_app_message_menu_net_app_message_menu_459bcc:
 
 /* VA 0x00459c28, file offset 0x359c28. */
 .section .text.text_net_app_lib_ui_regulation_draw_info_copy_regulation_459c28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_regulation_draw_info_copy_regulation_459c28
 .type text_net_app_lib_ui_regulation_draw_info_copy_regulation_459c28, %function
 text_net_app_lib_ui_regulation_draw_info_copy_regulation_459c28:
@@ -134594,6 +134951,7 @@ text_net_app_lib_ui_regulation_draw_info_copy_regulation_459c28:
     .inst 0xe5c5001f @ strb	r0, [r5, #31]
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_net_app_lib_ui_regulation_draw_info_copy_regulation_459c28, . - text_net_app_lib_ui_regulation_draw_info_copy_regulation_459c28
+#endif
 
 /* VA 0x00459c98, file offset 0x359c98. */
 .section .text.text_net_app_lib_ui_regulation_draw_info_get_battle_name_message_id_459c98, "ax", %progbits
@@ -134918,6 +135276,7 @@ text_sub_45a5d0:
 
 /* VA 0x0045a6b8, file offset 0x35a6b8. */
 .section .text.text_net_app_lib_ui_net_app_pokepara_utility_on_update_45a6b8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_pokepara_utility_on_update_45a6b8
 .type text_net_app_lib_ui_net_app_pokepara_utility_on_update_45a6b8, %function
 text_net_app_lib_ui_net_app_pokepara_utility_on_update_45a6b8:
@@ -134927,6 +135286,7 @@ text_net_app_lib_ui_net_app_pokepara_utility_on_update_45a6b8:
     .inst 0xeafa5516 @ b	0x2efb24
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_ui_net_app_pokepara_utility_on_update_45a6b8, . - text_net_app_lib_ui_net_app_pokepara_utility_on_update_45a6b8
+#endif
 
 /* VA 0x0045a788, file offset 0x35a788. */
 .section .text.text_net_app_lib_ui_net_app_poke_party_utility_net_app_poke_party_utility_45a788, "ax", %progbits
@@ -135446,6 +135806,7 @@ text_net_app_lib_ui_net_app_regulation_upper_view_set_regulation_draw_info_45a94
 
 /* VA 0x0045aee4, file offset 0x35aee4. */
 .section .text.text_net_app_lib_ui_net_app_regulation_upper_view_reset_regulation_draw_info_45aee4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_regulation_upper_view_reset_regulation_draw_info_45aee4
 .type text_net_app_lib_ui_net_app_regulation_upper_view_reset_regulation_draw_info_45aee4, %function
 text_net_app_lib_ui_net_app_regulation_upper_view_reset_regulation_draw_info_45aee4:
@@ -135453,6 +135814,7 @@ text_net_app_lib_ui_net_app_regulation_upper_view_reset_regulation_draw_info_45a
     .inst 0xe58010ac @ str	r1, [r0, #172]	; 0xac
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_ui_net_app_regulation_upper_view_reset_regulation_draw_info_45aee4, . - text_net_app_lib_ui_net_app_regulation_upper_view_reset_regulation_draw_info_45aee4
+#endif
 
 /* VA 0x0045af28, file offset 0x35af28. */
 .section .text.text_net_app_lib_ui_net_app_regulation_upper_view_net_app_regulation_upper_view_45af28, "ax", %progbits
@@ -135560,11 +135922,13 @@ text_net_app_lib_ui_net_app_regulation_upper_view_net_app_regulation_upper_view_
 
 /* VA 0x0045b0a0, file offset 0x35b0a0. */
 .section .text.text_net_app_lib_ui_net_app_regulation_upper_view_net_app_regulation_upper_view_45b0a0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_ui_net_app_regulation_upper_view_net_app_regulation_upper_view_45b0a0
 .type text_net_app_lib_ui_net_app_regulation_upper_view_net_app_regulation_upper_view_45b0a0, %function
 text_net_app_lib_ui_net_app_regulation_upper_view_net_app_regulation_upper_view_45b0a0:
     .inst 0xea00184c @ b	0x4611d8
 .size text_net_app_lib_ui_net_app_regulation_upper_view_net_app_regulation_upper_view_45b0a0, . - text_net_app_lib_ui_net_app_regulation_upper_view_net_app_regulation_upper_view_45b0a0
+#endif
 
 /* VA 0x0045b0a4, file offset 0x35b0a4. */
 .section .text.text_net_app_lib_ui_net_app_common_message_window_manipulator_net_app_common_message_window_manipulator_45b0a4, "ax", %progbits
@@ -135605,6 +135969,7 @@ text_net_app_lib_util_boss_utility_get_serial_id_max_45b0e4:
 
 /* VA 0x0045b10c, file offset 0x35b10c. */
 .section .text.text_net_app_lib_util_boss_utility_get_serial_id_min_45b10c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_util_boss_utility_get_serial_id_min_45b10c
 .type text_net_app_lib_util_boss_utility_get_serial_id_min_45b10c, %function
 text_net_app_lib_util_boss_utility_get_serial_id_min_45b10c:
@@ -135615,9 +135980,11 @@ text_net_app_lib_util_boss_utility_get_serial_id_min_45b10c:
     .inst 0xe12fff1e @ bx	lr
     .word 0x005a4260
 .size text_net_app_lib_util_boss_utility_get_serial_id_min_45b10c, . - text_net_app_lib_util_boss_utility_get_serial_id_min_45b10c
+#endif
 
 /* VA 0x0045b2e4, file offset 0x35b2e4. */
 .section .text.text_net_app_lib_util_boss_utility_get_free_ragulation_file_name_45b2e4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_util_boss_utility_get_free_ragulation_file_name_45b2e4
 .type text_net_app_lib_util_boss_utility_get_free_ragulation_file_name_45b2e4, %function
 text_net_app_lib_util_boss_utility_get_free_ragulation_file_name_45b2e4:
@@ -135626,9 +135993,11 @@ text_net_app_lib_util_boss_utility_get_free_ragulation_file_name_45b2e4:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0063e5c0
 .size text_net_app_lib_util_boss_utility_get_free_ragulation_file_name_45b2e4, . - text_net_app_lib_util_boss_utility_get_free_ragulation_file_name_45b2e4
+#endif
 
 /* VA 0x0045b2f4, file offset 0x35b2f4. */
 .section .text.text_net_app_lib_util_boss_utility_get_rate_regulation_file_name_45b2f4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_util_boss_utility_get_rate_regulation_file_name_45b2f4
 .type text_net_app_lib_util_boss_utility_get_rate_regulation_file_name_45b2f4, %function
 text_net_app_lib_util_boss_utility_get_rate_regulation_file_name_45b2f4:
@@ -135637,9 +136006,11 @@ text_net_app_lib_util_boss_utility_get_rate_regulation_file_name_45b2f4:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0063e5c0
 .size text_net_app_lib_util_boss_utility_get_rate_regulation_file_name_45b2f4, . - text_net_app_lib_util_boss_utility_get_rate_regulation_file_name_45b2f4
+#endif
 
 /* VA 0x0045b304, file offset 0x35b304. */
 .section .text.text_net_app_lib_util_boss_utility_get_global_attraction_file_name_45b304, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_util_boss_utility_get_global_attraction_file_name_45b304
 .type text_net_app_lib_util_boss_utility_get_global_attraction_file_name_45b304, %function
 text_net_app_lib_util_boss_utility_get_global_attraction_file_name_45b304:
@@ -135648,6 +136019,7 @@ text_net_app_lib_util_boss_utility_get_global_attraction_file_name_45b304:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0063e5c0
 .size text_net_app_lib_util_boss_utility_get_global_attraction_file_name_45b304, . - text_net_app_lib_util_boss_utility_get_global_attraction_file_name_45b304
+#endif
 
 /* VA 0x0045b314, file offset 0x35b314. */
 .section .text.text_net_app_lib_util_net_app_timeout_time_out_start_45b314, "ax", %progbits
@@ -135916,6 +136288,7 @@ text_net_app_lib_util_net_app_date_time_net_app_date_time_45b64c:
 
 /* VA 0x0045b680, file offset 0x35b680. */
 .section .text.text_net_app_lib_util_net_app_date_time_net_app_date_time_45b680, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_util_net_app_date_time_net_app_date_time_45b680
 .type text_net_app_lib_util_net_app_date_time_net_app_date_time_45b680, %function
 text_net_app_lib_util_net_app_date_time_net_app_date_time_45b680:
@@ -135930,6 +136303,7 @@ text_net_app_lib_util_net_app_date_time_net_app_date_time_45b680:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061f048
 .size text_net_app_lib_util_net_app_date_time_net_app_date_time_45b680, . - text_net_app_lib_util_net_app_date_time_net_app_date_time_45b680
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x0045b6ac, file offset 0x35b6ac. */
@@ -135943,6 +136317,7 @@ text_net_app_lib_util_net_app_date_time_net_app_date_time_45b6ac:
 
 /* VA 0x0045b6b0, file offset 0x35b6b0. */
 .section .text.text_net_app_lib_util_net_app_date_time_operator_45b6b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_util_net_app_date_time_operator_45b6b0
 .type text_net_app_lib_util_net_app_date_time_operator_45b6b0, %function
 text_net_app_lib_util_net_app_date_time_operator_45b6b0:
@@ -135958,6 +136333,7 @@ text_net_app_lib_util_net_app_date_time_operator_45b6b0:
     .inst 0xe5c01009 @ strb	r1, [r0, #9]
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_util_net_app_date_time_operator_45b6b0, . - text_net_app_lib_util_net_app_date_time_operator_45b6b0
+#endif
 
 /* VA 0x0045b7c4, file offset 0x35b7c4. */
 .section .text.text_net_app_lib_util_net_app_effect_bg_set_lower_camera_45b7c4, "ax", %progbits
@@ -136573,6 +136949,7 @@ text_net_app_lib_util_net_app_effect_bg_net_app_effect_bg_45c058:
 
 /* VA 0x0045c0e8, file offset 0x35c0e8. */
 .section .text.text_net_app_lib_util_net_app_effect_bg_net_app_effect_bg_45c0e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_util_net_app_effect_bg_net_app_effect_bg_45c0e8
 .type text_net_app_lib_util_net_app_effect_bg_net_app_effect_bg_45c0e8, %function
 text_net_app_lib_util_net_app_effect_bg_net_app_effect_bg_45c0e8:
@@ -136584,6 +136961,7 @@ text_net_app_lib_util_net_app_effect_bg_net_app_effect_bg_45c0e8:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061f058
 .size text_net_app_lib_util_net_app_effect_bg_net_app_effect_bg_45c0e8, . - text_net_app_lib_util_net_app_effect_bg_net_app_effect_bg_45c0e8
+#endif
 
 /* VA 0x0045c318, file offset 0x35c318. */
 .section .text.text_net_app_lib_util_net_app_poke_model_utility_clear_handlers_45c318, "ax", %progbits
@@ -136618,6 +136996,7 @@ text_net_app_lib_util_net_app_poke_model_utility_clear_handlers_45c318:
 
 /* VA 0x0045c378, file offset 0x35c378. */
 .section .text.text_net_app_lib_util_net_app_poke_model_utility_cleanup_request_45c378, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_util_net_app_poke_model_utility_cleanup_request_45c378
 .type text_net_app_lib_util_net_app_poke_model_utility_cleanup_request_45c378, %function
 text_net_app_lib_util_net_app_poke_model_utility_cleanup_request_45c378:
@@ -136625,6 +137004,7 @@ text_net_app_lib_util_net_app_poke_model_utility_cleanup_request_45c378:
     .inst 0xe5c0101c @ strb	r1, [r0, #28]
     .inst 0xe12fff1e @ bx	lr
 .size text_net_app_lib_util_net_app_poke_model_utility_cleanup_request_45c378, . - text_net_app_lib_util_net_app_poke_model_utility_cleanup_request_45c378
+#endif
 
 /* VA 0x0045c384, file offset 0x35c384. */
 .section .text.text_net_app_lib_util_net_app_poke_model_utility_release_request_45c384, "ax", %progbits
@@ -136765,6 +137145,7 @@ text_net_app_lib_util_net_app_poke_model_utility_set_frame_position_45c7b8:
 
 /* VA 0x0045c854, file offset 0x35c854. */
 .section .text.text_net_app_lib_util_net_app_poke_model_utility_set_frame_position_45c854, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_net_app_lib_util_net_app_poke_model_utility_set_frame_position_45c854
 .type text_net_app_lib_util_net_app_poke_model_utility_set_frame_position_45c854, %function
 text_net_app_lib_util_net_app_poke_model_utility_set_frame_position_45c854:
@@ -136776,6 +137157,7 @@ text_net_app_lib_util_net_app_poke_model_utility_set_frame_position_45c854:
     .inst 0x1bfe31b5 @ blne	0x3e8f44
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_net_app_lib_util_net_app_poke_model_utility_set_frame_position_45c854, . - text_net_app_lib_util_net_app_poke_model_utility_set_frame_position_45c854
+#endif
 
 /* VA 0x0045cdc4, file offset 0x35cdc4. */
 .section .text.text_net_app_lib_util_net_app_poke_model_utility_request_ex_45cdc4, "ax", %progbits
@@ -137011,6 +137393,7 @@ text_netapplib_util_netapplatinumstringtool_comparebuffernocasenoaccent_45d500:
 
 /* VA 0x0045dbd4, file offset 0x35dbd4. */
 .section .text.text_netapplib_util_netapptrainericonutility_seticonobjectdata_45dbd4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapplib_util_netapptrainericonutility_seticonobjectdata_45dbd4
 .type text_netapplib_util_netapptrainericonutility_seticonobjectdata_45dbd4, %function
 text_netapplib_util_netapptrainericonutility_seticonobjectdata_45dbd4:
@@ -137033,6 +137416,7 @@ text_netapplib_util_netapptrainericonutility_seticonobjectdata_45dbd4:
     .inst 0xeafa7cf7 @ b	0x2fcff8
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_netapplib_util_netapptrainericonutility_seticonobjectdata_45dbd4, . - text_netapplib_util_netapptrainericonutility_seticonobjectdata_45dbd4
+#endif
 
 /* VA 0x0045dc1c, file offset 0x35dc1c. */
 .section .text.text_netapplib_util_netapptrainericonutility_isendiconobjectdata_45dc1c, "ax", %progbits
@@ -137133,6 +137517,7 @@ text_sub_45dc58:
 
 /* VA 0x0045ddb0, file offset 0x35ddb0. */
 .section .text.text_netapplib_util_netapptrainericonutility_update_45ddb0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapplib_util_netapptrainericonutility_update_45ddb0
 .type text_netapplib_util_netapptrainericonutility_update_45ddb0, %function
 text_netapplib_util_netapptrainericonutility_update_45ddb0:
@@ -137146,9 +137531,11 @@ text_netapplib_util_netapptrainericonutility_update_45ddb0:
     .inst 0xeafa7f03 @ b	0x2fd9e0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_netapplib_util_netapptrainericonutility_update_45ddb0, . - text_netapplib_util_netapptrainericonutility_update_45ddb0
+#endif
 
 /* VA 0x0045ddf0, file offset 0x35ddf0. */
 .section .text.text_netapplib_util_netapptrainericonutility_isdelete_45ddf0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapplib_util_netapptrainericonutility_isdelete_45ddf0
 .type text_netapplib_util_netapptrainericonutility_isdelete_45ddf0, %function
 text_netapplib_util_netapptrainericonutility_isdelete_45ddf0:
@@ -137158,6 +137545,7 @@ text_netapplib_util_netapptrainericonutility_isdelete_45ddf0:
     .inst 0x03a00001 @ moveq	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_netapplib_util_netapptrainericonutility_isdelete_45ddf0, . - text_netapplib_util_netapptrainericonutility_isdelete_45ddf0
+#endif
 
 /* VA 0x0045de50, file offset 0x35de50. */
 .section .text.text_sub_45de50, "ax", %progbits
@@ -137184,6 +137572,7 @@ text_sub_45de50:
 
 /* VA 0x0045dfac, file offset 0x35dfac. */
 .section .text.text_netapplib_util_netapppokemonvalidationutility_candestroy_45dfac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapplib_util_netapppokemonvalidationutility_candestroy_45dfac
 .type text_netapplib_util_netapppokemonvalidationutility_candestroy_45dfac, %function
 text_netapplib_util_netapppokemonvalidationutility_candestroy_45dfac:
@@ -137202,6 +137591,7 @@ text_netapplib_util_netapppokemonvalidationutility_candestroy_45dfac:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_netapplib_util_netapppokemonvalidationutility_candestroy_45dfac, . - text_netapplib_util_netapppokemonvalidationutility_candestroy_45dfac
+#endif
 
 /* VA 0x0045dfe4, file offset 0x35dfe4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -137349,6 +137739,7 @@ text_netapplib_util_netapppokemonvalidationutility_verify_45e2e0:
 
 /* VA 0x0045e2f8, file offset 0x35e2f8. */
 .section .text.text_netapplib_util_netapppokemonvalidationutility_verify_45e2f8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapplib_util_netapppokemonvalidationutility_verify_45e2f8
 .type text_netapplib_util_netapppokemonvalidationutility_verify_45e2f8, %function
 text_netapplib_util_netapppokemonvalidationutility_verify_45e2f8:
@@ -137358,6 +137749,7 @@ text_netapplib_util_netapppokemonvalidationutility_verify_45e2f8:
     .inst 0xeb000000 @ bl	0x45e30c
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_netapplib_util_netapppokemonvalidationutility_verify_45e2f8, . - text_netapplib_util_netapppokemonvalidationutility_verify_45e2f8
+#endif
 
 /* VA 0x0045e30c, file offset 0x35e30c. */
 .section .text.text_sub_45e30c, "ax", %progbits
@@ -138069,6 +138461,7 @@ text_netapplib_system_resourcemanager_addloadrequest_45ed6c:
 
 /* VA 0x0045eedc, file offset 0x35eedc. */
 .section .text.text_sub_45eedc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_45eedc
 .type text_sub_45eedc, %function
 text_sub_45eedc:
@@ -138084,6 +138477,7 @@ text_sub_45eedc:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_45eedc, . - text_sub_45eedc
+#endif
 
 /* VA 0x0045ef20, file offset 0x35ef20. */
 .section .text.text_netapplib_system_resourcemanager_getresourcesize_45ef20, "ax", %progbits
@@ -140041,6 +140435,7 @@ text_sub_46252c:
 
 /* VA 0x004634e8, file offset 0x3634e8. */
 .section .text.text_sub_4634e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4634e8
 .type text_sub_4634e8, %function
 text_sub_4634e8:
@@ -140058,6 +140453,7 @@ text_sub_4634e8:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeafe8ee4 @ b	0x4070b0
 .size text_sub_4634e8, . - text_sub_4634e8
+#endif
 
 /* VA 0x0046351c, file offset 0x36351c. */
 .section .text.text_sub_46351c, "ax", %progbits
@@ -144112,6 +144508,7 @@ text_netapplib_joinfesta_joinfestapacketmanager_registpersonallistener_46aa40:
 
 /* VA 0x0046aac8, file offset 0x36aac8. */
 .section .text.text_netapplib_joinfesta_joinfestapacketmanager_removepersonallistener_46aac8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapplib_joinfesta_joinfestapacketmanager_removepersonallistener_46aac8
 .type text_netapplib_joinfesta_joinfestapacketmanager_removepersonallistener_46aac8, %function
 text_netapplib_joinfesta_joinfestapacketmanager_removepersonallistener_46aac8:
@@ -144125,6 +144522,7 @@ text_netapplib_joinfesta_joinfestapacketmanager_removepersonallistener_46aac8:
     .inst 0x05802028 @ streq	r2, [r0, #40]	; 0x28
     .inst 0xe12fff1e @ bx	lr
 .size text_netapplib_joinfesta_joinfestapacketmanager_removepersonallistener_46aac8, . - text_netapplib_joinfesta_joinfestapacketmanager_removepersonallistener_46aac8
+#endif
 
 /* VA 0x0046ab2c, file offset 0x36ab2c. */
 .section .text.text_netapplib_joinfesta_joinfestapacketmanager_updatewithjoinfestapacketdata_46ab2c, "ax", %progbits
@@ -144960,6 +145358,7 @@ text_netapplib_joinfesta_joinfestapersonalevent_getbasefescoin_46b788:
 
 /* VA 0x0046b7c4, file offset 0x36b7c4. */
 .section .text.text_sub_46b7c4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_46b7c4
 .type text_sub_46b7c4, %function
 text_sub_46b7c4:
@@ -144980,6 +145379,7 @@ text_sub_46b7c4:
     .inst 0xea001d02 @ b	0x472c0c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_46b7c4, . - text_sub_46b7c4
+#endif
 
 /* VA 0x0046b804, file offset 0x36b804. */
 .section .text.text_netapplib_joinfesta_joinfestapersonalevent_getrecordcategorynum_46b804, "ax", %progbits
@@ -147348,6 +147748,7 @@ text_netapplib_joinfesta_joinfestaattractionmanager_iskentarosuriderockbreakeral
 
 /* VA 0x00471ab0, file offset 0x371ab0. */
 .section .text.text_netapplib_joinfesta_joinfestaattractionmanager_addscore_471ab0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapplib_joinfesta_joinfestaattractionmanager_addscore_471ab0
 .type text_netapplib_joinfesta_joinfestaattractionmanager_addscore_471ab0, %function
 text_netapplib_joinfesta_joinfestaattractionmanager_addscore_471ab0:
@@ -147368,6 +147769,7 @@ text_netapplib_joinfesta_joinfestaattractionmanager_addscore_471ab0:
     .inst 0xeaffe1f7 @ b	0x46a2cc
     .word 0x000003e7
 .size text_netapplib_joinfesta_joinfestaattractionmanager_addscore_471ab0, . - text_netapplib_joinfesta_joinfestaattractionmanager_addscore_471ab0
+#endif
 
 /* VA 0x00471b00, file offset 0x371b00. */
 .section .text.text_netapplib_joinfesta_joinfestaattractionmanager_isplaying_471b00, "ax", %progbits
@@ -153766,6 +154168,7 @@ text_sub_47b61c:
 
 /* VA 0x0047b710, file offset 0x37b710. */
 .section .text.text_sub_47b710, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_47b710
 .type text_sub_47b710, %function
 text_sub_47b710:
@@ -153784,6 +154187,7 @@ text_sub_47b710:
     .word 0x000001fa
     .word 0x005c0e08
 .size text_sub_47b710, . - text_sub_47b710
+#endif
 
 /* VA 0x0047b874, file offset 0x37b874. */
 .section .text.text_sub_47b874, "ax", %progbits
@@ -153952,6 +154356,7 @@ text_sub_47b9d0:
 
 /* VA 0x0047be20, file offset 0x37be20. */
 .section .text.text_sub_47be20, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_47be20
 .type text_sub_47be20, %function
 text_sub_47be20:
@@ -153980,6 +154385,7 @@ text_sub_47be20:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_47be20, . - text_sub_47be20
+#endif
 
 /* VA 0x0047be80, file offset 0x37be80. */
 .section .text.text_sub_47be80, "ax", %progbits
@@ -154716,6 +155122,7 @@ text_sub_47e210:
 
 /* VA 0x0047e298, file offset 0x37e298. */
 .section .text.nex_persistent_gathering_get_attribute, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global nex_persistent_gathering_get_attribute
 .type nex_persistent_gathering_get_attribute, %function
 nex_persistent_gathering_get_attribute:
@@ -154727,6 +155134,7 @@ nex_persistent_gathering_get_attribute:
     .inst 0x23a00000 @ movcs	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size nex_persistent_gathering_get_attribute, . - nex_persistent_gathering_get_attribute
+#endif
 
 /* VA 0x0047e2c4, file offset 0x37e2c4. */
 .section .text.text_sub_47e2c4, "ax", %progbits
@@ -155900,6 +156308,7 @@ text_sub_4846f0:
 
 /* VA 0x00484c18, file offset 0x384c18. */
 .section .text.text_sub_484c18, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_484c18
 .type text_sub_484c18, %function
 text_sub_484c18:
@@ -155932,9 +156341,11 @@ text_sub_484c18:
     .inst 0xe3a00002 @ mov	r0, #2
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_484c18, . - text_sub_484c18
+#endif
 
 /* VA 0x00484c88, file offset 0x384c88. */
 .section .text.text_sub_484c88, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_484c88
 .type text_sub_484c88, %function
 text_sub_484c88:
@@ -155967,6 +156378,7 @@ text_sub_484c88:
     .inst 0xe3a00002 @ mov	r0, #2
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_484c88, . - text_sub_484c88
+#endif
 
 /* VA 0x00484cf8, file offset 0x384cf8. */
 .section .text.text_sub_484cf8, "ax", %progbits
@@ -156034,6 +156446,7 @@ text_sub_484d2c:
 
 /* VA 0x00484db8, file offset 0x384db8. */
 .section .text.text_sub_484db8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_484db8
 .type text_sub_484db8, %function
 text_sub_484db8:
@@ -156057,6 +156470,7 @@ text_sub_484db8:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00615b24
 .size text_sub_484db8, . - text_sub_484db8
+#endif
 
 /* VA 0x00484eec, file offset 0x384eec. */
 .section .text.text_sub_484eec, "ax", %progbits
@@ -157060,6 +157474,7 @@ text_sub_486ddc:
 
 /* VA 0x0048703c, file offset 0x38703c. */
 .section .text.text_sub_48703c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48703c
 .type text_sub_48703c, %function
 text_sub_48703c:
@@ -157073,6 +157488,7 @@ text_sub_48703c:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_48703c, . - text_sub_48703c
+#endif
 
 /* VA 0x00487060, file offset 0x387060. */
 .section .text.text_sub_487060, "ax", %progbits
@@ -157220,6 +157636,7 @@ text_sub_4871d4:
 
 /* VA 0x004871fc, file offset 0x3871fc. */
 .section .text.text_sub_4871fc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4871fc
 .type text_sub_4871fc, %function
 text_sub_4871fc:
@@ -157233,6 +157650,7 @@ text_sub_4871fc:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4871fc, . - text_sub_4871fc
+#endif
 
 /* VA 0x00487290, file offset 0x387290. */
 .section .text.text_sub_487290, "ax", %progbits
@@ -157258,6 +157676,7 @@ text_sub_487290:
 
 /* VA 0x004872cc, file offset 0x3872cc. */
 .section .text.text_sub_4872cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4872cc
 .type text_sub_4872cc, %function
 text_sub_4872cc:
@@ -157272,6 +157691,7 @@ text_sub_4872cc:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4872cc, . - text_sub_4872cc
+#endif
 
 /* VA 0x004872f4, file offset 0x3872f4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -157295,6 +157715,7 @@ text_sub_4872f4:
 
 /* VA 0x00487320, file offset 0x387320. */
 .section .text.text_sub_487320, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_487320
 .type text_sub_487320, %function
 text_sub_487320:
@@ -157309,9 +157730,11 @@ text_sub_487320:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_487320, . - text_sub_487320
+#endif
 
 /* VA 0x004873bc, file offset 0x3873bc. */
 .section .text.text_sub_4873bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4873bc
 .type text_sub_4873bc, %function
 text_sub_4873bc:
@@ -157326,6 +157749,7 @@ text_sub_4873bc:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4873bc, . - text_sub_4873bc
+#endif
 
 /* VA 0x00487400, file offset 0x387400. */
 .section .text.text_sub_487400, "ax", %progbits
@@ -157532,6 +157956,7 @@ text_sub_487ce0:
 
 /* VA 0x0048830c, file offset 0x38830c. */
 .section .text.text_sub_48830c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48830c
 .type text_sub_48830c, %function
 text_sub_48830c:
@@ -157546,6 +157971,7 @@ text_sub_48830c:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_48830c, . - text_sub_48830c
+#endif
 
 /* VA 0x00488334, file offset 0x388334. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -157603,6 +158029,7 @@ text_sub_488544:
 
 /* VA 0x00488564, file offset 0x388564. */
 .section .text.text_sub_488564, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_488564
 .type text_sub_488564, %function
 text_sub_488564:
@@ -157617,6 +158044,7 @@ text_sub_488564:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_488564, . - text_sub_488564
+#endif
 
 /* VA 0x0048858c, file offset 0x38858c. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -157676,6 +158104,7 @@ text_sub_4885e0:
 
 /* VA 0x00488600, file offset 0x388600. */
 .section .text.text_sub_488600, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_488600
 .type text_sub_488600, %function
 text_sub_488600:
@@ -157690,6 +158119,7 @@ text_sub_488600:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_488600, . - text_sub_488600
+#endif
 
 /* VA 0x00488644, file offset 0x388644. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -157810,6 +158240,7 @@ text_sub_4887e0:
 
 /* VA 0x00488818, file offset 0x388818. */
 .section .text.text_sub_488818, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_488818
 .type text_sub_488818, %function
 text_sub_488818:
@@ -157824,6 +158255,7 @@ text_sub_488818:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_488818, . - text_sub_488818
+#endif
 
 /* VA 0x00488b58, file offset 0x388b58. */
 .section .text.text_sub_488b58, "ax", %progbits
@@ -159091,6 +159523,7 @@ text_sub_48b7f8:
 
 /* VA 0x0048b834, file offset 0x38b834. */
 .section .text.text_sub_48b834, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48b834
 .type text_sub_48b834, %function
 text_sub_48b834:
@@ -159105,6 +159538,7 @@ text_sub_48b834:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_48b834, . - text_sub_48b834
+#endif
 
 /* VA 0x0048b85c, file offset 0x38b85c. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -159148,6 +159582,7 @@ text_sub_48b8a0:
 
 /* VA 0x0048b8cc, file offset 0x38b8cc. */
 .section .text.text_sub_48b8cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48b8cc
 .type text_sub_48b8cc, %function
 text_sub_48b8cc:
@@ -159162,9 +159597,11 @@ text_sub_48b8cc:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_48b8cc, . - text_sub_48b8cc
+#endif
 
 /* VA 0x0048b968, file offset 0x38b968. */
 .section .text.text_sub_48b968, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48b968
 .type text_sub_48b968, %function
 text_sub_48b968:
@@ -159179,6 +159616,7 @@ text_sub_48b968:
     .inst 0x120000ff @ andne	r0, r0, #255	; 0xff
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_48b968, . - text_sub_48b968
+#endif
 
 /* VA 0x0048bda4, file offset 0x38bda4. */
 .section .text.text_sub_48bda4, "ax", %progbits
@@ -159336,6 +159774,7 @@ text_app_tool_listmenu_getselectid_48cb28:
 
 /* VA 0x0048cb7c, file offset 0x38cb7c. */
 .section .text.text_app_resort_resortdatamanager_getarcfile_48cb7c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_resort_resortdatamanager_getarcfile_48cb7c
 .type text_app_resort_resortdatamanager_getarcfile_48cb7c, %function
 text_app_resort_resortdatamanager_getarcfile_48cb7c:
@@ -159351,9 +159790,11 @@ text_app_resort_resortdatamanager_getarcfile_48cb7c:
     .inst 0xe1a00001 @ mov	r0, r1
     .inst 0xe12fff1e @ bx	lr
 .size text_app_resort_resortdatamanager_getarcfile_48cb7c, . - text_app_resort_resortdatamanager_getarcfile_48cb7c
+#endif
 
 /* VA 0x0048cba8, file offset 0x38cba8. */
 .section .text.text_app_resort_resortdatamanager_isfileaccessible_48cba8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_resort_resortdatamanager_isfileaccessible_48cba8
 .type text_app_resort_resortdatamanager_isfileaccessible_48cba8, %function
 text_app_resort_resortdatamanager_isfileaccessible_48cba8:
@@ -159379,6 +159820,7 @@ text_app_resort_resortdatamanager_isfileaccessible_48cba8:
     .inst 0xe1a00002 @ mov	r0, r2
     .inst 0xe12fff1e @ bx	lr
 .size text_app_resort_resortdatamanager_isfileaccessible_48cba8, . - text_app_resort_resortdatamanager_isfileaccessible_48cba8
+#endif
 
 /* VA 0x0048cbfc, file offset 0x38cbfc. */
 .section .text.text_app_resort_resortdatamanager_getuncompworkheap_48cbfc, "ax", %progbits
@@ -159495,6 +159937,7 @@ text_sub_48cf94:
 
 /* VA 0x0048d0a4, file offset 0x38d0a4. */
 .section .text.text_sub_48d0a4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48d0a4
 .type text_sub_48d0a4, %function
 text_sub_48d0a4:
@@ -159520,6 +159963,7 @@ text_sub_48d0a4:
     .inst 0x83a00006 @ movhi	r0, #6
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_48d0a4, . - text_sub_48d0a4
+#endif
 
 /* VA 0x0048d148, file offset 0x38d148. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -159706,6 +160150,7 @@ text_app_ui_uiview_gettoucholdpane_48d3ac:
 
 /* VA 0x0048d444, file offset 0x38d444. */
 .section .text.text_app_ui_uiview_isdrawing_48d444, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_ui_uiview_isdrawing_48d444
 .type text_app_ui_uiview_isdrawing_48d444, %function
 text_app_ui_uiview_isdrawing_48d444:
@@ -159717,6 +160162,7 @@ text_app_ui_uiview_isdrawing_48d444:
     .inst 0xea0006e1 @ b	0x48efe4
     .inst 0xe12fff1e @ bx	lr
 .size text_app_ui_uiview_isdrawing_48d444, . - text_app_ui_uiview_isdrawing_48d444
+#endif
 
 /* VA 0x0048d460, file offset 0x38d460. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -159813,6 +160259,7 @@ text_sub_48d520:
 
 /* VA 0x0048d568, file offset 0x38d568. */
 .section .text.text_app_sort_stringbinary_getinitialindextosortheaderindex_48d568, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_sort_stringbinary_getinitialindextosortheaderindex_48d568
 .type text_app_sort_stringbinary_getinitialindextosortheaderindex_48d568, %function
 text_app_sort_stringbinary_getinitialindextosortheaderindex_48d568:
@@ -159836,6 +160283,7 @@ text_app_sort_stringbinary_getinitialindextosortheaderindex_48d568:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0000ffff
 .size text_app_sort_stringbinary_getinitialindextosortheaderindex_48d568, . - text_app_sort_stringbinary_getinitialindextosortheaderindex_48d568
+#endif
 
 /* VA 0x0048d5b4, file offset 0x38d5b4. */
 .section .text.text_app_sort_stringtokusei_issecrettokusei_48d5b4, "ax", %progbits
@@ -160091,6 +160539,7 @@ text_app_tool_buttonmanager_getbuttonposbygfvec3_48da4c:
 
 /* VA 0x0048de8c, file offset 0x38de8c. */
 .section .text.text_sub_48de8c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48de8c
 .type text_sub_48de8c, %function
 text_sub_48de8c:
@@ -160142,6 +160591,7 @@ text_sub_48de8c:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_48de8c, . - text_sub_48de8c
+#endif
 
 /* VA 0x0048df48, file offset 0x38df48. */
 .section .text.text_sub_48df48, "ax", %progbits
@@ -160673,6 +161123,7 @@ text_app_tool_apptoolhpgaugepartslayout_isanime_48e648:
 
 /* VA 0x0048e65c, file offset 0x38e65c. */
 .section .text.text_app_tool_panelist_getitempos_48e65c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_panelist_getitempos_48e65c
 .type text_app_tool_panelist_getitempos_48e65c, %function
 text_app_tool_panelist_getitempos_48e65c:
@@ -160683,6 +161134,7 @@ text_app_tool_panelist_getitempos_48e65c:
     .inst 0xe0800001 @ add	r0, r0, r1
     .inst 0xe12fff1e @ bx	lr
 .size text_app_tool_panelist_getitempos_48e65c, . - text_app_tool_panelist_getitempos_48e65c
+#endif
 
 /* VA 0x0048e674, file offset 0x38e674. */
 .section .text.text_sub_48e674, "ax", %progbits
@@ -160896,6 +161348,7 @@ text_sub_48e7a4:
 
 /* VA 0x0048e904, file offset 0x38e904. */
 .section .text.text_app_util_apprenderingmanager_candestroy_48e904, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_apprenderingmanager_candestroy_48e904
 .type text_app_util_apprenderingmanager_candestroy_48e904, %function
 text_app_util_apprenderingmanager_candestroy_48e904:
@@ -160906,6 +161359,7 @@ text_app_util_apprenderingmanager_candestroy_48e904:
     .inst 0x13a00000 @ movne	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_app_util_apprenderingmanager_candestroy_48e904, . - text_app_util_apprenderingmanager_candestroy_48e904
+#endif
 
 /* VA 0x0048e91c, file offset 0x38e91c. */
 .section .text.text_app_util_apprenderingmanager_iscreated_48e91c, "ax", %progbits
@@ -161268,6 +161722,7 @@ text_app_util_g2dutil_getpanepos_48ed20:
 
 /* VA 0x0048edf4, file offset 0x38edf4. */
 .section .text.text_app_util_g2dutil_istouchpane_48edf4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_istouchpane_48edf4
 .type text_app_util_g2dutil_istouchpane_48edf4, %function
 text_app_util_g2dutil_istouchpane_48edf4:
@@ -161290,6 +161745,7 @@ text_app_util_g2dutil_istouchpane_48edf4:
     .inst 0xe1a0000c @ mov	r0, ip
     .inst 0xea0029ce @ b	0x499578
 .size text_app_util_g2dutil_istouchpane_48edf4, . - text_app_util_g2dutil_istouchpane_48edf4
+#endif
 
 /* VA 0x0048ee3c, file offset 0x38ee3c. */
 .section .text.text_app_util_g2dutil_getlayoutwork_48ee3c, "ax", %progbits
@@ -161427,6 +161883,7 @@ text_app_util_g2dutil_ispanetouchhold_48ef28:
 
 /* VA 0x0048efa4, file offset 0x38efa4. */
 .section .text.text_app_util_g2dutil_getsize_48efa4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_getsize_48efa4
 .type text_app_util_g2dutil_getsize_48efa4, %function
 text_app_util_g2dutil_getsize_48efa4:
@@ -161438,6 +161895,7 @@ text_app_util_g2dutil_getsize_48efa4:
     .inst 0xe280003c @ add	r0, r0, #60	; 0x3c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_util_g2dutil_getsize_48efa4, . - text_app_util_g2dutil_getsize_48efa4
+#endif
 
 /* VA 0x0048efc0, file offset 0x38efc0. */
 .section .text.text_app_util_g2dutil_getscale_48efc0, "ax", %progbits
@@ -161813,6 +162271,7 @@ text_sub_48fc98:
 
 /* VA 0x0048fd0c, file offset 0x38fd0c. */
 .section .text.text_sub_48fd0c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48fd0c
 .type text_sub_48fd0c, %function
 text_sub_48fd0c:
@@ -161827,6 +162286,7 @@ text_sub_48fd0c:
     .inst 0xe5850004 @ str	r0, [r5, #4]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_48fd0c, . - text_sub_48fd0c
+#endif
 
 /* VA 0x0048fd68, file offset 0x38fd68. */
 .section .text.text_sub_48fd68, "ax", %progbits
@@ -162248,6 +162708,7 @@ text_pml_pokepara_evolvemanager_getevolvedmonsno_bylevelup_4902bc:
 
 /* VA 0x004908b4, file offset 0x3908b4. */
 .section .text.text_sub_4908b4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4908b4
 .type text_sub_4908b4, %function
 text_sub_4908b4:
@@ -162263,6 +162724,7 @@ text_sub_4908b4:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4908b4, . - text_sub_4908b4
+#endif
 
 /* VA 0x004908e0, file offset 0x3908e0. */
 .section .text.text_sub_4908e0, "ax", %progbits
@@ -162312,6 +162774,7 @@ text_pml_pokepara_coreparam_getgetball_49092c:
 
 /* VA 0x004909e8, file offset 0x3909e8. */
 .section .text.text_sub_4909e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4909e8
 .type text_sub_4909e8, %function
 text_sub_4909e8:
@@ -162327,9 +162790,11 @@ text_sub_4909e8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4909e8, . - text_sub_4909e8
+#endif
 
 /* VA 0x00490a14, file offset 0x390a14. */
 .section .text.text_sub_490a14, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_490a14
 .type text_sub_490a14, %function
 text_sub_490a14:
@@ -162345,6 +162810,7 @@ text_sub_490a14:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_490a14, . - text_sub_490a14
+#endif
 
 /* VA 0x00490a40, file offset 0x390a40. */
 .section .text.text_pml_pokepara_coreparam_haveribbon_490a40, "ax", %progbits
@@ -162487,6 +162953,7 @@ text_sub_490bb4:
 
 /* VA 0x00490c14, file offset 0x390c14. */
 .section .text.text_sub_490c14, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_490c14
 .type text_sub_490c14, %function
 text_sub_490c14:
@@ -162502,6 +162969,7 @@ text_sub_490c14:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_490c14, . - text_sub_490c14
+#endif
 
 /* VA 0x00490c40, file offset 0x390c40. */
 .section .text.text_sub_490c40, "ax", %progbits
@@ -162531,6 +162999,7 @@ text_sub_490c40:
 
 /* VA 0x00491010, file offset 0x391010. */
 .section .text.text_sub_491010, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491010
 .type text_sub_491010, %function
 text_sub_491010:
@@ -162546,6 +163015,7 @@ text_sub_491010:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491010, . - text_sub_491010
+#endif
 
 /* VA 0x00491054, file offset 0x391054. */
 .section .text.text_sub_491054, "ax", %progbits
@@ -162650,6 +163120,7 @@ text_pml_pokepara_coreparam_geteventpokeflag_49128c:
 
 /* VA 0x004913d8, file offset 0x3913d8. */
 .section .text.text_sub_4913d8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4913d8
 .type text_sub_4913d8, %function
 text_sub_4913d8:
@@ -162665,6 +163136,7 @@ text_sub_4913d8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4913d8, . - text_sub_4913d8
+#endif
 
 /* VA 0x00491404, file offset 0x391404. */
 .section .text.text_pml_pokepara_coreparam_getlumpingribbon_491404, "ax", %progbits
@@ -162984,6 +163456,7 @@ text_sub_491824:
 
 /* VA 0x00491870, file offset 0x391870. */
 .section .text.text_sub_491870, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491870
 .type text_sub_491870, %function
 text_sub_491870:
@@ -162999,6 +163472,7 @@ text_sub_491870:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491870, . - text_sub_491870
+#endif
 
 /* VA 0x004918fc, file offset 0x3918fc. */
 .section .text.text_pml_pokepara_coreparam_getresorteventstatus_4918fc, "ax", %progbits
@@ -163022,6 +163496,7 @@ text_pml_pokepara_coreparam_getresorteventstatus_4918fc:
 
 /* VA 0x004919bc, file offset 0x3919bc. */
 .section .text.text_sub_4919bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4919bc
 .type text_sub_4919bc, %function
 text_sub_4919bc:
@@ -163037,6 +163512,7 @@ text_sub_4919bc:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4919bc, . - text_sub_4919bc
+#endif
 
 /* VA 0x00491a14, file offset 0x391a14. */
 .section .text.text_sub_491a14, "ax", %progbits
@@ -163066,6 +163542,7 @@ text_sub_491a14:
 
 /* VA 0x00491a68, file offset 0x391a68. */
 .section .text.text_sub_491a68, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491a68
 .type text_sub_491a68, %function
 text_sub_491a68:
@@ -163081,6 +163558,7 @@ text_sub_491a68:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491a68, . - text_sub_491a68
+#endif
 
 /* VA 0x00491a9c, file offset 0x391a9c. */
 .section .text.text_sub_491a9c, "ax", %progbits
@@ -163114,6 +163592,7 @@ text_sub_491a9c:
 
 /* VA 0x00491be4, file offset 0x391be4. */
 .section .text.text_sub_491be4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491be4
 .type text_sub_491be4, %function
 text_sub_491be4:
@@ -163129,6 +163608,7 @@ text_sub_491be4:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491be4, . - text_sub_491be4
+#endif
 
 /* VA 0x00491c44, file offset 0x391c44. */
 .section .text.text_sub_491c44, "ax", %progbits
@@ -163246,12 +163726,14 @@ text_sub_491e90:
 
 /* VA 0x00491ef0, file offset 0x391ef0. */
 .section .text.pokemon_core_get_form_no, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global pokemon_core_get_form_no
 .type pokemon_core_get_form_no, %function
 pokemon_core_get_form_no:
     .inst 0xe590000c @ ldr	r0, [r0, #12]
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size pokemon_core_get_form_no, . - pokemon_core_get_form_no
+#endif
 
 /* VA 0x00491ef8, file offset 0x391ef8. */
 .section .text.pokemon_core_data_get_form_no, "ax", %progbits
@@ -163274,6 +163756,7 @@ pokemon_core_data_get_form_no:
 
 /* VA 0x00491f28, file offset 0x391f28. */
 .section .text.text_sub_491f28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491f28
 .type text_sub_491f28, %function
 text_sub_491f28:
@@ -163289,6 +163772,7 @@ text_sub_491f28:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491f28, . - text_sub_491f28
+#endif
 
 /* VA 0x00491f54, file offset 0x391f54. */
 .section .text.text_pml_pokepara_coreparam_getlangid_491f54, "ax", %progbits
@@ -163312,6 +163796,7 @@ text_pml_pokepara_coreparam_getlangid_491f54:
 
 /* VA 0x00491f88, file offset 0x391f88. */
 .section .text.text_sub_491f88, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491f88
 .type text_sub_491f88, %function
 text_sub_491f88:
@@ -163327,6 +163812,7 @@ text_sub_491f88:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491f88, . - text_sub_491f88
+#endif
 
 /* VA 0x00491fb4, file offset 0x391fb4. */
 .section .text.text_sub_491fb4, "ax", %progbits
@@ -163568,6 +164054,7 @@ text_pml_pokepara_coreparam_getallboxmark_49249c:
 
 /* VA 0x004924d8, file offset 0x3924d8. */
 .section .text.text_pml_pokepara_coreparam_getmezapatype_4924d8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokepara_coreparam_getmezapatype_4924d8
 .type text_pml_pokepara_coreparam_getmezapatype_4924d8, %function
 text_pml_pokepara_coreparam_getmezapatype_4924d8:
@@ -163605,6 +164092,7 @@ text_pml_pokepara_coreparam_getmezapatype_4924d8:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe8bd83f0 @ pop	{r4, r5, r6, r7, r8, r9, pc}
 .size text_pml_pokepara_coreparam_getmezapatype_4924d8, . - text_pml_pokepara_coreparam_getmezapatype_4924d8
+#endif
 
 /* VA 0x0049255c, file offset 0x39255c. */
 .section .text.text_pml_pokepara_coreparam_startfastmode_49255c, "ax", %progbits
@@ -163710,6 +164198,7 @@ text_pml_pokepara_coreparam_canevolvebyitem_492730:
 
 /* VA 0x00492780, file offset 0x392780. */
 .section .text.text_pml_pokepara_coreparam_gettokuseiindex_492780, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokepara_coreparam_gettokuseiindex_492780
 .type text_pml_pokepara_coreparam_gettokuseiindex_492780, %function
 text_pml_pokepara_coreparam_gettokuseiindex_492780:
@@ -163729,6 +164218,7 @@ text_pml_pokepara_coreparam_gettokuseiindex_492780:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_pml_pokepara_coreparam_gettokuseiindex_492780, . - text_pml_pokepara_coreparam_gettokuseiindex_492780
+#endif
 
 /* VA 0x004927bc, file offset 0x3927bc. */
 .section .text.text_pml_pokepara_coreparam_havepokeruspast_4927bc, "ax", %progbits
@@ -163824,6 +164314,7 @@ text_pml_pokepara_coreparam_havepokerusjustnow_4928c8:
 
 /* VA 0x00492978, file offset 0x392978. */
 .section .text.text_pml_pokepara_coreparam_havepokerusuntilnow_492978, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokepara_coreparam_havepokerusuntilnow_492978
 .type text_pml_pokepara_coreparam_havepokerusuntilnow_492978, %function
 text_pml_pokepara_coreparam_havepokerusuntilnow_492978:
@@ -163834,6 +164325,7 @@ text_pml_pokepara_coreparam_havepokerusuntilnow_492978:
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_pml_pokepara_coreparam_havepokerusuntilnow_492978, . - text_pml_pokepara_coreparam_havepokerusuntilnow_492978
+#endif
 
 /* VA 0x00492a1c, file offset 0x392a1c. */
 .section .text.text_pml_pokepara_coreparam_gettalentpowermaxnum_492a1c, "ax", %progbits
@@ -163878,6 +164370,7 @@ text_pml_pokepara_coreparam_gettalentpowermaxnum_492a1c:
 
 /* VA 0x00492aa4, file offset 0x392aa4. */
 .section .text.text_pml_pokepara_coreparam_getexpforcurrentlevel_492aa4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokepara_coreparam_getexpforcurrentlevel_492aa4
 .type text_pml_pokepara_coreparam_getexpforcurrentlevel_492aa4, %function
 text_pml_pokepara_coreparam_getexpforcurrentlevel_492aa4:
@@ -163899,6 +164392,7 @@ text_pml_pokepara_coreparam_getexpforcurrentlevel_492aa4:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeafa0f2c @ b	0x31679c
 .size text_pml_pokepara_coreparam_getexpforcurrentlevel_492aa4, . - text_pml_pokepara_coreparam_getexpforcurrentlevel_492aa4
+#endif
 
 /* VA 0x00492ae8, file offset 0x392ae8. */
 .section .text.text_sub_492ae8, "ax", %progbits
@@ -163973,6 +164467,7 @@ text_sub_492bb0:
 
 /* VA 0x00492bc4, file offset 0x392bc4. */
 .section .text.text_pml_pokepara_coreparam_getnextformnofromholditem_492bc4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokepara_coreparam_getnextformnofromholditem_492bc4
 .type text_pml_pokepara_coreparam_getnextformnofromholditem_492bc4, %function
 text_pml_pokepara_coreparam_getnextformnofromholditem_492bc4:
@@ -163990,6 +164485,7 @@ text_pml_pokepara_coreparam_getnextformnofromholditem_492bc4:
     .inst 0x0bfffcc0 @ bleq	0x491ef8
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_pml_pokepara_coreparam_getnextformnofromholditem_492bc4, . - text_pml_pokepara_coreparam_getnextformnofromholditem_492bc4
+#endif
 
 /* VA 0x00492c28, file offset 0x392c28. */
 .section .text.text_pml_pokepara_coreparam_gethp_492c28, "ax", %progbits
@@ -164158,6 +164654,7 @@ text_pml_pokepara_coreparam_getmaxhp_492de8:
 
 /* VA 0x0049331c, file offset 0x39331c. */
 .section .text.text_pml_pokepara_coreparam_havesick_49331c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokepara_coreparam_havesick_49331c
 .type text_pml_pokepara_coreparam_havesick_49331c, %function
 text_pml_pokepara_coreparam_havesick_49331c:
@@ -164168,9 +164665,11 @@ text_pml_pokepara_coreparam_havesick_49331c:
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_pml_pokepara_coreparam_havesick_49331c, . - text_pml_pokepara_coreparam_havesick_49331c
+#endif
 
 /* VA 0x0049342c, file offset 0x39342c. */
 .section .text.text_pml_pokepara_coreparam_havewaza_49342c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokepara_coreparam_havewaza_49342c
 .type text_pml_pokepara_coreparam_havewaza_49342c, %function
 text_pml_pokepara_coreparam_havewaza_49342c:
@@ -164192,6 +164691,7 @@ text_pml_pokepara_coreparam_havewaza_49342c:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_pml_pokepara_coreparam_havewaza_49342c, . - text_pml_pokepara_coreparam_havewaza_49342c
+#endif
 
 /* VA 0x00493470, file offset 0x393470. */
 .section .text.text_pml_pokepara_coreparam_ishpzero_493470, "ax", %progbits
@@ -164608,6 +165108,7 @@ text_pml_pokeparty_getmemberpointerconst_493eb4:
 
 /* VA 0x00493edc, file offset 0x393edc. */
 .section .text.text_pml_pokeparty_serializetoshortstruct_493edc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokeparty_serializetoshortstruct_493edc
 .type text_pml_pokeparty_serializetoshortstruct_493edc, %function
 text_pml_pokeparty_serializetoshortstruct_493edc:
@@ -164626,6 +165127,7 @@ text_pml_pokeparty_serializetoshortstruct_493edc:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00000618
 .size text_pml_pokeparty_serializetoshortstruct_493edc, . - text_pml_pokeparty_serializetoshortstruct_493edc
+#endif
 
 /* VA 0x00493f14, file offset 0x393f14. */
 .section .text.text_pml_pokeparty_isfull_493f14, "ax", %progbits
@@ -166174,6 +166676,7 @@ text_sub_496f04:
 
 /* VA 0x00496f60, file offset 0x396f60. */
 .section .text.text_sub_496f60, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_496f60
 .type text_sub_496f60, %function
 text_sub_496f60:
@@ -166203,6 +166706,7 @@ text_sub_496f60:
     .inst 0xe2240001 @ eor	r0, r4, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_496f60, . - text_sub_496f60
+#endif
 
 /* VA 0x00496fd8, file offset 0x396fd8. */
 .section .text.text_gfl2_fs_asyncfilemanager_isallreqfinished_496fd8, "ax", %progbits
@@ -173055,6 +173559,7 @@ text_sub_4a0944:
 
 /* VA 0x004a0a84, file offset 0x3a0a84. */
 .section .text.text_sub_4a0a84, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a0a84
 .type text_sub_4a0a84, %function
 text_sub_4a0a84:
@@ -173083,6 +173588,7 @@ text_sub_4a0a84:
     .inst 0xe28dd028 @ add	sp, sp, #40	; 0x28
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4a0a84, . - text_sub_4a0a84
+#endif
 
 /* VA 0x004a0b5c, file offset 0x3a0b5c. */
 .section .text.text_sub_4a0b5c, "ax", %progbits
@@ -173232,6 +173738,7 @@ text_sub_4a0e10:
 
 /* VA 0x004a0e80, file offset 0x3a0e80. */
 .section .text.text_sub_4a0e80, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a0e80
 .type text_sub_4a0e80, %function
 text_sub_4a0e80:
@@ -173248,6 +173755,7 @@ text_sub_4a0e80:
     .inst 0xe28dd040 @ add	sp, sp, #64	; 0x40
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4a0e80, . - text_sub_4a0e80
+#endif
 
 /* VA 0x004a0ec8, file offset 0x3a0ec8. */
 .section .text.text_sub_4a0ec8, "ax", %progbits
@@ -173748,6 +174256,7 @@ text_sub_4a19c8:
 
 /* VA 0x004a1b34, file offset 0x3a1b34. */
 .section .text.hangul_composer_get_composition_char, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global hangul_composer_get_composition_char
 .type hangul_composer_get_composition_char, %function
 hangul_composer_get_composition_char:
@@ -173758,9 +174267,11 @@ hangul_composer_get_composition_char:
     .inst 0x03a00000 @ moveq	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size hangul_composer_get_composition_char, . - hangul_composer_get_composition_char
+#endif
 
 /* VA 0x004a1b4c, file offset 0x3a1b4c. */
 .section .text.hangul_composer_has_composition_char, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global hangul_composer_has_composition_char
 .type hangul_composer_has_composition_char, %function
 hangul_composer_has_composition_char:
@@ -173769,6 +174280,7 @@ hangul_composer_has_composition_char:
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size hangul_composer_has_composition_char, . - hangul_composer_has_composition_char
+#endif
 
 /* VA 0x004a1b5c, file offset 0x3a1b5c. */
 .section .text.text_sub_4a1b5c, "ax", %progbits
@@ -174244,6 +174756,7 @@ text_netapp_live_livenet_getclientid_opponent_4a2a74:
 
 /* VA 0x004a2a78, file offset 0x3a2a78. */
 .section .text.text_netapp_live_livenet_getmystatus_opponent_4a2a78, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapp_live_livenet_getmystatus_opponent_4a2a78
 .type text_netapp_live_livenet_getmystatus_opponent_4a2a78, %function
 text_netapp_live_livenet_getmystatus_opponent_4a2a78:
@@ -174258,6 +174771,7 @@ text_netapp_live_livenet_getmystatus_opponent_4a2a78:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xea00002e @ b	0x4a2b5c
 .size text_netapp_live_livenet_getmystatus_opponent_4a2a78, . - text_netapp_live_livenet_getmystatus_opponent_4a2a78
+#endif
 
 /* VA 0x004a2aa0, file offset 0x3a2aa0. */
 .section .text.text_netapp_evolution_app_param_isforgotwaza_4a2aa0, "ax", %progbits
@@ -174373,6 +174887,7 @@ text_netlib_pgl_pglconnector_isconnecting_4a2c9c:
 
 /* VA 0x004a2cb8, file offset 0x3a2cb8. */
 .section .text.text_netlib_wifi_wificonnectrunner_getnexuniqueid_4a2cb8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_wifi_wificonnectrunner_getnexuniqueid_4a2cb8
 .type text_netlib_wifi_wificonnectrunner_getnexuniqueid_4a2cb8, %function
 text_netlib_wifi_wificonnectrunner_getnexuniqueid_4a2cb8:
@@ -174381,6 +174896,7 @@ text_netlib_wifi_wificonnectrunner_getnexuniqueid_4a2cb8:
     .inst 0xe1a00002 @ mov	r0, r2
     .inst 0xe12fff1e @ bx	lr
 .size text_netlib_wifi_wificonnectrunner_getnexuniqueid_4a2cb8, . - text_netlib_wifi_wificonnectrunner_getnexuniqueid_4a2cb8
+#endif
 
 /* VA 0x004a2cc8, file offset 0x3a2cc8. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -174395,6 +174911,7 @@ text_netlib_wifi_wificonnectrunner_isneeddisconnectprocess_4a2cc8:
 
 /* VA 0x004a2cec, file offset 0x3a2cec. */
 .section .text.text_netlib_wifi_subscriptionmanager_canopenattraction_4a2cec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_wifi_subscriptionmanager_canopenattraction_4a2cec
 .type text_netlib_wifi_subscriptionmanager_canopenattraction_4a2cec, %function
 text_netlib_wifi_subscriptionmanager_canopenattraction_4a2cec:
@@ -174407,6 +174924,7 @@ text_netlib_wifi_subscriptionmanager_canopenattraction_4a2cec:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_netlib_wifi_subscriptionmanager_canopenattraction_4a2cec, . - text_netlib_wifi_subscriptionmanager_canopenattraction_4a2cec
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x004a2d0c, file offset 0x3a2d0c. */
@@ -174440,6 +174958,7 @@ text_netlib_error_nijinetworkerrormanager_isfatalerror_4a2d24:
 
 /* VA 0x004a2d4c, file offset 0x3a2d4c. */
 .section .text.text_netlib_error_nijinetworkerrormanager_issessionleft_4a2d4c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_error_nijinetworkerrormanager_issessionleft_4a2d4c
 .type text_netlib_error_nijinetworkerrormanager_issessionleft_4a2d4c, %function
 text_netlib_error_nijinetworkerrormanager_issessionleft_4a2d4c:
@@ -174455,9 +174974,11 @@ text_netlib_error_nijinetworkerrormanager_issessionleft_4a2d4c:
     .inst 0x1afffff8 @ bne	0x4a2d58
     .inst 0xe12fff1e @ bx	lr
 .size text_netlib_error_nijinetworkerrormanager_issessionleft_4a2d4c, . - text_netlib_error_nijinetworkerrormanager_issessionleft_4a2d4c
+#endif
 
 /* VA 0x004a2d88, file offset 0x3a2d88. */
 .section .text.text_netlib_error_nijinetworkerrormanager_iserror_4a2d88, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_error_nijinetworkerrormanager_iserror_4a2d88
 .type text_netlib_error_nijinetworkerrormanager_iserror_4a2d88, %function
 text_netlib_error_nijinetworkerrormanager_iserror_4a2d88:
@@ -174468,6 +174989,7 @@ text_netlib_error_nijinetworkerrormanager_iserror_4a2d88:
     .inst 0x13a00000 @ movne	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_netlib_error_nijinetworkerrormanager_iserror_4a2d88, . - text_netlib_error_nijinetworkerrormanager_iserror_4a2d88
+#endif
 
 /* VA 0x004a2da0, file offset 0x3a2da0. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -176532,6 +177054,7 @@ text_poke_3d_model_charamodelfactory_getapplicationdata_4a4ee0:
 
 /* VA 0x004a4f4c, file offset 0x3a4f4c. */
 .section .text.text_poke_3d_model_dressupmodelresourcemanager_canunloaddressupparts_4a4f4c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_model_dressupmodelresourcemanager_canunloaddressupparts_4a4f4c
 .type text_poke_3d_model_dressupmodelresourcemanager_canunloaddressupparts_4a4f4c, %function
 text_poke_3d_model_dressupmodelresourcemanager_canunloaddressupparts_4a4f4c:
@@ -176553,6 +177076,7 @@ text_poke_3d_model_dressupmodelresourcemanager_canunloaddressupparts_4a4f4c:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_poke_3d_model_dressupmodelresourcemanager_canunloaddressupparts_4a4f4c, . - text_poke_3d_model_dressupmodelresourcemanager_canunloaddressupparts_4a4f4c
+#endif
 
 /* VA 0x004a4f90, file offset 0x3a4f90. */
 .section .text.text_poke_3d_model_dressupmodelresourcemanagercore_getdressupitemindex_4a4f90, "ax", %progbits
@@ -177054,6 +177578,7 @@ text_poke_3d_model_basemodel_getanimationid_4a5608:
 
 /* VA 0x004a5654, file offset 0x3a5654. */
 .section .text.text_poke_3d_model_basemodel_getinteresttype_4a5654, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_model_basemodel_getinteresttype_4a5654
 .type text_poke_3d_model_basemodel_getinteresttype_4a5654, %function
 text_poke_3d_model_basemodel_getinteresttype_4a5654:
@@ -177066,6 +177591,7 @@ text_poke_3d_model_basemodel_getinteresttype_4a5654:
     .inst 0xe20000ff @ and	r0, r0, #255	; 0xff
     .inst 0xe12fff1e @ bx	lr
 .size text_poke_3d_model_basemodel_getinteresttype_4a5654, . - text_poke_3d_model_basemodel_getinteresttype_4a5654
+#endif
 
 /* VA 0x004a5674, file offset 0x3a5674. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -178082,6 +178608,7 @@ text_poketool_pokemodel_getpokesize_4a6bbc:
 
 /* VA 0x004a6bd0, file offset 0x3a6bd0. */
 .section .text.text_savedata_configsave_iskanjimode_4a6bd0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_configsave_iskanjimode_4a6bd0
 .type text_savedata_configsave_iskanjimode_4a6bd0, %function
 text_savedata_configsave_iskanjimode_4a6bd0:
@@ -178093,6 +178620,7 @@ text_savedata_configsave_iskanjimode_4a6bd0:
     .inst 0x0affffff @ beq	0x4a6be8
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_configsave_iskanjimode_4a6bd0, . - text_savedata_configsave_iskanjimode_4a6bd0
+#endif
 
 /* VA 0x004a6bec, file offset 0x3a6bec. */
 .section .text.text_savedata_configsave_getboxstatus_4a6bec, "ax", %progbits
@@ -187863,6 +188391,7 @@ text_sub_4adc84:
 
 /* VA 0x004add10, file offset 0x3add10. */
 .section .text.text_sub_4add10, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4add10
 .type text_sub_4add10, %function
 text_sub_4add10:
@@ -187873,9 +188402,11 @@ text_sub_4add10:
     .inst 0xebf54426 @ bl	0x1fedc0
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4add10, . - text_sub_4add10
+#endif
 
 /* VA 0x004add40, file offset 0x3add40. */
 .section .text.text_sub_4add40, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4add40
 .type text_sub_4add40, %function
 text_sub_4add40:
@@ -187886,6 +188417,7 @@ text_sub_4add40:
     .inst 0xebf545eb @ bl	0x1ff504
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4add40, . - text_sub_4add40
+#endif
 
 /* VA 0x004adea0, file offset 0x3adea0. */
 .section .text.text_sub_4adea0, "ax", %progbits
@@ -187920,6 +188452,7 @@ text_sub_4adf48:
 
 /* VA 0x004ae138, file offset 0x3ae138. */
 .section .text.text_sub_4ae138, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4ae138
 .type text_sub_4ae138, %function
 text_sub_4ae138:
@@ -187944,9 +188477,11 @@ text_sub_4ae138:
     .inst 0xecbd8b02 @ vpop	{d8}
     .inst 0xe8bd80f0 @ pop	{r4, r5, r6, r7, pc}
 .size text_sub_4ae138, . - text_sub_4ae138
+#endif
 
 /* VA 0x004ae198, file offset 0x3ae198. */
 .section .text.text_sub_4ae198, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4ae198
 .type text_sub_4ae198, %function
 text_sub_4ae198:
@@ -187957,9 +188492,11 @@ text_sub_4ae198:
     .inst 0xebf55b6c @ bl	0x204f60
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4ae198, . - text_sub_4ae198
+#endif
 
 /* VA 0x004ae1d4, file offset 0x3ae1d4. */
 .section .text.text_sub_4ae1d4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4ae1d4
 .type text_sub_4ae1d4, %function
 text_sub_4ae1d4:
@@ -187970,9 +188507,11 @@ text_sub_4ae1d4:
     .inst 0xebf53b74 @ bl	0x1fcfbc
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4ae1d4, . - text_sub_4ae1d4
+#endif
 
 /* VA 0x004ae2fc, file offset 0x3ae2fc. */
 .section .text.text_sub_4ae2fc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4ae2fc
 .type text_sub_4ae2fc, %function
 text_sub_4ae2fc:
@@ -187985,6 +188524,7 @@ text_sub_4ae2fc:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafcc452 @ b	0x3df468
 .size text_sub_4ae2fc, . - text_sub_4ae2fc
+#endif
 
 /* VA 0x004ae31c, file offset 0x3ae31c. */
 .section .text.text_sub_4ae31c, "ax", %progbits
@@ -189162,6 +189702,7 @@ text_sub_4b3bac:
 
 /* VA 0x004b3bd4, file offset 0x3b3bd4. */
 .section .text.text_sub_4b3bd4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b3bd4
 .type text_sub_4b3bd4, %function
 text_sub_4b3bd4:
@@ -189176,9 +189717,11 @@ text_sub_4b3bd4:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaf14ecc @ b	0x107730
 .size text_sub_4b3bd4, . - text_sub_4b3bd4
+#endif
 
 /* VA 0x004b3bfc, file offset 0x3b3bfc. */
 .section .text.text_sub_4b3bfc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b3bfc
 .type text_sub_4b3bfc, %function
 text_sub_4b3bfc:
@@ -189193,9 +189736,11 @@ text_sub_4b3bfc:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaf14ec2 @ b	0x107730
 .size text_sub_4b3bfc, . - text_sub_4b3bfc
+#endif
 
 /* VA 0x004b3c24, file offset 0x3b3c24. */
 .section .text.text_sub_4b3c24, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b3c24
 .type text_sub_4b3c24, %function
 text_sub_4b3c24:
@@ -189208,6 +189753,7 @@ text_sub_4b3c24:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafcae08 @ b	0x3df468
 .size text_sub_4b3c24, . - text_sub_4b3c24
+#endif
 
 /* VA 0x004b3c44, file offset 0x3b3c44. */
 .section .text.text_sub_4b3c44, "ax", %progbits
@@ -189414,6 +189960,7 @@ text_sub_4b4068:
 
 /* VA 0x004b41e0, file offset 0x3b41e0. */
 .section .text.text_sub_4b41e0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b41e0
 .type text_sub_4b41e0, %function
 text_sub_4b41e0:
@@ -189424,6 +189971,7 @@ text_sub_4b41e0:
     .inst 0xebf59420 @ bl	0x219278
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4b41e0, . - text_sub_4b41e0
+#endif
 
 /* VA 0x004b433c, file offset 0x3b433c. */
 .section .text.text_sub_4b433c, "ax", %progbits
@@ -189446,6 +189994,7 @@ text_sub_4b433c:
 
 /* VA 0x004b4508, file offset 0x3b4508. */
 .section .text.text_sub_4b4508, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b4508
 .type text_sub_4b4508, %function
 text_sub_4b4508:
@@ -189456,6 +190005,7 @@ text_sub_4b4508:
     .inst 0xeb026b3d @ bl	0x54f214
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_4b4508, . - text_sub_4b4508
+#endif
 
 /* VA 0x004b4bc8, file offset 0x3b4bc8. */
 .section .text.text_sub_4b4bc8, "ax", %progbits
@@ -194305,6 +194855,7 @@ text_sub_43f754:
 
 /* VA 0x0043f840, file offset 0x33f840. */
 .section .text.text_sub_43f840, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_43f840
 .type text_sub_43f840, %function
 text_sub_43f840:
@@ -194326,6 +194877,7 @@ text_sub_43f840:
     .inst 0xeb000000 @ bl	0x43f884
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_43f840, . - text_sub_43f840
+#endif
 
 /* VA 0x0043f94c, file offset 0x33f94c. */
 .section .text.text_sub_43f94c, "ax", %progbits
@@ -194405,6 +194957,7 @@ text_sub_43f980:
 
 /* VA 0x0043fa44, file offset 0x33fa44. */
 .section .text.text_sub_43fa44, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_43fa44
 .type text_sub_43fa44, %function
 text_sub_43fa44:
@@ -194420,6 +194973,7 @@ text_sub_43fa44:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_43fa44, . - text_sub_43fa44
+#endif
 
 /* VA 0x0043fb18, file offset 0x33fb18. */
 .section .text.text_sub_43fb18, "ax", %progbits
@@ -194701,6 +195255,7 @@ text_sub_43fff8:
 
 /* VA 0x004404e0, file offset 0x3404e0. */
 .section .text.text_sub_4404e0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4404e0
 .type text_sub_4404e0, %function
 text_sub_4404e0:
@@ -194716,6 +195271,7 @@ text_sub_4404e0:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4404e0, . - text_sub_4404e0
+#endif
 
 /* VA 0x0044050c, file offset 0x34050c. */
 .section .text.text_sub_44050c, "ax", %progbits
@@ -194936,6 +195492,7 @@ text_sub_440bb4:
 
 /* VA 0x00440d3c, file offset 0x340d3c. */
 .section .text.text_sub_440d3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_440d3c
 .type text_sub_440d3c, %function
 text_sub_440d3c:
@@ -194949,6 +195506,7 @@ text_sub_440d3c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafc792a @ b	0x35f20c
 .size text_sub_440d3c, . - text_sub_440d3c
+#endif
 
 /* VA 0x00440d60, file offset 0x340d60. */
 .section .text.text_sub_440d60, "ax", %progbits
@@ -194998,6 +195556,7 @@ text_sub_440da4:
 
 /* VA 0x0044178c, file offset 0x34178c. */
 .section .text.text_sub_44178c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_44178c
 .type text_sub_44178c, %function
 text_sub_44178c:
@@ -195008,6 +195567,7 @@ text_sub_44178c:
     .inst 0xe5c0c138 @ strb	ip, [r0, #312]	; 0x138
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_44178c, . - text_sub_44178c
+#endif
 
 /* VA 0x00441810, file offset 0x341810. */
 .section .text.text_sub_441810, "ax", %progbits
@@ -195836,6 +196396,7 @@ text_sub_446bcc:
 
 /* VA 0x00446ef8, file offset 0x346ef8. */
 .section .text.text_sub_446ef8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_446ef8
 .type text_sub_446ef8, %function
 text_sub_446ef8:
@@ -195853,6 +196414,7 @@ text_sub_446ef8:
     .inst 0x21a00001 @ movcs	r0, r1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_446ef8, . - text_sub_446ef8
+#endif
 
 /* VA 0x00447070, file offset 0x347070. */
 .section .text.text_sub_447070, "ax", %progbits
@@ -196137,6 +196699,7 @@ text_sub_4490d8:
 
 /* VA 0x004491cc, file offset 0x3491cc. */
 .section .text.text_sub_4491cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4491cc
 .type text_sub_4491cc, %function
 text_sub_4491cc:
@@ -196153,6 +196716,7 @@ text_sub_4491cc:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4491cc, . - text_sub_4491cc
+#endif
 
 /* VA 0x00449248, file offset 0x349248. */
 .section .text.text_sub_449248, "ax", %progbits
@@ -199996,6 +200560,7 @@ text_sub_45242c:
 
 /* VA 0x00452474, file offset 0x352474. */
 .section .text.text_sub_452474, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_452474
 .type text_sub_452474, %function
 text_sub_452474:
@@ -200006,6 +200571,7 @@ text_sub_452474:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafa5e0d @ b	0x2e9cc4
 .size text_sub_452474, . - text_sub_452474
+#endif
 
 /* VA 0x00452848, file offset 0x352848. */
 .section .text.text_sub_452848, "ax", %progbits
@@ -201160,6 +201726,7 @@ text_sub_45566c:
 
 /* VA 0x00455788, file offset 0x355788. */
 .section .text.text_sub_455788, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_455788
 .type text_sub_455788, %function
 text_sub_455788:
@@ -201205,6 +201772,7 @@ text_sub_455788:
     .inst 0xebfa53c9 @ bl	0x2ea750
     .inst 0xe8bd80f8 @ pop	{r3, r4, r5, r6, r7, pc}
 .size text_sub_455788, . - text_sub_455788
+#endif
 
 /* VA 0x00455e88, file offset 0x355e88. */
 .section .text.text_sub_455e88, "ax", %progbits
@@ -203052,6 +203620,7 @@ text_sub_45dd68:
 
 /* VA 0x0045dd7c, file offset 0x35dd7c. */
 .section .text.text_sub_45dd7c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_45dd7c
 .type text_sub_45dd7c, %function
 text_sub_45dd7c:
@@ -203066,9 +203635,11 @@ text_sub_45dd7c:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_45dd7c, . - text_sub_45dd7c
+#endif
 
 /* VA 0x0045de04, file offset 0x35de04. */
 .section .text.text_sub_45de04, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_45de04
 .type text_sub_45de04, %function
 text_sub_45de04:
@@ -203088,6 +203659,7 @@ text_sub_45de04:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061f0b0
 .size text_sub_45de04, . - text_sub_45de04
+#endif
 
 /* VA 0x0045e184, file offset 0x35e184. */
 .section .text.text_sub_45e184, "ax", %progbits
@@ -205954,6 +206526,7 @@ text_sub_46c1b4:
 
 /* VA 0x0046cdf4, file offset 0x36cdf4. */
 .section .text.text_sub_46cdf4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_46cdf4
 .type text_sub_46cdf4, %function
 text_sub_46cdf4:
@@ -205967,6 +206540,7 @@ text_sub_46cdf4:
     .inst 0xe12fff1e @ bx	lr
     .word 0x006737f2
 .size text_sub_46cdf4, . - text_sub_46cdf4
+#endif
 
 /* VA 0x0046f6bc, file offset 0x36f6bc. */
 .section .text.text_sub_46f6bc, "ax", %progbits
@@ -206836,6 +207410,7 @@ text_sub_47776c:
 
 /* VA 0x0047817c, file offset 0x37817c. */
 .section .text.text_sub_47817c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_47817c
 .type text_sub_47817c, %function
 text_sub_47817c:
@@ -206852,6 +207427,7 @@ text_sub_47817c:
     .inst 0xe12fff1e @ bx	lr
     .word 0xe0e046c7
 .size text_sub_47817c, . - text_sub_47817c
+#endif
 
 /* VA 0x004781ac, file offset 0x3781ac. */
 .section .text.text_sub_4781ac, "ax", %progbits
@@ -206883,6 +207459,7 @@ text_sub_4781ac:
 
 /* VA 0x00478200, file offset 0x378200. */
 .section .text.text_sub_478200, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_478200
 .type text_sub_478200, %function
 text_sub_478200:
@@ -206899,6 +207476,7 @@ text_sub_478200:
     .inst 0xe12fff1e @ bx	lr
     .word 0xe0e046c8
 .size text_sub_478200, . - text_sub_478200
+#endif
 
 /* VA 0x00478254, file offset 0x378254. */
 .section .text.text_sub_478254, "ax", %progbits
@@ -208892,6 +209470,7 @@ text_sub_54ebc4:
 
 /* VA 0x0054ed88, file offset 0x44ed88. */
 .section .text.text_sub_54ed88, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54ed88
 .type text_sub_54ed88, %function
 text_sub_54ed88:
@@ -208901,6 +209480,7 @@ text_sub_54ed88:
     .inst 0xebf32937 @ bl	0x219278
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_54ed88, . - text_sub_54ed88
+#endif
 
 /* VA 0x0054f214, file offset 0x44f214. */
 .section .text.text_sub_54f214, "ax", %progbits
@@ -209150,6 +209730,7 @@ text_sub_54ff1c:
 
 /* VA 0x00550504, file offset 0x450504. */
 .section .text.text_sub_550504, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_550504
 .type text_sub_550504, %function
 text_sub_550504:
@@ -209159,6 +209740,7 @@ text_sub_550504:
     .inst 0xebfffb3f @ bl	0x54f214
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_550504, . - text_sub_550504
+#endif
 
 /* VA 0x00550738, file offset 0x450738. */
 .section .text.text_sub_550738, "ax", %progbits
@@ -209360,6 +209942,7 @@ text_sub_5546ac:
 
 /* VA 0x00554d20, file offset 0x454d20. */
 .section .text.text_sub_554d20, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_554d20
 .type text_sub_554d20, %function
 text_sub_554d20:
@@ -209385,6 +209968,7 @@ text_sub_554d20:
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
     .word 0x00615308
 .size text_sub_554d20, . - text_sub_554d20
+#endif
 
 /* VA 0x00350018, file offset 0x250018. */
 .section .text.text_sub_350018, "ax", %progbits
@@ -212930,6 +213514,7 @@ text_sub_353e20:
 
 /* VA 0x00353e90, file offset 0x253e90. */
 .section .text.text_sub_353e90, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_353e90
 .type text_sub_353e90, %function
 text_sub_353e90:
@@ -212953,6 +213538,7 @@ text_sub_353e90:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xea002ccb @ b	0x35f20c
 .size text_sub_353e90, . - text_sub_353e90
+#endif
 
 /* VA 0x00353f00, file offset 0x253f00. */
 .section .text.text_sub_353f00, "ax", %progbits
@@ -213357,6 +213943,7 @@ text_gfl2_str_strbuf_strbuf_354578:
 
 /* VA 0x00354600, file offset 0x254600. */
 .section .text.text_gfl2_str_strbuf_strbuf_354600, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_str_strbuf_strbuf_354600
 .type text_gfl2_str_strbuf_strbuf_354600, %function
 text_gfl2_str_strbuf_strbuf_354600:
@@ -213386,6 +213973,7 @@ text_gfl2_str_strbuf_strbuf_354600:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0061a2d4
 .size text_gfl2_str_strbuf_strbuf_354600, . - text_gfl2_str_strbuf_strbuf_354600
+#endif
 
 /* VA 0x00354664, file offset 0x254664. */
 .section .text.text_gfl2_str_strbuf_strbuf_354664, "ax", %progbits
@@ -213445,6 +214033,7 @@ text_sub_3546d8:
 
 /* VA 0x00354704, file offset 0x254704. */
 .section .text.text_gfl2_str_strbuf_strbuf_354704, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_str_strbuf_strbuf_354704
 .type text_gfl2_str_strbuf_strbuf_354704, %function
 text_gfl2_str_strbuf_strbuf_354704:
@@ -213459,6 +214048,7 @@ text_gfl2_str_strbuf_strbuf_354704:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061a2d4
 .size text_gfl2_str_strbuf_strbuf_354704, . - text_gfl2_str_strbuf_strbuf_354704
+#endif
 
 /* VA 0x0035472c, file offset 0x25472c. */
 .section .text.text_sub_35472c, "ax", %progbits
@@ -215646,6 +216236,7 @@ text_sub_357748:
 
 /* VA 0x00357758, file offset 0x257758. */
 .section .text.text_gfl2_base_singletonaccessor_netapplib_joinfesta_joinfestapacketmanager_getinstance_357758, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_base_singletonaccessor_netapplib_joinfesta_joinfestapacketmanager_getinstance_357758
 .type text_gfl2_base_singletonaccessor_netapplib_joinfesta_joinfestapacketmanager_getinstance_357758, %function
 text_gfl2_base_singletonaccessor_netapplib_joinfesta_joinfestapacketmanager_getinstance_357758:
@@ -215654,6 +216245,7 @@ text_gfl2_base_singletonaccessor_netapplib_joinfesta_joinfestapacketmanager_geti
     .inst 0xe12fff1e @ bx	lr
     .word 0x00672094
 .size text_gfl2_base_singletonaccessor_netapplib_joinfesta_joinfestapacketmanager_getinstance_357758, . - text_gfl2_base_singletonaccessor_netapplib_joinfesta_joinfestapacketmanager_getinstance_357758
+#endif
 
 /* VA 0x00357768, file offset 0x257768. */
 .section .text.text_gfl2_base_singletonaccessor_netapplib_joinfesta_joinfestapacketeventlist_getinstance_357768, "ax", %progbits
@@ -216541,6 +217133,7 @@ text_gfl2_math_springsimulation_getpostion_358bec:
 
 /* VA 0x00358bf4, file offset 0x258bf4. */
 .section .text.text_gfl2_math_springsimulation_init_358bf4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_math_springsimulation_init_358bf4
 .type text_gfl2_math_springsimulation_init_358bf4, %function
 text_gfl2_math_springsimulation_init_358bf4:
@@ -216558,6 +217151,7 @@ text_gfl2_math_springsimulation_init_358bf4:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00000000
 .size text_gfl2_math_springsimulation_init_358bf4, . - text_gfl2_math_springsimulation_init_358bf4
+#endif
 
 /* VA 0x00358c28, file offset 0x258c28. */
 .section .text.text_gfl2_math_springsimulation_update_358c28, "ax", %progbits
@@ -216634,6 +217228,7 @@ text_gfl2_math_springsimulation_request_358ccc:
 
 /* VA 0x00358d14, file offset 0x258d14. */
 .section .text.text_gfl2_math_springsimulation_springsimulation_358d14, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_math_springsimulation_springsimulation_358d14
 .type text_gfl2_math_springsimulation_springsimulation_358d14, %function
 text_gfl2_math_springsimulation_springsimulation_358d14:
@@ -216651,6 +217246,7 @@ text_gfl2_math_springsimulation_springsimulation_358d14:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00000000
 .size text_gfl2_math_springsimulation_springsimulation_358d14, . - text_gfl2_math_springsimulation_springsimulation_358d14
+#endif
 
 /* VA 0x00358d48, file offset 0x258d48. */
 .section .text.text_sub_358d48, "ax", %progbits
@@ -216852,6 +217448,7 @@ text_sub_359158:
 
 /* VA 0x003591d4, file offset 0x2591d4. */
 .section .text.text_gfl2_math_random_savestate_3591d4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_math_random_savestate_3591d4
 .type text_gfl2_math_random_savestate_3591d4, %function
 text_gfl2_math_random_savestate_3591d4:
@@ -216859,6 +217456,7 @@ text_gfl2_math_random_savestate_3591d4:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_gfl2_math_random_savestate_3591d4, . - text_gfl2_math_random_savestate_3591d4
+#endif
 
 /* VA 0x003591e0, file offset 0x2591e0. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -218342,6 +218940,7 @@ text_sub_35a724:
 
 /* VA 0x0035a75c, file offset 0x25a75c. */
 .section .text.text_sub_35a75c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_35a75c
 .type text_sub_35a75c, %function
 text_sub_35a75c:
@@ -218359,6 +218958,7 @@ text_sub_35a75c:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061a568
 .size text_sub_35a75c, . - text_sub_35a75c
+#endif
 
 /* VA 0x0035a790, file offset 0x25a790. */
 .section .text.text_sub_35a790, "ax", %progbits
@@ -218673,6 +219273,7 @@ text_sub_35ab58:
 
 /* VA 0x0035ac54, file offset 0x25ac54. */
 .section .text.text_gfl2_proc_manager_manager_35ac54, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_proc_manager_manager_35ac54
 .type text_gfl2_proc_manager_manager_35ac54, %function
 text_gfl2_proc_manager_manager_35ac54:
@@ -218689,6 +219290,7 @@ text_gfl2_proc_manager_manager_35ac54:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061a58c
 .size text_gfl2_proc_manager_manager_35ac54, . - text_gfl2_proc_manager_manager_35ac54
+#endif
 
 /* VA 0x0035ace4, file offset 0x25ace4. */
 .section .text.text_sub_35ace4, "ax", %progbits
@@ -220644,6 +221246,7 @@ text_sub_35d410:
 
 /* VA 0x0035d434, file offset 0x25d434. */
 .section .text.text_sub_35d434, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_35d434
 .type text_sub_35d434, %function
 text_sub_35d434:
@@ -220660,6 +221263,7 @@ text_sub_35d434:
     .inst 0xe5c4001c @ strb	r0, [r4, #28]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_35d434, . - text_sub_35d434
+#endif
 
 /* VA 0x0035d464, file offset 0x25d464. */
 .section .text.text_sub_35d464, "ax", %progbits
@@ -221396,6 +222000,7 @@ text_gfl2_effect_system_getresource_35df68:
 
 /* VA 0x0035df78, file offset 0x25df78. */
 .section .text.text_gfl2_effect_system_entryresource_35df78, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_effect_system_entryresource_35df78
 .type text_gfl2_effect_system_entryresource_35df78, %function
 text_gfl2_effect_system_entryresource_35df78:
@@ -221406,6 +222011,7 @@ text_gfl2_effect_system_entryresource_35df78:
     .inst 0xebfcf3b3 @ bl	0x29ae5c
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_gfl2_effect_system_entryresource_35df78, . - text_gfl2_effect_system_entryresource_35df78
+#endif
 
 /* VA 0x0035dfb4, file offset 0x25dfb4. */
 .section .text.text_gfl2_effect_system_createemittersetid_35dfb4, "ax", %progbits
@@ -222030,6 +222636,7 @@ text_gfl2_system_date_getnow_35e910:
 
 /* VA 0x00554d74, file offset 0x454d74. */
 .section .text.runtime_list_destroy_and_release_554d74, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global runtime_list_destroy_and_release_554d74
 .type runtime_list_destroy_and_release_554d74, %function
 runtime_list_destroy_and_release_554d74:
@@ -222046,6 +222653,7 @@ runtime_list_destroy_and_release_554d74:
     .inst 0xeaf6a741 @ b	0x2feaa8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size runtime_list_destroy_and_release_554d74, . - runtime_list_destroy_and_release_554d74
+#endif
 
 /* VA 0x00554e1c, file offset 0x454e1c. */
 .section .text.runtime_list_destroy_and_release_554e1c, "ax", %progbits
@@ -224119,6 +224727,7 @@ text_sub_57e830:
 
 /* VA 0x0057f598, file offset 0x47f598. */
 .section .text.text_sub_57f598, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_57f598
 .type text_sub_57f598, %function
 text_sub_57f598:
@@ -224146,6 +224755,7 @@ text_sub_57f598:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0061a648
 .size text_sub_57f598, . - text_sub_57f598
+#endif
 
 /* VA 0x0057f6f8, file offset 0x47f6f8. */
 .section .text.text_sub_57f6f8, "ax", %progbits
@@ -226585,6 +227195,7 @@ text_sub_361920:
 
 /* VA 0x00361c6c, file offset 0x261c6c. */
 .section .text.text_sub_361c6c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_361c6c
 .type text_sub_361c6c, %function
 text_sub_361c6c:
@@ -226611,6 +227222,7 @@ text_sub_361c6c:
     .word 0x3f800000
     .word 0x0061a8bc
 .size text_sub_361c6c, . - text_sub_361c6c
+#endif
 
 /* VA 0x00361d1c, file offset 0x261d1c. */
 .section .text.text_sub_361d1c, "ax", %progbits
@@ -226752,6 +227364,7 @@ text_sub_3627dc:
 
 /* VA 0x0036282c, file offset 0x26282c. */
 .section .text.text_sub_36282c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_36282c
 .type text_sub_36282c, %function
 text_sub_36282c:
@@ -226768,6 +227381,7 @@ text_sub_36282c:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00368df4
 .size text_sub_36282c, . - text_sub_36282c
+#endif
 
 /* VA 0x0036285c, file offset 0x26285c. */
 .section .text.text_sub_36285c, "ax", %progbits
@@ -227214,6 +227828,7 @@ text_sub_3642d4:
 
 /* VA 0x00364374, file offset 0x264374. */
 .section .text.text_sub_364374, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_364374
 .type text_sub_364374, %function
 text_sub_364374:
@@ -227232,6 +227847,7 @@ text_sub_364374:
     .inst 0x3afffff6 @ bcc	0x364384
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_364374, . - text_sub_364374
+#endif
 
 /* VA 0x003643ac, file offset 0x2643ac. */
 .section .text.text_sub_3643ac, "ax", %progbits
@@ -238862,6 +239478,7 @@ text_sub_373764:
 
 /* VA 0x0037379c, file offset 0x27379c. */
 .section .text.text_sub_37379c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_37379c
 .type text_sub_37379c, %function
 text_sub_37379c:
@@ -238880,6 +239497,7 @@ text_sub_37379c:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061adb4
 .size text_sub_37379c, . - text_sub_37379c
+#endif
 
 /* VA 0x003737d4, file offset 0x2737d4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -239367,6 +239985,7 @@ text_field_fieldsound_carefieldbgmstate_374318:
 
 /* VA 0x00374574, file offset 0x274574. */
 .section .text.text_sub_374574, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_374574
 .type text_sub_374574, %function
 text_sub_374574:
@@ -239388,9 +240007,11 @@ text_sub_374574:
     .inst 0xe3a0103c @ mov	r1, #60	; 0x3c
     .inst 0xea00d7cd @ b	0x3aa4f0
 .size text_sub_374574, . - text_sub_374574
+#endif
 
 /* VA 0x003745b8, file offset 0x2745b8. */
 .section .text.text_sub_3745b8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3745b8
 .type text_sub_3745b8, %function
 text_sub_3745b8:
@@ -239415,6 +240036,7 @@ text_sub_3745b8:
     .inst 0xea00e4af @ b	0x3ad8c4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3745b8, . - text_sub_3745b8
+#endif
 
 /* VA 0x00374608, file offset 0x274608. */
 .section .text.text_field_fieldsound_settrainerfocusmode_374608, "ax", %progbits
@@ -239505,6 +240127,7 @@ text_field_fieldsound_changefieldbgmbyplayerwalk_3746cc:
 
 /* VA 0x003746f8, file offset 0x2746f8. */
 .section .text.text_field_fieldsound_changefieldbgmbyzonechange_3746f8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_fieldsound_changefieldbgmbyzonechange_3746f8
 .type text_field_fieldsound_changefieldbgmbyzonechange_3746f8, %function
 text_field_fieldsound_changefieldbgmbyzonechange_3746f8:
@@ -239525,6 +240148,7 @@ text_field_fieldsound_changefieldbgmbyzonechange_3746f8:
     .inst 0xe3a0103c @ mov	r1, #60	; 0x3c
     .inst 0xea00e2d9 @ b	0x3ad2a0
 .size text_field_fieldsound_changefieldbgmbyzonechange_3746f8, . - text_field_fieldsound_changefieldbgmbyzonechange_3746f8
+#endif
 
 /* VA 0x00374738, file offset 0x274738. */
 .section .text.text_field_fieldsound_changefieldbgmbypokeridesea_374738, "ax", %progbits
@@ -239886,6 +240510,7 @@ text_sub_3752e4:
 
 /* VA 0x0057aff4, file offset 0x47aff4. */
 .section .text.text_forward_owner_to_vtable_slot_10_57aff4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_forward_owner_to_vtable_slot_10_57aff4
 .type text_forward_owner_to_vtable_slot_10_57aff4, %function
 text_forward_owner_to_vtable_slot_10_57aff4:
@@ -239898,6 +240523,7 @@ text_forward_owner_to_vtable_slot_10_57aff4:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_forward_owner_to_vtable_slot_10_57aff4, . - text_forward_owner_to_vtable_slot_10_57aff4
+#endif
 
 /* VA 0x0057b018, file offset 0x47b018. */
 .section .text.text_forward_owner_to_vtable_slot_10_57b018, "ax", %progbits
@@ -242178,6 +242804,7 @@ text_sub_36e2cc:
 
 /* VA 0x00371328, file offset 0x271328. */
 .section .text.text_sub_371328, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_371328
 .type text_sub_371328, %function
 text_sub_371328:
@@ -242190,6 +242817,7 @@ text_sub_371328:
     .inst 0xea00086f @ b	0x373504
     .word 0x0061ac50
 .size text_sub_371328, . - text_sub_371328
+#endif
 
 /* VA 0x00373278, file offset 0x273278. */
 .section .text.text_sub_373278, "ax", %progbits
@@ -242300,6 +242928,7 @@ text_sub_378f58:
 
 /* VA 0x00378f80, file offset 0x278f80. */
 .section .text.text_sub_378f80, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_378f80
 .type text_sub_378f80, %function
 text_sub_378f80:
@@ -242349,6 +242978,7 @@ text_sub_378f80:
     .inst 0xea0687dd @ b	0x51afa8
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_378f80, . - text_sub_378f80
+#endif
 
 /* VA 0x00379050, file offset 0x279050. */
 .section .text.text_sub_379050, "ax", %progbits
@@ -245996,6 +246626,7 @@ text_field_fieldscript_scripttrialmodel_load_37ed2c:
 
 /* VA 0x0037eda8, file offset 0x27eda8. */
 .section .text.text_field_fieldscript_scripttrialmodel_unload_37eda8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_fieldscript_scripttrialmodel_unload_37eda8
 .type text_field_fieldscript_scripttrialmodel_unload_37eda8, %function
 text_field_fieldscript_scripttrialmodel_unload_37eda8:
@@ -246018,6 +246649,7 @@ text_field_fieldscript_scripttrialmodel_unload_37eda8:
     .inst 0xe5c50014 @ strb	r0, [r5, #20]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_field_fieldscript_scripttrialmodel_unload_37eda8, . - text_field_fieldscript_scripttrialmodel_unload_37eda8
+#endif
 
 /* VA 0x003746c4, file offset 0x2746c4. */
 .section .text.text_sub_3746c4, "ax", %progbits
@@ -246938,6 +247570,7 @@ text_field_fieldscript_fieldscriptsystem_checkrunreservescript_380a04:
 
 /* VA 0x00380a4c, file offset 0x280a4c. */
 .section .text.text_field_fieldscript_fieldscriptsystem_setweakreservedscript_380a4c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_fieldscript_fieldscriptsystem_setweakreservedscript_380a4c
 .type text_field_fieldscript_fieldscriptsystem_setweakreservedscript_380a4c, %function
 text_field_fieldscript_fieldscriptsystem_setweakreservedscript_380a4c:
@@ -246948,6 +247581,7 @@ text_field_fieldscript_fieldscriptsystem_setweakreservedscript_380a4c:
     .inst 0xec800a02 @ vstmia	r0, {s0-s1}
     .inst 0xe12fff1e @ bx	lr
 .size text_field_fieldscript_fieldscriptsystem_setweakreservedscript_380a4c, . - text_field_fieldscript_fieldscriptsystem_setweakreservedscript_380a4c
+#endif
 
 /* VA 0x00380a64, file offset 0x280a64. */
 .section .text.text_field_fieldscript_fieldscriptsystem_calceventpositionworld_380a64, "ax", %progbits
@@ -246991,6 +247625,7 @@ text_field_fieldscript_fieldscriptsystem_calceventpositionworld_380a64:
 
 /* VA 0x00380ae8, file offset 0x280ae8. */
 .section .text.text_sub_380ae8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_380ae8
 .type text_sub_380ae8, %function
 text_sub_380ae8:
@@ -247008,6 +247643,7 @@ text_sub_380ae8:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_380ae8, . - text_sub_380ae8
+#endif
 
 /* VA 0x00380b1c, file offset 0x280b1c. */
 .section .text.text_sub_380b1c, "ax", %progbits
@@ -247475,6 +248111,7 @@ text_field_fieldscript_fieldscriptsystem_create_38104c:
 
 /* VA 0x0038109c, file offset 0x28109c. */
 .section .text.text_field_fieldscript_fieldscriptsystem_delete_38109c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_fieldscript_fieldscriptsystem_delete_38109c
 .type text_field_fieldscript_fieldscriptsystem_delete_38109c, %function
 text_field_fieldscript_fieldscriptsystem_delete_38109c:
@@ -247491,6 +248128,7 @@ text_field_fieldscript_fieldscriptsystem_delete_38109c:
     .inst 0xeafff8bc @ b	0x37f3bc
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_fieldscript_fieldscriptsystem_delete_38109c, . - text_field_fieldscript_fieldscriptsystem_delete_38109c
+#endif
 
 /* VA 0x00381484, file offset 0x281484. */
 .section .text.text_sub_381484, "ax", %progbits
@@ -248166,6 +248804,7 @@ text_sub_38209c:
 
 /* VA 0x003820f8, file offset 0x2820f8. */
 .section .text.text_sub_3820f8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3820f8
 .type text_sub_3820f8, %function
 text_sub_3820f8:
@@ -248178,6 +248817,7 @@ text_sub_3820f8:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00378f30
 .size text_sub_3820f8, . - text_sub_3820f8
+#endif
 
 /* VA 0x003822ec, file offset 0x2822ec. */
 .section .text.text_field_fieldscript_scripteffectmanager_settrainereye_3822ec, "ax", %progbits
@@ -248801,6 +249441,7 @@ text_field_fieldscript_scripteffectmanager_update_382a44:
 
 /* VA 0x00382c9c, file offset 0x282c9c. */
 .section .text.text_field_fieldscript_scripteffectmanager_geteffect_382c9c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_fieldscript_scripteffectmanager_geteffect_382c9c
 .type text_field_fieldscript_scripteffectmanager_geteffect_382c9c, %function
 text_field_fieldscript_scripteffectmanager_geteffect_382c9c:
@@ -248853,6 +249494,7 @@ text_field_fieldscript_scripteffectmanager_geteffect_382c9c:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_field_fieldscript_scripteffectmanager_geteffect_382c9c, . - text_field_fieldscript_scripteffectmanager_geteffect_382c9c
+#endif
 
 /* VA 0x00382d5c, file offset 0x282d5c. */
 .section .text.text_field_fieldscript_scripteffectmanager_terminate_382d5c, "ax", %progbits
@@ -249381,6 +250023,7 @@ text_field_fieldscript_work_getparentglobalparam_3835cc:
 
 /* VA 0x0037f4a0, file offset 0x27f4a0. */
 .section .text.text_sub_37f4a0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_37f4a0
 .type text_sub_37f4a0, %function
 text_sub_37f4a0:
@@ -249403,6 +250046,7 @@ text_sub_37f4a0:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061ae8c
 .size text_sub_37f4a0, . - text_sub_37f4a0
+#endif
 
 /* VA 0x00382dc8, file offset 0x282dc8. */
 .section .text.text_sub_382dc8, "ax", %progbits
@@ -249647,6 +250291,7 @@ text_sub_3837dc:
 
 /* VA 0x00383844, file offset 0x283844. */
 .section .text.text_sub_383844, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_383844
 .type text_sub_383844, %function
 text_sub_383844:
@@ -249667,6 +250312,7 @@ text_sub_383844:
     .inst 0xe58450a0 @ str	r5, [r4, #160]	; 0xa0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_383844, . - text_sub_383844
+#endif
 
 /* VA 0x00383d24, file offset 0x283d24. */
 .section .text.text_sub_383d24, "ax", %progbits
@@ -255385,6 +256031,7 @@ text_sub_38ad9c:
 
 /* VA 0x0038af64, file offset 0x28af64. */
 .section .text.text_field_eventbattlecall_callwild_38af64, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_eventbattlecall_callwild_38af64
 .type text_field_eventbattlecall_callwild_38af64, %function
 text_field_eventbattlecall_callwild_38af64:
@@ -255407,6 +256054,7 @@ text_field_eventbattlecall_callwild_38af64:
     .inst 0xecbd8b02 @ vpop	{d8}
     .inst 0xe8bd80f0 @ pop	{r4, r5, r6, r7, pc}
 .size text_field_eventbattlecall_callwild_38af64, . - text_field_eventbattlecall_callwild_38af64
+#endif
 
 /* VA 0x0038ba10, file offset 0x28ba10. */
 .section .text.text_field_eventberrypoint_callberrypointevent_38ba10, "ax", %progbits
@@ -255775,6 +256423,7 @@ text_sub_38c3b8:
 
 /* VA 0x0038c42c, file offset 0x28c42c. */
 .section .text.text_field_eventfieldreport_setinit_38c42c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_eventfieldreport_setinit_38c42c
 .type text_field_eventfieldreport_setinit_38c42c, %function
 text_field_eventfieldreport_setinit_38c42c:
@@ -255782,6 +256431,7 @@ text_field_eventfieldreport_setinit_38c42c:
     .inst 0xe5802038 @ str	r2, [r0, #56]	; 0x38
     .inst 0xe12fff1e @ bx	lr
 .size text_field_eventfieldreport_setinit_38c42c, . - text_field_eventfieldreport_setinit_38c42c
+#endif
 
 /* VA 0x0038c44c, file offset 0x28c44c. */
 .section .text.text_sub_38c44c, "ax", %progbits
@@ -256866,6 +257516,7 @@ text_sub_38e4b4:
 
 /* VA 0x0038e584, file offset 0x28e584. */
 .section .text.text_sub_38e584, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_38e584
 .type text_sub_38e584, %function
 text_sub_38e584:
@@ -256883,6 +257534,7 @@ text_sub_38e584:
     .inst 0xe5840050 @ str	r0, [r4, #80]	; 0x50
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_38e584, . - text_sub_38e584
+#endif
 
 /* VA 0x0038e868, file offset 0x28e868. */
 .section .text.text_field_eventrizaadonride_eventrizaadonride_38e868, "ax", %progbits
@@ -258653,6 +259305,7 @@ text_sub_3915b0:
 
 /* VA 0x00392708, file offset 0x292708. */
 .section .text.text_field_eventgimmickencount_setup_392708, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_eventgimmickencount_setup_392708
 .type text_field_eventgimmickencount_setup_392708, %function
 text_field_eventgimmickencount_setup_392708:
@@ -258662,6 +259315,7 @@ text_field_eventgimmickencount_setup_392708:
     .inst 0xe1c021f8 @ strd	r2, [r0, #24]
     .inst 0xe12fff1e @ bx	lr
 .size text_field_eventgimmickencount_setup_392708, . - text_field_eventgimmickencount_setup_392708
+#endif
 
 /* VA 0x00392cf8, file offset 0x292cf8. */
 .section .text.text_field_eventgimmickencount_eventgimmickencount_392cf8, "ax", %progbits
@@ -258750,6 +259404,7 @@ text_sub_393058:
 
 /* VA 0x003930cc, file offset 0x2930cc. */
 .section .text.text_field_eventfieldquickmatch_setinit_3930cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_eventfieldquickmatch_setinit_3930cc
 .type text_field_eventfieldquickmatch_setinit_3930cc, %function
 text_field_eventfieldquickmatch_setinit_3930cc:
@@ -258757,6 +259412,7 @@ text_field_eventfieldquickmatch_setinit_3930cc:
     .inst 0xe5802038 @ str	r2, [r0, #56]	; 0x38
     .inst 0xe12fff1e @ bx	lr
 .size text_field_eventfieldquickmatch_setinit_3930cc, . - text_field_eventfieldquickmatch_setinit_3930cc
+#endif
 
 /* VA 0x003930ec, file offset 0x2930ec. */
 .section .text.text_sub_3930ec, "ax", %progbits
@@ -259626,6 +260282,7 @@ text_sub_394d90:
 
 /* VA 0x00394e88, file offset 0x294e88. */
 .section .text.text_field_event_eventpokefinderforplacement_initialize_394e88, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_event_eventpokefinderforplacement_initialize_394e88
 .type text_field_event_eventpokefinderforplacement_initialize_394e88, %function
 text_field_event_eventpokefinderforplacement_initialize_394e88:
@@ -259649,6 +260306,7 @@ text_field_event_eventpokefinderforplacement_initialize_394e88:
     .inst 0x1584002c @ strne	r0, [r4, #44]	; 0x2c
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_field_event_eventpokefinderforplacement_initialize_394e88, . - text_field_event_eventpokefinderforplacement_initialize_394e88
+#endif
 
 /* VA 0x00394ed4, file offset 0x294ed4. */
 .section .text.text_sub_394ed4, "ax", %progbits
@@ -260486,6 +261144,7 @@ text_sub_396578:
 
 /* VA 0x003965c4, file offset 0x2965c4. */
 .section .text.text_sub_3965c4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3965c4
 .type text_sub_3965c4, %function
 text_sub_3965c4:
@@ -260502,6 +261161,7 @@ text_sub_3965c4:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00004037
 .size text_sub_3965c4, . - text_sub_3965c4
+#endif
 
 /* VA 0x003965f4, file offset 0x2965f4. */
 .section .text.text_sub_3965f4, "ax", %progbits
@@ -262039,6 +262699,7 @@ text_sub_398034:
 
 /* VA 0x003980a8, file offset 0x2980a8. */
 .section .text.text_field_encount_eventsymbolencount_setparam_3980a8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_encount_eventsymbolencount_setparam_3980a8
 .type text_field_encount_eventsymbolencount_setparam_3980a8, %function
 text_field_encount_eventsymbolencount_setparam_3980a8:
@@ -262047,6 +262708,7 @@ text_field_encount_eventsymbolencount_setparam_3980a8:
     .inst 0xe880100e @ stm	r0, {r1, r2, r3, ip}
     .inst 0xe12fff1e @ bx	lr
 .size text_field_encount_eventsymbolencount_setparam_3980a8, . - text_field_encount_eventsymbolencount_setparam_3980a8
+#endif
 
 /* VA 0x003980b8, file offset 0x2980b8. */
 .section .text.text_sub_3980b8, "ax", %progbits
@@ -263794,6 +264456,7 @@ text_sub_3999d8:
 
 /* VA 0x00399a94, file offset 0x299a94. */
 .section .text.text_field_attribute_isgrass_399a94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_attribute_isgrass_399a94
 .type text_field_attribute_isgrass_399a94, %function
 text_field_attribute_isgrass_399a94:
@@ -263814,6 +264477,7 @@ text_field_attribute_isgrass_399a94:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_field_attribute_isgrass_399a94, . - text_field_attribute_isgrass_399a94
+#endif
 
 /* VA 0x00399ad4, file offset 0x299ad4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -264093,6 +264757,7 @@ text_sub_399d94:
 
 /* VA 0x00399f04, file offset 0x299f04. */
 .section .text.text_field_eventlist_eventlistdatamanager_terminate_399f04, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_eventlist_eventlistdatamanager_terminate_399f04
 .type text_field_eventlist_eventlistdatamanager_terminate_399f04, %function
 text_field_eventlist_eventlistdatamanager_terminate_399f04:
@@ -264110,6 +264775,7 @@ text_field_eventlist_eventlistdatamanager_terminate_399f04:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00399b10
 .size text_field_eventlist_eventlistdatamanager_terminate_399f04, . - text_field_eventlist_eventlistdatamanager_terminate_399f04
+#endif
 
 /* VA 0x00399f38, file offset 0x299f38. */
 .section .text.text_field_eventlist_eventlistdatamanager_eventlistdatamanager_399f38, "ax", %progbits
@@ -264131,6 +264797,7 @@ text_field_eventlist_eventlistdatamanager_eventlistdatamanager_399f38:
 
 /* VA 0x00399f5c, file offset 0x299f5c. */
 .section .text.text_field_eventlist_eventlistdatamanager_eventlistdatamanager_399f5c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_eventlist_eventlistdatamanager_eventlistdatamanager_399f5c
 .type text_field_eventlist_eventlistdatamanager_eventlistdatamanager_399f5c, %function
 text_field_eventlist_eventlistdatamanager_eventlistdatamanager_399f5c:
@@ -264149,6 +264816,7 @@ text_field_eventlist_eventlistdatamanager_eventlistdatamanager_399f5c:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00399b10
 .size text_field_eventlist_eventlistdatamanager_eventlistdatamanager_399f5c, . - text_field_eventlist_eventlistdatamanager_eventlistdatamanager_399f5c
+#endif
 
 /* VA 0x00399f9c, file offset 0x299f9c. */
 .section .text.text_field_eventwork_geteventwork_399f9c, "ax", %progbits
@@ -264700,6 +265368,7 @@ text_sub_39a740:
 
 /* VA 0x0039a74c, file offset 0x29a74c. */
 .section .text.text_sub_39a74c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_39a74c
 .type text_sub_39a74c, %function
 text_sub_39a74c:
@@ -264731,9 +265400,11 @@ text_sub_39a74c:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00000422
 .size text_sub_39a74c, . - text_sub_39a74c
+#endif
 
 /* VA 0x0039a7c0, file offset 0x29a7c0. */
 .section .text.text_sub_39a7c0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_39a7c0
 .type text_sub_39a7c0, %function
 text_sub_39a7c0:
@@ -264769,6 +265440,7 @@ text_sub_39a7c0:
     .word 0x0061b370
     .word 0x00000422
 .size text_sub_39a7c0, . - text_sub_39a7c0
+#endif
 
 /* VA 0x0039a854, file offset 0x29a854. */
 .section .text.text_sub_39a854, "ax", %progbits
@@ -265360,6 +266032,7 @@ text_sub_39aa38:
 
 /* VA 0x0039b184, file offset 0x29b184. */
 .section .text.text_sub_39b184, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_39b184
 .type text_sub_39b184, %function
 text_sub_39b184:
@@ -265382,6 +266055,7 @@ text_sub_39b184:
     .inst 0xea01efc6 @ b	0x4170e4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_39b184, . - text_sub_39b184
+#endif
 
 /* VA 0x0039b1cc, file offset 0x29b1cc. */
 .section .text.text_sub_39b1cc, "ax", %progbits
@@ -268433,6 +269107,7 @@ text_sub_39e298:
 
 /* VA 0x0039e4e8, file offset 0x29e4e8. */
 .section .text.text_sub_39e4e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_39e4e8
 .type text_sub_39e4e8, %function
 text_sub_39e4e8:
@@ -268451,9 +269126,11 @@ text_sub_39e4e8:
     .inst 0xeafe19de @ b	0x324c98
     .word 0x0061b38c
 .size text_sub_39e4e8, . - text_sub_39e4e8
+#endif
 
 /* VA 0x0039e544, file offset 0x29e544. */
 .section .text.text_sub_39e544, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_39e544
 .type text_sub_39e544, %function
 text_sub_39e544:
@@ -268476,6 +269153,7 @@ text_sub_39e544:
     .inst 0xea01e2d6 @ b	0x4170e4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_39e544, . - text_sub_39e544
+#endif
 
 /* VA 0x0039e58c, file offset 0x29e58c. */
 .section .text.text_sub_39e58c, "ax", %progbits
@@ -268511,6 +269189,7 @@ text_sub_39e58c:
 
 /* VA 0x0039e5e8, file offset 0x29e5e8. */
 .section .text.text_sub_39e5e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_39e5e8
 .type text_sub_39e5e8, %function
 text_sub_39e5e8:
@@ -268538,6 +269217,7 @@ text_sub_39e5e8:
     .inst 0xe5845094 @ str	r5, [r4, #148]	; 0x94
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_39e5e8, . - text_sub_39e5e8
+#endif
 
 /* VA 0x0039e64c, file offset 0x29e64c. */
 .section .text.text_sub_39e64c, "ax", %progbits
@@ -268755,6 +269435,7 @@ text_sub_39f2f8:
 
 /* VA 0x0039f310, file offset 0x29f310. */
 .section .text.text_sub_39f310, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_39f310
 .type text_sub_39f310, %function
 text_sub_39f310:
@@ -268778,6 +269459,7 @@ text_sub_39f310:
     .word 0x0061b5b4
     .word 0x0061b538
 .size text_sub_39f310, . - text_sub_39f310
+#endif
 
 /* VA 0x0039f688, file offset 0x29f688. */
 .section .text.text_sub_39f688, "ax", %progbits
@@ -271080,6 +271762,7 @@ text_sub_3a2574:
 
 /* VA 0x003a2710, file offset 0x2a2710. */
 .section .text.text_sub_3a2710, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3a2710
 .type text_sub_3a2710, %function
 text_sub_3a2710:
@@ -271107,6 +271790,7 @@ text_sub_3a2710:
     .word 0x0061b5b4
     .word 0x0061b784
 .size text_sub_3a2710, . - text_sub_3a2710
+#endif
 
 /* VA 0x003a2774, file offset 0x2a2774. */
 .section .text.text_sub_3a2774, "ax", %progbits
@@ -272737,6 +273421,7 @@ text_field_movemodel_fieldmovemodelmanager_addeventrequestall_3a3f94:
 
 /* VA 0x0038eabc, file offset 0x28eabc. */
 .section .text.text_sub_38eabc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_38eabc
 .type text_sub_38eabc, %function
 text_sub_38eabc:
@@ -272748,6 +273433,7 @@ text_sub_38eabc:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061b1b4
 .size text_sub_38eabc, . - text_sub_38eabc
+#endif
 
 /* VA 0x003a4074, file offset 0x2a4074. */
 .section .text.text_field_movemodel_fieldmovemodelmanager_terminatesubobject_3a4074, "ax", %progbits
@@ -273177,6 +273863,7 @@ text_sub_3a46b0:
 
 /* VA 0x003a46f4, file offset 0x2a46f4. */
 .section .text.text_sub_3a46f4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3a46f4
 .type text_sub_3a46f4, %function
 text_sub_3a46f4:
@@ -273200,9 +273887,11 @@ text_sub_3a46f4:
     .inst 0x3afffff1 @ bcc	0x3a4704
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3a46f4, . - text_sub_3a46f4
+#endif
 
 /* VA 0x003a4740, file offset 0x2a4740. */
 .section .text.text_sub_3a4740, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3a4740
 .type text_sub_3a4740, %function
 text_sub_3a4740:
@@ -273226,9 +273915,11 @@ text_sub_3a4740:
     .inst 0x3afffff1 @ bcc	0x3a4750
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3a4740, . - text_sub_3a4740
+#endif
 
 /* VA 0x003a478c, file offset 0x2a478c. */
 .section .text.text_sub_3a478c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3a478c
 .type text_sub_3a478c, %function
 text_sub_3a478c:
@@ -273252,6 +273943,7 @@ text_sub_3a478c:
     .inst 0x3afffff1 @ bcc	0x3a479c
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3a478c, . - text_sub_3a478c
+#endif
 
 /* VA 0x003a47d8, file offset 0x2a47d8. */
 .section .text.text_sub_3a47d8, "ax", %progbits
@@ -273682,6 +274374,7 @@ text_sub_3a507c:
 
 /* VA 0x003a51cc, file offset 0x2a51cc. */
 .section .text.text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromeventid_3a51cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromeventid_3a51cc
 .type text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromeventid_3a51cc, %function
 text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromeventid_3a51cc:
@@ -273703,6 +274396,7 @@ text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromeventid_3a5
     .inst 0xe3a00020 @ mov	r0, #32
     .inst 0xe12fff1e @ bx	lr
 .size text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromeventid_3a51cc, . - text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromeventid_3a51cc
+#endif
 
 /* VA 0x003a5210, file offset 0x2a5210. */
 .section .text.text_field_movemodel_fieldmovemodelmanager_convertplayermotionidtoridemotionid_3a5210, "ax", %progbits
@@ -273765,6 +274459,7 @@ text_field_movemodel_fieldmovemodelmanager_convertplayermotionidtoridemotionid_3
 
 /* VA 0x003a52e0, file offset 0x2a52e0. */
 .section .text.text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromfreespace_3a52e0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromfreespace_3a52e0
 .type text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromfreespace_3a52e0, %function
 text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromfreespace_3a52e0:
@@ -273783,6 +274478,7 @@ text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromfreespace_3
     .inst 0xe3a00020 @ mov	r0, #32
     .inst 0xe12fff1e @ bx	lr
 .size text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromfreespace_3a52e0, . - text_field_movemodel_fieldmovemodelmanager_getfieldmovemodelindexfromfreespace_3a52e0
+#endif
 
 /* VA 0x003a5318, file offset 0x2a5318. */
 .section .text.text_field_movemodel_fieldmovemodelmanager_getfieldsubobjectindexfromfreespace_3a5318, "ax", %progbits
@@ -277344,6 +278040,7 @@ text_sub_3a9de8:
 
 /* VA 0x003a9f50, file offset 0x2a9f50. */
 .section .text.text_sub_3a9f50, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3a9f50
 .type text_sub_3a9f50, %function
 text_sub_3a9f50:
@@ -277377,9 +278074,11 @@ text_sub_3a9f50:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_3a9f50, . - text_sub_3a9f50
+#endif
 
 /* VA 0x003a9fcc, file offset 0x2a9fcc. */
 .section .text.text_sub_3a9fcc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3a9fcc
 .type text_sub_3a9fcc, %function
 text_sub_3a9fcc:
@@ -277410,6 +278109,7 @@ text_sub_3a9fcc:
     .inst 0xe320f000 @ nop	{0}
     .inst 0xeaffffed @ b	0x3a9fec
 .size text_sub_3a9fcc, . - text_sub_3a9fcc
+#endif
 
 /* VA 0x003aa03c, file offset 0x2aa03c. */
 .section .text.text_sub_3aa03c, "ax", %progbits
@@ -278146,6 +278846,7 @@ text_sound_issefinished_3aa80c:
 
 /* VA 0x003aa8ac, file offset 0x2aa8ac. */
 .section .text.text_sub_3aa8ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3aa8ac
 .type text_sub_3aa8ac, %function
 text_sub_3aa8ac:
@@ -278165,6 +278866,7 @@ text_sub_3aa8ac:
     .inst 0xeaf57392 @ b	0x107730
     .word 0x00673bb0
 .size text_sub_3aa8ac, . - text_sub_3aa8ac
+#endif
 
 /* VA 0x003aa8e8, file offset 0x2aa8e8. */
 .section .text.text_sound_changesepitch_3aa8e8, "ax", %progbits
@@ -278403,6 +279105,7 @@ text_sub_3aab20:
 
 /* VA 0x003aadc8, file offset 0x2aadc8. */
 .section .text.text_sub_3aadc8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3aadc8
 .type text_sub_3aadc8, %function
 text_sub_3aadc8:
@@ -278424,6 +279127,7 @@ text_sub_3aadc8:
     .inst 0xeafec4a5 @ b	0x35c0a0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3aadc8, . - text_sub_3aadc8
+#endif
 
 /* VA 0x003aae54, file offset 0x2aae54. */
 .section .text.text_sub_3aae54, "ax", %progbits
@@ -278531,6 +279235,7 @@ text_sub_3aae54:
 
 /* VA 0x003ab130, file offset 0x2ab130. */
 .section .text.text_sub_3ab130, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3ab130
 .type text_sub_3ab130, %function
 text_sub_3ab130:
@@ -278544,6 +279249,7 @@ text_sub_3ab130:
     .inst 0xebfec55d @ bl	0x35c6c8
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_3ab130, . - text_sub_3ab130
+#endif
 
 /* VA 0x003ab190, file offset 0x2ab190. */
 .section .text.text_sub_3ab190, "ax", %progbits
@@ -279148,6 +279854,7 @@ text_sub_3aba1c:
 
 /* VA 0x003abae8, file offset 0x2abae8. */
 .section .text.text_sound_popbgmonlyreq_3abae8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sound_popbgmonlyreq_3abae8
 .type text_sound_popbgmonlyreq_3abae8, %function
 text_sound_popbgmonlyreq_3abae8:
@@ -279171,6 +279878,7 @@ text_sound_popbgmonlyreq_3abae8:
     .inst 0xeaf56eff @ b	0x107730
     .word 0x0063e864
 .size text_sound_popbgmonlyreq_3abae8, . - text_sound_popbgmonlyreq_3abae8
+#endif
 
 /* VA 0x003abb34, file offset 0x2abb34. */
 .section .text.text_sound_preparebgmreq_3abb34, "ax", %progbits
@@ -279360,6 +280068,7 @@ text_sub_3abca8:
 
 /* VA 0x003abd90, file offset 0x2abd90. */
 .section .text.text_sub_3abd90, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3abd90
 .type text_sub_3abd90, %function
 text_sub_3abd90:
@@ -279375,6 +280084,7 @@ text_sub_3abd90:
     .inst 0xeaf56e5d @ b	0x107730
     .word 0x0065fcb0
 .size text_sub_3abd90, . - text_sub_3abd90
+#endif
 
 /* VA 0x003abdbc, file offset 0x2abdbc. */
 .section .text.text_sound_changesevolume_3abdbc, "ax", %progbits
@@ -279480,6 +280190,7 @@ text_sub_3aac04:
 
 /* VA 0x003aad84, file offset 0x2aad84. */
 .section .text.text_sub_3aad84, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3aad84
 .type text_sub_3aad84, %function
 text_sub_3aad84:
@@ -279495,6 +280206,7 @@ text_sub_3aad84:
     .inst 0xe1a00003 @ mov	r0, r3
     .inst 0xeafc0151 @ b	0x2ab2f8
 .size text_sub_3aad84, . - text_sub_3aad84
+#endif
 
 /* VA 0x003ab000, file offset 0x2ab000. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -280384,6 +281096,7 @@ text_sub_3aca70:
 
 /* VA 0x003aca94, file offset 0x2aca94. */
 .section .text.text_sound_changeappbgmreq_3aca94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sound_changeappbgmreq_3aca94
 .type text_sound_changeappbgmreq_3aca94, %function
 text_sound_changeappbgmreq_3aca94:
@@ -280403,6 +281116,7 @@ text_sound_changeappbgmreq_3aca94:
     .inst 0xe8bd41f0 @ pop	{r4, r5, r6, r7, r8, lr}
     .inst 0xeaf56b17 @ b	0x107730
 .size text_sound_changeappbgmreq_3aca94, . - text_sound_changeappbgmreq_3aca94
+#endif
 
 /* VA 0x003acad8, file offset 0x2acad8. */
 .section .text.text_sound_changebgmvolume_3acad8, "ax", %progbits
@@ -280830,6 +281544,7 @@ text_sub_3a8c98:
 
 /* VA 0x003a9ac8, file offset 0x2a9ac8. */
 .section .text.text_sub_3a9ac8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3a9ac8
 .type text_sub_3a9ac8, %function
 text_sub_3a9ac8:
@@ -280845,6 +281560,7 @@ text_sub_3a9ac8:
     .inst 0xe580101c @ str	r1, [r0, #28]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3a9ac8, . - text_sub_3a9ac8
+#endif
 
 /* VA 0x003aa198, file offset 0x2aa198. */
 .section .text.text_sub_3aa198, "ax", %progbits
@@ -281496,6 +282212,7 @@ text_sound_startnewbgmfromme_3ad7fc:
 
 /* VA 0x003ad868, file offset 0x2ad868. */
 .section .text.text_sub_3ad868, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3ad868
 .type text_sub_3ad868, %function
 text_sub_3ad868:
@@ -281519,6 +282236,7 @@ text_sub_3ad868:
     .word 0x00673a70
     .word 0x0065fcb0
 .size text_sub_3ad868, . - text_sub_3ad868
+#endif
 
 /* VA 0x003ad8c4, file offset 0x2ad8c4. */
 .section .text.text_sub_3ad8c4, "ax", %progbits
@@ -284255,6 +284973,7 @@ text_sub_3b04d0:
 
 /* VA 0x0049ff20, file offset 0x39ff20. */
 .section .text.text_sub_49ff20, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49ff20
 .type text_sub_49ff20, %function
 text_sub_49ff20:
@@ -284275,9 +284994,11 @@ text_sub_49ff20:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeaff940b @ b	0x484f90
 .size text_sub_49ff20, . - text_sub_49ff20
+#endif
 
 /* VA 0x0049ff60, file offset 0x39ff60. */
 .section .text.text_sub_49ff60, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49ff60
 .type text_sub_49ff60, %function
 text_sub_49ff60:
@@ -284298,9 +285019,11 @@ text_sub_49ff60:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeaff9407 @ b	0x484fc0
 .size text_sub_49ff60, . - text_sub_49ff60
+#endif
 
 /* VA 0x004a1ab4, file offset 0x3a1ab4. */
 .section .text.text_sub_4a1ab4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a1ab4
 .type text_sub_4a1ab4, %function
 text_sub_4a1ab4:
@@ -284321,9 +285044,11 @@ text_sub_4a1ab4:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeaff8d26 @ b	0x484f90
 .size text_sub_4a1ab4, . - text_sub_4a1ab4
+#endif
 
 /* VA 0x004a1af4, file offset 0x3a1af4. */
 .section .text.text_sub_4a1af4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a1af4
 .type text_sub_4a1af4, %function
 text_sub_4a1af4:
@@ -284344,9 +285069,11 @@ text_sub_4a1af4:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeaff8d22 @ b	0x484fc0
 .size text_sub_4a1af4, . - text_sub_4a1af4
+#endif
 
 /* VA 0x003aa594, file offset 0x2aa594. */
 .section .text.text_sub_3aa594, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3aa594
 .type text_sub_3aa594, %function
 text_sub_3aa594:
@@ -284365,6 +285092,7 @@ text_sub_3aa594:
     .inst 0xe12fff1e @ bx	lr
     .word 0x3f800000
 .size text_sub_3aa594, . - text_sub_3aa594
+#endif
 
 /* VA 0x003ab4a4, file offset 0x2ab4a4. */
 .section .text.text_sub_3ab4a4, "ax", %progbits
@@ -284802,6 +285530,7 @@ text_sub_3b0da8:
 
 /* VA 0x003b0df4, file offset 0x2b0df4. */
 .section .text.text_sub_3b0df4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b0df4
 .type text_sub_3b0df4, %function
 text_sub_3b0df4:
@@ -284827,6 +285556,7 @@ text_sub_3b0df4:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3b0df4, . - text_sub_3b0df4
+#endif
 
 /* VA 0x003b0e48, file offset 0x2b0e48. */
 .section .text.text_sub_3b0e48, "ax", %progbits
@@ -286031,6 +286761,7 @@ text_sub_3b20d8:
 
 /* VA 0x003b23f8, file offset 0x2b23f8. */
 .section .text.text_sub_3b23f8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b23f8
 .type text_sub_3b23f8, %function
 text_sub_3b23f8:
@@ -286047,6 +286778,7 @@ text_sub_3b23f8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_3b23f8, . - text_sub_3b23f8
+#endif
 
 /* VA 0x003b2428, file offset 0x2b2428. */
 .section .text.text_sub_3b2428, "ax", %progbits
@@ -286880,6 +287612,7 @@ text_sub_3b37f8:
 
 /* VA 0x003b3958, file offset 0x2b3958. */
 .section .text.text_sub_3b3958, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b3958
 .type text_sub_3b3958, %function
 text_sub_3b3958:
@@ -286931,6 +287664,7 @@ text_sub_3b3958:
     .inst 0xea000261 @ b	0x3b4398
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_3b3958, . - text_sub_3b3958
+#endif
 
 /* VA 0x003b3a14, file offset 0x2b3a14. */
 .section .text.text_sub_3b3a14, "ax", %progbits
@@ -287983,6 +288717,7 @@ text_sub_3b4ab4:
 
 /* VA 0x003b4ac8, file offset 0x2b4ac8. */
 .section .text.text_sub_3b4ac8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b4ac8
 .type text_sub_3b4ac8, %function
 text_sub_3b4ac8:
@@ -287995,6 +288730,7 @@ text_sub_3b4ac8:
     .inst 0x18800006 @ stmne	r0, {r1, r2}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3b4ac8, . - text_sub_3b4ac8
+#endif
 
 /* VA 0x003b4ae8, file offset 0x2b4ae8. */
 .section .text.text_sub_3b4ae8, "ax", %progbits
@@ -289286,6 +290022,7 @@ text_sub_3af260:
 
 /* VA 0x003af66c, file offset 0x2af66c. */
 .section .text.text_sub_3af66c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3af66c
 .type text_sub_3af66c, %function
 text_sub_3af66c:
@@ -289299,6 +290036,7 @@ text_sub_3af66c:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061bd5c
 .size text_sub_3af66c, . - text_sub_3af66c
+#endif
 
 /* VA 0x003b02bc, file offset 0x2b02bc. */
 .section .text.text_sub_3b02bc, "ax", %progbits
@@ -289425,6 +290163,7 @@ text_sub_3b5ff4:
 
 /* VA 0x003b6010, file offset 0x2b6010. */
 .section .text.text_sub_3b6010, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b6010
 .type text_sub_3b6010, %function
 text_sub_3b6010:
@@ -289445,6 +290184,7 @@ text_sub_3b6010:
     .inst 0xe5801004 @ str	r1, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3b6010, . - text_sub_3b6010
+#endif
 
 /* VA 0x003b6050, file offset 0x2b6050. */
 .section .text.text_sub_3b6050, "ax", %progbits
@@ -289599,6 +290339,7 @@ text_sub_3b6170:
 
 /* VA 0x003b62c4, file offset 0x2b62c4. */
 .section .text.text_sub_3b62c4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b62c4
 .type text_sub_3b62c4, %function
 text_sub_3b62c4:
@@ -289610,9 +290351,11 @@ text_sub_3b62c4:
     .inst 0xe580100c @ str	r1, [r0, #12]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3b62c4, . - text_sub_3b62c4
+#endif
 
 /* VA 0x003b62e0, file offset 0x2b62e0. */
 .section .text.text_sub_3b62e0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b62e0
 .type text_sub_3b62e0, %function
 text_sub_3b62e0:
@@ -289632,6 +290375,7 @@ text_sub_3b62e0:
     .inst 0xe580100c @ str	r1, [r0, #12]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3b62e0, . - text_sub_3b62e0
+#endif
 
 /* VA 0x003b631c, file offset 0x2b631c. */
 .section .text.text_sub_3b631c, "ax", %progbits
@@ -289933,6 +290677,7 @@ text_sub_3b6664:
 
 /* VA 0x003b66a8, file offset 0x2b66a8. */
 .section .text.text_sub_3b66a8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b66a8
 .type text_sub_3b66a8, %function
 text_sub_3b66a8:
@@ -289944,6 +290689,7 @@ text_sub_3b66a8:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061be88
 .size text_sub_3b66a8, . - text_sub_3b66a8
+#endif
 
 /* VA 0x003b66e4, file offset 0x2b66e4. */
 .section .text.text_sub_3b66e4, "ax", %progbits
@@ -290145,6 +290891,7 @@ text_sub_3b6894:
 
 /* VA 0x003b68d8, file offset 0x2b68d8. */
 .section .text.text_sub_3b68d8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b68d8
 .type text_sub_3b68d8, %function
 text_sub_3b68d8:
@@ -290156,6 +290903,7 @@ text_sub_3b68d8:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061bee0
 .size text_sub_3b68d8, . - text_sub_3b68d8
+#endif
 
 /* VA 0x003b6914, file offset 0x2b6914. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -291149,6 +291897,7 @@ text_sub_3b7404:
 
 /* VA 0x003b76e0, file offset 0x2b76e0. */
 .section .text.text_sub_3b76e0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b76e0
 .type text_sub_3b76e0, %function
 text_sub_3b76e0:
@@ -291166,6 +291915,7 @@ text_sub_3b76e0:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0066b594
 .size text_sub_3b76e0, . - text_sub_3b76e0
+#endif
 
 /* VA 0x003b7714, file offset 0x2b7714. */
 .section .text.text_sub_3b7714, "ax", %progbits
@@ -291996,6 +292746,7 @@ text_sub_3b8340:
 
 /* VA 0x003b8818, file offset 0x2b8818. */
 .section .text.text_sub_3b8818, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b8818
 .type text_sub_3b8818, %function
 text_sub_3b8818:
@@ -292011,6 +292762,7 @@ text_sub_3b8818:
     .word 0x0066e56c
     .word 0x005d3130
 .size text_sub_3b8818, . - text_sub_3b8818
+#endif
 
 /* VA 0x003b8844, file offset 0x2b8844. */
 .section .text.text_sub_3b8844, "ax", %progbits
@@ -292640,6 +293392,7 @@ text_sub_3b924c:
 
 /* VA 0x003b94dc, file offset 0x2b94dc. */
 .section .text.text_sub_3b94dc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b94dc
 .type text_sub_3b94dc, %function
 text_sub_3b94dc:
@@ -292658,6 +293411,7 @@ text_sub_3b94dc:
     .inst 0xe28dd008 @ add	sp, sp, #8
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3b94dc, . - text_sub_3b94dc
+#endif
 
 /* VA 0x003b9514, file offset 0x2b9514. */
 .section .text.text_gfl2_imagedb_imagedbaccessor_estimateremainpicturenum_3b9514, "ax", %progbits
@@ -292975,6 +293729,7 @@ text_sub_3b61dc:
 
 /* VA 0x003b6294, file offset 0x2b6294. */
 .section .text.text_sub_3b6294, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b6294
 .type text_sub_3b6294, %function
 text_sub_3b6294:
@@ -292983,6 +293738,7 @@ text_sub_3b6294:
     .inst 0xe5802044 @ str	r2, [r0, #68]	; 0x44
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3b6294, . - text_sub_3b6294
+#endif
 
 /* VA 0x003b62a4, file offset 0x2b62a4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -294940,6 +295696,7 @@ text_sub_3bb720:
 
 /* VA 0x003bbb14, file offset 0x2bbb14. */
 .section .text.text_sub_3bbb14, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3bbb14
 .type text_sub_3bbb14, %function
 text_sub_3bbb14:
@@ -294951,6 +295708,7 @@ text_sub_3bbb14:
     .inst 0xe5c0c02c @ strb	ip, [r0, #44]	; 0x2c
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3bbb14, . - text_sub_3bbb14
+#endif
 
 /* VA 0x003bbbd0, file offset 0x2bbbd0. */
 .section .text.text_sub_3bbbd0, "ax", %progbits
@@ -295228,6 +295986,7 @@ text_sub_3bbdcc:
 
 /* VA 0x003bbe60, file offset 0x2bbe60. */
 .section .text.text_sub_3bbe60, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3bbe60
 .type text_sub_3bbe60, %function
 text_sub_3bbe60:
@@ -295247,6 +296006,7 @@ text_sub_3bbe60:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0060f2ac
 .size text_sub_3bbe60, . - text_sub_3bbe60
+#endif
 
 /* VA 0x003bbe9c, file offset 0x2bbe9c. */
 .section .text.text_sub_3bbe9c, "ax", %progbits
@@ -295623,6 +296383,7 @@ text_sub_3bc448:
 
 /* VA 0x003bc458, file offset 0x2bc458. */
 .section .text.text_sub_3bc458, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3bc458
 .type text_sub_3bc458, %function
 text_sub_3bc458:
@@ -295642,9 +296403,11 @@ text_sub_3bc458:
     .inst 0x21c010b0 @ strhcs	r1, [r0]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3bc458, . - text_sub_3bc458
+#endif
 
 /* VA 0x003bc494, file offset 0x2bc494. */
 .section .text.text_sub_3bc494, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3bc494
 .type text_sub_3bc494, %function
 text_sub_3bc494:
@@ -295658,9 +296421,11 @@ text_sub_3bc494:
     .inst 0x21c010b0 @ strhcs	r1, [r0]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3bc494, . - text_sub_3bc494
+#endif
 
 /* VA 0x003bc808, file offset 0x2bc808. */
 .section .text.text_sub_3bc808, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3bc808
 .type text_sub_3bc808, %function
 text_sub_3bc808:
@@ -295670,6 +296435,7 @@ text_sub_3bc808:
     .inst 0xe5c0c028 @ strb	ip, [r0, #40]	; 0x28
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3bc808, . - text_sub_3bc808
+#endif
 
 /* VA 0x003bc8ac, file offset 0x2bc8ac. */
 .section .text.text_sub_3bc8ac, "ax", %progbits
@@ -297059,6 +297825,7 @@ text_print_itemmessage_itemmessage_3be5c0:
 
 /* VA 0x003be618, file offset 0x2be618. */
 .section .text.text_print_itemmessage_itemmessage_3be618, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_print_itemmessage_itemmessage_3be618
 .type text_print_itemmessage_itemmessage_3be618, %function
 text_print_itemmessage_itemmessage_3be618:
@@ -297080,6 +297847,7 @@ text_print_itemmessage_itemmessage_3be618:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0061c00c
 .size text_print_itemmessage_itemmessage_3be618, . - text_print_itemmessage_itemmessage_3be618
+#endif
 
 /* VA 0x003be65c, file offset 0x2be65c. */
 .section .text.text_sub_3be65c, "ax", %progbits
@@ -300656,6 +301424,7 @@ text_print_wordset_registerpokemonsnameortamago_3c1f70:
 
 /* VA 0x003c234c, file offset 0x2c234c. */
 .section .text.text_print_wordset_expand_3c234c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_print_wordset_expand_3c234c
 .type text_print_wordset_expand_3c234c, %function
 text_print_wordset_expand_3c234c:
@@ -300677,6 +301446,7 @@ text_print_wordset_expand_3c234c:
     .inst 0xe3a03000 @ mov	r3, #0
     .inst 0xeafff972 @ b	0x3c095c
 .size text_print_wordset_expand_3c234c, . - text_print_wordset_expand_3c234c
+#endif
 
 /* VA 0x003c2390, file offset 0x2c2390. */
 .section .text.text_print_wordset_wordset_3c2390, "ax", %progbits
@@ -301446,6 +302216,7 @@ text_sub_3c320c:
 
 /* VA 0x003c3284, file offset 0x2c3284. */
 .section .text.text_sub_3c3284, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3c3284
 .type text_sub_3c3284, %function
 text_sub_3c3284:
@@ -301492,6 +302263,7 @@ text_sub_3c3284:
     .inst 0xe584001c @ str	r0, [r4, #28]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3c3284, . - text_sub_3c3284
+#endif
 
 /* VA 0x003c33a0, file offset 0x2c33a0. */
 .section .text.text_sub_3c33a0, "ax", %progbits
@@ -302067,6 +302839,7 @@ text_sub_3c3de8:
 
 /* VA 0x003c3dfc, file offset 0x2c3dfc. */
 .section .text.text_sub_3c3dfc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3c3dfc
 .type text_sub_3c3dfc, %function
 text_sub_3c3dfc:
@@ -302074,6 +302847,7 @@ text_sub_3c3dfc:
     .inst 0xe1c021f0 @ strd	r2, [r0, #16]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3c3dfc, . - text_sub_3c3dfc
+#endif
 
 /* VA 0x003c3e0c, file offset 0x2c3e0c. */
 .section .text.text_sub_3c3e0c, "ax", %progbits
@@ -302183,6 +302957,7 @@ text_sub_3c3e0c:
 
 /* VA 0x003c406c, file offset 0x2c406c. */
 .section .text.text_sub_3c406c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3c406c
 .type text_sub_3c406c, %function
 text_sub_3c406c:
@@ -302201,6 +302976,7 @@ text_sub_3c406c:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061c098
 .size text_sub_3c406c, . - text_sub_3c406c
+#endif
 
 /* VA 0x003c40a4, file offset 0x2c40a4. */
 .section .text.text_sub_3c40a4, "ax", %progbits
@@ -302637,6 +303413,7 @@ text_sub_3c43fc:
 
 /* VA 0x003c4434, file offset 0x2c4434. */
 .section .text.text_sub_3c4434, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3c4434
 .type text_sub_3c4434, %function
 text_sub_3c4434:
@@ -302654,6 +303431,7 @@ text_sub_3c4434:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061c0d8
 .size text_sub_3c4434, . - text_sub_3c4434
+#endif
 
 /* VA 0x003c4468, file offset 0x2c4468. */
 .section .text.text_sub_3c4468, "ax", %progbits
@@ -304411,6 +305189,7 @@ text_sub_3c8394:
 
 /* VA 0x003c8888, file offset 0x2c8888. */
 .section .text.text_sub_3c8888, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3c8888
 .type text_sub_3c8888, %function
 text_sub_3c8888:
@@ -304436,6 +305215,7 @@ text_sub_3c8888:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3c8888, . - text_sub_3c8888
+#endif
 
 /* VA 0x003c88dc, file offset 0x2c88dc. */
 .section .text.text_sub_3c88dc, "ax", %progbits
@@ -304546,6 +305326,7 @@ text_sub_3c897c:
 
 /* VA 0x003c8a34, file offset 0x2c8a34. */
 .section .text.text_sub_3c8a34, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3c8a34
 .type text_sub_3c8a34, %function
 text_sub_3c8a34:
@@ -304568,6 +305349,7 @@ text_sub_3c8a34:
     .inst 0xe20000ff @ and	r0, r0, #255	; 0xff
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3c8a34, . - text_sub_3c8a34
+#endif
 
 /* VA 0x003c8ad4, file offset 0x2c8ad4. */
 .section .text.text_sub_3c8ad4, "ax", %progbits
@@ -305166,6 +305948,7 @@ text_sub_3c9288:
 
 /* VA 0x003c9310, file offset 0x2c9310. */
 .section .text.text_sub_3c9310, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3c9310
 .type text_sub_3c9310, %function
 text_sub_3c9310:
@@ -305174,6 +305957,7 @@ text_sub_3c9310:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3c9310, . - text_sub_3c9310
+#endif
 
 /* VA 0x003c9320, file offset 0x2c9320. */
 .section .text.text_sub_3c9320, "ax", %progbits
@@ -305361,6 +306145,7 @@ text_sub_3c9594:
 
 /* VA 0x003c95d4, file offset 0x2c95d4. */
 .section .text.text_sub_3c95d4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3c95d4
 .type text_sub_3c95d4, %function
 text_sub_3c95d4:
@@ -305369,6 +306154,7 @@ text_sub_3c95d4:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3c95d4, . - text_sub_3c95d4
+#endif
 
 /* VA 0x003c95e4, file offset 0x2c95e4. */
 .section .text.text_sub_3c95e4, "ax", %progbits
@@ -306392,6 +307178,7 @@ text_sub_3ca468:
 
 /* VA 0x003ca650, file offset 0x2ca650. */
 .section .text.text_sub_3ca650, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3ca650
 .type text_sub_3ca650, %function
 text_sub_3ca650:
@@ -306400,6 +307187,7 @@ text_sub_3ca650:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3ca650, . - text_sub_3ca650
+#endif
 
 /* VA 0x003ca660, file offset 0x2ca660. */
 .section .text.text_sub_3ca660, "ax", %progbits
@@ -307216,6 +308004,7 @@ text_sub_3cb1ec:
 
 /* VA 0x003cb254, file offset 0x2cb254. */
 .section .text.text_sub_3cb254, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3cb254
 .type text_sub_3cb254, %function
 text_sub_3cb254:
@@ -307224,6 +308013,7 @@ text_sub_3cb254:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3cb254, . - text_sub_3cb254
+#endif
 
 /* VA 0x003cb67c, file offset 0x2cb67c. */
 .section .text.text_sub_3cb67c, "ax", %progbits
@@ -307594,6 +308384,7 @@ text_sub_3cc3b8:
 
 /* VA 0x003cc4fc, file offset 0x2cc4fc. */
 .section .text.text_sub_3cc4fc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3cc4fc
 .type text_sub_3cc4fc, %function
 text_sub_3cc4fc:
@@ -307602,6 +308393,7 @@ text_sub_3cc4fc:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3cc4fc, . - text_sub_3cc4fc
+#endif
 
 /* VA 0x003cc50c, file offset 0x2cc50c. */
 .section .text.text_sub_3cc50c, "ax", %progbits
@@ -309172,6 +309964,7 @@ text_netapp_nbr_nbrnet_sendmultiselect_3cefb4:
 
 /* VA 0x003ceff4, file offset 0x2ceff4. */
 .section .text.text_netapp_nbr_nbrnet_getconnectionnum_3ceff4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapp_nbr_nbrnet_getconnectionnum_3ceff4
 .type text_netapp_nbr_nbrnet_getconnectionnum_3ceff4, %function
 text_netapp_nbr_nbrnet_getconnectionnum_3ceff4:
@@ -309181,6 +309974,7 @@ text_netapp_nbr_nbrnet_getconnectionnum_3ceff4:
     .inst 0xe20000ff @ and	r0, r0, #255	; 0xff
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_netapp_nbr_nbrnet_getconnectionnum_3ceff4, . - text_netapp_nbr_nbrnet_getconnectionnum_3ceff4
+#endif
 
 /* VA 0x003cf008, file offset 0x2cf008. */
 .section .text.text_sub_3cf008, "ax", %progbits
@@ -309523,6 +310317,7 @@ text_netapp_nbr_nbrnet_addrecvpacketenablecommand_3cf3b4:
 
 /* VA 0x003cf3f4, file offset 0x2cf3f4. */
 .section .text.text_netapp_nbr_nbrnet_update_3cf3f4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapp_nbr_nbrnet_update_3cf3f4
 .type text_netapp_nbr_nbrnet_update_3cf3f4, %function
 text_netapp_nbr_nbrnet_update_3cf3f4:
@@ -309541,6 +310336,7 @@ text_netapp_nbr_nbrnet_update_3cf3f4:
     .inst 0xea001674 @ b	0x3d4dfc
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_netapp_nbr_nbrnet_update_3cf3f4, . - text_netapp_nbr_nbrnet_update_3cf3f4
+#endif
 
 /* VA 0x003cf42c, file offset 0x2cf42c. */
 .section .text.text_netapp_nbr_nbrnet_sendend_3cf42c, "ax", %progbits
@@ -311221,6 +312017,7 @@ text_sub_3d18b0:
 
 /* VA 0x003d1978, file offset 0x2d1978. */
 .section .text.text_netlib_nijinetworksystem_terminatenetwork_3d1978, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_nijinetworksystem_terminatenetwork_3d1978
 .type text_netlib_nijinetworksystem_terminatenetwork_3d1978, %function
 text_netlib_nijinetworksystem_terminatenetwork_3d1978:
@@ -311240,6 +312037,7 @@ text_netlib_nijinetworksystem_terminatenetwork_3d1978:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0063e68c
 .size text_netlib_nijinetworksystem_terminatenetwork_3d1978, . - text_netlib_nijinetworksystem_terminatenetwork_3d1978
+#endif
 
 /* VA 0x003d19c8, file offset 0x2d19c8. */
 .section .text.text_sub_3d19c8, "ax", %progbits
@@ -311903,6 +312701,7 @@ text_netlib_nijinetworksystem_reloadliverecsender_3d2700:
 
 /* VA 0x003d2730, file offset 0x2d2730. */
 .section .text.text_netlib_nijinetworksystem_restartbeaconsystem_3d2730, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_nijinetworksystem_restartbeaconsystem_3d2730
 .type text_netlib_nijinetworksystem_restartbeaconsystem_3d2730, %function
 text_netlib_nijinetworksystem_restartbeaconsystem_3d2730:
@@ -311926,6 +312725,7 @@ text_netlib_nijinetworksystem_restartbeaconsystem_3d2730:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0063e68c
 .size text_netlib_nijinetworksystem_restartbeaconsystem_3d2730, . - text_netlib_nijinetworksystem_restartbeaconsystem_3d2730
+#endif
 
 /* VA 0x003d277c, file offset 0x2d277c. */
 .section .text.text_netlib_nijinetworksystem_initializewifinetwork_3d277c, "ax", %progbits
@@ -312172,6 +312972,7 @@ text_sub_3d2b7c:
 
 /* VA 0x003d3010, file offset 0x2d3010. */
 .section .text.text_netlib_p2p_p2psyncsave_p2psyncsave_3d3010, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_p2p_p2psyncsave_p2psyncsave_3d3010
 .type text_netlib_p2p_p2psyncsave_p2psyncsave_3d3010, %function
 text_netlib_p2p_p2psyncsave_p2psyncsave_3d3010:
@@ -312208,6 +313009,7 @@ text_netlib_p2p_p2psyncsave_p2psyncsave_3d3010:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_netlib_p2p_p2psyncsave_p2psyncsave_3d3010, . - text_netlib_p2p_p2psyncsave_p2psyncsave_3d3010
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x003d3090, file offset 0x2d3090. */
@@ -313651,6 +314453,7 @@ text_netlib_p2p_nexratingclient_registratingclientlistener_3d4794:
 
 /* VA 0x003d4808, file offset 0x2d4808. */
 .section .text.text_netlib_p2p_nexratingclient_unregistratingclientlistener_3d4808, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_p2p_nexratingclient_unregistratingclientlistener_3d4808
 .type text_netlib_p2p_nexratingclient_unregistratingclientlistener_3d4808, %function
 text_netlib_p2p_nexratingclient_unregistratingclientlistener_3d4808:
@@ -313672,6 +314475,7 @@ text_netlib_p2p_nexratingclient_unregistratingclientlistener_3d4808:
     .inst 0x05802010 @ streq	r2, [r0, #16]
     .inst 0xe12fff1e @ bx	lr
 .size text_netlib_p2p_nexratingclient_unregistratingclientlistener_3d4808, . - text_netlib_p2p_nexratingclient_unregistratingclientlistener_3d4808
+#endif
 
 /* VA 0x003d484c, file offset 0x2d484c. */
 .section .text.text_sub_3d484c, "ax", %progbits
@@ -314832,6 +315636,7 @@ text_netlib_p2p_p2pconnectionmanager_istimingend_3d6250:
 
 /* VA 0x003d6280, file offset 0x2d6280. */
 .section .text.text_netlib_p2p_p2pconnectionmanager_timingstart_3d6280, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_p2p_p2pconnectionmanager_timingstart_3d6280
 .type text_netlib_p2p_p2pconnectionmanager_timingstart_3d6280, %function
 text_netlib_p2p_p2pconnectionmanager_timingstart_3d6280:
@@ -314849,6 +315654,7 @@ text_netlib_p2p_p2pconnectionmanager_timingstart_3d6280:
     .inst 0xeafff224 @ b	0x3d2b44
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_netlib_p2p_p2pconnectionmanager_timingstart_3d6280, . - text_netlib_p2p_p2pconnectionmanager_timingstart_3d6280
+#endif
 
 /* VA 0x003d62b4, file offset 0x2d62b4. */
 .section .text.text_netlib_p2p_p2pconnectionmanager_connectstart_3d62b4, "ax", %progbits
@@ -315241,6 +316047,7 @@ text_netlib_p2p_p2pconnectionmanager_isconnectsuccess_3d6874:
 
 /* VA 0x003d6ba4, file offset 0x2d6ba4. */
 .section .text.text_netlib_p2p_p2pconnectionmanager_isdisconnectsuccess_3d6ba4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_p2p_p2pconnectionmanager_isdisconnectsuccess_3d6ba4
 .type text_netlib_p2p_p2pconnectionmanager_isdisconnectsuccess_3d6ba4, %function
 text_netlib_p2p_p2pconnectionmanager_isdisconnectsuccess_3d6ba4:
@@ -315252,6 +316059,7 @@ text_netlib_p2p_p2pconnectionmanager_isdisconnectsuccess_3d6ba4:
     .inst 0x13a00000 @ movne	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_netlib_p2p_p2pconnectionmanager_isdisconnectsuccess_3d6ba4, . - text_netlib_p2p_p2pconnectionmanager_isdisconnectsuccess_3d6ba4
+#endif
 
 /* VA 0x003d6bc0, file offset 0x2d6bc0. */
 .section .text.text_netapp_nbr_nbrnet_isvalidationcheckok_3d6bc0, "ax", %progbits
@@ -316080,6 +316888,7 @@ text_sub_3d793c:
 
 /* VA 0x003d80d8, file offset 0x2d80d8. */
 .section .text.text_sub_3d80d8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3d80d8
 .type text_sub_3d80d8, %function
 text_sub_3d80d8:
@@ -316101,6 +316910,7 @@ text_sub_3d80d8:
     .inst 0xe28dd018 @ add	sp, sp, #24
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_3d80d8, . - text_sub_3d80d8
+#endif
 
 /* VA 0x003d820c, file offset 0x2d820c. */
 .section .text.text_netlib_pgl_pglconnector_cancelconnecting_3d820c, "ax", %progbits
@@ -316611,6 +317421,7 @@ text_sub_3d9924:
 
 /* VA 0x003d9998, file offset 0x2d9998. */
 .section .text.text_sub_3d9998, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3d9998
 .type text_sub_3d9998, %function
 text_sub_3d9998:
@@ -316632,6 +317443,7 @@ text_sub_3d9998:
     .inst 0x0580201c @ streq	r2, [r0, #28]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3d9998, . - text_sub_3d9998
+#endif
 
 /* VA 0x003d99dc, file offset 0x2d99dc. */
 .section .text.text_sub_3d99dc, "ax", %progbits
@@ -321237,6 +322049,7 @@ text_netlib_error_nijinetworkerrordialogstatus_resetnetworkerrordialogevent_3dfa
 
 /* VA 0x003dfacc, file offset 0x2dfacc. */
 .section .text.text_sub_3dfacc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfacc
 .type text_sub_3dfacc, %function
 text_sub_3dfacc:
@@ -321249,9 +322062,11 @@ text_sub_3dfacc:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe5e @ b	0x3df468
 .size text_sub_3dfacc, . - text_sub_3dfacc
+#endif
 
 /* VA 0x003dfaec, file offset 0x2dfaec. */
 .section .text.text_sub_3dfaec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfaec
 .type text_sub_3dfaec, %function
 text_sub_3dfaec:
@@ -321264,9 +322079,11 @@ text_sub_3dfaec:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe56 @ b	0x3df468
 .size text_sub_3dfaec, . - text_sub_3dfaec
+#endif
 
 /* VA 0x003dfb0c, file offset 0x2dfb0c. */
 .section .text.text_sub_3dfb0c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfb0c
 .type text_sub_3dfb0c, %function
 text_sub_3dfb0c:
@@ -321280,9 +322097,11 @@ text_sub_3dfb0c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe4d @ b	0x3df468
 .size text_sub_3dfb0c, . - text_sub_3dfb0c
+#endif
 
 /* VA 0x003dfb30, file offset 0x2dfb30. */
 .section .text.text_sub_3dfb30, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfb30
 .type text_sub_3dfb30, %function
 text_sub_3dfb30:
@@ -321296,9 +322115,11 @@ text_sub_3dfb30:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe44 @ b	0x3df468
 .size text_sub_3dfb30, . - text_sub_3dfb30
+#endif
 
 /* VA 0x003dfb54, file offset 0x2dfb54. */
 .section .text.text_sub_3dfb54, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfb54
 .type text_sub_3dfb54, %function
 text_sub_3dfb54:
@@ -321311,9 +322132,11 @@ text_sub_3dfb54:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe3c @ b	0x3df468
 .size text_sub_3dfb54, . - text_sub_3dfb54
+#endif
 
 /* VA 0x003dfb74, file offset 0x2dfb74. */
 .section .text.text_sub_3dfb74, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfb74
 .type text_sub_3dfb74, %function
 text_sub_3dfb74:
@@ -321327,9 +322150,11 @@ text_sub_3dfb74:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe33 @ b	0x3df468
 .size text_sub_3dfb74, . - text_sub_3dfb74
+#endif
 
 /* VA 0x003dfb98, file offset 0x2dfb98. */
 .section .text.text_sub_3dfb98, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfb98
 .type text_sub_3dfb98, %function
 text_sub_3dfb98:
@@ -321343,9 +322168,11 @@ text_sub_3dfb98:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe2a @ b	0x3df468
 .size text_sub_3dfb98, . - text_sub_3dfb98
+#endif
 
 /* VA 0x003dfbbc, file offset 0x2dfbbc. */
 .section .text.text_sub_3dfbbc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfbbc
 .type text_sub_3dfbbc, %function
 text_sub_3dfbbc:
@@ -321359,9 +322186,11 @@ text_sub_3dfbbc:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe21 @ b	0x3df468
 .size text_sub_3dfbbc, . - text_sub_3dfbbc
+#endif
 
 /* VA 0x003dfbe0, file offset 0x2dfbe0. */
 .section .text.text_sub_3dfbe0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfbe0
 .type text_sub_3dfbe0, %function
 text_sub_3dfbe0:
@@ -321375,9 +322204,11 @@ text_sub_3dfbe0:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe18 @ b	0x3df468
 .size text_sub_3dfbe0, . - text_sub_3dfbe0
+#endif
 
 /* VA 0x003dfc04, file offset 0x2dfc04. */
 .section .text.text_sub_3dfc04, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfc04
 .type text_sub_3dfc04, %function
 text_sub_3dfc04:
@@ -321391,9 +322222,11 @@ text_sub_3dfc04:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe0f @ b	0x3df468
 .size text_sub_3dfc04, . - text_sub_3dfc04
+#endif
 
 /* VA 0x003dfc28, file offset 0x2dfc28. */
 .section .text.text_sub_3dfc28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfc28
 .type text_sub_3dfc28, %function
 text_sub_3dfc28:
@@ -321407,9 +322240,11 @@ text_sub_3dfc28:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffe06 @ b	0x3df468
 .size text_sub_3dfc28, . - text_sub_3dfc28
+#endif
 
 /* VA 0x003dfc4c, file offset 0x2dfc4c. */
 .section .text.text_sub_3dfc4c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfc4c
 .type text_sub_3dfc4c, %function
 text_sub_3dfc4c:
@@ -321423,9 +322258,11 @@ text_sub_3dfc4c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffdfd @ b	0x3df468
 .size text_sub_3dfc4c, . - text_sub_3dfc4c
+#endif
 
 /* VA 0x003dfc70, file offset 0x2dfc70. */
 .section .text.text_sub_3dfc70, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfc70
 .type text_sub_3dfc70, %function
 text_sub_3dfc70:
@@ -321439,9 +322276,11 @@ text_sub_3dfc70:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffdf4 @ b	0x3df468
 .size text_sub_3dfc70, . - text_sub_3dfc70
+#endif
 
 /* VA 0x003dfc94, file offset 0x2dfc94. */
 .section .text.text_sub_3dfc94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dfc94
 .type text_sub_3dfc94, %function
 text_sub_3dfc94:
@@ -321455,6 +322294,7 @@ text_sub_3dfc94:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffdeb @ b	0x3df468
 .size text_sub_3dfc94, . - text_sub_3dfc94
+#endif
 
 /* VA 0x003dfcb8, file offset 0x2dfcb8. */
 .section .text.text_sub_3dfcb8, "ax", %progbits
@@ -323094,6 +323934,7 @@ text_sub_3e2108:
 
 /* VA 0x003e2264, file offset 0x2e2264. */
 .section .text.text_sub_3e2264, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3e2264
 .type text_sub_3e2264, %function
 text_sub_3e2264:
@@ -323109,6 +323950,7 @@ text_sub_3e2264:
     .inst 0xea00981c @ b	0x408300
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_3e2264, . - text_sub_3e2264
+#endif
 
 /* VA 0x003e2290, file offset 0x2e2290. */
 .section .text.text_sub_3e2290, "ax", %progbits
@@ -323955,6 +324797,7 @@ text_sub_3e319c:
 
 /* VA 0x003e31d8, file offset 0x2e31d8. */
 .section .text.text_sub_3e31d8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3e31d8
 .type text_sub_3e31d8, %function
 text_sub_3e31d8:
@@ -323973,6 +324816,7 @@ text_sub_3e31d8:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0061ca08
 .size text_sub_3e31d8, . - text_sub_3e31d8
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x003e3210, file offset 0x2e3210. */
@@ -324381,6 +325225,7 @@ text_sub_3e3d8c:
 
 /* VA 0x003e3e08, file offset 0x2e3e08. */
 .section .text.text_sub_3e3e08, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3e3e08
 .type text_sub_3e3e08, %function
 text_sub_3e3e08:
@@ -324413,6 +325258,7 @@ text_sub_3e3e08:
     .inst 0xeafd9ef9 @ b	0x34ba5c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_3e3e08, . - text_sub_3e3e08
+#endif
 
 /* VA 0x003e3f68, file offset 0x2e3f68. */
 .section .text.text_system_motionblur_renderoff_3e3f68, "ax", %progbits
@@ -326101,6 +326947,7 @@ text_sub_3e5e2c:
 
 /* VA 0x003e5ea4, file offset 0x2e5ea4. */
 .section .text.text_sub_3e5ea4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3e5ea4
 .type text_sub_3e5ea4, %function
 text_sub_3e5ea4:
@@ -326126,6 +326973,7 @@ text_sub_3e5ea4:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3e5ea4, . - text_sub_3e5ea4
+#endif
 
 /* VA 0x003e5ef8, file offset 0x2e5ef8. */
 .section .text.text_sub_3e5ef8, "ax", %progbits
@@ -326271,6 +327119,7 @@ text_sub_3e6038:
 
 /* VA 0x003e6084, file offset 0x2e6084. */
 .section .text.text_system_systemeventmanager_registsystemeventlistener_3e6084, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_system_systemeventmanager_registsystemeventlistener_3e6084
 .type text_system_systemeventmanager_registsystemeventlistener_3e6084, %function
 text_system_systemeventmanager_registsystemeventlistener_3e6084:
@@ -326305,9 +327154,11 @@ text_system_systemeventmanager_registsystemeventlistener_3e6084:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaf4858c @ b	0x107730
 .size text_system_systemeventmanager_registsystemeventlistener_3e6084, . - text_system_systemeventmanager_registsystemeventlistener_3e6084
+#endif
 
 /* VA 0x003e60fc, file offset 0x2e60fc. */
 .section .text.text_system_systemeventmanager_removesystemeventlistener_3e60fc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_system_systemeventmanager_removesystemeventlistener_3e60fc
 .type text_system_systemeventmanager_removesystemeventlistener_3e60fc, %function
 text_system_systemeventmanager_removesystemeventlistener_3e60fc:
@@ -326335,6 +327186,7 @@ text_system_systemeventmanager_removesystemeventlistener_3e60fc:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaf48575 @ b	0x107730
 .size text_system_systemeventmanager_removesystemeventlistener_3e60fc, . - text_system_systemeventmanager_removesystemeventlistener_3e60fc
+#endif
 
 /* VA 0x003e6158, file offset 0x2e6158. */
 .section .text.text_sub_3e6158, "ax", %progbits
@@ -328091,6 +328943,7 @@ text_system_camera_inframecamera_inframecamera_3e7f18:
 
 /* VA 0x003e7ff8, file offset 0x2e7ff8. */
 .section .text.text_system_camera_cmodelviewerinframe_addcamerayaw_3e7ff8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_system_camera_cmodelviewerinframe_addcamerayaw_3e7ff8
 .type text_system_camera_cmodelviewerinframe_addcamerayaw_3e7ff8, %function
 text_system_camera_cmodelviewerinframe_addcamerayaw_3e7ff8:
@@ -328102,6 +328955,7 @@ text_system_camera_cmodelviewerinframe_addcamerayaw_3e7ff8:
     .inst 0xed840a0a @ vstr	s0, [r4, #40]	; 0x28
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_system_camera_cmodelviewerinframe_addcamerayaw_3e7ff8, . - text_system_camera_cmodelviewerinframe_addcamerayaw_3e7ff8
+#endif
 
 /* VA 0x003e8014, file offset 0x2e8014. */
 .section .text.text_sub_3e8014, "ax", %progbits
@@ -328432,6 +329286,7 @@ text_system_camera_cmodelviewerinframe_setandinitmodel_3e8318:
 
 /* VA 0x003e8550, file offset 0x2e8550. */
 .section .text.text_system_camera_cmodelviewerinframe_resetcamerayawpitch_3e8550, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_system_camera_cmodelviewerinframe_resetcamerayawpitch_3e8550
 .type text_system_camera_cmodelviewerinframe_resetcamerayawpitch_3e8550, %function
 text_system_camera_cmodelviewerinframe_resetcamerayawpitch_3e8550:
@@ -328444,6 +329299,7 @@ text_system_camera_cmodelviewerinframe_resetcamerayawpitch_3e8550:
     .word 0x005ba794
     .word 0x00000000
 .size text_system_camera_cmodelviewerinframe_resetcamerayawpitch_3e8550, . - text_system_camera_cmodelviewerinframe_resetcamerayawpitch_3e8550
+#endif
 
 /* VA 0x003e8570, file offset 0x2e8570. */
 .section .text.text_sub_3e8570, "ax", %progbits
@@ -329828,6 +330684,7 @@ text_sub_3e7ed0:
 
 /* VA 0x003e90a0, file offset 0x2e90a0. */
 .section .text.text_sub_3e90a0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3e90a0
 .type text_sub_3e90a0, %function
 text_sub_3e90a0:
@@ -329846,6 +330703,7 @@ text_sub_3e90a0:
     .word 0x00000000
     .word 0x3f800000
 .size text_sub_3e90a0, . - text_sub_3e90a0
+#endif
 
 /* VA 0x003e90d8, file offset 0x2e90d8. */
 .section .text.text_sub_3e90d8, "ax", %progbits
@@ -329880,6 +330738,7 @@ text_sub_3e90d8:
 
 /* VA 0x003e9510, file offset 0x2e9510. */
 .section .text.text_sub_3e9510, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3e9510
 .type text_sub_3e9510, %function
 text_sub_3e9510:
@@ -329905,6 +330764,7 @@ text_sub_3e9510:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3e9510, . - text_sub_3e9510
+#endif
 
 /* VA 0x003eac3c, file offset 0x2eac3c. */
 .section .text.text_sub_3eac3c, "ax", %progbits
@@ -330920,6 +331780,7 @@ text_system_skybox_skybox_destroyparts_3ebd58:
 
 /* VA 0x003ebee4, file offset 0x2ebee4. */
 .section .text.text_system_skybox_skybox_changeskyrequest_3ebee4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_system_skybox_skybox_changeskyrequest_3ebee4
 .type text_system_skybox_skybox_changeskyrequest_3ebee4, %function
 text_system_skybox_skybox_changeskyrequest_3ebee4:
@@ -330938,6 +331799,7 @@ text_system_skybox_skybox_changeskyrequest_3ebee4:
     .inst 0xe5c01039 @ strb	r1, [r0, #57]	; 0x39
     .inst 0xe12fff1e @ bx	lr
 .size text_system_skybox_skybox_changeskyrequest_3ebee4, . - text_system_skybox_skybox_changeskyrequest_3ebee4
+#endif
 
 /* VA 0x003ebf1c, file offset 0x2ebf1c. */
 .section .text.text_system_skybox_skybox_updatecreateresource_3ebf1c, "ax", %progbits
@@ -331428,6 +332290,7 @@ text_sub_3eb198:
 
 /* VA 0x003ec9c0, file offset 0x2ec9c0. */
 .section .text.text_sub_3ec9c0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3ec9c0
 .type text_sub_3ec9c0, %function
 text_sub_3ec9c0:
@@ -331439,6 +332302,7 @@ text_sub_3ec9c0:
     .word 0x00000000
     .word 0x3f800000
 .size text_sub_3ec9c0, . - text_sub_3ec9c0
+#endif
 
 /* VA 0x003ecb1c, file offset 0x2ecb1c. */
 .section .text.text_sub_3ecb1c, "ax", %progbits
@@ -331598,6 +332462,7 @@ text_sub_3ecd38:
 
 /* VA 0x003ecdbc, file offset 0x2ecdbc. */
 .section .text.text_sub_3ecdbc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3ecdbc
 .type text_sub_3ecdbc, %function
 text_sub_3ecdbc:
@@ -331625,6 +332490,7 @@ text_sub_3ecdbc:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd80f8 @ pop	{r3, r4, r5, r6, r7, pc}
 .size text_sub_3ecdbc, . - text_sub_3ecdbc
+#endif
 
 /* VA 0x003ece68, file offset 0x2ece68. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -332135,6 +333001,7 @@ text_system_dressup_overwridedressupparamride_3ed688:
 
 /* VA 0x003ed72c, file offset 0x2ed72c. */
 .section .text.text_system_dressup_getdressupparamdefaulthero_3ed72c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_system_dressup_getdressupparamdefaulthero_3ed72c
 .type text_system_dressup_getdressupparamdefaulthero_3ed72c, %function
 text_system_dressup_getdressupparamdefaulthero_3ed72c:
@@ -332167,9 +333034,11 @@ text_system_dressup_getdressupparamdefaulthero_3ed72c:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_system_dressup_getdressupparamdefaulthero_3ed72c, . - text_system_dressup_getdressupparamdefaulthero_3ed72c
+#endif
 
 /* VA 0x003ed79c, file offset 0x2ed79c. */
 .section .text.text_system_dressup_getdressupparamdefaultheroine_3ed79c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_system_dressup_getdressupparamdefaultheroine_3ed79c
 .type text_system_dressup_getdressupparamdefaultheroine_3ed79c, %function
 text_system_dressup_getdressupparamdefaultheroine_3ed79c:
@@ -332199,9 +333068,11 @@ text_system_dressup_getdressupparamdefaultheroine_3ed79c:
     .inst 0xe1c022b4 @ strh	r2, [r0, #36]	; 0x24
     .inst 0xe12fff1e @ bx	lr
 .size text_system_dressup_getdressupparamdefaultheroine_3ed79c, . - text_system_dressup_getdressupparamdefaultheroine_3ed79c
+#endif
 
 /* VA 0x003ed800, file offset 0x2ed800. */
 .section .text.text_system_dressup_getdressupparamdefaultindispensablehero_3ed800, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_system_dressup_getdressupparamdefaultindispensablehero_3ed800
 .type text_system_dressup_getdressupparamdefaultindispensablehero_3ed800, %function
 text_system_dressup_getdressupparamdefaultindispensablehero_3ed800:
@@ -332234,9 +333105,11 @@ text_system_dressup_getdressupparamdefaultindispensablehero_3ed800:
     .inst 0xe8bd0030 @ pop	{r4, r5}
     .inst 0xe12fff1e @ bx	lr
 .size text_system_dressup_getdressupparamdefaultindispensablehero_3ed800, . - text_system_dressup_getdressupparamdefaultindispensablehero_3ed800
+#endif
 
 /* VA 0x003ed870, file offset 0x2ed870. */
 .section .text.text_system_dressup_getdressupparamdefaultindispensableheroine_3ed870, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_system_dressup_getdressupparamdefaultindispensableheroine_3ed870
 .type text_system_dressup_getdressupparamdefaultindispensableheroine_3ed870, %function
 text_system_dressup_getdressupparamdefaultindispensableheroine_3ed870:
@@ -332266,6 +333139,7 @@ text_system_dressup_getdressupparamdefaultindispensableheroine_3ed870:
     .inst 0xe1c021bc @ strh	r2, [r0, #28]
     .inst 0xe12fff1e @ bx	lr
 .size text_system_dressup_getdressupparamdefaultindispensableheroine_3ed870, . - text_system_dressup_getdressupparamdefaultindispensableheroine_3ed870
+#endif
 
 /* VA 0x003ed8d8, file offset 0x2ed8d8. */
 .section .text.text_system_getlang_3ed8d8, "ax", %progbits
@@ -332922,6 +333796,7 @@ text_sub_3ee3d8:
 
 /* VA 0x003ed4cc, file offset 0x2ed4cc. */
 .section .text.text_sub_3ed4cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3ed4cc
 .type text_sub_3ed4cc, %function
 text_sub_3ed4cc:
@@ -332980,6 +333855,7 @@ text_sub_3ed4cc:
     .inst 0xe8bd0030 @ pop	{r4, r5}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3ed4cc, . - text_sub_3ed4cc
+#endif
 
 /* VA 0x003ee438, file offset 0x2ee438. */
 .section .text.text_sub_3ee438, "ax", %progbits
@@ -334602,6 +335478,7 @@ text_gamesys_gamedata_firstsavestart_3f2b54:
 
 /* VA 0x003f2b98, file offset 0x2f2b98. */
 .section .text.text_gamesys_gamedata_getfieldcameradata_3f2b98, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gamesys_gamedata_getfieldcameradata_3f2b98
 .type text_gamesys_gamedata_getfieldcameradata_3f2b98, %function
 text_gamesys_gamedata_getfieldcameradata_3f2b98:
@@ -334610,6 +335487,7 @@ text_gamesys_gamedata_getfieldcameradata_3f2b98:
     .inst 0xec810a04 @ vstmia	r1, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_gamesys_gamedata_getfieldcameradata_3f2b98, . - text_gamesys_gamedata_getfieldcameradata_3f2b98
+#endif
 
 /* VA 0x0035eb7c, file offset 0x25eb7c. */
 .section .text.text_sub_35eb7c, "ax", %progbits
@@ -334718,6 +335596,7 @@ text_sub_3f0c18:
 
 /* VA 0x003f2ba8, file offset 0x2f2ba8. */
 .section .text.text_gamesys_gamedata_setfieldcameradata_3f2ba8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gamesys_gamedata_setfieldcameradata_3f2ba8
 .type text_gamesys_gamedata_setfieldcameradata_3f2ba8, %function
 text_gamesys_gamedata_setfieldcameradata_3f2ba8:
@@ -334726,6 +335605,7 @@ text_gamesys_gamedata_setfieldcameradata_3f2ba8:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_gamesys_gamedata_setfieldcameradata_3f2ba8, . - text_gamesys_gamedata_setfieldcameradata_3f2ba8
+#endif
 
 /* VA 0x003f2db0, file offset 0x2f2db0. */
 .section .text.text_gamesys_gamedata_repairctrsecurevalue_3f2db0, "ax", %progbits
@@ -334875,6 +335755,7 @@ text_sub_3f2fd0:
 
 /* VA 0x003f3140, file offset 0x2f3140. */
 .section .text.text_sub_3f3140, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3f3140
 .type text_sub_3f3140, %function
 text_sub_3f3140:
@@ -334884,6 +335765,7 @@ text_sub_3f3140:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeaf5d259 @ b	0x167abc
 .size text_sub_3f3140, . - text_sub_3f3140
+#endif
 
 /* VA 0x003f3154, file offset 0x2f3154. */
 .section .text.text_gamesys_gamedata_savemain_3f3154, "ax", %progbits
@@ -335207,6 +336089,7 @@ text_gamesys_gameproc_nextframemainfunc_3f3b3c:
 
 /* VA 0x003f3b58, file offset 0x2f3b58. */
 .section .text.text_gamesys_gameproc_gameproc_3f3b58, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gamesys_gameproc_gameproc_3f3b58
 .type text_gamesys_gameproc_gameproc_3f3b58, %function
 text_gamesys_gameproc_gameproc_3f3b58:
@@ -335223,6 +336106,7 @@ text_gamesys_gameproc_gameproc_3f3b58:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061ccb4
 .size text_gamesys_gameproc_gameproc_3f3b58, . - text_gamesys_gameproc_gameproc_3f3b58
+#endif
 
 /* VA 0x003f3b88, file offset 0x2f3b88. */
 .section .text.text_sub_3f3b88, "ax", %progbits
@@ -336080,6 +336964,7 @@ text_dispatch_via_vtable_4ac238:
 
 /* VA 0x004b11b4, file offset 0x3b11b4. */
 .section .text.text_dispatch_via_vtable_4b11b4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_4b11b4
 .type text_dispatch_via_vtable_4b11b4, %function
 text_dispatch_via_vtable_4b11b4:
@@ -336094,9 +336979,11 @@ text_dispatch_via_vtable_4b11b4:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_4b11b4, . - text_dispatch_via_vtable_4b11b4
+#endif
 
 /* VA 0x004b11f0, file offset 0x3b11f0. */
 .section .text.text_dispatch_via_vtable_4b11f0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_4b11f0
 .type text_dispatch_via_vtable_4b11f0, %function
 text_dispatch_via_vtable_4b11f0:
@@ -336111,6 +336998,7 @@ text_dispatch_via_vtable_4b11f0:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_4b11f0, . - text_dispatch_via_vtable_4b11f0
+#endif
 
 /* VA 0x00397220, file offset 0x297220. */
 .section .text.text_sub_397220, "ax", %progbits
@@ -339330,6 +340218,7 @@ text_sub_3f81fc:
 
 /* VA 0x003f83e4, file offset 0x2f83e4. */
 .section .text.text_sub_3f83e4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3f83e4
 .type text_sub_3f83e4, %function
 text_sub_3f83e4:
@@ -339367,9 +340256,11 @@ text_sub_3f83e4:
     .inst 0xe58051c4 @ str	r5, [r0, #452]	; 0x1c4
     .inst 0xeaffffe9 @ b	0x3f8410
 .size text_sub_3f83e4, . - text_sub_3f83e4
+#endif
 
 /* VA 0x003f847c, file offset 0x2f847c. */
 .section .text.text_sub_3f847c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3f847c
 .type text_sub_3f847c, %function
 text_sub_3f847c:
@@ -339399,6 +340290,7 @@ text_sub_3f847c:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3f847c, . - text_sub_3f847c
+#endif
 
 /* VA 0x003e2680, file offset 0x2e2680. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -339718,6 +340610,7 @@ text_sub_3f88cc:
 
 /* VA 0x003f8934, file offset 0x2f8934. */
 .section .text.text_sub_3f8934, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3f8934
 .type text_sub_3f8934, %function
 text_sub_3f8934:
@@ -339749,6 +340642,7 @@ text_sub_3f8934:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3f8934, . - text_sub_3f8934
+#endif
 
 /* VA 0x003f89a0, file offset 0x2f89a0. */
 .section .text.text_sub_3f89a0, "ax", %progbits
@@ -339929,6 +340823,7 @@ text_sub_3f8d10:
 
 /* VA 0x003f8e20, file offset 0x2f8e20. */
 .section .text.text_sub_3f8e20, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3f8e20
 .type text_sub_3f8e20, %function
 text_sub_3f8e20:
@@ -339951,6 +340846,7 @@ text_sub_3f8e20:
     .inst 0x3afffff4 @ bcc	0x3f8e38
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3f8e20, . - text_sub_3f8e20
+#endif
 
 /* VA 0x003f8e68, file offset 0x2f8e68. */
 .section .text.text_sub_3f8e68, "ax", %progbits
@@ -340227,6 +341123,7 @@ text_sub_3f9200:
 
 /* VA 0x003f9274, file offset 0x2f9274. */
 .section .text.text_sub_3f9274, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3f9274
 .type text_sub_3f9274, %function
 text_sub_3f9274:
@@ -340248,6 +341145,7 @@ text_sub_3f9274:
     .inst 0x05802028 @ streq	r2, [r0, #40]	; 0x28
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3f9274, . - text_sub_3f9274
+#endif
 
 /* VA 0x003f92b8, file offset 0x2f92b8. */
 .section .text.text_sub_3f92b8, "ax", %progbits
@@ -340733,6 +341631,7 @@ text_gflnet2_nex_nexrankingclient_deletescore_3f98a4:
 
 /* VA 0x003f99b8, file offset 0x2f99b8. */
 .section .text.text_sub_3f99b8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3f99b8
 .type text_sub_3f99b8, %function
 text_sub_3f99b8:
@@ -340757,6 +341656,7 @@ text_sub_3f99b8:
     .inst 0x3afffff3 @ bcc	0x3f99d4
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_3f99b8, . - text_sub_3f99b8
+#endif
 
 /* VA 0x003f9a08, file offset 0x2f9a08. */
 .section .text.text_gflnet2_nex_nexrankingclient_getcommondata_3f9a08, "ax", %progbits
@@ -341019,6 +341919,7 @@ text_gflnet2_nex_nexrankingclient_uploadcommondata_3f9c78:
 
 /* VA 0x003f9d9c, file offset 0x2f9d9c. */
 .section .text.text_sub_3f9d9c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3f9d9c
 .type text_sub_3f9d9c, %function
 text_sub_3f9d9c:
@@ -341048,6 +341949,7 @@ text_sub_3f9d9c:
     .inst 0xe28dd010 @ add	sp, sp, #16
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3f9d9c, . - text_sub_3f9d9c
+#endif
 
 /* VA 0x003f9e00, file offset 0x2f9e00. */
 .section .text.text_sub_3f9e00, "ax", %progbits
@@ -341604,6 +342506,7 @@ text_sub_3fa4c8:
 
 /* VA 0x003fa58c, file offset 0x2fa58c. */
 .section .text.text_gflnet2_nex_nexrankingclient_unregistrankingclientlistener_3fa58c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gflnet2_nex_nexrankingclient_unregistrankingclientlistener_3fa58c
 .type text_gflnet2_nex_nexrankingclient_unregistrankingclientlistener_3fa58c, %function
 text_gflnet2_nex_nexrankingclient_unregistrankingclientlistener_3fa58c:
@@ -341625,6 +342528,7 @@ text_gflnet2_nex_nexrankingclient_unregistrankingclientlistener_3fa58c:
     .inst 0x05802038 @ streq	r2, [r0, #56]	; 0x38
     .inst 0xe12fff1e @ bx	lr
 .size text_gflnet2_nex_nexrankingclient_unregistrankingclientlistener_3fa58c, . - text_gflnet2_nex_nexrankingclient_unregistrankingclientlistener_3fa58c
+#endif
 
 /* VA 0x003fa5d0, file offset 0x2fa5d0. */
 .section .text.text_gflnet2_nex_nexrankingclient_finalize_3fa5d0, "ax", %progbits
@@ -342104,6 +343008,7 @@ text_sub_3facd8:
 
 /* VA 0x003fadcc, file offset 0x2fadcc. */
 .section .text.text_sub_3fadcc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3fadcc
 .type text_sub_3fadcc, %function
 text_sub_3fadcc:
@@ -342128,6 +343033,7 @@ text_sub_3fadcc:
     .inst 0x3afffff3 @ bcc	0x3fade8
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_3fadcc, . - text_sub_3fadcc
+#endif
 
 /* VA 0x003fae1c, file offset 0x2fae1c. */
 .section .text.text_sub_3fae1c, "ax", %progbits
@@ -342792,6 +343698,7 @@ text_sub_3fb648:
 
 /* VA 0x003fb710, file offset 0x2fb710. */
 .section .text.text_sub_3fb710, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3fb710
 .type text_sub_3fb710, %function
 text_sub_3fb710:
@@ -342821,6 +343728,7 @@ text_sub_3fb710:
     .inst 0xe28dd010 @ add	sp, sp, #16
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3fb710, . - text_sub_3fb710
+#endif
 
 /* VA 0x003fb774, file offset 0x2fb774. */
 .section .text.text_sub_3fb774, "ax", %progbits
@@ -343286,6 +344194,7 @@ text_gflnet2_nex_nexdatastoreclient_registdatastoreclientlistener_3fbd58:
 
 /* VA 0x003fbdcc, file offset 0x2fbdcc. */
 .section .text.text_gflnet2_nex_nexdatastoreclient_unregistdatastoreclientlistener_3fbdcc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gflnet2_nex_nexdatastoreclient_unregistdatastoreclientlistener_3fbdcc
 .type text_gflnet2_nex_nexdatastoreclient_unregistdatastoreclientlistener_3fbdcc, %function
 text_gflnet2_nex_nexdatastoreclient_unregistdatastoreclientlistener_3fbdcc:
@@ -343307,6 +344216,7 @@ text_gflnet2_nex_nexdatastoreclient_unregistdatastoreclientlistener_3fbdcc:
     .inst 0x05802020 @ streq	r2, [r0, #32]
     .inst 0xe12fff1e @ bx	lr
 .size text_gflnet2_nex_nexdatastoreclient_unregistdatastoreclientlistener_3fbdcc, . - text_gflnet2_nex_nexdatastoreclient_unregistdatastoreclientlistener_3fbdcc
+#endif
 
 /* VA 0x003fbe10, file offset 0x2fbe10. */
 .section .text.text_sub_3fbe10, "ax", %progbits
@@ -344763,6 +345673,7 @@ text_sub_3fd84c:
 
 /* VA 0x003fd894, file offset 0x2fd894. */
 .section .text.text_sub_3fd894, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3fd894
 .type text_sub_3fd894, %function
 text_sub_3fd894:
@@ -344777,6 +345688,7 @@ text_sub_3fd894:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_3fd894, . - text_sub_3fd894
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x003fd8bc, file offset 0x2fd8bc. */
@@ -347473,6 +348385,7 @@ text_sub_400420:
 
 /* VA 0x004005ec, file offset 0x3005ec. */
 .section .text.text_sub_4005ec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4005ec
 .type text_sub_4005ec, %function
 text_sub_4005ec:
@@ -347483,6 +348396,7 @@ text_sub_4005ec:
     .inst 0xe5c0c085 @ strb	ip, [r0, #133]	; 0x85
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4005ec, . - text_sub_4005ec
+#endif
 
 /* VA 0x00400854, file offset 0x300854. */
 .section .text.text_sub_400854, "ax", %progbits
@@ -349250,6 +350164,7 @@ text_sub_403ca0:
 
 /* VA 0x00403cf0, file offset 0x303cf0. */
 .section .text.text_sub_403cf0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_403cf0
 .type text_sub_403cf0, %function
 text_sub_403cf0:
@@ -349278,6 +350193,7 @@ text_sub_403cf0:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_403cf0, . - text_sub_403cf0
+#endif
 
 /* VA 0x004a2c50, file offset 0x3a2c50. */
 .section .text.text_sub_4a2c50, "ax", %progbits
@@ -349759,6 +350675,7 @@ text_sub_4040bc:
 
 /* VA 0x004041c8, file offset 0x3041c8. */
 .section .text.text_sub_4041c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4041c8
 .type text_sub_4041c8, %function
 text_sub_4041c8:
@@ -349770,9 +350687,11 @@ text_sub_4041c8:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4041c8, . - text_sub_4041c8
+#endif
 
 /* VA 0x004041e4, file offset 0x3041e4. */
 .section .text.text_sub_4041e4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4041e4
 .type text_sub_4041e4, %function
 text_sub_4041e4:
@@ -349787,6 +350706,7 @@ text_sub_4041e4:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4041e4, . - text_sub_4041e4
+#endif
 
 /* VA 0x0040420c, file offset 0x30420c. */
 .section .text.text_sub_40420c, "ax", %progbits
@@ -349930,6 +350850,7 @@ text_sub_4043ac:
 
 /* VA 0x004043cc, file offset 0x3043cc. */
 .section .text.text_sub_4043cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4043cc
 .type text_sub_4043cc, %function
 text_sub_4043cc:
@@ -349949,6 +350870,7 @@ text_sub_4043cc:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061d048
 .size text_sub_4043cc, . - text_sub_4043cc
+#endif
 
 /* VA 0x00404408, file offset 0x304408. */
 .section .text.text_sub_404408, "ax", %progbits
@@ -350521,6 +351443,7 @@ text_sub_4054d0:
 
 /* VA 0x00405b68, file offset 0x305b68. */
 .section .text.text_sub_405b68, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_405b68
 .type text_sub_405b68, %function
 text_sub_405b68:
@@ -350531,6 +351454,7 @@ text_sub_405b68:
     .inst 0xe5c0c04d @ strb	ip, [r0, #77]	; 0x4d
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_405b68, . - text_sub_405b68
+#endif
 
 /* VA 0x00405b80, file offset 0x305b80. */
 .section .text.text_sub_405b80, "ax", %progbits
@@ -350900,6 +351824,7 @@ text_sub_403258:
 
 /* VA 0x00405d64, file offset 0x305d64. */
 .section .text.text_sub_405d64, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_405d64
 .type text_sub_405d64, %function
 text_sub_405d64:
@@ -350930,6 +351855,7 @@ text_sub_405d64:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061d1ac
 .size text_sub_405d64, . - text_sub_405d64
+#endif
 
 /* VA 0x00405dcc, file offset 0x305dcc. */
 .section .text.text_sub_405dcc, "ax", %progbits
@@ -351463,6 +352389,7 @@ text_sub_406c84:
 
 /* VA 0x00406cf4, file offset 0x306cf4. */
 .section .text.text_sub_406cf4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_406cf4
 .type text_sub_406cf4, %function
 text_sub_406cf4:
@@ -351487,6 +352414,7 @@ text_sub_406cf4:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_406cf4, . - text_sub_406cf4
+#endif
 
 /* VA 0x00406d44, file offset 0x306d44. */
 .section .text.text_sub_406d44, "ax", %progbits
@@ -351523,6 +352451,7 @@ text_sub_406d44:
 
 /* VA 0x00406dac, file offset 0x306dac. */
 .section .text.text_sub_406dac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_406dac
 .type text_sub_406dac, %function
 text_sub_406dac:
@@ -351546,6 +352475,7 @@ text_sub_406dac:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_406dac, . - text_sub_406dac
+#endif
 
 /* VA 0x00406df8, file offset 0x306df8. */
 .section .text.text_sub_406df8, "ax", %progbits
@@ -351721,6 +352651,7 @@ text_gflnet2_p2p_netgame_istimingend_406fb4:
 
 /* VA 0x004070b0, file offset 0x3070b0. */
 .section .text.text_gflnet2_p2p_netgame_isinitialize_4070b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gflnet2_p2p_netgame_isinitialize_4070b0
 .type text_gflnet2_p2p_netgame_isinitialize_4070b0, %function
 text_gflnet2_p2p_netgame_isinitialize_4070b0:
@@ -351738,6 +352669,7 @@ text_gflnet2_p2p_netgame_isinitialize_4070b0:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0063dce8
 .size text_gflnet2_p2p_netgame_isinitialize_4070b0, . - text_gflnet2_p2p_netgame_isinitialize_4070b0
+#endif
 
 /* VA 0x004070e4, file offset 0x3070e4. */
 .section .text.text_sub_4070e4, "ax", %progbits
@@ -352371,6 +353303,7 @@ text_indexed_lookup_dispatch_4014f0:
 
 /* VA 0x00401594, file offset 0x301594. */
 .section .text.text_sub_401594, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_401594
 .type text_sub_401594, %function
 text_sub_401594:
@@ -352394,6 +353327,7 @@ text_sub_401594:
     .inst 0xe3e00000 @ mvn	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_401594, . - text_sub_401594
+#endif
 
 /* VA 0x00401c90, file offset 0x301c90. */
 .section .text.text_sub_401c90, "ax", %progbits
@@ -353281,6 +354215,7 @@ text_sub_408704:
 
 /* VA 0x00408740, file offset 0x308740. */
 .section .text.text_sub_408740, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_408740
 .type text_sub_408740, %function
 text_sub_408740:
@@ -353305,9 +354240,11 @@ text_sub_408740:
     .inst 0xe1c100b0 @ strh	r0, [r1]
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_408740, . - text_sub_408740
+#endif
 
 /* VA 0x00408790, file offset 0x308790. */
 .section .text.text_sub_408790, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_408790
 .type text_sub_408790, %function
 text_sub_408790:
@@ -353315,6 +354252,7 @@ text_sub_408790:
     .inst 0xe1c100d8 @ ldrd	r0, [r1, #8]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_408790, . - text_sub_408790
+#endif
 
 /* VA 0x0040879c, file offset 0x30879c. */
 .section .text.text_sub_40879c, "ax", %progbits
@@ -353707,6 +354645,7 @@ text_gflnet2_boss_bossmanager_requestdatabody_40939c:
 
 /* VA 0x00409410, file offset 0x309410. */
 .section .text.text_gflnet2_boss_bossmanager_addeventlistener_409410, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gflnet2_boss_bossmanager_addeventlistener_409410
 .type text_gflnet2_boss_bossmanager_addeventlistener_409410, %function
 text_gflnet2_boss_bossmanager_addeventlistener_409410:
@@ -353735,6 +354674,7 @@ text_gflnet2_boss_bossmanager_addeventlistener_409410:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_gflnet2_boss_bossmanager_addeventlistener_409410, . - text_gflnet2_boss_bossmanager_addeventlistener_409410
+#endif
 
 /* VA 0x00409470, file offset 0x309470. */
 .section .text.text_sub_409470, "ax", %progbits
@@ -354406,6 +355346,7 @@ text_sub_409600:
 
 /* VA 0x00409754, file offset 0x309754. */
 .section .text.text_gflnet2_boss_bossmanager_removeeventlistener_409754, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gflnet2_boss_bossmanager_removeeventlistener_409754
 .type text_gflnet2_boss_bossmanager_removeeventlistener_409754, %function
 text_gflnet2_boss_bossmanager_removeeventlistener_409754:
@@ -354423,6 +355364,7 @@ text_gflnet2_boss_bossmanager_removeeventlistener_409754:
     .inst 0xe8bd0030 @ pop	{r4, r5}
     .inst 0xe12fff1e @ bx	lr
 .size text_gflnet2_boss_bossmanager_removeeventlistener_409754, . - text_gflnet2_boss_bossmanager_removeeventlistener_409754
+#endif
 
 /* VA 0x00409788, file offset 0x309788. */
 .section .text.text_gflnet2_boss_bossmanager_startdownloadfilelist_409788, "ax", %progbits
@@ -355471,6 +356413,7 @@ text_gflnet2_util_base64utility_encode_40b49c:
 
 /* VA 0x0040b5e8, file offset 0x30b5e8. */
 .section .text.text_sub_40b5e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_40b5e8
 .type text_sub_40b5e8, %function
 text_sub_40b5e8:
@@ -355489,6 +356432,7 @@ text_sub_40b5e8:
     .inst 0xa3a00000 @ movge	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_40b5e8, . - text_sub_40b5e8
+#endif
 
 /* VA 0x0040b620, file offset 0x30b620. */
 .section .text.text_sub_40b620, "ax", %progbits
@@ -356085,6 +357029,7 @@ text_sub_40bf14:
 
 /* VA 0x0040bfd0, file offset 0x30bfd0. */
 .section .text.text_sub_40bfd0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_40bfd0
 .type text_sub_40bfd0, %function
 text_sub_40bfd0:
@@ -356107,6 +357052,7 @@ text_sub_40bfd0:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0065f0f4
 .size text_sub_40bfd0, . - text_sub_40bfd0
+#endif
 
 /* VA 0x0040c018, file offset 0x30c018. */
 .section .text.text_sub_40c018, "ax", %progbits
@@ -357026,6 +357972,7 @@ text_poke_3d_model_basecamera_setrotation_40d064:
 
 /* VA 0x0040d0c8, file offset 0x30d0c8. */
 .section .text.text_poke_3d_model_basecamera_endanimation_40d0c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_model_basecamera_endanimation_40d0c8
 .type text_poke_3d_model_basecamera_endanimation_40d0c8, %function
 text_poke_3d_model_basecamera_endanimation_40d0c8:
@@ -357045,6 +357992,7 @@ text_poke_3d_model_basecamera_endanimation_40d0c8:
     .inst 0xeafd5272 @ b	0x361acc
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_poke_3d_model_basecamera_endanimation_40d0c8, . - text_poke_3d_model_basecamera_endanimation_40d0c8
+#endif
 
 /* VA 0x0040d104, file offset 0x30d104. */
 .section .text.text_poke_3d_model_basecamera_setaspectratio_40d104, "ax", %progbits
@@ -357059,6 +358007,7 @@ text_poke_3d_model_basecamera_setaspectratio_40d104:
 
 /* VA 0x0040d10c, file offset 0x30d10c. */
 .section .text.text_poke_3d_model_basecamera_setrotationquat_40d10c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_model_basecamera_setrotationquat_40d10c
 .type text_poke_3d_model_basecamera_setrotationquat_40d10c, %function
 text_poke_3d_model_basecamera_setrotationquat_40d10c:
@@ -357067,6 +358016,7 @@ text_poke_3d_model_basecamera_setrotationquat_40d10c:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_poke_3d_model_basecamera_setrotationquat_40d10c, . - text_poke_3d_model_basecamera_setrotationquat_40d10c
+#endif
 
 /* VA 0x0040d11c, file offset 0x30d11c. */
 .section .text.text_poke_3d_model_basecamera_updateanimation_40d11c, "ax", %progbits
@@ -357388,6 +358338,7 @@ text_poke_3d_model_basecamera_changeanimationglobalbyresourcenode_40d4c0:
 
 /* VA 0x0040d4e0, file offset 0x30d4e0. */
 .section .text.text_poke_3d_model_basecamera_changeanimationlocalsmoothbyresourcenode_40d4e0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_model_basecamera_changeanimationlocalsmoothbyresourcenode_40d4e0
 .type text_poke_3d_model_basecamera_changeanimationlocalsmoothbyresourcenode_40d4e0, %function
 text_poke_3d_model_basecamera_changeanimationlocalsmoothbyresourcenode_40d4e0:
@@ -357402,9 +358353,11 @@ text_poke_3d_model_basecamera_changeanimationlocalsmoothbyresourcenode_40d4e0:
     .inst 0xe2800020 @ add	r0, r0, #32
     .inst 0xeafd5170 @ b	0x361acc
 .size text_poke_3d_model_basecamera_changeanimationlocalsmoothbyresourcenode_40d4e0, . - text_poke_3d_model_basecamera_changeanimationlocalsmoothbyresourcenode_40d4e0
+#endif
 
 /* VA 0x0040d508, file offset 0x30d508. */
 .section .text.text_poke_3d_model_basecamera_changeanimationglobalsmoothbyresourcenode_40d508, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_model_basecamera_changeanimationglobalsmoothbyresourcenode_40d508
 .type text_poke_3d_model_basecamera_changeanimationglobalsmoothbyresourcenode_40d508, %function
 text_poke_3d_model_basecamera_changeanimationglobalsmoothbyresourcenode_40d508:
@@ -357419,6 +358372,7 @@ text_poke_3d_model_basecamera_changeanimationglobalsmoothbyresourcenode_40d508:
     .inst 0xe2800020 @ add	r0, r0, #32
     .inst 0xeafd5166 @ b	0x361acc
 .size text_poke_3d_model_basecamera_changeanimationglobalsmoothbyresourcenode_40d508, . - text_poke_3d_model_basecamera_changeanimationglobalsmoothbyresourcenode_40d508
+#endif
 
 /* VA 0x0040d530, file offset 0x30d530. */
 .section .text.text_poke_3d_model_basecamera_create_40d530, "ax", %progbits
@@ -357850,6 +358804,7 @@ text_sub_40e14c:
 
 /* VA 0x0040e15c, file offset 0x30e15c. */
 .section .text.text_sub_40e15c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_40e15c
 .type text_sub_40e15c, %function
 text_sub_40e15c:
@@ -357876,6 +358831,7 @@ text_sub_40e15c:
     .inst 0x3affffee @ bcc	0x40e16c
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_40e15c, . - text_sub_40e15c
+#endif
 
 /* VA 0x0040e1d0, file offset 0x30e1d0. */
 .section .text.text_sub_40e1d0, "ax", %progbits
@@ -358197,6 +359153,7 @@ text_sub_40e6d8:
 
 /* VA 0x0040e784, file offset 0x30e784. */
 .section .text.text_sub_40e784, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_40e784
 .type text_sub_40e784, %function
 text_sub_40e784:
@@ -358243,6 +359200,7 @@ text_sub_40e784:
     .inst 0xeb002443 @ bl	0x417938
     .inst 0xe8bd8ff8 @ pop	{r3, r4, r5, r6, r7, r8, r9, sl, fp, pc}
 .size text_sub_40e784, . - text_sub_40e784
+#endif
 
 /* VA 0x0040e82c, file offset 0x30e82c. */
 .section .text.text_sub_40e82c, "ax", %progbits
@@ -359187,6 +360145,7 @@ text_sub_410a1c:
 
 /* VA 0x00410b50, file offset 0x310b50. */
 .section .text.text_sub_410b50, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_410b50
 .type text_sub_410b50, %function
 text_sub_410b50:
@@ -359208,9 +360167,11 @@ text_sub_410b50:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_410b50, . - text_sub_410b50
+#endif
 
 /* VA 0x00410b94, file offset 0x310b94. */
 .section .text.text_sub_410b94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_410b94
 .type text_sub_410b94, %function
 text_sub_410b94:
@@ -359229,6 +360190,7 @@ text_sub_410b94:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd80f8 @ pop	{r3, r4, r5, r6, r7, pc}
 .size text_sub_410b94, . - text_sub_410b94
+#endif
 
 /* VA 0x00410bcc, file offset 0x310bcc. */
 .section .text.text_sub_410bcc, "ax", %progbits
@@ -361089,6 +362051,7 @@ text_sub_4129f8:
 
 /* VA 0x00412af0, file offset 0x312af0. */
 .section .text.text_sub_412af0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_412af0
 .type text_sub_412af0, %function
 text_sub_412af0:
@@ -361099,6 +362062,7 @@ text_sub_412af0:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061d57c
 .size text_sub_412af0, . - text_sub_412af0
+#endif
 
 /* VA 0x00412b10, file offset 0x312b10. */
 .section .text.text_sub_412b10, "ax", %progbits
@@ -363109,6 +364073,7 @@ text_sub_4149b4:
 
 /* VA 0x00414a78, file offset 0x314a78. */
 .section .text.text_sub_414a78, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_414a78
 .type text_sub_414a78, %function
 text_sub_414a78:
@@ -363126,6 +364091,7 @@ text_sub_414a78:
     .inst 0x3afffff5 @ bcc	0x414a80
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_414a78, . - text_sub_414a78
+#endif
 
 /* VA 0x00414aac, file offset 0x314aac. */
 .section .text.text_poke_3d_model_dressupmodelresourcemanager_finalize_414aac, "ax", %progbits
@@ -365728,6 +366694,7 @@ text_poke_model_copy_state_4175b4:
 
 /* VA 0x00417668, file offset 0x317668. */
 .section .text.text_poke_3d_model_basemodel_setrotationquat_417668, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_model_basemodel_setrotationquat_417668
 .type text_poke_3d_model_basemodel_setrotationquat_417668, %function
 text_poke_3d_model_basemodel_setrotationquat_417668:
@@ -365740,6 +366707,7 @@ text_poke_3d_model_basemodel_setrotationquat_417668:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_poke_3d_model_basemodel_setrotationquat_417668, . - text_poke_3d_model_basemodel_setrotationquat_417668
+#endif
 
 /* VA 0x00417700, file offset 0x317700. */
 .section .text.text_poke_3d_model_basemodel_updateanimation_417700, "ax", %progbits
@@ -365840,6 +366808,7 @@ text_poke_3d_model_basemodel_setinterestspeed_41780c:
 
 /* VA 0x00417828, file offset 0x317828. */
 .section .text.text_sub_417828, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_417828
 .type text_sub_417828, %function
 text_sub_417828:
@@ -365867,6 +366836,7 @@ text_sub_417828:
     .inst 0xecbd8b02 @ vpop	{d8}
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_417828, . - text_sub_417828
+#endif
 
 /* VA 0x00417884, file offset 0x317884. */
 .section .text.text_poke_3d_model_basemodel_setanimationframe_417884, "ax", %progbits
@@ -365967,6 +366937,7 @@ text_sub_4121d0:
 
 /* VA 0x00412558, file offset 0x312558. */
 .section .text.text_sub_412558, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_412558
 .type text_sub_412558, %function
 text_sub_412558:
@@ -365976,6 +366947,7 @@ text_sub_412558:
     .inst 0xeafd4f97 @ b	0x3663c8
     .word 0xbf800000
 .size text_sub_412558, . - text_sub_412558
+#endif
 
 /* VA 0x00412ad8, file offset 0x312ad8. */
 .section .text.text_sub_412ad8, "ax", %progbits
@@ -366728,6 +367700,7 @@ text_sub_41834c:
 
 /* VA 0x00418390, file offset 0x318390. */
 .section .text.text_poke_3d_model_basemodel_create_418390, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_model_basemodel_create_418390
 .type text_poke_3d_model_basemodel_create_418390, %function
 text_poke_3d_model_basemodel_create_418390:
@@ -366737,6 +367710,7 @@ text_poke_3d_model_basemodel_create_418390:
     .inst 0xebfffbef @ bl	0x417360
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_poke_3d_model_basemodel_create_418390, . - text_poke_3d_model_basemodel_create_418390
+#endif
 
 /* VA 0x004183a4, file offset 0x3183a4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -366801,6 +367775,7 @@ text_sub_4183f0:
 
 /* VA 0x00418458, file offset 0x318458. */
 .section .text.text_poke_3d_model_basemodel_create_418458, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_model_basemodel_create_418458
 .type text_poke_3d_model_basemodel_create_418458, %function
 text_poke_3d_model_basemodel_create_418458:
@@ -366827,6 +367802,7 @@ text_poke_3d_model_basemodel_create_418458:
     .inst 0xecbd8b02 @ vpop	{d8}
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_poke_3d_model_basemodel_create_418458, . - text_poke_3d_model_basemodel_create_418458
+#endif
 
 /* VA 0x0041854c, file offset 0x31854c. */
 .section .text.text_poke_3d_model_basemodel_destroy_41854c, "ax", %progbits
@@ -367223,6 +368199,7 @@ text_poke_3d_model_basemodel_basemodel_418798:
 
 /* VA 0x0041882c, file offset 0x31882c. */
 .section .text.text_poke_3d_renderer_bloomrenderpath_setdrawenvnode_41882c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_renderer_bloomrenderpath_setdrawenvnode_41882c
 .type text_poke_3d_renderer_bloomrenderpath_setdrawenvnode_41882c, %function
 text_poke_3d_renderer_bloomrenderpath_setdrawenvnode_41882c:
@@ -367232,6 +368209,7 @@ text_poke_3d_renderer_bloomrenderpath_setdrawenvnode_41882c:
     .inst 0x15821034 @ strne	r1, [r2, #52]	; 0x34
     .inst 0xe12fff1e @ bx	lr
 .size text_poke_3d_renderer_bloomrenderpath_setdrawenvnode_41882c, . - text_poke_3d_renderer_bloomrenderpath_setdrawenvnode_41882c
+#endif
 
 /* VA 0x00418840, file offset 0x318840. */
 .section .text.text_poke_3d_renderer_bloomrenderpath_startasynccreate_418840, "ax", %progbits
@@ -368731,6 +369709,7 @@ text_sub_41adfc:
 
 /* VA 0x0041aeb0, file offset 0x31aeb0. */
 .section .text.text_poke_3d_renderer_bloomrenderpath_setalphamasktexture_41aeb0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poke_3d_renderer_bloomrenderpath_setalphamasktexture_41aeb0
 .type text_poke_3d_renderer_bloomrenderpath_setalphamasktexture_41aeb0, %function
 text_poke_3d_renderer_bloomrenderpath_setalphamasktexture_41aeb0:
@@ -368740,6 +369719,7 @@ text_poke_3d_renderer_bloomrenderpath_setalphamasktexture_41aeb0:
     .inst 0x15821038 @ strne	r1, [r2, #56]	; 0x38
     .inst 0xe12fff1e @ bx	lr
 .size text_poke_3d_renderer_bloomrenderpath_setalphamasktexture_41aeb0, . - text_poke_3d_renderer_bloomrenderpath_setalphamasktexture_41aeb0
+#endif
 
 /* VA 0x0041aec4, file offset 0x31aec4. */
 .section .text.text_poke_3d_renderer_bloomrenderpath_update_41aec4, "ax", %progbits
@@ -370582,6 +371562,7 @@ text_sub_41cc04:
 
 /* VA 0x0041cc24, file offset 0x31cc24. */
 .section .text.text_sub_41cc24, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_41cc24
 .type text_sub_41cc24, %function
 text_sub_41cc24:
@@ -370600,6 +371581,7 @@ text_sub_41cc24:
     .inst 0xeafc65ce @ b	0x336394
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_41cc24, . - text_sub_41cc24
+#endif
 
 /* VA 0x0041cc5c, file offset 0x31cc5c. */
 .section .text.text_poke_3d_renderer_edgemapscenerenderpath_setenable_41cc5c, "ax", %progbits
@@ -370990,6 +371972,7 @@ text_poke_3d_renderer_distortionpostrenderpath_removedistortionrenderingtarget_4
 
 /* VA 0x0041d24c, file offset 0x31d24c. */
 .section .text.text_sub_41d24c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_41d24c
 .type text_sub_41d24c, %function
 text_sub_41d24c:
@@ -371033,9 +372016,11 @@ text_sub_41d24c:
     .inst 0xeafc5d34 @ b	0x3347b8
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_41d24c, . - text_sub_41d24c
+#endif
 
 /* VA 0x0041d2e8, file offset 0x31d2e8. */
 .section .text.text_sub_41d2e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_41d2e8
 .type text_sub_41d2e8, %function
 text_sub_41d2e8:
@@ -371054,6 +372039,7 @@ text_sub_41d2e8:
     .inst 0xeafc641d @ b	0x336394
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_41d2e8, . - text_sub_41d2e8
+#endif
 
 /* VA 0x0041d320, file offset 0x31d320. */
 .section .text.text_poke_3d_renderer_distortionpostrenderpath_distortionpostrenderpath_41d320, "ax", %progbits
@@ -373336,6 +374322,7 @@ text_sub_41fc54:
 
 /* VA 0x0041fcd4, file offset 0x31fcd4. */
 .section .text.text_sub_41fcd4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_41fcd4
 .type text_sub_41fcd4, %function
 text_sub_41fcd4:
@@ -373349,6 +374336,7 @@ text_sub_41fcd4:
     .inst 0xe5c01030 @ strb	r1, [r0, #48]	; 0x30
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_41fcd4, . - text_sub_41fcd4
+#endif
 
 /* VA 0x0041fd00, file offset 0x31fd00. */
 .section .text.text_netevent_fatalerror_fatalerrorevent_fatalerrorevent_41fd00, "ax", %progbits
@@ -376210,6 +377198,7 @@ text_sub_4239fc:
 
 /* VA 0x00423aa0, file offset 0x323aa0. */
 .section .text.text_sub_423aa0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_423aa0
 .type text_sub_423aa0, %function
 text_sub_423aa0:
@@ -376224,6 +377213,7 @@ text_sub_423aa0:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0065fbc4
 .size text_sub_423aa0, . - text_sub_423aa0
+#endif
 
 /* VA 0x00423ac8, file offset 0x323ac8. */
 .section .text.text_sub_423ac8, "ax", %progbits
@@ -377010,6 +378000,7 @@ text_sub_424538:
 
 /* VA 0x004245e8, file offset 0x3245e8. */
 .section .text.text_sub_4245e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4245e8
 .type text_sub_4245e8, %function
 text_sub_4245e8:
@@ -377027,9 +378018,11 @@ text_sub_4245e8:
     .inst 0xe5802028 @ str	r2, [r0, #40]	; 0x28
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4245e8, . - text_sub_4245e8
+#endif
 
 /* VA 0x0042461c, file offset 0x32461c. */
 .section .text.text_sub_42461c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_42461c
 .type text_sub_42461c, %function
 text_sub_42461c:
@@ -377054,6 +378047,7 @@ text_sub_42461c:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd80f8 @ pop	{r3, r4, r5, r6, r7, pc}
 .size text_sub_42461c, . - text_sub_42461c
+#endif
 
 /* VA 0x0042466c, file offset 0x32466c. */
 .section .text.text_sub_42466c, "ax", %progbits
@@ -377763,6 +378757,7 @@ text_sub_4250d8:
 
 /* VA 0x004250f8, file offset 0x3250f8. */
 .section .text.text_sub_4250f8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4250f8
 .type text_sub_4250f8, %function
 text_sub_4250f8:
@@ -377778,6 +378773,7 @@ text_sub_4250f8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4250f8, . - text_sub_4250f8
+#endif
 
 /* VA 0x00425124, file offset 0x325124. */
 .section .text.text_sub_425124, "ax", %progbits
@@ -378328,6 +379324,7 @@ text_sub_425958:
 
 /* VA 0x00425978, file offset 0x325978. */
 .section .text.text_sub_425978, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_425978
 .type text_sub_425978, %function
 text_sub_425978:
@@ -378343,6 +379340,7 @@ text_sub_425978:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_425978, . - text_sub_425978
+#endif
 
 /* VA 0x004259a4, file offset 0x3259a4. */
 .section .text.text_sub_4259a4, "ax", %progbits
@@ -378534,6 +379532,7 @@ text_sub_425cac:
 
 /* VA 0x00425cc4, file offset 0x325cc4. */
 .section .text.text_sub_425cc4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_425cc4
 .type text_sub_425cc4, %function
 text_sub_425cc4:
@@ -378549,6 +379548,7 @@ text_sub_425cc4:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_425cc4, . - text_sub_425cc4
+#endif
 
 /* VA 0x00425d2c, file offset 0x325d2c. */
 .section .text.text_sub_425d2c, "ax", %progbits
@@ -378873,6 +379873,7 @@ text_sub_42588c:
 
 /* VA 0x00426514, file offset 0x326514. */
 .section .text.text_sub_426514, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_426514
 .type text_sub_426514, %function
 text_sub_426514:
@@ -378888,6 +379889,7 @@ text_sub_426514:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_426514, . - text_sub_426514
+#endif
 
 /* VA 0x00426540, file offset 0x326540. */
 .section .text.text_sub_426540, "ax", %progbits
@@ -378962,6 +379964,7 @@ text_sub_4265f0:
 
 /* VA 0x00426608, file offset 0x326608. */
 .section .text.text_sub_426608, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_426608
 .type text_sub_426608, %function
 text_sub_426608:
@@ -378977,6 +379980,7 @@ text_sub_426608:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_426608, . - text_sub_426608
+#endif
 
 /* VA 0x00426678, file offset 0x326678. */
 .section .text.text_sub_426678, "ax", %progbits
@@ -379029,6 +380033,7 @@ text_sub_4266f0:
 
 /* VA 0x00426708, file offset 0x326708. */
 .section .text.text_sub_426708, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_426708
 .type text_sub_426708, %function
 text_sub_426708:
@@ -379044,6 +380049,7 @@ text_sub_426708:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_426708, . - text_sub_426708
+#endif
 
 /* VA 0x00426734, file offset 0x326734. */
 .section .text.text_sub_426734, "ax", %progbits
@@ -379119,6 +380125,7 @@ text_sub_4267e0:
 
 /* VA 0x00426800, file offset 0x326800. */
 .section .text.text_sub_426800, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_426800
 .type text_sub_426800, %function
 text_sub_426800:
@@ -379134,6 +380141,7 @@ text_sub_426800:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_426800, . - text_sub_426800
+#endif
 
 /* VA 0x0042682c, file offset 0x32682c. */
 .section .text.text_sub_42682c, "ax", %progbits
@@ -379210,6 +380218,7 @@ text_sub_4268dc:
 
 /* VA 0x004268fc, file offset 0x3268fc. */
 .section .text.text_sub_4268fc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4268fc
 .type text_sub_4268fc, %function
 text_sub_4268fc:
@@ -379225,6 +380234,7 @@ text_sub_4268fc:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4268fc, . - text_sub_4268fc
+#endif
 
 /* VA 0x0042695c, file offset 0x32695c. */
 .section .text.text_sub_42695c, "ax", %progbits
@@ -379456,6 +380466,7 @@ text_sub_426f24:
 
 /* VA 0x00426f44, file offset 0x326f44. */
 .section .text.text_sub_426f44, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_426f44
 .type text_sub_426f44, %function
 text_sub_426f44:
@@ -379471,6 +380482,7 @@ text_sub_426f44:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_426f44, . - text_sub_426f44
+#endif
 
 /* VA 0x00426f70, file offset 0x326f70. */
 .section .text.text_sub_426f70, "ax", %progbits
@@ -379551,6 +380563,7 @@ text_sub_427030:
 
 /* VA 0x00427050, file offset 0x327050. */
 .section .text.text_sub_427050, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_427050
 .type text_sub_427050, %function
 text_sub_427050:
@@ -379566,6 +380579,7 @@ text_sub_427050:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_427050, . - text_sub_427050
+#endif
 
 /* VA 0x004270b0, file offset 0x3270b0. */
 .section .text.text_sub_4270b0, "ax", %progbits
@@ -380992,6 +382006,7 @@ text_sub_429514:
 
 /* VA 0x00429578, file offset 0x329578. */
 .section .text.text_sub_429578, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_429578
 .type text_sub_429578, %function
 text_sub_429578:
@@ -381026,6 +382041,7 @@ text_sub_429578:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x000021d4
 .size text_sub_429578, . - text_sub_429578
+#endif
 
 /* VA 0x00429780, file offset 0x329780. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -381557,6 +382573,7 @@ text_sub_42a0a8:
 
 /* VA 0x0042a188, file offset 0x32a188. */
 .section .text.text_sub_42a188, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_42a188
 .type text_sub_42a188, %function
 text_sub_42a188:
@@ -381578,6 +382595,7 @@ text_sub_42a188:
     .inst 0xe5841008 @ str	r1, [r4, #8]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_42a188, . - text_sub_42a188
+#endif
 
 /* VA 0x0042a4d8, file offset 0x32a4d8. */
 .section .text.text_sub_42a4d8, "ax", %progbits
@@ -382604,6 +383622,7 @@ text_sub_42bbc0:
 
 /* VA 0x0042bdac, file offset 0x32bdac. */
 .section .text.text_poketool_pokemonsort_orderbymonsname_42bdac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poketool_pokemonsort_orderbymonsname_42bdac
 .type text_poketool_pokemonsort_orderbymonsname_42bdac, %function
 text_poketool_pokemonsort_orderbymonsname_42bdac:
@@ -382623,6 +383642,7 @@ text_poketool_pokemonsort_orderbymonsname_42bdac:
     .inst 0xe28dd008 @ add	sp, sp, #8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_poketool_pokemonsort_orderbymonsname_42bdac, . - text_poketool_pokemonsort_orderbymonsname_42bdac
+#endif
 
 /* VA 0x0042be0c, file offset 0x32be0c. */
 .section .text.text_sub_42be0c, "ax", %progbits
@@ -382937,6 +383957,7 @@ text_sub_42c288:
 
 /* VA 0x0042c3b4, file offset 0x32c3b4. */
 .section .text.text_sub_42c3b4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_42c3b4
 .type text_sub_42c3b4, %function
 text_sub_42c3b4:
@@ -382969,6 +383990,7 @@ text_sub_42c3b4:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_42c3b4, . - text_sub_42c3b4
+#endif
 
 /* VA 0x0042c534, file offset 0x32c534. */
 .section .text.text_sub_42c534, "ax", %progbits
@@ -383692,6 +384714,7 @@ text_sub_42cfb8:
 
 /* VA 0x0042d0d0, file offset 0x32d0d0. */
 .section .text.text_sub_42d0d0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_42d0d0
 .type text_sub_42d0d0, %function
 text_sub_42d0d0:
@@ -383708,6 +384731,7 @@ text_sub_42d0d0:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x000010c8
 .size text_sub_42d0d0, . - text_sub_42d0d0
+#endif
 
 /* VA 0x0042d100, file offset 0x32d100. */
 .section .text.text_sub_42d100, "ax", %progbits
@@ -386217,6 +387241,7 @@ text_poketool_pokemodelsystem_calcpokemodelheapsize_42fe78:
 
 /* VA 0x0042fe98, file offset 0x32fe98. */
 .section .text.text_poketool_pokemodelsystem_isfinishinitsystemasync_42fe98, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poketool_pokemodelsystem_isfinishinitsystemasync_42fe98
 .type text_poketool_pokemodelsystem_isfinishinitsystemasync_42fe98, %function
 text_poketool_pokemodelsystem_isfinishinitsystemasync_42fe98:
@@ -386251,6 +387276,7 @@ text_poketool_pokemodelsystem_isfinishinitsystemasync_42fe98:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_poketool_pokemodelsystem_isfinishinitsystemasync_42fe98, . - text_poketool_pokemodelsystem_isfinishinitsystemasync_42fe98
+#endif
 
 /* VA 0x0042ff10, file offset 0x32ff10. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -386518,6 +387544,7 @@ text_sub_4300f0:
 
 /* VA 0x00430288, file offset 0x330288. */
 .section .text.text_poketool_comparesimpleparam_430288, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poketool_comparesimpleparam_430288
 .type text_poketool_comparesimpleparam_430288, %function
 text_poketool_comparesimpleparam_430288:
@@ -386549,6 +387576,7 @@ text_poketool_comparesimpleparam_430288:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_poketool_comparesimpleparam_430288, . - text_poketool_comparesimpleparam_430288
+#endif
 
 /* VA 0x0043030c, file offset 0x33030c. */
 .section .text.text_sub_43030c, "ax", %progbits
@@ -386634,6 +387662,7 @@ text_poketool_item_rcv_recovercheck_430498:
 
 /* VA 0x00430524, file offset 0x330524. */
 .section .text.text_poketool_checkusingkawaigariinapp_430524, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poketool_checkusingkawaigariinapp_430524
 .type text_poketool_checkusingkawaigariinapp_430524, %function
 text_poketool_checkusingkawaigariinapp_430524:
@@ -386656,9 +387685,11 @@ text_poketool_checkusingkawaigariinapp_430524:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_poketool_checkusingkawaigariinapp_430524, . - text_poketool_checkusingkawaigariinapp_430524
+#endif
 
 /* VA 0x0043056c, file offset 0x33056c. */
 .section .text.text_sub_43056c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_43056c
 .type text_sub_43056c, %function
 text_sub_43056c:
@@ -386679,6 +387710,7 @@ text_sub_43056c:
     .inst 0xe28dd024 @ add	sp, sp, #36	; 0x24
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_43056c, . - text_sub_43056c
+#endif
 
 /* VA 0x004305ac, file offset 0x3305ac. */
 .section .text.text_sub_4305ac, "ax", %progbits
@@ -386973,6 +388005,7 @@ text_poketool_kawaigariparamcarecoremanager_kawaigariparamcarecoremanager_4309b4
 
 /* VA 0x00430a90, file offset 0x330a90. */
 .section .text.text_poketool_kawaigariparamcarecoremanager_kawaigariparamcarecoremanager_430a90, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poketool_kawaigariparamcarecoremanager_kawaigariparamcarecoremanager_430a90
 .type text_poketool_kawaigariparamcarecoremanager_kawaigariparamcarecoremanager_430a90, %function
 text_poketool_kawaigariparamcarecoremanager_kawaigariparamcarecoremanager_430a90:
@@ -386985,6 +388018,7 @@ text_poketool_kawaigariparamcarecoremanager_kawaigariparamcarecoremanager_430a90
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_poketool_kawaigariparamcarecoremanager_kawaigariparamcarecoremanager_430a90, . - text_poketool_kawaigariparamcarecoremanager_kawaigariparamcarecoremanager_430a90
+#endif
 
 /* VA 0x00430ab0, file offset 0x330ab0. */
 .section .text.text_poketool_kawaigariparamoptioncoremanager_getadjustlookangle_430ab0, "ax", %progbits
@@ -387159,6 +388193,7 @@ text_poketool_kawaigariparamoptioncoremanager_kawaigariparamoptioncoremanager_43
 
 /* VA 0x00430ce4, file offset 0x330ce4. */
 .section .text.text_poketool_kawaigariparamoptioncoremanager_kawaigariparamoptioncoremanager_430ce4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poketool_kawaigariparamoptioncoremanager_kawaigariparamoptioncoremanager_430ce4
 .type text_poketool_kawaigariparamoptioncoremanager_kawaigariparamoptioncoremanager_430ce4, %function
 text_poketool_kawaigariparamoptioncoremanager_kawaigariparamoptioncoremanager_430ce4:
@@ -387171,6 +388206,7 @@ text_poketool_kawaigariparamoptioncoremanager_kawaigariparamoptioncoremanager_43
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_poketool_kawaigariparamoptioncoremanager_kawaigariparamoptioncoremanager_430ce4, . - text_poketool_kawaigariparamoptioncoremanager_kawaigariparamoptioncoremanager_430ce4
+#endif
 
 /* VA 0x00430d04, file offset 0x330d04. */
 .section .text.text_poketool_mega_getmegaindex_430d04, "ax", %progbits
@@ -387790,6 +388826,7 @@ text_sub_4314f8:
 
 /* VA 0x00431594, file offset 0x331594. */
 .section .text.text_sub_431594, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_431594
 .type text_sub_431594, %function
 text_sub_431594:
@@ -387826,6 +388863,7 @@ text_sub_431594:
     .inst 0xea0052a0 @ b	0x446094
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_431594, . - text_sub_431594
+#endif
 
 /* VA 0x00431614, file offset 0x331614. */
 .section .text.text_sub_431614, "ax", %progbits
@@ -388878,6 +389916,7 @@ text_sub_430888:
 
 /* VA 0x00432570, file offset 0x332570. */
 .section .text.text_sub_432570, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_432570
 .type text_sub_432570, %function
 text_sub_432570:
@@ -388920,6 +389959,7 @@ text_sub_432570:
     .inst 0xe8bd41f0 @ pop	{r4, r5, r6, r7, r8, lr}
     .inst 0xea017eae @ b	0x4920c4
 .size text_sub_432570, . - text_sub_432570
+#endif
 
 /* VA 0x00432608, file offset 0x332608. */
 .section .text.text_poketool_getdrawid_432608, "ax", %progbits
@@ -390034,6 +391074,7 @@ text_poketool_pokemodel_getkeytiming_433ce0:
 
 /* VA 0x00433e40, file offset 0x333e40. */
 .section .text.text_poketool_pokemodel_isfinishload_433e40, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poketool_pokemodel_isfinishload_433e40
 .type text_poketool_pokemodel_isfinishload_433e40, %function
 text_poketool_pokemodel_isfinishload_433e40:
@@ -390059,9 +391100,11 @@ text_poketool_pokemodel_isfinishload_433e40:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_poketool_pokemodel_isfinishload_433e40, . - text_poketool_pokemodel_isfinishload_433e40
+#endif
 
 /* VA 0x00433e94, file offset 0x333e94. */
 .section .text.text_poketool_pokemodel_setautoblink_433e94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poketool_pokemodel_setautoblink_433e94
 .type text_poketool_pokemodel_setautoblink_433e94, %function
 text_poketool_pokemodel_setautoblink_433e94:
@@ -390093,6 +391136,7 @@ text_poketool_pokemodel_setautoblink_433e94:
     .word 0x0000122c
     .word 0x0000130b
 .size text_poketool_pokemodel_setautoblink_433e94, . - text_poketool_pokemodel_setautoblink_433e94
+#endif
 
 /* VA 0x00433f00, file offset 0x333f00. */
 .section .text.text_sub_433f00, "ax", %progbits
@@ -390542,6 +391586,7 @@ text_poketool_pokemodel_getanimationisloop_434d78:
 
 /* VA 0x00434d84, file offset 0x334d84. */
 .section .text.text_poketool_pokemodel_getdistortionmodel_434d84, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poketool_pokemodel_getdistortionmodel_434d84
 .type text_poketool_pokemodel_getdistortionmodel_434d84, %function
 text_poketool_pokemodel_getdistortionmodel_434d84:
@@ -390559,6 +391604,7 @@ text_poketool_pokemodel_getdistortionmodel_434d84:
     .word 0x0000122c
     .word 0x0000122e
 .size text_poketool_pokemodel_getdistortionmodel_434d84, . - text_poketool_pokemodel_getdistortionmodel_434d84
+#endif
 
 /* VA 0x00434db8, file offset 0x334db8. */
 .section .text.text_poketool_pokemodel_isavailableidmodel_434db8, "ax", %progbits
@@ -390608,6 +391654,7 @@ text_poketool_pokemodel_resetfaceanime_eye_434de8:
 
 /* VA 0x00434e30, file offset 0x334e30. */
 .section .text.text_poketool_pokemodel_setanimationisloop_434e30, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_poketool_pokemodel_setanimationisloop_434e30
 .type text_poketool_pokemodel_setanimationisloop_434e30, %function
 text_poketool_pokemodel_setanimationisloop_434e30:
@@ -390619,6 +391666,7 @@ text_poketool_pokemodel_setanimationisloop_434e30:
     .inst 0xeaff8a62 @ b	0x4177d4
     .word 0x000012b5
 .size text_poketool_pokemodel_setanimationisloop_434e30, . - text_poketool_pokemodel_setanimationisloop_434e30
+#endif
 
 /* VA 0x00434e4c, file offset 0x334e4c. */
 .section .text.text_poketool_pokemodel_setfaceanime_mouth_434e4c, "ax", %progbits
@@ -391593,6 +392641,7 @@ text_sub_40f9f0:
 
 /* VA 0x0040fd7c, file offset 0x30fd7c. */
 .section .text.text_sub_40fd7c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_40fd7c
 .type text_sub_40fd7c, %function
 text_sub_40fd7c:
@@ -391604,6 +392653,7 @@ text_sub_40fd7c:
     .inst 0xe5c0c213 @ strb	ip, [r0, #531]	; 0x213
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_40fd7c, . - text_sub_40fd7c
+#endif
 
 /* VA 0x0040fe28, file offset 0x30fe28. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -391742,6 +392792,7 @@ text_sub_4100d8:
 
 /* VA 0x00410680, file offset 0x310680. */
 .section .text.text_sub_410680, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_410680
 .type text_sub_410680, %function
 text_sub_410680:
@@ -391756,6 +392807,7 @@ text_sub_410680:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00000000
 .size text_sub_410680, . - text_sub_410680
+#endif
 
 /* VA 0x00417cc4, file offset 0x317cc4. */
 .section .text.text_sub_417cc4, "ax", %progbits
@@ -392191,6 +393243,7 @@ text_sub_4365b4:
 
 /* VA 0x00436870, file offset 0x336870. */
 .section .text.text_sub_436870, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_436870
 .type text_sub_436870, %function
 text_sub_436870:
@@ -392238,6 +393291,7 @@ text_sub_436870:
     .inst 0xe12fff1e @ bx	lr
     .word 0x000001fe
 .size text_sub_436870, . - text_sub_436870
+#endif
 
 /* VA 0x00436a24, file offset 0x336a24. */
 .section .text.text_poketool_nakayoshi_updatefeedandnadenadeonfield_436a24, "ax", %progbits
@@ -392913,6 +393967,7 @@ text_savedata_boxpokemon_getspacecountall_437388:
 
 /* VA 0x00437460, file offset 0x337460. */
 .section .text.text_savedata_boxpokemon_getpokemoncountall_437460, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_boxpokemon_getpokemoncountall_437460
 .type text_savedata_boxpokemon_getpokemoncountall_437460, %function
 text_savedata_boxpokemon_getpokemoncountall_437460:
@@ -392942,6 +393997,7 @@ text_savedata_boxpokemon_getpokemoncountall_437460:
     .inst 0xe1a00008 @ mov	r0, r8
     .inst 0xe8bd8ff8 @ pop	{r3, r4, r5, r6, r7, r8, r9, sl, fp, pc}
 .size text_savedata_boxpokemon_getpokemoncountall_437460, . - text_savedata_boxpokemon_getpokemoncountall_437460
+#endif
 
 /* VA 0x0043754c, file offset 0x33754c. */
 .section .text.text_savedata_boxpokemon_getpokemoncountall_43754c, "ax", %progbits
@@ -393530,6 +394586,7 @@ text_savedata_resortsave_getfarmtime_437d7c:
 
 /* VA 0x00437dc4, file offset 0x337dc4. */
 .section .text.text_savedata_resortsave_setfarmtime_437dc4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setfarmtime_437dc4
 .type text_savedata_resortsave_setfarmtime_437dc4, %function
 text_savedata_resortsave_setfarmtime_437dc4:
@@ -393549,6 +394606,7 @@ text_savedata_resortsave_setfarmtime_437dc4:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setfarmtime_437dc4, . - text_savedata_resortsave_setfarmtime_437dc4
+#endif
 
 /* VA 0x00437e00, file offset 0x337e00. */
 .section .text.text_savedata_resortsave_setplaytime_437e00, "ax", %progbits
@@ -393680,6 +394738,7 @@ text_savedata_resortsave_setbonuslevel_4380c0:
 
 /* VA 0x004380d0, file offset 0x3380d0. */
 .section .text.text_savedata_resortsave_setgimendtime_4380d0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setgimendtime_4380d0
 .type text_savedata_resortsave_setgimendtime_4380d0, %function
 text_savedata_resortsave_setgimendtime_4380d0:
@@ -393699,6 +394758,7 @@ text_savedata_resortsave_setgimendtime_4380d0:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setgimendtime_4380d0, . - text_savedata_resortsave_setgimendtime_4380d0
+#endif
 
 /* VA 0x0043810c, file offset 0x33810c. */
 .section .text.text_savedata_resortsave_setgimpokemon_43810c, "ax", %progbits
@@ -393979,6 +395039,7 @@ text_savedata_resortsave_getdifftimedate_438440:
 
 /* VA 0x004384fc, file offset 0x3384fc. */
 .section .text.text_savedata_resortsave_getgimbonustime_4384fc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_getgimbonustime_4384fc
 .type text_savedata_resortsave_getgimbonustime_4384fc, %function
 text_savedata_resortsave_getgimbonustime_4384fc:
@@ -393998,6 +395059,7 @@ text_savedata_resortsave_getgimbonustime_4384fc:
     .inst 0xe12fff1e @ bx	lr
     .word 0x000056f1
 .size text_savedata_resortsave_getgimbonustime_4384fc, . - text_savedata_resortsave_getgimbonustime_4384fc
+#endif
 
 /* VA 0x00438568, file offset 0x338568. */
 .section .text.text_savedata_resortsave_getpokebeansnum_438568, "ax", %progbits
@@ -394015,6 +395077,7 @@ text_savedata_resortsave_getpokebeansnum_438568:
 
 /* VA 0x004386d0, file offset 0x3386d0. */
 .section .text.text_savedata_resortsave_setgimbonustime_4386d0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setgimbonustime_4386d0
 .type text_savedata_resortsave_setgimbonustime_4386d0, %function
 text_savedata_resortsave_setgimbonustime_4386d0:
@@ -394032,9 +395095,11 @@ text_savedata_resortsave_setgimbonustime_4386d0:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setgimbonustime_4386d0, . - text_savedata_resortsave_setgimbonustime_4386d0
+#endif
 
 /* VA 0x00438704, file offset 0x338704. */
 .section .text.text_savedata_resortsave_setpokebeansnum_438704, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setpokebeansnum_438704
 .type text_savedata_resortsave_setpokebeansnum_438704, %function
 text_savedata_resortsave_setpokebeansnum_438704:
@@ -394051,6 +395116,7 @@ text_savedata_resortsave_setpokebeansnum_438704:
     .inst 0xe5c10000 @ strb	r0, [r1]
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setpokebeansnum_438704, . - text_savedata_resortsave_setpokebeansnum_438704
+#endif
 
 /* VA 0x00438734, file offset 0x338734. */
 .section .text.text_savedata_resortsave_subpokebeansnum_438734, "ax", %progbits
@@ -394188,6 +395254,7 @@ text_savedata_resortsave_getadventureitem_4388b8:
 
 /* VA 0x004388f0, file offset 0x3388f0. */
 .section .text.text_savedata_resortsave_getadventuretime_4388f0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_getadventuretime_4388f0
 .type text_savedata_resortsave_getadventuretime_4388f0, %function
 text_savedata_resortsave_getadventuretime_4388f0:
@@ -394207,6 +395274,7 @@ text_savedata_resortsave_getadventuretime_4388f0:
     .inst 0xe12fff1e @ bx	lr
     .word 0x000056ea
 .size text_savedata_resortsave_getadventuretime_4388f0, . - text_savedata_resortsave_getadventuretime_4388f0
+#endif
 
 /* VA 0x0043892c, file offset 0x33892c. */
 .section .text.text_savedata_resortsave_getgimstartvalue_43892c, "ax", %progbits
@@ -394246,6 +395314,7 @@ text_savedata_resortsave_setadventureitem_438978:
 
 /* VA 0x004389b4, file offset 0x3389b4. */
 .section .text.text_savedata_resortsave_setadventuretime_4389b4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setadventuretime_4389b4
 .type text_savedata_resortsave_setadventuretime_4389b4, %function
 text_savedata_resortsave_setadventuretime_4389b4:
@@ -394263,6 +395332,7 @@ text_savedata_resortsave_setadventuretime_4389b4:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setadventuretime_4389b4, . - text_savedata_resortsave_setadventuretime_4389b4
+#endif
 
 /* VA 0x004389e8, file offset 0x3389e8. */
 .section .text.text_savedata_resortsave_setgimstartvalue_4389e8, "ax", %progbits
@@ -394384,6 +395454,7 @@ text_savedata_resortsave_ishotspabonustime_438ad8:
 
 /* VA 0x00438b00, file offset 0x338b00. */
 .section .text.text_savedata_resortsave_setfriendshiptime_438b00, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setfriendshiptime_438b00
 .type text_savedata_resortsave_setfriendshiptime_438b00, %function
 text_savedata_resortsave_setfriendshiptime_438b00:
@@ -394401,6 +395472,7 @@ text_savedata_resortsave_setfriendshiptime_438b00:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setfriendshiptime_438b00, . - text_savedata_resortsave_setfriendshiptime_438b00
+#endif
 
 /* VA 0x00438b34, file offset 0x338b34. */
 .section .text.text_savedata_resortsave_setresortprogress_438b34, "ax", %progbits
@@ -394464,6 +395536,7 @@ text_savedata_resortsave_getgroundbeansrank_438b5c:
 
 /* VA 0x00438bc0, file offset 0x338bc0. */
 .section .text.text_savedata_resortsave_gethotspabonustime_438bc0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_gethotspabonustime_438bc0
 .type text_savedata_resortsave_gethotspabonustime_438bc0, %function
 text_savedata_resortsave_gethotspabonustime_438bc0:
@@ -394483,6 +395556,7 @@ text_savedata_resortsave_gethotspabonustime_438bc0:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00005703
 .size text_savedata_resortsave_gethotspabonustime_438bc0, . - text_savedata_resortsave_gethotspabonustime_438bc0
+#endif
 
 /* VA 0x00438bfc, file offset 0x338bfc. */
 .section .text.text_savedata_resortsave_gettreasureitemnum_438bfc, "ax", %progbits
@@ -394521,6 +395595,7 @@ text_savedata_resortsave_isnewhotspapokemon_438c24:
 
 /* VA 0x00438ca0, file offset 0x338ca0. */
 .section .text.text_savedata_resortsave_sethotspabonustime_438ca0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_sethotspabonustime_438ca0
 .type text_savedata_resortsave_sethotspabonustime_438ca0, %function
 text_savedata_resortsave_sethotspabonustime_438ca0:
@@ -394538,9 +395613,11 @@ text_savedata_resortsave_sethotspabonustime_438ca0:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_sethotspabonustime_438ca0, . - text_savedata_resortsave_sethotspabonustime_438ca0
+#endif
 
 /* VA 0x00438cd4, file offset 0x338cd4. */
 .section .text.text_savedata_resortsave_setwildpokemontime_438cd4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setwildpokemontime_438cd4
 .type text_savedata_resortsave_setwildpokemontime_438cd4, %function
 text_savedata_resortsave_setwildpokemontime_438cd4:
@@ -394558,9 +395635,11 @@ text_savedata_resortsave_setwildpokemontime_438cd4:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setwildpokemontime_438cd4, . - text_savedata_resortsave_setwildpokemontime_438cd4
+#endif
 
 /* VA 0x00438d40, file offset 0x338d40. */
 .section .text.text_savedata_resortsave_getpokemoneventtime_438d40, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_getpokemoneventtime_438d40
 .type text_savedata_resortsave_getpokemoneventtime_438d40, %function
 text_savedata_resortsave_getpokemoneventtime_438d40:
@@ -394580,6 +395659,7 @@ text_savedata_resortsave_getpokemoneventtime_438d40:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00005677
 .size text_savedata_resortsave_getpokemoneventtime_438d40, . - text_savedata_resortsave_getpokemoneventtime_438d40
+#endif
 
 /* VA 0x00438d90, file offset 0x338d90. */
 .section .text.text_savedata_resortsave_isbeansbottleground_438d90, "ax", %progbits
@@ -394646,6 +395726,7 @@ text_savedata_resortsave_setadventurepokemon_438dc4:
 
 /* VA 0x00438e4c, file offset 0x338e4c. */
 .section .text.text_savedata_resortsave_setpokemoneventtime_438e4c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setpokemoneventtime_438e4c
 .type text_savedata_resortsave_setpokemoneventtime_438e4c, %function
 text_savedata_resortsave_setpokemoneventtime_438e4c:
@@ -394663,6 +395744,7 @@ text_savedata_resortsave_setpokemoneventtime_438e4c:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setpokemoneventtime_438e4c, . - text_savedata_resortsave_setpokemoneventtime_438e4c
+#endif
 
 /* VA 0x00438e80, file offset 0x338e80. */
 .section .text.text_savedata_resortsave_getfarmpokemonboxpos_438e80, "ax", %progbits
@@ -394778,6 +395860,7 @@ text_savedata_resortsave_setfriendshippokemon_438f6c:
 
 /* VA 0x00438fd8, file offset 0x338fd8. */
 .section .text.text_savedata_resortsave_sethotspapokemontime_438fd8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_sethotspapokemontime_438fd8
 .type text_savedata_resortsave_sethotspapokemontime_438fd8, %function
 text_savedata_resortsave_sethotspapokemontime_438fd8:
@@ -394797,9 +395880,11 @@ text_savedata_resortsave_sethotspapokemontime_438fd8:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_sethotspapokemontime_438fd8, . - text_savedata_resortsave_sethotspapokemontime_438fd8
+#endif
 
 /* VA 0x00439014, file offset 0x339014. */
 .section .text.text_savedata_resortsave_getadventurebonustime_439014, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_getadventurebonustime_439014
 .type text_savedata_resortsave_getadventurebonustime_439014, %function
 text_savedata_resortsave_getadventurebonustime_439014:
@@ -394819,9 +395904,11 @@ text_savedata_resortsave_getadventurebonustime_439014:
     .inst 0xe12fff1e @ bx	lr
     .word 0x000056ee
 .size text_savedata_resortsave_getadventurebonustime_439014, . - text_savedata_resortsave_getadventurebonustime_439014
+#endif
 
 /* VA 0x00439050, file offset 0x339050. */
 .section .text.text_savedata_resortsave_getfarmfertilizertime_439050, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_getfarmfertilizertime_439050
 .type text_savedata_resortsave_getfarmfertilizertime_439050, %function
 text_savedata_resortsave_getfarmfertilizertime_439050:
@@ -394841,9 +395928,11 @@ text_savedata_resortsave_getfarmfertilizertime_439050:
     .inst 0xe12fff1e @ bx	lr
     .word 0x000056e7
 .size text_savedata_resortsave_getfarmfertilizertime_439050, . - text_savedata_resortsave_getfarmfertilizertime_439050
+#endif
 
 /* VA 0x0043908c, file offset 0x33908c. */
 .section .text.text_savedata_resortsave_gimbonustimedowncount_43908c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_gimbonustimedowncount_43908c
 .type text_savedata_resortsave_gimbonustimedowncount_43908c, %function
 text_savedata_resortsave_gimbonustimedowncount_43908c:
@@ -394866,6 +395955,7 @@ text_savedata_resortsave_gimbonustimedowncount_43908c:
     .inst 0xe5c02001 @ strb	r2, [r0, #1]
     .inst 0xeafffff4 @ b	0x4390a8
 .size text_savedata_resortsave_gimbonustimedowncount_43908c, . - text_savedata_resortsave_gimbonustimedowncount_43908c
+#endif
 
 /* VA 0x004390d4, file offset 0x3390d4. */
 .section .text.text_savedata_resortsave_resetnewhotspapokemon_4390d4, "ax", %progbits
@@ -394886,6 +395976,7 @@ text_savedata_resortsave_resetnewhotspapokemon_4390d4:
 
 /* VA 0x004390f4, file offset 0x3390f4. */
 .section .text.text_savedata_resortsave_setadventurebonustime_4390f4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setadventurebonustime_4390f4
 .type text_savedata_resortsave_setadventurebonustime_4390f4, %function
 text_savedata_resortsave_setadventurebonustime_4390f4:
@@ -394903,9 +395994,11 @@ text_savedata_resortsave_setadventurebonustime_4390f4:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setadventurebonustime_4390f4, . - text_savedata_resortsave_setadventurebonustime_4390f4
+#endif
 
 /* VA 0x00439128, file offset 0x339128. */
 .section .text.text_savedata_resortsave_setbeansivyhiddentime_439128, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setbeansivyhiddentime_439128
 .type text_savedata_resortsave_setbeansivyhiddentime_439128, %function
 text_savedata_resortsave_setbeansivyhiddentime_439128:
@@ -394923,9 +396016,11 @@ text_savedata_resortsave_setbeansivyhiddentime_439128:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setbeansivyhiddentime_439128, . - text_savedata_resortsave_setbeansivyhiddentime_439128
+#endif
 
 /* VA 0x0043915c, file offset 0x33915c. */
 .section .text.text_savedata_resortsave_setfarmfertilizertime_43915c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setfarmfertilizertime_43915c
 .type text_savedata_resortsave_setfarmfertilizertime_43915c, %function
 text_savedata_resortsave_setfarmfertilizertime_43915c:
@@ -394943,6 +396038,7 @@ text_savedata_resortsave_setfarmfertilizertime_43915c:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setfarmfertilizertime_43915c, . - text_savedata_resortsave_setfarmfertilizertime_43915c
+#endif
 
 /* VA 0x00439190, file offset 0x339190. */
 .section .text.text_savedata_resortsave_addbeansivyhiddencount_439190, "ax", %progbits
@@ -394975,6 +396071,7 @@ text_savedata_resortsave_getbeansivyhiddencount_4391b8:
 
 /* VA 0x004391d4, file offset 0x3391d4. */
 .section .text.text_savedata_resortsave_hotspabonustimedowncount_4391d4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_hotspabonustimedowncount_4391d4
 .type text_savedata_resortsave_hotspabonustimedowncount_4391d4, %function
 text_savedata_resortsave_hotspabonustimedowncount_4391d4:
@@ -394997,6 +396094,7 @@ text_savedata_resortsave_hotspabonustimedowncount_4391d4:
     .inst 0xe5c02001 @ strb	r2, [r0, #1]
     .inst 0xeafffff4 @ b	0x4391f0
 .size text_savedata_resortsave_hotspabonustimedowncount_4391d4, . - text_savedata_resortsave_hotspabonustimedowncount_4391d4
+#endif
 
 /* VA 0x0043921c, file offset 0x33921c. */
 .section .text.text_savedata_resortsave_iswildpokemonservicetime_43921c, "ax", %progbits
@@ -395126,6 +396224,7 @@ text_savedata_resortsave_getadventurepokemonboxpos_4394e0:
 
 /* VA 0x00439524, file offset 0x339524. */
 .section .text.text_savedata_resortsave_getwildpokemonservicetime_439524, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_getwildpokemonservicetime_439524
 .type text_savedata_resortsave_getwildpokemonservicetime_439524, %function
 text_savedata_resortsave_getwildpokemonservicetime_439524:
@@ -395145,9 +396244,11 @@ text_savedata_resortsave_getwildpokemonservicetime_439524:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00005682
 .size text_savedata_resortsave_getwildpokemonservicetime_439524, . - text_savedata_resortsave_getwildpokemonservicetime_439524
+#endif
 
 /* VA 0x004395e8, file offset 0x3395e8. */
 .section .text.text_savedata_resortsave_setbeansbottleservicetime_4395e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setbeansbottleservicetime_4395e8
 .type text_savedata_resortsave_setbeansbottleservicetime_4395e8, %function
 text_savedata_resortsave_setbeansbottleservicetime_4395e8:
@@ -395165,9 +396266,11 @@ text_savedata_resortsave_setbeansbottleservicetime_4395e8:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setbeansbottleservicetime_4395e8, . - text_savedata_resortsave_setbeansbottleservicetime_4395e8
+#endif
 
 /* VA 0x0043961c, file offset 0x33961c. */
 .section .text.text_savedata_resortsave_setwildpokemonservicetime_43961c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_setwildpokemonservicetime_43961c
 .type text_savedata_resortsave_setwildpokemonservicetime_43961c, %function
 text_savedata_resortsave_setwildpokemonservicetime_43961c:
@@ -395185,6 +396288,7 @@ text_savedata_resortsave_setwildpokemonservicetime_43961c:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_resortsave_setwildpokemonservicetime_43961c, . - text_savedata_resortsave_setwildpokemonservicetime_43961c
+#endif
 
 /* VA 0x00439650, file offset 0x339650. */
 .section .text.text_savedata_resortsave_getfriendshippokemonboxpos_439650, "ax", %progbits
@@ -395212,6 +396316,7 @@ text_savedata_resortsave_getfriendshippokemonboxpos_439650:
 
 /* VA 0x004396d8, file offset 0x3396d8. */
 .section .text.text_savedata_resortsave_adventurebonustimedowncount_4396d8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_adventurebonustimedowncount_4396d8
 .type text_savedata_resortsave_adventurebonustimedowncount_4396d8, %function
 text_savedata_resortsave_adventurebonustimedowncount_4396d8:
@@ -395234,9 +396339,11 @@ text_savedata_resortsave_adventurebonustimedowncount_4396d8:
     .inst 0xe5c02001 @ strb	r2, [r0, #1]
     .inst 0xeafffff4 @ b	0x4396f4
 .size text_savedata_resortsave_adventurebonustimedowncount_4396d8, . - text_savedata_resortsave_adventurebonustimedowncount_4396d8
+#endif
 
 /* VA 0x00439720, file offset 0x339720. */
 .section .text.text_savedata_resortsave_farmfertilizertimedowncount_439720, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_farmfertilizertimedowncount_439720
 .type text_savedata_resortsave_farmfertilizertimedowncount_439720, %function
 text_savedata_resortsave_farmfertilizertimedowncount_439720:
@@ -395259,9 +396366,11 @@ text_savedata_resortsave_farmfertilizertimedowncount_439720:
     .inst 0xe5c02001 @ strb	r2, [r0, #1]
     .inst 0xeafffff4 @ b	0x43973c
 .size text_savedata_resortsave_farmfertilizertimedowncount_439720, . - text_savedata_resortsave_farmfertilizertimedowncount_439720
+#endif
 
 /* VA 0x0043991c, file offset 0x33991c. */
 .section .text.text_savedata_resortsave_wildpokemonservicetimedowncount_43991c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_wildpokemonservicetimedowncount_43991c
 .type text_savedata_resortsave_wildpokemonservicetimedowncount_43991c, %function
 text_savedata_resortsave_wildpokemonservicetimedowncount_43991c:
@@ -395284,6 +396393,7 @@ text_savedata_resortsave_wildpokemonservicetimedowncount_43991c:
     .inst 0xe5c02001 @ strb	r2, [r0, #1]
     .inst 0xeafffff4 @ b	0x439938
 .size text_savedata_resortsave_wildpokemonservicetimedowncount_43991c, . - text_savedata_resortsave_wildpokemonservicetimedowncount_43991c
+#endif
 
 /* VA 0x00439964, file offset 0x339964. */
 .section .text.text_sub_439964, "ax", %progbits
@@ -395629,6 +396739,7 @@ text_sub_439e20:
 
 /* VA 0x00439eec, file offset 0x339eec. */
 .section .text.text_savedata_fishingspot_escaperare_439eec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_fishingspot_escaperare_439eec
 .type text_savedata_fishingspot_escaperare_439eec, %function
 text_savedata_fishingspot_escaperare_439eec:
@@ -395638,6 +396749,7 @@ text_savedata_fishingspot_escaperare_439eec:
     .inst 0xe5801004 @ str	r1, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_savedata_fishingspot_escaperare_439eec, . - text_savedata_fishingspot_escaperare_439eec
+#endif
 
 /* VA 0x00439f08, file offset 0x339f08. */
 .section .text.text_savedata_fishingspot_resetfishingspot_439f08, "ax", %progbits
@@ -396435,6 +397547,7 @@ text_sub_43aeb0:
 
 /* VA 0x0043aec0, file offset 0x33aec0. */
 .section .text.text_sub_43aec0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_43aec0
 .type text_sub_43aec0, %function
 text_sub_43aec0:
@@ -396450,6 +397563,7 @@ text_sub_43aec0:
     .word 0x0061e214
     .word 0x0000061c
 .size text_sub_43aec0, . - text_sub_43aec0
+#endif
 
 /* VA 0x0043b318, file offset 0x33b318. */
 .section .text.text_sub_43b318, "ax", %progbits
@@ -396507,6 +397621,7 @@ text_sub_43b3e8:
 
 /* VA 0x0043b414, file offset 0x33b414. */
 .section .text.text_sub_43b414, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_43b414
 .type text_sub_43b414, %function
 text_sub_43b414:
@@ -396527,6 +397642,7 @@ text_sub_43b414:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061e254
 .size text_sub_43b414, . - text_sub_43b414
+#endif
 
 /* VA 0x0043b45c, file offset 0x33b45c. */
 .section .text.text_sub_43b45c, "ax", %progbits
@@ -398324,6 +399440,7 @@ text_sub_441760:
 
 /* VA 0x00443840, file offset 0x343840. */
 .section .text.text_sub_443840, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_443840
 .type text_sub_443840, %function
 text_sub_443840:
@@ -398337,6 +399454,7 @@ text_sub_443840:
     .inst 0xe5801040 @ str	r1, [r0, #64]	; 0x40
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_443840, . - text_sub_443840
+#endif
 
 /* VA 0x00443864, file offset 0x343864. */
 .section .text.text_sub_443864, "ax", %progbits
@@ -399016,6 +400134,7 @@ text_sub_463994:
 
 /* VA 0x00463b24, file offset 0x363b24. */
 .section .text.text_sub_463b24, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_463b24
 .type text_sub_463b24, %function
 text_sub_463b24:
@@ -399039,6 +400158,7 @@ text_sub_463b24:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061f3e8
 .size text_sub_463b24, . - text_sub_463b24
+#endif
 
 /* VA 0x00464bc0, file offset 0x364bc0. */
 .section .text.text_sub_464bc0, "ax", %progbits
@@ -399912,6 +401032,7 @@ text_sub_480000:
 
 /* VA 0x0048008c, file offset 0x38008c. */
 .section .text.text_sub_48008c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48008c
 .type text_sub_48008c, %function
 text_sub_48008c:
@@ -399937,6 +401058,7 @@ text_sub_48008c:
     .inst 0xe28dd018 @ add	sp, sp, #24
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_48008c, . - text_sub_48008c
+#endif
 
 /* VA 0x004801c8, file offset 0x3801c8. */
 .section .text.text_sub_4801c8, "ax", %progbits
@@ -400408,6 +401530,7 @@ text_sub_485114:
 
 /* VA 0x00485164, file offset 0x385164. */
 .section .text.text_sub_485164, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_485164
 .type text_sub_485164, %function
 text_sub_485164:
@@ -400419,6 +401542,7 @@ text_sub_485164:
     .inst 0x11d002d4 @ ldrsbne	r0, [r0, #36]	; 0x24
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_485164, . - text_sub_485164
+#endif
 
 /* VA 0x004853d0, file offset 0x3853d0. */
 .section .text.text_sub_4853d0, "ax", %progbits
@@ -401211,6 +402335,7 @@ text_sub_48836c:
 
 /* VA 0x00488388, file offset 0x388388. */
 .section .text.text_sub_488388, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_488388
 .type text_sub_488388, %function
 text_sub_488388:
@@ -401225,6 +402350,7 @@ text_sub_488388:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_488388, . - text_sub_488388
+#endif
 
 /* VA 0x004884e4, file offset 0x3884e4. */
 .section .text.text_sub_4884e4, "ax", %progbits
@@ -401275,6 +402401,7 @@ text_sub_488628:
 
 /* VA 0x00488678, file offset 0x388678. */
 .section .text.text_sub_488678, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_488678
 .type text_sub_488678, %function
 text_sub_488678:
@@ -401290,6 +402417,7 @@ text_sub_488678:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_488678, . - text_sub_488678
+#endif
 
 /* VA 0x004886a4, file offset 0x3886a4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -401328,6 +402456,7 @@ text_sub_4886c8:
 
 /* VA 0x00488740, file offset 0x388740. */
 .section .text.text_sub_488740, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_488740
 .type text_sub_488740, %function
 text_sub_488740:
@@ -401344,6 +402473,7 @@ text_sub_488740:
     .inst 0x03a00001 @ moveq	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_488740, . - text_sub_488740
+#endif
 
 /* VA 0x0048880c, file offset 0x38880c. */
 .section .text.text_sub_48880c, "ax", %progbits
@@ -402716,6 +403846,7 @@ text_sub_48d820:
 
 /* VA 0x0048dadc, file offset 0x38dadc. */
 .section .text.text_sub_48dadc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48dadc
 .type text_sub_48dadc, %function
 text_sub_48dadc:
@@ -402734,9 +403865,11 @@ text_sub_48dadc:
     .inst 0xe5900004 @ ldr	r0, [r0, #4]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_48dadc, . - text_sub_48dadc
+#endif
 
 /* VA 0x0048db24, file offset 0x38db24. */
 .section .text.text_sub_48db24, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48db24
 .type text_sub_48db24, %function
 text_sub_48db24:
@@ -402755,9 +403888,11 @@ text_sub_48db24:
     .inst 0xe5900004 @ ldr	r0, [r0, #4]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_48db24, . - text_sub_48db24
+#endif
 
 /* VA 0x0048db5c, file offset 0x38db5c. */
 .section .text.text_sub_48db5c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48db5c
 .type text_sub_48db5c, %function
 text_sub_48db5c:
@@ -402776,9 +403911,11 @@ text_sub_48db5c:
     .inst 0xe5900004 @ ldr	r0, [r0, #4]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_48db5c, . - text_sub_48db5c
+#endif
 
 /* VA 0x0048dbd0, file offset 0x38dbd0. */
 .section .text.text_sub_48dbd0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48dbd0
 .type text_sub_48dbd0, %function
 text_sub_48dbd0:
@@ -402797,6 +403934,7 @@ text_sub_48dbd0:
     .inst 0xe5900004 @ ldr	r0, [r0, #4]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_48dbd0, . - text_sub_48dbd0
+#endif
 
 /* VA 0x0048e124, file offset 0x38e124. */
 .section .text.text_sub_48e124, "ax", %progbits
@@ -402824,6 +403962,7 @@ text_sub_48e124:
 
 /* VA 0x0048e1b4, file offset 0x38e1b4. */
 .section .text.text_sub_48e1b4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48e1b4
 .type text_sub_48e1b4, %function
 text_sub_48e1b4:
@@ -402841,9 +403980,11 @@ text_sub_48e1b4:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_48e1b4, . - text_sub_48e1b4
+#endif
 
 /* VA 0x0048fb44, file offset 0x38fb44. */
 .section .text.text_sub_48fb44, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48fb44
 .type text_sub_48fb44, %function
 text_sub_48fb44:
@@ -402861,6 +404002,7 @@ text_sub_48fb44:
     .inst 0xe1c100b4 @ strh	r0, [r1, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_48fb44, . - text_sub_48fb44
+#endif
 
 /* VA 0x0049099c, file offset 0x39099c. */
 .section .text.text_sub_49099c, "ax", %progbits
@@ -405795,6 +406937,7 @@ text_sub_49f1f8:
 
 /* VA 0x0049f3d8, file offset 0x39f3d8. */
 .section .text.text_sub_49f3d8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49f3d8
 .type text_sub_49f3d8, %function
 text_sub_49f3d8:
@@ -405810,9 +406953,11 @@ text_sub_49f3d8:
     .inst 0xe5801038 @ str	r1, [r0, #56]	; 0x38
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_49f3d8, . - text_sub_49f3d8
+#endif
 
 /* VA 0x0049f404, file offset 0x39f404. */
 .section .text.text_sub_49f404, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49f404
 .type text_sub_49f404, %function
 text_sub_49f404:
@@ -405828,9 +406973,11 @@ text_sub_49f404:
     .inst 0xe5801038 @ str	r1, [r0, #56]	; 0x38
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_49f404, . - text_sub_49f404
+#endif
 
 /* VA 0x0049f4d4, file offset 0x39f4d4. */
 .section .text.text_sub_49f4d4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49f4d4
 .type text_sub_49f4d4, %function
 text_sub_49f4d4:
@@ -405846,6 +406993,7 @@ text_sub_49f4d4:
     .inst 0xe5801038 @ str	r1, [r0, #56]	; 0x38
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_49f4d4, . - text_sub_49f4d4
+#endif
 
 /* VA 0x0049f50c, file offset 0x39f50c. */
 .section .text.text_sub_49f50c, "ax", %progbits
@@ -406007,6 +407155,7 @@ text_sub_49f7f0:
 
 /* VA 0x0049f814, file offset 0x39f814. */
 .section .text.text_sub_49f814, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49f814
 .type text_sub_49f814, %function
 text_sub_49f814:
@@ -406022,9 +407171,11 @@ text_sub_49f814:
     .inst 0xe5801038 @ str	r1, [r0, #56]	; 0x38
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_49f814, . - text_sub_49f814
+#endif
 
 /* VA 0x0049f840, file offset 0x39f840. */
 .section .text.text_sub_49f840, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49f840
 .type text_sub_49f840, %function
 text_sub_49f840:
@@ -406040,6 +407191,7 @@ text_sub_49f840:
     .inst 0xe5801038 @ str	r1, [r0, #56]	; 0x38
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_49f840, . - text_sub_49f840
+#endif
 
 /* VA 0x0049f870, file offset 0x39f870. */
 .section .text.text_sub_49f870, "ax", %progbits
@@ -406082,6 +407234,7 @@ text_sub_49f894:
 
 /* VA 0x0049f8d8, file offset 0x39f8d8. */
 .section .text.text_sub_49f8d8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49f8d8
 .type text_sub_49f8d8, %function
 text_sub_49f8d8:
@@ -406097,6 +407250,7 @@ text_sub_49f8d8:
     .inst 0xe5801038 @ str	r1, [r0, #56]	; 0x38
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_49f8d8, . - text_sub_49f8d8
+#endif
 
 /* VA 0x0049f908, file offset 0x39f908. */
 .section .text.text_sub_49f908, "ax", %progbits
@@ -406135,6 +407289,7 @@ text_sub_49f908:
 
 /* VA 0x0049f99c, file offset 0x39f99c. */
 .section .text.text_sub_49f99c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49f99c
 .type text_sub_49f99c, %function
 text_sub_49f99c:
@@ -406150,9 +407305,11 @@ text_sub_49f99c:
     .inst 0xe5801038 @ str	r1, [r0, #56]	; 0x38
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_49f99c, . - text_sub_49f99c
+#endif
 
 /* VA 0x0049f9c8, file offset 0x39f9c8. */
 .section .text.text_sub_49f9c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49f9c8
 .type text_sub_49f9c8, %function
 text_sub_49f9c8:
@@ -406168,6 +407325,7 @@ text_sub_49f9c8:
     .inst 0xe5801038 @ str	r1, [r0, #56]	; 0x38
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_49f9c8, . - text_sub_49f9c8
+#endif
 
 /* VA 0x0049fc2c, file offset 0x39fc2c. */
 .section .text.text_sub_49fc2c, "ax", %progbits
@@ -406202,6 +407360,7 @@ text_sub_49fc3c:
 
 /* VA 0x0049fc60, file offset 0x39fc60. */
 .section .text.text_sub_49fc60, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49fc60
 .type text_sub_49fc60, %function
 text_sub_49fc60:
@@ -406212,6 +407371,7 @@ text_sub_49fc60:
     .inst 0x13a00000 @ movne	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_49fc60, . - text_sub_49fc60
+#endif
 
 /* VA 0x0049fc78, file offset 0x39fc78. */
 .section .text.text_sub_49fc78, "ax", %progbits
@@ -406244,6 +407404,7 @@ text_sub_49fe80:
 
 /* VA 0x0049ff10, file offset 0x39ff10. */
 .section .text.text_sub_49ff10, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49ff10
 .type text_sub_49ff10, %function
 text_sub_49ff10:
@@ -406252,6 +407413,7 @@ text_sub_49ff10:
     .inst 0xe1a00002 @ mov	r0, r2
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_49ff10, . - text_sub_49ff10
+#endif
 
 /* VA 0x004a02d4, file offset 0x3a02d4. */
 .section .text.text_sub_4a02d4, "ax", %progbits
@@ -406537,6 +407699,7 @@ text_sub_49f314:
 
 /* VA 0x004a0f00, file offset 0x3a0f00. */
 .section .text.text_sub_4a0f00, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a0f00
 .type text_sub_4a0f00, %function
 text_sub_4a0f00:
@@ -406546,6 +407709,7 @@ text_sub_4a0f00:
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4a0f00, . - text_sub_4a0f00
+#endif
 
 /* VA 0x004a0f14, file offset 0x3a0f14. */
 .section .text.text_sub_4a0f14, "ax", %progbits
@@ -406649,6 +407813,7 @@ text_sub_4a1434:
 
 /* VA 0x004a147c, file offset 0x3a147c. */
 .section .text.text_sub_4a147c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a147c
 .type text_sub_4a147c, %function
 text_sub_4a147c:
@@ -406674,9 +407839,11 @@ text_sub_4a147c:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4a147c, . - text_sub_4a147c
+#endif
 
 /* VA 0x004a14d0, file offset 0x3a14d0. */
 .section .text.text_sub_4a14d0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a14d0
 .type text_sub_4a14d0, %function
 text_sub_4a14d0:
@@ -406703,6 +407870,7 @@ text_sub_4a14d0:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4a14d0, . - text_sub_4a14d0
+#endif
 
 /* VA 0x004a1528, file offset 0x3a1528. */
 .section .text.text_sub_4a1528, "ax", %progbits
@@ -406962,6 +408130,7 @@ text_sub_4a1bc4:
 
 /* VA 0x004a229c, file offset 0x3a229c. */
 .section .text.text_sub_4a229c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a229c
 .type text_sub_4a229c, %function
 text_sub_4a229c:
@@ -406974,6 +408143,7 @@ text_sub_4a229c:
     .inst 0xe5900004 @ ldr	r0, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4a229c, . - text_sub_4a229c
+#endif
 
 /* VA 0x004a22bc, file offset 0x3a22bc. */
 .section .text.text_sub_4a22bc, "ax", %progbits
@@ -407516,6 +408686,7 @@ text_sub_4a48a0:
 
 /* VA 0x004a49a8, file offset 0x3a49a8. */
 .section .text.text_sub_4a49a8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a49a8
 .type text_sub_4a49a8, %function
 text_sub_4a49a8:
@@ -407533,6 +408704,7 @@ text_sub_4a49a8:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00000000
 .size text_sub_4a49a8, . - text_sub_4a49a8
+#endif
 
 /* VA 0x004a49dc, file offset 0x3a49dc. */
 .section .text.text_sub_4a49dc, "ax", %progbits
@@ -408172,6 +409344,7 @@ text_sub_54d5e4:
 
 /* VA 0x00563e68, file offset 0x463e68. */
 .section .text.text_sub_563e68, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_563e68
 .type text_sub_563e68, %function
 text_sub_563e68:
@@ -408191,6 +409364,7 @@ text_sub_563e68:
     .inst 0x1afffff6 @ bne	0x563e7c
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_563e68, . - text_sub_563e68
+#endif
 
 /* VA 0x005649a4, file offset 0x4649a4. */
 .section .text.text_sub_5649a4, "ax", %progbits
@@ -408220,6 +409394,7 @@ text_sub_5649a4:
 
 /* VA 0x00576264, file offset 0x476264. */
 .section .text.text_sub_576264, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_576264
 .type text_sub_576264, %function
 text_sub_576264:
@@ -408239,6 +409414,7 @@ text_sub_576264:
     .inst 0x1afffff6 @ bne	0x576278
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_576264, . - text_sub_576264
+#endif
 
 /* VA 0x00104580, file offset 0x004580. */
 .section .text.text_sub_104580, "ax", %progbits
@@ -408391,6 +409567,7 @@ text_sub_104748:
 
 /* VA 0x001047dc, file offset 0x0047dc. */
 .section .text.text_sub_1047dc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1047dc
 .type text_sub_1047dc, %function
 text_sub_1047dc:
@@ -408415,6 +409592,7 @@ text_sub_1047dc:
     .word 0x0063dcb8
     .word 0x0061864c
 .size text_sub_1047dc, . - text_sub_1047dc
+#endif
 
 /* VA 0x0010482c, file offset 0x00482c. */
 .section .text.text_sub_10482c, "ax", %progbits
@@ -408749,6 +409927,7 @@ text_sub_104ae0:
 
 /* VA 0x00104b78, file offset 0x004b78. */
 .section .text.text_sub_104b78, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_104b78
 .type text_sub_104b78, %function
 text_sub_104b78:
@@ -408768,6 +409947,7 @@ text_sub_104b78:
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
     .word 0x0066b164
 .size text_sub_104b78, . - text_sub_104b78
+#endif
 
 /* VA 0x00104bb4, file offset 0x004bb4. */
 .section .text.text_sub_104bb4, "ax", %progbits
@@ -410771,6 +411951,7 @@ text_sub_108898:
 
 /* VA 0x001089d0, file offset 0x0089d0. */
 .section .text.text_gfl2_heap_gflheapallocmemoryblock_1089d0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_heap_gflheapallocmemoryblock_1089d0
 .type text_gfl2_heap_gflheapallocmemoryblock_1089d0, %function
 text_gfl2_heap_gflheapallocmemoryblock_1089d0:
@@ -410788,6 +411969,7 @@ text_gfl2_heap_gflheapallocmemoryblock_1089d0:
     .inst 0xe3a03001 @ mov	r3, #1
     .inst 0xeaffffa4 @ b	0x108898
 .size text_gfl2_heap_gflheapallocmemoryblock_1089d0, . - text_gfl2_heap_gflheapallocmemoryblock_1089d0
+#endif
 
 /* VA 0x00108a0c, file offset 0x008a0c. */
 .section .text.text_sub_108a0c, "ax", %progbits
@@ -411028,6 +412210,7 @@ text_sub_1063b4:
 
 /* VA 0x00107300, file offset 0x007300. */
 .section .text.text_sub_107300, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_107300
 .type text_sub_107300, %function
 text_sub_107300:
@@ -411036,6 +412219,7 @@ text_sub_107300:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0066d724
 .size text_sub_107300, . - text_sub_107300
+#endif
 
 /* VA 0x0010849c, file offset 0x00849c. */
 .section .text.text_sub_10849c, "ax", %progbits
@@ -423699,6 +424883,7 @@ text_sub_13990c:
 
 /* VA 0x00139a18, file offset 0x039a18. */
 .section .text.text_sub_139a18, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_139a18
 .type text_sub_139a18, %function
 text_sub_139a18:
@@ -423719,6 +424904,7 @@ text_sub_139a18:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00002721
 .size text_sub_139a18, . - text_sub_139a18
+#endif
 
 /* VA 0x00139a68, file offset 0x039a68. */
 .section .text.text_sub_139a68, "ax", %progbits
@@ -429523,6 +430709,7 @@ text_sub_140d38:
 
 /* VA 0x00140dd0, file offset 0x040dd0. */
 .section .text.text_sub_140dd0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_140dd0
 .type text_sub_140dd0, %function
 text_sub_140dd0:
@@ -429540,9 +430727,11 @@ text_sub_140dd0:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_140dd0, . - text_sub_140dd0
+#endif
 
 /* VA 0x00140e04, file offset 0x040e04. */
 .section .text.text_sub_140e04, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_140e04
 .type text_sub_140e04, %function
 text_sub_140e04:
@@ -429556,6 +430745,7 @@ text_sub_140e04:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_140e04, . - text_sub_140e04
+#endif
 
 /* VA 0x00140e28, file offset 0x040e28. */
 .section .text.text_sub_140e28, "ax", %progbits
@@ -429600,6 +430790,7 @@ text_sub_140e80:
 
 /* VA 0x00140e8c, file offset 0x040e8c. */
 .section .text.text_sub_140e8c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_140e8c
 .type text_sub_140e8c, %function
 text_sub_140e8c:
@@ -429622,6 +430813,7 @@ text_sub_140e8c:
     .inst 0xea0014b3 @ b	0x1461a0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_140e8c, . - text_sub_140e8c
+#endif
 
 /* VA 0x00140ed4, file offset 0x040ed4. */
 .section .text.text_sub_140ed4, "ax", %progbits
@@ -429908,6 +431100,7 @@ text_sub_141348:
 
 /* VA 0x0014139c, file offset 0x04139c. */
 .section .text.text_sub_14139c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_14139c
 .type text_sub_14139c, %function
 text_sub_14139c:
@@ -429928,6 +431121,7 @@ text_sub_14139c:
     .inst 0xe584505c @ str	r5, [r4, #92]	; 0x5c
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_14139c, . - text_sub_14139c
+#endif
 
 /* VA 0x001413dc, file offset 0x0413dc. */
 .section .text.text_sub_1413dc, "ax", %progbits
@@ -430027,6 +431221,7 @@ text_sub_1413dc:
 
 /* VA 0x00141540, file offset 0x041540. */
 .section .text.text_sub_141540, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_141540
 .type text_sub_141540, %function
 text_sub_141540:
@@ -430049,6 +431244,7 @@ text_sub_141540:
     .inst 0xea001306 @ b	0x1461a0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_141540, . - text_sub_141540
+#endif
 
 /* VA 0x00141588, file offset 0x041588. */
 .section .text.text_sub_141588, "ax", %progbits
@@ -430074,6 +431270,7 @@ text_sub_141588:
 
 /* VA 0x001415bc, file offset 0x0415bc. */
 .section .text.text_sub_1415bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1415bc
 .type text_sub_1415bc, %function
 text_sub_1415bc:
@@ -430097,6 +431294,7 @@ text_sub_1415bc:
     .inst 0xe5950148 @ ldr	r0, [r5, #328]	; 0x148
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_1415bc, . - text_sub_1415bc
+#endif
 
 /* VA 0x00141608, file offset 0x041608. */
 .section .text.text_sub_141608, "ax", %progbits
@@ -432652,6 +433850,7 @@ text_sub_143bfc:
 
 /* VA 0x00143c4c, file offset 0x043c4c. */
 .section .text.text_sub_143c4c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_143c4c
 .type text_sub_143c4c, %function
 text_sub_143c4c:
@@ -432688,6 +433887,7 @@ text_sub_143c4c:
     .inst 0xe5841008 @ str	r1, [r4, #8]
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_143c4c, . - text_sub_143c4c
+#endif
 
 /* VA 0x00143ccc, file offset 0x043ccc. */
 .section .text.text_sub_143ccc, "ax", %progbits
@@ -434445,6 +435645,7 @@ text_test_indexed_bit_142a8c:
 
 /* VA 0x00350c08, file offset 0x250c08. */
 .section .text.text_app_util_g2dutil_startanimeframe_350c08, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_startanimeframe_350c08
 .type text_app_util_g2dutil_startanimeframe_350c08, %function
 text_app_util_g2dutil_startanimeframe_350c08:
@@ -434480,6 +435681,7 @@ text_app_util_g2dutil_startanimeframe_350c08:
     .inst 0xe8bd41f0 @ pop	{r4, r5, r6, r7, r8, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_app_util_g2dutil_startanimeframe_350c08, . - text_app_util_g2dutil_startanimeframe_350c08
+#endif
 
 /* VA 0x00145a00, file offset 0x045a00. */
 .section .text.text_sub_145a00, "ax", %progbits
@@ -435534,6 +436736,7 @@ text_sub_146b60:
 
 /* VA 0x00146c30, file offset 0x046c30. */
 .section .text.text_sub_146c30, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_146c30
 .type text_sub_146c30, %function
 text_sub_146c30:
@@ -435547,6 +436750,7 @@ text_sub_146c30:
     .inst 0xe1a00001 @ mov	r0, r1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_146c30, . - text_sub_146c30
+#endif
 
 /* VA 0x00146ca0, file offset 0x046ca0. */
 .section .text.text_sub_146ca0, "ax", %progbits
@@ -435956,6 +437160,7 @@ text_sub_14726c:
 
 /* VA 0x00147350, file offset 0x047350. */
 .section .text.text_sub_147350, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_147350
 .type text_sub_147350, %function
 text_sub_147350:
@@ -435981,6 +437186,7 @@ text_sub_147350:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_147350, . - text_sub_147350
+#endif
 
 /* VA 0x001473a4, file offset 0x0473a4. */
 .section .text.text_sub_1473a4, "ax", %progbits
@@ -436297,6 +437503,7 @@ text_sub_147a70:
 
 /* VA 0x00147af8, file offset 0x047af8. */
 .section .text.text_sub_147af8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_147af8
 .type text_sub_147af8, %function
 text_sub_147af8:
@@ -436310,9 +437517,11 @@ text_sub_147af8:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00002726
 .size text_sub_147af8, . - text_sub_147af8
+#endif
 
 /* VA 0x00147b1c, file offset 0x047b1c. */
 .section .text.text_sub_147b1c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_147b1c
 .type text_sub_147b1c, %function
 text_sub_147b1c:
@@ -436326,9 +437535,11 @@ text_sub_147b1c:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00002726
 .size text_sub_147b1c, . - text_sub_147b1c
+#endif
 
 /* VA 0x00147b40, file offset 0x047b40. */
 .section .text.text_sub_147b40, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_147b40
 .type text_sub_147b40, %function
 text_sub_147b40:
@@ -436342,9 +437553,11 @@ text_sub_147b40:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00002726
 .size text_sub_147b40, . - text_sub_147b40
+#endif
 
 /* VA 0x00147b64, file offset 0x047b64. */
 .section .text.text_sub_147b64, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_147b64
 .type text_sub_147b64, %function
 text_sub_147b64:
@@ -436358,9 +437571,11 @@ text_sub_147b64:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00002726
 .size text_sub_147b64, . - text_sub_147b64
+#endif
 
 /* VA 0x00147b88, file offset 0x047b88. */
 .section .text.text_sub_147b88, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_147b88
 .type text_sub_147b88, %function
 text_sub_147b88:
@@ -436374,6 +437589,7 @@ text_sub_147b88:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00002726
 .size text_sub_147b88, . - text_sub_147b88
+#endif
 
 /* VA 0x00147bf8, file offset 0x047bf8. */
 .section .text.text_sub_147bf8, "ax", %progbits
@@ -436692,6 +437908,7 @@ text_sub_147ffc:
 
 /* VA 0x001481ac, file offset 0x0481ac. */
 .section .text.text_sub_1481ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1481ac
 .type text_sub_1481ac, %function
 text_sub_1481ac:
@@ -436709,6 +437926,7 @@ text_sub_1481ac:
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
     .word 0x0000271c
 .size text_sub_1481ac, . - text_sub_1481ac
+#endif
 
 /* VA 0x001481e0, file offset 0x0481e0. */
 .section .text.text_sub_1481e0, "ax", %progbits
@@ -437997,6 +439215,7 @@ text_sub_14a370:
 
 /* VA 0x0014ac10, file offset 0x04ac10. */
 .section .text.text_sub_14ac10, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_14ac10
 .type text_sub_14ac10, %function
 text_sub_14ac10:
@@ -438006,9 +439225,11 @@ text_sub_14ac10:
     .inst 0xe0201092 @ mla	r0, r2, r0, r1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_14ac10, . - text_sub_14ac10
+#endif
 
 /* VA 0x0014ac24, file offset 0x04ac24. */
 .section .text.text_sub_14ac24, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_14ac24
 .type text_sub_14ac24, %function
 text_sub_14ac24:
@@ -438019,6 +439240,7 @@ text_sub_14ac24:
     .inst 0xe0201290 @ mla	r0, r0, r2, r1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_14ac24, . - text_sub_14ac24
+#endif
 
 /* VA 0x0014ac3c, file offset 0x04ac3c. */
 .section .text.text_sub_14ac3c, "ax", %progbits
@@ -438735,6 +439957,7 @@ text_battle_setup_comm_14c31c:
 
 /* VA 0x0014c46c, file offset 0x04c46c. */
 .section .text.text_battle_setup_init_14c46c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_battle_setup_init_14c46c
 .type text_battle_setup_init_14c46c, %function
 text_battle_setup_init_14c46c:
@@ -438752,6 +439975,7 @@ text_battle_setup_init_14c46c:
     .word 0x00000538
     .word 0x3f800000
 .size text_battle_setup_init_14c46c, . - text_battle_setup_init_14c46c
+#endif
 
 /* VA 0x0014c4a0, file offset 0x04c4a0. */
 .section .text.text_sub_14c4a0, "ax", %progbits
@@ -441728,6 +442952,7 @@ text_sub_150594:
 
 /* VA 0x00150c44, file offset 0x050c44. */
 .section .text.text_battle_effect_getparam_150c44, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_battle_effect_getparam_150c44
 .type text_battle_effect_getparam_150c44, %function
 text_battle_effect_getparam_150c44:
@@ -441739,6 +442964,7 @@ text_battle_effect_getparam_150c44:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0059e398
 .size text_battle_effect_getparam_150c44, . - text_battle_effect_getparam_150c44
+#endif
 
 /* VA 0x00150c60, file offset 0x050c60. */
 .section .text.text_btl_setup_getdebugflag_150c60, "ax", %progbits
@@ -447960,6 +449186,7 @@ text_battleinst_battleinst_isbossroyal_157728:
 
 /* VA 0x001577c0, file offset 0x0577c0. */
 .section .text.text_battleinst_battleinst_setcommdata_1577c0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_battleinst_battleinst_setcommdata_1577c0
 .type text_battleinst_battleinst_setcommdata_1577c0, %function
 text_battleinst_battleinst_setcommdata_1577c0:
@@ -447977,6 +449204,7 @@ text_battleinst_battleinst_setcommdata_1577c0:
     .inst 0xe58402f4 @ str	r0, [r4, #756]	; 0x2f4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_battleinst_battleinst_setcommdata_1577c0, . - text_battleinst_battleinst_setcommdata_1577c0
+#endif
 
 /* VA 0x001577f4, file offset 0x0577f4. */
 .section .text.text_battleinst_battleinst_startbattle_1577f4, "ax", %progbits
@@ -448723,6 +449951,7 @@ text_battleinst_battleinst_clearmodeldata_158434:
 
 /* VA 0x0015851c, file offset 0x05851c. */
 .section .text.text_battleinst_battleinst_createforroyal_15851c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_battleinst_battleinst_createforroyal_15851c
 .type text_battleinst_battleinst_createforroyal_15851c, %function
 text_battleinst_battleinst_createforroyal_15851c:
@@ -448748,6 +449977,7 @@ text_battleinst_battleinst_createforroyal_15851c:
     .inst 0xe5840330 @ str	r0, [r4, #816]	; 0x330
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_battleinst_battleinst_createforroyal_15851c, . - text_battleinst_battleinst_createforroyal_15851c
+#endif
 
 /* VA 0x00158570, file offset 0x058570. */
 .section .text.text_battleinst_battleinst_deleteforroyal_158570, "ax", %progbits
@@ -450312,6 +451542,7 @@ text_battleinst_battleinst_wordsetbinsttrainernamefromtrainerno_159e38:
 
 /* VA 0x00159e70, file offset 0x059e70. */
 .section .text.text_battleinst_battleinst_wordsetbinsttrainertypenamefromtrainerno_159e70, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_battleinst_battleinst_wordsetbinsttrainertypenamefromtrainerno_159e70
 .type text_battleinst_battleinst_wordsetbinsttrainertypenamefromtrainerno_159e70, %function
 text_battleinst_battleinst_wordsetbinsttrainertypenamefromtrainerno_159e70:
@@ -450327,6 +451558,7 @@ text_battleinst_battleinst_wordsetbinsttrainertypenamefromtrainerno_159e70:
     .inst 0xea099e39 @ b	0x3c1780
     .word 0x00001318
 .size text_battleinst_battleinst_wordsetbinsttrainertypenamefromtrainerno_159e70, . - text_battleinst_battleinst_wordsetbinsttrainertypenamefromtrainerno_159e70
+#endif
 
 /* VA 0x00159e9c, file offset 0x059e9c. */
 .section .text.text_battleinst_battleinst_iswin_159e9c, "ax", %progbits
@@ -451564,6 +452796,7 @@ text_sub_15af84:
 
 /* VA 0x0015afbc, file offset 0x05afbc. */
 .section .text.text_regulation_regulation_15afbc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_regulation_regulation_15afbc
 .type text_regulation_regulation_15afbc, %function
 text_regulation_regulation_15afbc:
@@ -451581,6 +452814,7 @@ text_regulation_regulation_15afbc:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0060ecb4
 .size text_regulation_regulation_15afbc, . - text_regulation_regulation_15afbc
+#endif
 
 /* VA 0x0015affc, file offset 0x05affc. */
 .section .text.text_sub_15affc, "ax", %progbits
@@ -452598,6 +453832,7 @@ text_sub_15b034:
 
 /* VA 0x0015c5d8, file offset 0x05c5d8. */
 .section .text.text_extsavedata_regulationextsavedata_regulationextsavedata_15c5d8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_extsavedata_regulationextsavedata_regulationextsavedata_15c5d8
 .type text_extsavedata_regulationextsavedata_regulationextsavedata_15c5d8, %function
 text_extsavedata_regulationextsavedata_regulationextsavedata_15c5d8:
@@ -452626,6 +453861,7 @@ text_extsavedata_regulationextsavedata_regulationextsavedata_15c5d8:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0060ee84
 .size text_extsavedata_regulationextsavedata_regulationextsavedata_15c5d8, . - text_extsavedata_regulationextsavedata_regulationextsavedata_15c5d8
+#endif
 
 /* VA 0x0015c638, file offset 0x05c638. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -453592,6 +454828,7 @@ text_sub_15d458:
 
 /* VA 0x0015d5ac, file offset 0x05d5ac. */
 .section .text.text_extsavedata_battlerecordersavedata_livecupdeletedata_15d5ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_extsavedata_battlerecordersavedata_livecupdeletedata_15d5ac
 .type text_extsavedata_battlerecordersavedata_livecupdeletedata_15d5ac, %function
 text_extsavedata_battlerecordersavedata_livecupdeletedata_15d5ac:
@@ -453608,6 +454845,7 @@ text_extsavedata_battlerecordersavedata_livecupdeletedata_15d5ac:
     .inst 0xe3a02000 @ mov	r2, #0
     .inst 0xeaffffb9 @ b	0x15d4c4
 .size text_extsavedata_battlerecordersavedata_livecupdeletedata_15d5ac, . - text_extsavedata_battlerecordersavedata_livecupdeletedata_15d5ac
+#endif
 
 /* VA 0x0015d5dc, file offset 0x05d5dc. */
 .section .text.text_extsavedata_battlerecordersavedata_clearbattlesetupparam_15d5dc, "ax", %progbits
@@ -454083,6 +455321,7 @@ text_extsavedata_battlerecordersavedata_checkallsavedatavaliditycontinue_15daac:
 
 /* VA 0x0015dc54, file offset 0x05dc54. */
 .section .text.text_sub_15dc54, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_15dc54
 .type text_sub_15dc54, %function
 text_sub_15dc54:
@@ -454117,6 +455356,7 @@ text_sub_15dc54:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd80f8 @ pop	{r3, r4, r5, r6, r7, pc}
 .size text_sub_15dc54, . - text_sub_15dc54
+#endif
 
 /* VA 0x0015dccc, file offset 0x05dccc. */
 .section .text.text_extsavedata_battlerecordersavedata_savedata_15dccc, "ax", %progbits
@@ -454361,6 +455601,7 @@ text_extsavedata_battlerecordersavedata_waitasync_15dfc4:
 
 /* VA 0x0015e03c, file offset 0x05e03c. */
 .section .text.text_sub_15e03c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_15e03c
 .type text_sub_15e03c, %function
 text_sub_15e03c:
@@ -454387,6 +455628,7 @@ text_sub_15e03c:
     .inst 0xe5845004 @ str	r5, [r4, #4]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_15e03c, . - text_sub_15e03c
+#endif
 
 /* VA 0x0015e094, file offset 0x05e094. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -459372,6 +460614,7 @@ text_mw_qrd_qrdecoder_qrdecoder_163a64:
 
 /* VA 0x00163a68, file offset 0x063a68. */
 .section .text.text_mw_qre_qrencoder_initmemory_163a68, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_mw_qre_qrencoder_initmemory_163a68
 .type text_mw_qre_qrencoder_initmemory_163a68, %function
 text_mw_qre_qrencoder_initmemory_163a68:
@@ -459392,9 +460635,11 @@ text_mw_qre_qrencoder_initmemory_163a68:
     .word 0x0063ef48
     .word 0x006748e4
 .size text_mw_qre_qrencoder_initmemory_163a68, . - text_mw_qre_qrencoder_initmemory_163a68
+#endif
 
 /* VA 0x00163ab4, file offset 0x063ab4. */
 .section .text.text_mw_qre_qrencoder_getqrbmpdata_163ab4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_mw_qre_qrencoder_getqrbmpdata_163ab4
 .type text_mw_qre_qrencoder_getqrbmpdata_163ab4, %function
 text_mw_qre_qrencoder_getqrbmpdata_163ab4:
@@ -459406,6 +460651,7 @@ text_mw_qre_qrencoder_getqrbmpdata_163ab4:
     .inst 0xe8bd8008 @ pop	{r3, pc}
     .word 0x00674654
 .size text_mw_qre_qrencoder_getqrbmpdata_163ab4, . - text_mw_qre_qrencoder_getqrbmpdata_163ab4
+#endif
 
 /* VA 0x00163adc, file offset 0x063adc. */
 .section .text.text_mw_qre_qrencoder_getencodebuffersize_163adc, "ax", %progbits
@@ -461771,6 +463017,7 @@ text_fullpowereffectrenderpath1_deletemanagedmodel_161a04:
 
 /* VA 0x00162814, file offset 0x062814. */
 .section .text.text_sub_162814, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_162814
 .type text_sub_162814, %function
 text_sub_162814:
@@ -461795,6 +463042,7 @@ text_sub_162814:
     .inst 0xe12fff1e @ bx	lr
     .word 0x3f800000
 .size text_sub_162814, . - text_sub_162814
+#endif
 
 /* VA 0x001632d8, file offset 0x0632d8. */
 .section .text.text_sub_1632d8, "ax", %progbits
@@ -462248,6 +463496,7 @@ text_sub_166c8c:
 
 /* VA 0x00166d3c, file offset 0x066d3c. */
 .section .text.text_sub_166d3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_166d3c
 .type text_sub_166d3c, %function
 text_sub_166d3c:
@@ -462258,9 +463507,11 @@ text_sub_166d3c:
     .inst 0xeb001333 @ bl	0x16ba20
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_166d3c, . - text_sub_166d3c
+#endif
 
 /* VA 0x00166d54, file offset 0x066d54. */
 .section .text.text_sub_166d54, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_166d54
 .type text_sub_166d54, %function
 text_sub_166d54:
@@ -462271,6 +463522,7 @@ text_sub_166d54:
     .inst 0xeb001360 @ bl	0x16baec
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_166d54, . - text_sub_166d54
+#endif
 
 /* VA 0x00166d6c, file offset 0x066d6c. */
 .section .text.text_sub_166d6c, "ax", %progbits
@@ -462566,6 +463818,7 @@ text_sub_167198:
 
 /* VA 0x001671cc, file offset 0x0671cc. */
 .section .text.text_sub_1671cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1671cc
 .type text_sub_1671cc, %function
 text_sub_1671cc:
@@ -462576,6 +463829,7 @@ text_sub_1671cc:
     .inst 0xeb00120f @ bl	0x16ba20
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_1671cc, . - text_sub_1671cc
+#endif
 
 /* VA 0x00167200, file offset 0x067200. */
 .section .text.text_sub_167200, "ax", %progbits
@@ -462618,6 +463872,7 @@ text_sub_167274:
 
 /* VA 0x00167324, file offset 0x067324. */
 .section .text.text_sub_167324, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_167324
 .type text_sub_167324, %function
 text_sub_167324:
@@ -462628,9 +463883,11 @@ text_sub_167324:
     .inst 0xeb0011b9 @ bl	0x16ba20
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_167324, . - text_sub_167324
+#endif
 
 /* VA 0x00167344, file offset 0x067344. */
 .section .text.text_sub_167344, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_167344
 .type text_sub_167344, %function
 text_sub_167344:
@@ -462641,6 +463898,7 @@ text_sub_167344:
     .inst 0xeb0011e4 @ bl	0x16baec
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_167344, . - text_sub_167344
+#endif
 
 /* VA 0x00167380, file offset 0x067380. */
 .section .text.text_sub_167380, "ax", %progbits
@@ -463037,6 +464295,7 @@ text_sub_167abc:
 
 /* VA 0x001675ac, file offset 0x0675ac. */
 .section .text.text_sub_1675ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1675ac
 .type text_sub_1675ac, %function
 text_sub_1675ac:
@@ -463047,6 +464306,7 @@ text_sub_1675ac:
     .inst 0xe1c020f4 @ strd	r2, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_1675ac, . - text_sub_1675ac
+#endif
 
 /* VA 0x00167b7c, file offset 0x067b7c. */
 .section .text.text_sub_167b7c, "ax", %progbits
@@ -465911,6 +467171,7 @@ text_sub_16b794:
 
 /* VA 0x0016b7c8, file offset 0x06b7c8. */
 .section .text.text_sub_16b7c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_16b7c8
 .type text_sub_16b7c8, %function
 text_sub_16b7c8:
@@ -465923,6 +467184,7 @@ text_sub_16b7c8:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0066db94
 .size text_sub_16b7c8, . - text_sub_16b7c8
+#endif
 
 /* VA 0x0016b800, file offset 0x06b800. */
 .section .text.text_sub_16b800, "ax", %progbits
@@ -468175,6 +469437,7 @@ text_sub_170adc:
 
 /* VA 0x00170ca0, file offset 0x070ca0. */
 .section .text.text_nn_os_stackmemoryblock_initialize_170ca0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nn_os_stackmemoryblock_initialize_170ca0
 .type text_nn_os_stackmemoryblock_initialize_170ca0, %function
 text_nn_os_stackmemoryblock_initialize_170ca0:
@@ -468201,6 +469464,7 @@ text_nn_os_stackmemoryblock_initialize_170ca0:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0xd8601837
 .size text_nn_os_stackmemoryblock_initialize_170ca0, . - text_nn_os_stackmemoryblock_initialize_170ca0
+#endif
 
 /* VA 0x00170e60, file offset 0x070e60. */
 .section .text.text_sub_170e60, "ax", %progbits
@@ -469240,6 +470504,7 @@ text_sub_171a98:
 
 /* VA 0x00171bf4, file offset 0x071bf4. */
 .section .text.text_sub_171bf4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_171bf4
 .type text_sub_171bf4, %function
 text_sub_171bf4:
@@ -469265,6 +470530,7 @@ text_sub_171bf4:
     .word 0x005b6e80
     .word 0x0065f078
 .size text_sub_171bf4, . - text_sub_171bf4
+#endif
 
 /* VA 0x00171c48, file offset 0x071c48. */
 .section .text.text_sub_171c48, "ax", %progbits
@@ -473341,6 +474607,7 @@ text_sub_177bd4:
 
 /* VA 0x00177ca4, file offset 0x077ca4. */
 .section .text.text_sub_177ca4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_177ca4
 .type text_sub_177ca4, %function
 text_sub_177ca4:
@@ -473382,6 +474649,7 @@ text_sub_177ca4:
     .inst 0xe28dd008 @ add	sp, sp, #8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_177ca4, . - text_sub_177ca4
+#endif
 
 /* VA 0x00177d9c, file offset 0x077d9c. */
 .section .text.text_sub_177d9c, "ax", %progbits
@@ -474108,6 +475376,7 @@ text_sub_177c58:
 
 /* VA 0x00177fa0, file offset 0x077fa0. */
 .section .text.text_sub_177fa0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_177fa0
 .type text_sub_177fa0, %function
 text_sub_177fa0:
@@ -474125,6 +475394,7 @@ text_sub_177fa0:
     .inst 0xe8bd01f0 @ pop	{r4, r5, r6, r7, r8}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_177fa0, . - text_sub_177fa0
+#endif
 
 /* VA 0x00178774, file offset 0x078774. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -474375,6 +475645,7 @@ text_sub_1791f4:
 
 /* VA 0x00179274, file offset 0x079274. */
 .section .text.text_sub_179274, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_179274
 .type text_sub_179274, %function
 text_sub_179274:
@@ -474387,9 +475658,11 @@ text_sub_179274:
     .inst 0x23a00001 @ movcs	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_179274, . - text_sub_179274
+#endif
 
 /* VA 0x001792d0, file offset 0x0792d0. */
 .section .text.text_sub_1792d0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1792d0
 .type text_sub_1792d0, %function
 text_sub_1792d0:
@@ -474409,6 +475682,7 @@ text_sub_1792d0:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0060f3bc
 .size text_sub_1792d0, . - text_sub_1792d0
+#endif
 
 /* VA 0x0017933c, file offset 0x07933c. */
 .section .text.text_sub_17933c, "ax", %progbits
@@ -475319,6 +476593,7 @@ text_sub_17a288:
 
 /* VA 0x0017a2dc, file offset 0x07a2dc. */
 .section .text.text_sub_17a2dc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17a2dc
 .type text_sub_17a2dc, %function
 text_sub_17a2dc:
@@ -475336,6 +476611,7 @@ text_sub_17a2dc:
     .inst 0xe28dd028 @ add	sp, sp, #40	; 0x28
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_17a2dc, . - text_sub_17a2dc
+#endif
 
 /* VA 0x0017a310, file offset 0x07a310. */
 .section .text.text_sub_17a310, "ax", %progbits
@@ -476411,6 +477687,7 @@ text_sub_17becc:
 
 /* VA 0x0017bf34, file offset 0x07bf34. */
 .section .text.text_sub_17bf34, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17bf34
 .type text_sub_17bf34, %function
 text_sub_17bf34:
@@ -476435,6 +477712,7 @@ text_sub_17bf34:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_17bf34, . - text_sub_17bf34
+#endif
 
 /* VA 0x0017bf84, file offset 0x07bf84. */
 .section .text.text_sub_17bf84, "ax", %progbits
@@ -476810,6 +478088,7 @@ text_sub_17c4a4:
 
 /* VA 0x0017c614, file offset 0x07c614. */
 .section .text.text_nn_nex_callcontext_registercompletioncallback_17c614, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nn_nex_callcontext_registercompletioncallback_17c614
 .type text_nn_nex_callcontext_registercompletioncallback_17c614, %function
 text_nn_nex_callcontext_registercompletioncallback_17c614:
@@ -476824,6 +478103,7 @@ text_nn_nex_callcontext_registercompletioncallback_17c614:
     .word 0x0020e41c
     .word 0x002199d0
 .size text_nn_nex_callcontext_registercompletioncallback_17c614, . - text_nn_nex_callcontext_registercompletioncallback_17c614
+#endif
 
 /* VA 0x0017c640, file offset 0x07c640. */
 .section .text.text_sub_17c640, "ax", %progbits
@@ -477312,6 +478592,7 @@ text_sub_17cd18:
 
 /* VA 0x0017cd88, file offset 0x07cd88. */
 .section .text.text_sub_17cd88, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17cd88
 .type text_sub_17cd88, %function
 text_sub_17cd88:
@@ -477343,6 +478624,7 @@ text_sub_17cd88:
     .word 0x0060f620
     .word 0x005ad448
 .size text_sub_17cd88, . - text_sub_17cd88
+#endif
 
 /* VA 0x0017cdf4, file offset 0x07cdf4. */
 .section .text.text_sub_17cdf4, "ax", %progbits
@@ -478020,6 +479302,7 @@ text_sub_17e94c:
 
 /* VA 0x0017e9e8, file offset 0x07e9e8. */
 .section .text.text_sub_17e9e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17e9e8
 .type text_sub_17e9e8, %function
 text_sub_17e9e8:
@@ -478031,6 +479314,7 @@ text_sub_17e9e8:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0060f7b4
 .size text_sub_17e9e8, . - text_sub_17e9e8
+#endif
 
 /* VA 0x0017ea20, file offset 0x07ea20. */
 .section .text.text_sub_17ea20, "ax", %progbits
@@ -481058,6 +482342,7 @@ text_sub_1829e8:
 
 /* VA 0x00182b14, file offset 0x082b14. */
 .section .text.text_sub_182b14, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_182b14
 .type text_sub_182b14, %function
 text_sub_182b14:
@@ -481074,6 +482359,7 @@ text_sub_182b14:
     .inst 0xe28ddf86 @ add	sp, sp, #536	; 0x218
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_182b14, . - text_sub_182b14
+#endif
 
 /* VA 0x00182bac, file offset 0x082bac. */
 .section .text.text_sub_182bac, "ax", %progbits
@@ -483273,6 +484559,7 @@ text_sub_186c8c:
 
 /* VA 0x00186d5c, file offset 0x086d5c. */
 .section .text.text_sub_186d5c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_186d5c
 .type text_sub_186d5c, %function
 text_sub_186d5c:
@@ -483297,6 +484584,7 @@ text_sub_186d5c:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00060001
 .size text_sub_186d5c, . - text_sub_186d5c
+#endif
 
 /* VA 0x00186dac, file offset 0x086dac. */
 .section .text.text_sub_186dac, "ax", %progbits
@@ -487984,6 +489272,7 @@ text_sub_18ce54:
 
 /* VA 0x0017abd8, file offset 0x07abd8. */
 .section .text.text_sub_17abd8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17abd8
 .type text_sub_17abd8, %function
 text_sub_17abd8:
@@ -487998,9 +489287,11 @@ text_sub_17abd8:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005ade68
 .size text_sub_17abd8, . - text_sub_17abd8
+#endif
 
 /* VA 0x0017ac28, file offset 0x07ac28. */
 .section .text.text_sub_17ac28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17ac28
 .type text_sub_17ac28, %function
 text_sub_17ac28:
@@ -488015,6 +489306,7 @@ text_sub_17ac28:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005ade70
 .size text_sub_17ac28, . - text_sub_17ac28
+#endif
 
 /* VA 0x0018cf28, file offset 0x08cf28. */
 .section .text.text_sub_18cf28, "ax", %progbits
@@ -489617,6 +490909,7 @@ text_sub_18f13c:
 
 /* VA 0x0018f26c, file offset 0x08f26c. */
 .section .text.text_sub_18f26c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_18f26c
 .type text_sub_18f26c, %function
 text_sub_18f26c:
@@ -489683,6 +490976,7 @@ text_sub_18f26c:
     .word 0x005c1134
     .word 0x005c1100
 .size text_sub_18f26c, . - text_sub_18f26c
+#endif
 
 /* VA 0x0018f364, file offset 0x08f364. */
 .section .text.text_sub_18f364, "ax", %progbits
@@ -491698,6 +492992,7 @@ text_sub_191fe8:
 
 /* VA 0x001921f0, file offset 0x0921f0. */
 .section .text.text_sub_1921f0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1921f0
 .type text_sub_1921f0, %function
 text_sub_1921f0:
@@ -491717,6 +493012,7 @@ text_sub_1921f0:
     .inst 0x15c4514a @ strbne	r5, [r4, #330]	; 0x14a
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_1921f0, . - text_sub_1921f0
+#endif
 
 /* VA 0x00192234, file offset 0x092234. */
 .section .text.text_sub_192234, "ax", %progbits
@@ -496363,6 +497659,7 @@ text_sub_19b094:
 
 /* VA 0x0019b190, file offset 0x09b190. */
 .section .text.text_sub_19b190, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_19b190
 .type text_sub_19b190, %function
 text_sub_19b190:
@@ -496389,6 +497686,7 @@ text_sub_19b190:
     .inst 0xe5c50020 @ strb	r0, [r5, #32]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_19b190, . - text_sub_19b190
+#endif
 
 /* VA 0x0019b1e8, file offset 0x09b1e8. */
 .section .text.text_sub_19b1e8, "ax", %progbits
@@ -500749,6 +502047,7 @@ text_sub_1a0818:
 
 /* VA 0x001a0850, file offset 0x0a0850. */
 .section .text.text_sub_1a0850, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1a0850
 .type text_sub_1a0850, %function
 text_sub_1a0850:
@@ -500766,6 +502065,7 @@ text_sub_1a0850:
     .word 0x006105e8
     .word 0x0063f1f8
 .size text_sub_1a0850, . - text_sub_1a0850
+#endif
 
 /* VA 0x001a0884, file offset 0x0a0884. */
 .section .text.text_sub_1a0884, "ax", %progbits
@@ -502316,6 +503616,7 @@ text_sub_1a5514:
 
 /* VA 0x001a5630, file offset 0x0a5630. */
 .section .text.text_sub_1a5630, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1a5630
 .type text_sub_1a5630, %function
 text_sub_1a5630:
@@ -502329,6 +503630,7 @@ text_sub_1a5630:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_1a5630, . - text_sub_1a5630
+#endif
 
 /* VA 0x001a5654, file offset 0x0a5654. */
 .section .text.text_sub_1a5654, "ax", %progbits
@@ -504285,6 +505587,7 @@ text_sub_1a79d0:
 
 /* VA 0x0017a8a0, file offset 0x07a8a0. */
 .section .text.text_sub_17a8a0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17a8a0
 .type text_sub_17a8a0, %function
 text_sub_17a8a0:
@@ -504299,9 +505602,11 @@ text_sub_17a8a0:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005ade60
 .size text_sub_17a8a0, . - text_sub_17a8a0
+#endif
 
 /* VA 0x0017ab38, file offset 0x07ab38. */
 .section .text.text_sub_17ab38, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17ab38
 .type text_sub_17ab38, %function
 text_sub_17ab38:
@@ -504316,6 +505621,7 @@ text_sub_17ab38:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005af1ca
 .size text_sub_17ab38, . - text_sub_17ab38
+#endif
 
 /* VA 0x0017d8f0, file offset 0x07d8f0. */
 .section .text.text_sub_17d8f0, "ax", %progbits
@@ -506085,6 +507391,7 @@ text_sub_1a9c70:
 
 /* VA 0x001aa014, file offset 0x0aa014. */
 .section .text.text_sub_1aa014, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1aa014
 .type text_sub_1aa014, %function
 text_sub_1aa014:
@@ -506128,6 +507435,7 @@ text_sub_1aa014:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_1aa014, . - text_sub_1aa014
+#endif
 
 /* VA 0x001aa0b0, file offset 0x0aa0b0. */
 .section .text.text_sub_1aa0b0, "ax", %progbits
@@ -507201,6 +508509,7 @@ text_sub_1aad54:
 
 /* VA 0x001ab560, file offset 0x0ab560. */
 .section .text.text_sub_1ab560, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1ab560
 .type text_sub_1ab560, %function
 text_sub_1ab560:
@@ -507232,6 +508541,7 @@ text_sub_1ab560:
     .inst 0xe3a00005 @ mov	r0, #5
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_1ab560, . - text_sub_1ab560
+#endif
 
 /* VA 0x001ab5cc, file offset 0x0ab5cc. */
 .section .text.text_sub_1ab5cc, "ax", %progbits
@@ -511761,6 +513071,7 @@ text_sub_1b0950:
 
 /* VA 0x001b0bf4, file offset 0x0b0bf4. */
 .section .text.text_sub_1b0bf4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1b0bf4
 .type text_sub_1b0bf4, %function
 text_sub_1b0bf4:
@@ -511776,6 +513087,7 @@ text_sub_1b0bf4:
     .inst 0xeaff264b @ b	0x17a54c
     .word 0x00610b80
 .size text_sub_1b0bf4, . - text_sub_1b0bf4
+#endif
 
 /* VA 0x001b0c20, file offset 0x0b0c20. */
 .section .text.text_sub_1b0c20, "ax", %progbits
@@ -513275,6 +514587,7 @@ text_sub_1b2758:
 
 /* VA 0x001b27d4, file offset 0x0b27d4. */
 .section .text.text_sub_1b27d4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1b27d4
 .type text_sub_1b27d4, %function
 text_sub_1b27d4:
@@ -513296,6 +514609,7 @@ text_sub_1b27d4:
     .inst 0xeb0203c7 @ bl	0x233734
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_1b27d4, . - text_sub_1b27d4
+#endif
 
 /* VA 0x001b28c4, file offset 0x0b28c4. */
 .section .text.text_sub_1b28c4, "ax", %progbits
@@ -514528,6 +515842,7 @@ text_sub_1b5038:
 
 /* VA 0x0017d840, file offset 0x07d840. */
 .section .text.text_sub_17d840, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17d840
 .type text_sub_17d840, %function
 text_sub_17d840:
@@ -514535,6 +515850,7 @@ text_sub_17d840:
     .inst 0xe1c010b6 @ strh	r1, [r0, #6]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_17d840, . - text_sub_17d840
+#endif
 
 /* VA 0x0019b294, file offset 0x09b294. */
 .section .text.text_sub_19b294, "ax", %progbits
@@ -518075,6 +519391,7 @@ text_sub_1ac764:
 
 /* VA 0x001b46b0, file offset 0x0b46b0. */
 .section .text.text_sub_1b46b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1b46b0
 .type text_sub_1b46b0, %function
 text_sub_1b46b0:
@@ -518091,6 +519408,7 @@ text_sub_1b46b0:
     .inst 0xea01ee46 @ b	0x22fff8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_1b46b0, . - text_sub_1b46b0
+#endif
 
 /* VA 0x001b710c, file offset 0x0b710c. */
 .section .text.text_sub_1b710c, "ax", %progbits
@@ -520869,6 +522187,7 @@ text_sub_1bc114:
 
 /* VA 0x001bc21c, file offset 0x0bc21c. */
 .section .text.text_sub_1bc21c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1bc21c
 .type text_sub_1bc21c, %function
 text_sub_1bc21c:
@@ -520879,6 +522198,7 @@ text_sub_1bc21c:
     .inst 0xeb021ccf @ bl	0x243570
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_1bc21c, . - text_sub_1bc21c
+#endif
 
 /* VA 0x001bc234, file offset 0x0bc234. */
 .section .text.text_sub_1bc234, "ax", %progbits
@@ -522634,6 +523954,7 @@ text_sub_1bdb28:
 
 /* VA 0x001bdd24, file offset 0x0bdd24. */
 .section .text.text_sub_1bdd24, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1bdd24
 .type text_sub_1bdd24, %function
 text_sub_1bdd24:
@@ -522656,6 +523977,7 @@ text_sub_1bdd24:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x005bfa10
 .size text_sub_1bdd24, . - text_sub_1bdd24
+#endif
 
 /* VA 0x001bdd6c, file offset 0x0bdd6c. */
 .section .text.text_sub_1bdd6c, "ax", %progbits
@@ -528188,6 +529510,7 @@ text_sub_1c6998:
 
 /* VA 0x001c69c4, file offset 0x0c69c4. */
 .section .text.text_sub_1c69c4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1c69c4
 .type text_sub_1c69c4, %function
 text_sub_1c69c4:
@@ -528202,6 +529525,7 @@ text_sub_1c69c4:
     .inst 0xea0066ed @ b	0x1e05a0
     .word 0x006111e0
 .size text_sub_1c69c4, . - text_sub_1c69c4
+#endif
 
 /* VA 0x001c6da8, file offset 0x0c6da8. */
 .section .text.text_sub_1c6da8, "ax", %progbits
@@ -531104,6 +532428,7 @@ text_sub_1ca6cc:
 
 /* VA 0x001ca8d0, file offset 0x0ca8d0. */
 .section .text.text_sub_1ca8d0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1ca8d0
 .type text_sub_1ca8d0, %function
 text_sub_1ca8d0:
@@ -531138,6 +532463,7 @@ text_sub_1ca8d0:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_1ca8d0, . - text_sub_1ca8d0
+#endif
 
 /* VA 0x001ca94c, file offset 0x0ca94c. */
 .section .text.text_sub_1ca94c, "ax", %progbits
@@ -536101,6 +537427,7 @@ text_sub_190fb8:
 
 /* VA 0x001b62fc, file offset 0x0b62fc. */
 .section .text.text_sub_1b62fc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1b62fc
 .type text_sub_1b62fc, %function
 text_sub_1b62fc:
@@ -536118,6 +537445,7 @@ text_sub_1b62fc:
     .inst 0xe580100c @ str	r1, [r0, #12]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_1b62fc, . - text_sub_1b62fc
+#endif
 
 /* VA 0x001d9468, file offset 0x0d9468. */
 .section .text.text_sub_1d9468, "ax", %progbits
@@ -536238,6 +537566,7 @@ text_sub_1d9550:
 
 /* VA 0x001d9604, file offset 0x0d9604. */
 .section .text.text_sub_1d9604, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1d9604
 .type text_sub_1d9604, %function
 text_sub_1d9604:
@@ -536260,6 +537589,7 @@ text_sub_1d9604:
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
     .word 0x0063f1f8
 .size text_sub_1d9604, . - text_sub_1d9604
+#endif
 
 /* VA 0x001d9734, file offset 0x0d9734. */
 .section .text.text_sub_1d9734, "ax", %progbits
@@ -537894,6 +539224,7 @@ text_sub_1dd92c:
 
 /* VA 0x001dd980, file offset 0x0dd980. */
 .section .text.text_sub_1dd980, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1dd980
 .type text_sub_1dd980, %function
 text_sub_1dd980:
@@ -537916,9 +539247,11 @@ text_sub_1dd980:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_1dd980, . - text_sub_1dd980
+#endif
 
 /* VA 0x001dd9c8, file offset 0x0dd9c8. */
 .section .text.text_sub_1dd9c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1dd9c8
 .type text_sub_1dd9c8, %function
 text_sub_1dd9c8:
@@ -537941,6 +539274,7 @@ text_sub_1dd9c8:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_1dd9c8, . - text_sub_1dd9c8
+#endif
 
 /* VA 0x001ddb38, file offset 0x0ddb38. */
 .section .text.text_sub_1ddb38, "ax", %progbits
@@ -541959,6 +543293,7 @@ text_sub_1e25e4:
 
 /* VA 0x001e2680, file offset 0x0e2680. */
 .section .text.text_sub_1e2680, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1e2680
 .type text_sub_1e2680, %function
 text_sub_1e2680:
@@ -541985,6 +543320,7 @@ text_sub_1e2680:
     .inst 0xe3a02000 @ mov	r2, #0
     .inst 0xea01953c @ b	0x247bcc
 .size text_sub_1e2680, . - text_sub_1e2680
+#endif
 
 /* VA 0x001e2754, file offset 0x0e2754. */
 .section .text.text_sub_1e2754, "ax", %progbits
@@ -543479,6 +544815,7 @@ text_sub_1e3eac:
 
 /* VA 0x001e3f5c, file offset 0x0e3f5c. */
 .section .text.text_sub_1e3f5c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1e3f5c
 .type text_sub_1e3f5c, %function
 text_sub_1e3f5c:
@@ -543505,6 +544842,7 @@ text_sub_1e3f5c:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_1e3f5c, . - text_sub_1e3f5c
+#endif
 
 /* VA 0x001e4044, file offset 0x0e4044. */
 .section .text.text_sub_1e4044, "ax", %progbits
@@ -548419,6 +549757,7 @@ text_sub_1ea508:
 
 /* VA 0x001ea5a8, file offset 0x0ea5a8. */
 .section .text.text_sub_1ea5a8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1ea5a8
 .type text_sub_1ea5a8, %function
 text_sub_1ea5a8:
@@ -548447,6 +549786,7 @@ text_sub_1ea5a8:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x005af62c
 .size text_sub_1ea5a8, . - text_sub_1ea5a8
+#endif
 
 /* VA 0x001ea608, file offset 0x000ea608. */
 .section .text.text_list_object_initializer_1ea608, "ax", %progbits
@@ -548567,6 +549907,7 @@ text_sub_1ea7b0:
 
 /* VA 0x001eaacc, file offset 0x0eaacc. */
 .section .text.text_sub_1eaacc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1eaacc
 .type text_sub_1eaacc, %function
 text_sub_1eaacc:
@@ -548590,6 +549931,7 @@ text_sub_1eaacc:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xea011564 @ b	0x2300ac
 .size text_sub_1eaacc, . - text_sub_1eaacc
+#endif
 
 /* VA 0x001eaf28, file offset 0x0eaf28. */
 .section .text.text_sub_1eaf28, "ax", %progbits
@@ -548913,6 +550255,7 @@ text_sub_1eb300:
 
 /* VA 0x001eb36c, file offset 0x0eb36c. */
 .section .text.text_sub_1eb36c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1eb36c
 .type text_sub_1eb36c, %function
 text_sub_1eb36c:
@@ -548928,6 +550271,7 @@ text_sub_1eb36c:
     .inst 0xe5c01221 @ strb	r1, [r0, #545]	; 0x221
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_1eb36c, . - text_sub_1eb36c
+#endif
 
 /* VA 0x001eb670, file offset 0x0eb670. */
 .section .text.text_sub_1eb670, "ax", %progbits
@@ -555632,6 +556976,7 @@ text_sub_1f4e24:
 
 /* VA 0x0017a8c8, file offset 0x07a8c8. */
 .section .text.text_sub_17a8c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17a8c8
 .type text_sub_17a8c8, %function
 text_sub_17a8c8:
@@ -555646,9 +556991,11 @@ text_sub_17a8c8:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005af1ee
 .size text_sub_17a8c8, . - text_sub_17a8c8
+#endif
 
 /* VA 0x0017ac50, file offset 0x07ac50. */
 .section .text.text_sub_17ac50, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17ac50
 .type text_sub_17ac50, %function
 text_sub_17ac50:
@@ -555663,9 +557010,11 @@ text_sub_17ac50:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005af1f8
 .size text_sub_17ac50, . - text_sub_17ac50
+#endif
 
 /* VA 0x0017acc8, file offset 0x07acc8. */
 .section .text.text_sub_17acc8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17acc8
 .type text_sub_17acc8, %function
 text_sub_17acc8:
@@ -555680,9 +557029,11 @@ text_sub_17acc8:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005af1e2
 .size text_sub_17acc8, . - text_sub_17acc8
+#endif
 
 /* VA 0x0017b7b8, file offset 0x07b7b8. */
 .section .text.text_sub_17b7b8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17b7b8
 .type text_sub_17b7b8, %function
 text_sub_17b7b8:
@@ -555697,9 +557048,11 @@ text_sub_17b7b8:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005af1d8
 .size text_sub_17b7b8, . - text_sub_17b7b8
+#endif
 
 /* VA 0x001b7d44, file offset 0x0b7d44. */
 .section .text.text_sub_1b7d44, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1b7d44
 .type text_sub_1b7d44, %function
 text_sub_1b7d44:
@@ -555714,6 +557067,7 @@ text_sub_1b7d44:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0067ac58
 .size text_sub_1b7d44, . - text_sub_1b7d44
+#endif
 
 /* VA 0x001efe90, file offset 0x0efe90. */
 .section .text.text_sub_1efe90, "ax", %progbits
@@ -557556,6 +558910,7 @@ text_sub_1f7a10:
 
 /* VA 0x001f7a64, file offset 0x0f7a64. */
 .section .text.text_sub_1f7a64, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1f7a64
 .type text_sub_1f7a64, %function
 text_sub_1f7a64:
@@ -557604,6 +558959,7 @@ text_sub_1f7a64:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_1f7a64, . - text_sub_1f7a64
+#endif
 
 /* VA 0x001f7b14, file offset 0x0f7b14. */
 .section .text.text_sub_1f7b14, "ax", %progbits
@@ -565474,6 +566830,7 @@ text_sub_20f780:
 
 /* VA 0x0020fbe4, file offset 0x10fbe4. */
 .section .text.text_sub_20fbe4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_20fbe4
 .type text_sub_20fbe4, %function
 text_sub_20fbe4:
@@ -565493,6 +566850,7 @@ text_sub_20fbe4:
     .word 0x0061382c
     .word 0x0063f1f8
 .size text_sub_20fbe4, . - text_sub_20fbe4
+#endif
 
 /* VA 0x0020fc20, file offset 0x10fc20. */
 .section .text.text_sub_20fc20, "ax", %progbits
@@ -567936,6 +569294,7 @@ text_sub_213328:
 
 /* VA 0x00213370, file offset 0x113370. */
 .section .text.text_sub_213370, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_213370
 .type text_sub_213370, %function
 text_sub_213370:
@@ -567946,6 +569305,7 @@ text_sub_213370:
     .inst 0xeb0060f1 @ bl	0x22b74c
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_213370, . - text_sub_213370
+#endif
 
 /* VA 0x00213388, file offset 0x113388. */
 .section .text.text_sub_213388, "ax", %progbits
@@ -572687,6 +574047,7 @@ text_sub_218de0:
 
 /* VA 0x00218e30, file offset 0x118e30. */
 .section .text.text_sub_218e30, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_218e30
 .type text_sub_218e30, %function
 text_sub_218e30:
@@ -572697,9 +574058,11 @@ text_sub_218e30:
     .inst 0xebff97de @ bl	0x1fedc0
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_218e30, . - text_sub_218e30
+#endif
 
 /* VA 0x00218e48, file offset 0x118e48. */
 .section .text.text_sub_218e48, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_218e48
 .type text_sub_218e48, %function
 text_sub_218e48:
@@ -572710,6 +574073,7 @@ text_sub_218e48:
     .inst 0xebff99a9 @ bl	0x1ff504
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_218e48, . - text_sub_218e48
+#endif
 
 /* VA 0x00218e60, file offset 0x118e60. */
 .section .text.text_sub_218e60, "ax", %progbits
@@ -573114,6 +574478,7 @@ text_sub_2191d0:
 
 /* VA 0x00219248, file offset 0x119248. */
 .section .text.text_sub_219248, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_219248
 .type text_sub_219248, %function
 text_sub_219248:
@@ -573124,9 +574489,11 @@ text_sub_219248:
     .inst 0xebffc064 @ bl	0x2093f0
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_219248, . - text_sub_219248
+#endif
 
 /* VA 0x00219260, file offset 0x119260. */
 .section .text.text_sub_219260, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_219260
 .type text_sub_219260, %function
 text_sub_219260:
@@ -573137,6 +574504,7 @@ text_sub_219260:
     .inst 0xebffc6d6 @ bl	0x20add0
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_219260, . - text_sub_219260
+#endif
 
 /* VA 0x00219278, file offset 0x119278. */
 .section .text.text_sub_219278, "ax", %progbits
@@ -573220,6 +574588,7 @@ text_sub_219278:
 
 /* VA 0x0021939c, file offset 0x11939c. */
 .section .text.text_sub_21939c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_21939c
 .type text_sub_21939c, %function
 text_sub_21939c:
@@ -573243,6 +574612,7 @@ text_sub_21939c:
     .inst 0xecbd8b02 @ vpop	{d8}
     .inst 0xe8bd80f0 @ pop	{r4, r5, r6, r7, pc}
 .size text_sub_21939c, . - text_sub_21939c
+#endif
 
 /* VA 0x002193f8, file offset 0x1193f8. */
 .section .text.text_sub_2193f8, "ax", %progbits
@@ -573289,6 +574659,7 @@ text_sub_21942c:
 
 /* VA 0x00219464, file offset 0x119464. */
 .section .text.text_sub_219464, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_219464
 .type text_sub_219464, %function
 text_sub_219464:
@@ -573299,9 +574670,11 @@ text_sub_219464:
     .inst 0xebffaeb9 @ bl	0x204f60
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_219464, . - text_sub_219464
+#endif
 
 /* VA 0x002194a0, file offset 0x1194a0. */
 .section .text.text_sub_2194a0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2194a0
 .type text_sub_2194a0, %function
 text_sub_2194a0:
@@ -573312,6 +574685,7 @@ text_sub_2194a0:
     .inst 0xebff8ec1 @ bl	0x1fcfbc
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_2194a0, . - text_sub_2194a0
+#endif
 
 /* VA 0x002194b8, file offset 0x1194b8. */
 .section .text.text_sub_2194b8, "ax", %progbits
@@ -579794,6 +581168,7 @@ text_sub_223ca4:
 
 /* VA 0x00225774, file offset 0x125774. */
 .section .text.text_nn_nex_ddl_datastoreratinginitparam_operator_225774, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nn_nex_ddl_datastoreratinginitparam_operator_225774
 .type text_nn_nex_ddl_datastoreratinginitparam_operator_225774, %function
 text_nn_nex_ddl_datastoreratinginitparam_operator_225774:
@@ -579817,6 +581192,7 @@ text_nn_nex_ddl_datastoreratinginitparam_operator_225774:
     .inst 0xe1c011ba @ strh	r1, [r0, #26]
     .inst 0xe12fff1e @ bx	lr
 .size text_nn_nex_ddl_datastoreratinginitparam_operator_225774, . - text_nn_nex_ddl_datastoreratinginitparam_operator_225774
+#endif
 
 /* VA 0x00225bb8, file offset 0x125bb8. */
 .section .text.text_sub_225bb8, "ax", %progbits
@@ -580373,6 +581749,7 @@ text_sub_2263a8:
 
 /* VA 0x0022655c, file offset 0x12655c. */
 .section .text.text_sub_22655c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_22655c
 .type text_sub_22655c, %function
 text_sub_22655c:
@@ -580389,6 +581766,7 @@ text_sub_22655c:
     .inst 0xe5840070 @ str	r0, [r4, #112]	; 0x70
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_22655c, . - text_sub_22655c
+#endif
 
 /* VA 0x0022658c, file offset 0x12658c. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -582173,6 +583551,7 @@ text_gfl2_lyt_lytwk_setautoanimespeed_350c98:
 
 /* VA 0x00350c8c, file offset 0x250c8c. */
 .section .text.text_app_util_g2dutil_setanimespeed_350c8c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_setanimespeed_350c8c
 .type text_app_util_g2dutil_setanimespeed_350c8c, %function
 text_app_util_g2dutil_setanimespeed_350c8c:
@@ -582180,6 +583559,7 @@ text_app_util_g2dutil_setanimespeed_350c8c:
     .inst 0xe7900181 @ ldr	r0, [r0, r1, lsl #3]
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_app_util_g2dutil_setanimespeed_350c8c, . - text_app_util_g2dutil_setanimespeed_350c8c
+#endif
 
 /* VA 0x002263b8, file offset 0x1263b8. */
 .section .text.text_sub_2263b8, "ax", %progbits
@@ -583094,6 +584474,7 @@ text_nn_nex_ddl_globaltradestationtradekey_extract_22ab74:
 
 /* VA 0x0022ac40, file offset 0x12ac40. */
 .section .text.text_nn_nex_ddl_globaltradestationtradekey_operator_22ac40, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nn_nex_ddl_globaltradestationtradekey_operator_22ac40
 .type text_nn_nex_ddl_globaltradestationtradekey_operator_22ac40, %function
 text_nn_nex_ddl_globaltradestationtradekey_operator_22ac40:
@@ -583105,6 +584486,7 @@ text_nn_nex_ddl_globaltradestationtradekey_operator_22ac40:
     .inst 0xe5801010 @ str	r1, [r0, #16]
     .inst 0xe12fff1e @ bx	lr
 .size text_nn_nex_ddl_globaltradestationtradekey_operator_22ac40, . - text_nn_nex_ddl_globaltradestationtradekey_operator_22ac40
+#endif
 
 /* VA 0x0022ac98, file offset 0x12ac98. */
 .section .text.text_sub_22ac98, "ax", %progbits
@@ -585155,6 +586537,7 @@ text_nn_nex_ddl_globaltradestationrecordkey_extract_22e6d8:
 
 /* VA 0x0022e7a4, file offset 0x12e7a4. */
 .section .text.text_nn_nex_ddl_globaltradestationrecordkey_operator_22e7a4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nn_nex_ddl_globaltradestationrecordkey_operator_22e7a4
 .type text_nn_nex_ddl_globaltradestationrecordkey_operator_22e7a4, %function
 text_nn_nex_ddl_globaltradestationrecordkey_operator_22e7a4:
@@ -585168,6 +586551,7 @@ text_nn_nex_ddl_globaltradestationrecordkey_operator_22e7a4:
     .inst 0xe5802014 @ str	r2, [r0, #20]
     .inst 0xe12fff1e @ bx	lr
 .size text_nn_nex_ddl_globaltradestationrecordkey_operator_22e7a4, . - text_nn_nex_ddl_globaltradestationrecordkey_operator_22e7a4
+#endif
 
 /* VA 0x0022e7e8, file offset 0x12e7e8. */
 .section .text.text_sub_22e7e8, "ax", %progbits
@@ -586028,6 +587412,7 @@ text_sub_2300b8:
 
 /* VA 0x002300cc, file offset 0x1300cc. */
 .section .text.text_sub_2300cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2300cc
 .type text_sub_2300cc, %function
 text_sub_2300cc:
@@ -586051,6 +587436,7 @@ text_sub_2300cc:
     .inst 0xe5840028 @ str	r0, [r4, #40]	; 0x28
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2300cc, . - text_sub_2300cc
+#endif
 
 /* VA 0x00230118, file offset 0x130118. */
 .section .text.text_sub_230118, "ax", %progbits
@@ -588361,6 +589747,7 @@ text_sub_232930:
 
 /* VA 0x00232954, file offset 0x132954. */
 .section .text.text_sub_232954, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_232954
 .type text_sub_232954, %function
 text_sub_232954:
@@ -588377,9 +589764,11 @@ text_sub_232954:
     .inst 0xeafd1ef2 @ b	0x17a54c
     .word 0x00615150
 .size text_sub_232954, . - text_sub_232954
+#endif
 
 /* VA 0x00232984, file offset 0x132984. */
 .section .text.text_sub_232984, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_232984
 .type text_sub_232984, %function
 text_sub_232984:
@@ -588395,6 +589784,7 @@ text_sub_232984:
     .inst 0xeafd98f3 @ b	0x198d7c
     .word 0x00615150
 .size text_sub_232984, . - text_sub_232984
+#endif
 
 /* VA 0x002329b0, file offset 0x1329b0. */
 .section .text.text_sub_2329b0, "ax", %progbits
@@ -589125,6 +590515,7 @@ text_sub_23356c:
 
 /* VA 0x00233580, file offset 0x133580. */
 .section .text.text_sub_233580, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_233580
 .type text_sub_233580, %function
 text_sub_233580:
@@ -589145,6 +590536,7 @@ text_sub_233580:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00615178
 .size text_sub_233580, . - text_sub_233580
+#endif
 
 /* VA 0x002335c0, file offset 0x1335c0. */
 .section .text.text_sub_2335c0, "ax", %progbits
@@ -589309,6 +590701,7 @@ text_sub_233780:
 
 /* VA 0x002337e8, file offset 0x1337e8. */
 .section .text.text_sub_2337e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2337e8
 .type text_sub_2337e8, %function
 text_sub_2337e8:
@@ -589323,9 +590716,11 @@ text_sub_2337e8:
     .inst 0xe7c21000 @ strb	r1, [r2, r0]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2337e8, . - text_sub_2337e8
+#endif
 
 /* VA 0x00233810, file offset 0x133810. */
 .section .text.text_sub_233810, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_233810
 .type text_sub_233810, %function
 text_sub_233810:
@@ -589340,6 +590735,7 @@ text_sub_233810:
     .inst 0xe7c21000 @ strb	r1, [r2, r0]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_233810, . - text_sub_233810
+#endif
 
 /* VA 0x0023385c, file offset 0x13385c. */
 .section .text.text_sub_23385c, "ax", %progbits
@@ -591192,6 +592588,7 @@ text_sub_235f4c:
 
 /* VA 0x00236078, file offset 0x136078. */
 .section .text.text_sub_236078, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_236078
 .type text_sub_236078, %function
 text_sub_236078:
@@ -591227,6 +592624,7 @@ text_sub_236078:
     .inst 0xe5c40005 @ strb	r0, [r4, #5]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_236078, . - text_sub_236078
+#endif
 
 /* VA 0x002361a8, file offset 0x1361a8. */
 .section .text.text_sub_2361a8, "ax", %progbits
@@ -591613,6 +593011,7 @@ text_sub_2366a8:
 
 /* VA 0x0023672c, file offset 0x13672c. */
 .section .text.text_sub_23672c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_23672c
 .type text_sub_23672c, %function
 text_sub_23672c:
@@ -591637,6 +593036,7 @@ text_sub_23672c:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_23672c, . - text_sub_23672c
+#endif
 
 /* VA 0x0023677c, file offset 0x13677c. */
 .section .text.text_sub_23677c, "ax", %progbits
@@ -592262,6 +593662,7 @@ text_nn_nex_string_string_236f00:
 
 /* VA 0x00236f28, file offset 0x136f28. */
 .section .text.text_nn_nex_string_string_236f28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nn_nex_string_string_236f28
 .type text_nn_nex_string_string_236f28, %function
 text_nn_nex_string_string_236f28:
@@ -592277,6 +593678,7 @@ text_nn_nex_string_string_236f28:
     .word 0x00615298
     .word 0x005af53c
 .size text_nn_nex_string_string_236f28, . - text_nn_nex_string_string_236f28
+#endif
 
 /* VA 0x00236f84, file offset 0x136f84. */
 .section .text.text_nn_nex_string_string_236f84, "ax", %progbits
@@ -592402,6 +593804,7 @@ text_nn_nex_string_operator_2370ac:
 
 /* VA 0x00237104, file offset 0x137104. */
 .section .text.text_sub_237104, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_237104
 .type text_sub_237104, %function
 text_sub_237104:
@@ -592421,6 +593824,7 @@ text_sub_237104:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_237104, . - text_sub_237104
+#endif
 
 /* VA 0x00237140, file offset 0x137140. */
 .section .text.text_sub_237140, "ax", %progbits
@@ -593754,6 +595158,7 @@ text_sub_238678:
 
 /* VA 0x002386bc, file offset 0x1386bc. */
 .section .text.text_sub_2386bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2386bc
 .type text_sub_2386bc, %function
 text_sub_2386bc:
@@ -593777,6 +595182,7 @@ text_sub_2386bc:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2386bc, . - text_sub_2386bc
+#endif
 
 /* VA 0x00238708, file offset 0x138708. */
 .section .text.text_sub_238708, "ax", %progbits
@@ -593862,6 +595268,7 @@ text_sub_2387b8:
 
 /* VA 0x00238840, file offset 0x138840. */
 .section .text.text_sub_238840, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_238840
 .type text_sub_238840, %function
 text_sub_238840:
@@ -593881,6 +595288,7 @@ text_sub_238840:
     .inst 0xe59d0000 @ ldr	r0, [sp]
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_238840, . - text_sub_238840
+#endif
 
 /* VA 0x0023887c, file offset 0x13887c. */
 .section .text.text_sub_23887c, "ax", %progbits
@@ -598325,6 +599733,7 @@ text_sub_23e110:
 
 /* VA 0x0023e230, file offset 0x13e230. */
 .section .text.text_sub_23e230, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_23e230
 .type text_sub_23e230, %function
 text_sub_23e230:
@@ -598335,6 +599744,7 @@ text_sub_23e230:
     .inst 0xeb0014ca @ bl	0x243570
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_23e230, . - text_sub_23e230
+#endif
 
 /* VA 0x0023e248, file offset 0x13e248. */
 .section .text.text_sub_23e248, "ax", %progbits
@@ -599206,6 +600616,7 @@ text_sub_190f58:
 
 /* VA 0x00190fc0, file offset 0x090fc0. */
 .section .text.text_sub_190fc0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_190fc0
 .type text_sub_190fc0, %function
 text_sub_190fc0:
@@ -599215,9 +600626,11 @@ text_sub_190fc0:
     .inst 0xe1800802 @ orr	r0, r0, r2, lsl #16
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_190fc0, . - text_sub_190fc0
+#endif
 
 /* VA 0x001ccfcc, file offset 0x0ccfcc. */
 .section .text.text_sub_1ccfcc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1ccfcc
 .type text_sub_1ccfcc, %function
 text_sub_1ccfcc:
@@ -599230,6 +600643,7 @@ text_sub_1ccfcc:
     .inst 0xec800a07 @ vstmia	r0, {s0-s6}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_1ccfcc, . - text_sub_1ccfcc
+#endif
 
 /* VA 0x001e332c, file offset 0x0e332c. */
 .section .text.text_sub_1e332c, "ax", %progbits
@@ -601161,6 +602575,7 @@ text_sub_241a90:
 
 /* VA 0x00241c50, file offset 0x141c50. */
 .section .text.text_sub_241c50, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_241c50
 .type text_sub_241c50, %function
 text_sub_241c50:
@@ -601170,6 +602585,7 @@ text_sub_241c50:
     .inst 0xeb000046 @ bl	0x241d7c
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_241c50, . - text_sub_241c50
+#endif
 
 /* VA 0x00241c64, file offset 0x141c64. */
 .section .text.text_sub_241c64, "ax", %progbits
@@ -601306,6 +602722,7 @@ text_sub_241d7c:
 
 /* VA 0x00241e40, file offset 0x141e40. */
 .section .text.text_nn_nex_datetime_datetime_241e40, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nn_nex_datetime_datetime_241e40
 .type text_nn_nex_datetime_datetime_241e40, %function
 text_nn_nex_datetime_datetime_241e40:
@@ -601313,6 +602730,7 @@ text_nn_nex_datetime_datetime_241e40:
     .inst 0xe8800006 @ stm	r0, {r1, r2}
     .inst 0xe12fff1e @ bx	lr
 .size text_nn_nex_datetime_datetime_241e40, . - text_nn_nex_datetime_datetime_241e40
+#endif
 
 /* VA 0x00241f3c, file offset 0x141f3c. */
 .section .text.text_nn_nex_datetime_datetime_241f3c, "ax", %progbits
@@ -601327,6 +602745,7 @@ text_nn_nex_datetime_datetime_241f3c:
 
 /* VA 0x00241f4c, file offset 0x141f4c. */
 .section .text.text_nn_nex_datetime_operator_241f4c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nn_nex_datetime_operator_241f4c
 .type text_nn_nex_datetime_operator_241f4c, %function
 text_nn_nex_datetime_operator_241f4c:
@@ -601334,6 +602753,7 @@ text_nn_nex_datetime_operator_241f4c:
     .inst 0xe8800006 @ stm	r0, {r1, r2}
     .inst 0xe12fff1e @ bx	lr
 .size text_nn_nex_datetime_operator_241f4c, . - text_nn_nex_datetime_operator_241f4c
+#endif
 
 /* VA 0x00241f70, file offset 0x141f70. */
 .section .text.text_sub_241f70, "ax", %progbits
@@ -601640,6 +603060,7 @@ text_sub_242418:
 
 /* VA 0x002424a8, file offset 0x1424a8. */
 .section .text.text_sub_2424a8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2424a8
 .type text_sub_2424a8, %function
 text_sub_2424a8:
@@ -601670,6 +603091,7 @@ text_sub_2424a8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd80f0 @ pop	{r4, r5, r6, r7, pc}
 .size text_sub_2424a8, . - text_sub_2424a8
+#endif
 
 /* VA 0x00242510, file offset 0x142510. */
 .section .text.text_sub_242510, "ax", %progbits
@@ -602001,6 +603423,7 @@ text_sub_242f0c:
 
 /* VA 0x00242f20, file offset 0x142f20. */
 .section .text.text_sub_242f20, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_242f20
 .type text_sub_242f20, %function
 text_sub_242f20:
@@ -602017,6 +603440,7 @@ text_sub_242f20:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_242f20, . - text_sub_242f20
+#endif
 
 /* VA 0x00242f50, file offset 0x142f50. */
 .section .text.text_sub_242f50, "ax", %progbits
@@ -602133,6 +603557,7 @@ text_sub_243058:
 
 /* VA 0x002430dc, file offset 0x1430dc. */
 .section .text.text_sub_2430dc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2430dc
 .type text_sub_2430dc, %function
 text_sub_2430dc:
@@ -602149,6 +603574,7 @@ text_sub_2430dc:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2430dc, . - text_sub_2430dc
+#endif
 
 /* VA 0x0024310c, file offset 0x14310c. */
 .section .text.text_sub_24310c, "ax", %progbits
@@ -602217,6 +603643,7 @@ text_sub_182af4:
 
 /* VA 0x0023881c, file offset 0x13881c. */
 .section .text.text_sub_23881c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_23881c
 .type text_sub_23881c, %function
 text_sub_23881c:
@@ -602230,6 +603657,7 @@ text_sub_23881c:
     .inst 0xe3e03000 @ mvn	r3, #0
     .inst 0xeaffeef1 @ b	0x234408
 .size text_sub_23881c, . - text_sub_23881c
+#endif
 
 /* VA 0x00241afc, file offset 0x141afc. */
 .section .text.text_sub_241afc, "ax", %progbits
@@ -604020,6 +605448,7 @@ text_sub_244ff4:
 
 /* VA 0x00245188, file offset 0x145188. */
 .section .text.text_sub_245188, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_245188
 .type text_sub_245188, %function
 text_sub_245188:
@@ -604033,6 +605462,7 @@ text_sub_245188:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00615708
 .size text_sub_245188, . - text_sub_245188
+#endif
 
 /* VA 0x002451cc, file offset 0x1451cc. */
 .section .text.text_sub_2451cc, "ax", %progbits
@@ -607669,6 +609099,7 @@ text_sub_2494d0:
 
 /* VA 0x0024a378, file offset 0x14a378. */
 .section .text.text_sub_24a378, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_24a378
 .type text_sub_24a378, %function
 text_sub_24a378:
@@ -607686,6 +609117,7 @@ text_sub_24a378:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_24a378, . - text_sub_24a378
+#endif
 
 /* VA 0x0024aa14, file offset 0x14aa14. */
 .section .text.text_sub_24aa14, "ax", %progbits
@@ -611035,6 +612467,7 @@ text_sub_24f718:
 
 /* VA 0x0024f8b4, file offset 0x14f8b4. */
 .section .text.text_sub_24f8b4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_24f8b4
 .type text_sub_24f8b4, %function
 text_sub_24f8b4:
@@ -611062,6 +612495,7 @@ text_sub_24f8b4:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x005c5280
 .size text_sub_24f8b4, . - text_sub_24f8b4
+#endif
 
 /* VA 0x0024f910, file offset 0x14f910. */
 .section .text.text_sub_24f910, "ax", %progbits
@@ -612396,6 +613830,7 @@ text_sub_250d2c:
 
 /* VA 0x00250ddc, file offset 0x150ddc. */
 .section .text.text_sub_250ddc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_250ddc
 .type text_sub_250ddc, %function
 text_sub_250ddc:
@@ -612420,6 +613855,7 @@ text_sub_250ddc:
     .inst 0xeafaf662 @ b	0x10e7b4
     .word 0x000005dc
 .size text_sub_250ddc, . - text_sub_250ddc
+#endif
 
 /* VA 0x00250ecc, file offset 0x150ecc. */
 .section .text.text_sub_250ecc, "ax", %progbits
@@ -612484,6 +613920,7 @@ text_sub_250f58:
 
 /* VA 0x00251274, file offset 0x151274. */
 .section .text.text_sub_251274, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_251274
 .type text_sub_251274, %function
 text_sub_251274:
@@ -612511,6 +613948,7 @@ text_sub_251274:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x006877c0
 .size text_sub_251274, . - text_sub_251274
+#endif
 
 /* VA 0x002512d0, file offset 0x1512d0. */
 .section .text.text_sub_2512d0, "ax", %progbits
@@ -612658,6 +614096,7 @@ text_sub_251680:
 
 /* VA 0x00251a18, file offset 0x151a18. */
 .section .text.text_sub_251a18, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_251a18
 .type text_sub_251a18, %function
 text_sub_251a18:
@@ -612688,6 +614127,7 @@ text_sub_251a18:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0xd8a14868
 .size text_sub_251a18, . - text_sub_251a18
+#endif
 
 /* VA 0x00251a80, file offset 0x151a80. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -613430,6 +614870,7 @@ text_sub_2535b8:
 
 /* VA 0x00253690, file offset 0x153690. */
 .section .text.text_sub_253690, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_253690
 .type text_sub_253690, %function
 text_sub_253690:
@@ -613460,6 +614901,7 @@ text_sub_253690:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_253690, . - text_sub_253690
+#endif
 
 /* VA 0x002536f8, file offset 0x1536f8. */
 .section .text.text_sub_2536f8, "ax", %progbits
@@ -615053,6 +616495,7 @@ text_sub_255ff4:
 
 /* VA 0x002560a0, file offset 0x1560a0. */
 .section .text.text_sub_2560a0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2560a0
 .type text_sub_2560a0, %function
 text_sub_2560a0:
@@ -615082,6 +616525,7 @@ text_sub_2560a0:
     .word 0x00002961
     .word 0x00001198
 .size text_sub_2560a0, . - text_sub_2560a0
+#endif
 
 /* VA 0x0025637c, file offset 0x15637c. */
 .section .text.text_sub_25637c, "ax", %progbits
@@ -615512,6 +616956,7 @@ text_sub_250e2c:
 
 /* VA 0x00250f3c, file offset 0x150f3c. */
 .section .text.text_sub_250f3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_250f3c
 .type text_sub_250f3c, %function
 text_sub_250f3c:
@@ -615520,6 +616965,7 @@ text_sub_250f3c:
     .inst 0xe2800014 @ add	r0, r0, #20
     .inst 0xeafaf619 @ b	0x10e7b4
 .size text_sub_250f3c, . - text_sub_250f3c
+#endif
 
 /* VA 0x00250f4c, file offset 0x150f4c. */
 .section .text.text_sub_250f4c, "ax", %progbits
@@ -615535,6 +616981,7 @@ text_sub_250f4c:
 
 /* VA 0x00251258, file offset 0x151258. */
 .section .text.text_sub_251258, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_251258
 .type text_sub_251258, %function
 text_sub_251258:
@@ -615546,6 +616993,7 @@ text_sub_251258:
     .inst 0x83a00001 @ movhi	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_251258, . - text_sub_251258
+#endif
 
 /* VA 0x00253dec, file offset 0x153dec. */
 .section .text.text_sub_253dec, "ax", %progbits
@@ -615709,6 +617157,7 @@ text_sub_2580a4:
 
 /* VA 0x002580c8, file offset 0x1580c8. */
 .section .text.text_sub_2580c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2580c8
 .type text_sub_2580c8, %function
 text_sub_2580c8:
@@ -615734,6 +617183,7 @@ text_sub_2580c8:
     .word 0xe0a1482b
     .word 0xe0a14827
 .size text_sub_2580c8, . - text_sub_2580c8
+#endif
 
 /* VA 0x002582c4, file offset 0x1582c4. */
 .section .text.text_sub_2582c4, "ax", %progbits
@@ -616767,6 +618217,7 @@ text_sub_2597a4:
 
 /* VA 0x002598b8, file offset 0x1598b8. */
 .section .text.text_sub_2598b8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2598b8
 .type text_sub_2598b8, %function
 text_sub_2598b8:
@@ -616793,6 +618244,7 @@ text_sub_2598b8:
     .inst 0x15c5400d @ strbne	r4, [r5, #13]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2598b8, . - text_sub_2598b8
+#endif
 
 /* VA 0x00259910, file offset 0x159910. */
 .section .text.text_sub_259910, "ax", %progbits
@@ -617186,6 +618638,7 @@ text_sub_259ee8:
 
 /* VA 0x0025a198, file offset 0x15a198. */
 .section .text.text_sub_25a198, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25a198
 .type text_sub_25a198, %function
 text_sub_25a198:
@@ -617203,6 +618656,7 @@ text_sub_25a198:
     .inst 0xbafffff6 @ blt	0x25a1a4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_25a198, . - text_sub_25a198
+#endif
 
 /* VA 0x0025a1cc, file offset 0x15a1cc. */
 .section .text.text_sub_25a1cc, "ax", %progbits
@@ -617327,6 +618781,7 @@ text_sub_25a200:
 
 /* VA 0x0025a378, file offset 0x15a378. */
 .section .text.text_sub_25a378, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25a378
 .type text_sub_25a378, %function
 text_sub_25a378:
@@ -617344,6 +618799,7 @@ text_sub_25a378:
     .inst 0xbafffff6 @ blt	0x25a384
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_25a378, . - text_sub_25a378
+#endif
 
 /* VA 0x0025a3b8, file offset 0x15a3b8. */
 .section .text.text_sub_25a3b8, "ax", %progbits
@@ -618441,6 +619897,7 @@ text_sub_25b838:
 
 /* VA 0x0025b84c, file offset 0x15b84c. */
 .section .text.text_sub_25b84c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25b84c
 .type text_sub_25b84c, %function
 text_sub_25b84c:
@@ -618461,6 +619918,7 @@ text_sub_25b84c:
     .inst 0xe28dd010 @ add	sp, sp, #16
     .inst 0xe8bd87f0 @ pop	{r4, r5, r6, r7, r8, r9, sl, pc}
 .size text_sub_25b84c, . - text_sub_25b84c
+#endif
 
 /* VA 0x0025b88c, file offset 0x15b88c. */
 .section .text.text_sub_25b88c, "ax", %progbits
@@ -618695,6 +620153,7 @@ text_sub_25c494:
 
 /* VA 0x0025c520, file offset 0x15c520. */
 .section .text.text_sub_25c520, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25c520
 .type text_sub_25c520, %function
 text_sub_25c520:
@@ -618725,6 +620184,7 @@ text_sub_25c520:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00001322
 .size text_sub_25c520, . - text_sub_25c520
+#endif
 
 /* VA 0x0025c6ec, file offset 0x15c6ec. */
 .section .text.text_sub_25c6ec, "ax", %progbits
@@ -618867,6 +620327,7 @@ text_sub_25c96c:
 
 /* VA 0x0025c9e8, file offset 0x15c9e8. */
 .section .text.text_sub_25c9e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25c9e8
 .type text_sub_25c9e8, %function
 text_sub_25c9e8:
@@ -618895,9 +620356,11 @@ text_sub_25c9e8:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00001322
 .size text_sub_25c9e8, . - text_sub_25c9e8
+#endif
 
 /* VA 0x0025caa8, file offset 0x15caa8. */
 .section .text.text_sub_25caa8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25caa8
 .type text_sub_25caa8, %function
 text_sub_25caa8:
@@ -618929,6 +620392,7 @@ text_sub_25caa8:
     .word 0x00007fff
     .word 0x00001322
 .size text_sub_25caa8, . - text_sub_25caa8
+#endif
 
 /* VA 0x0025cb14, file offset 0x15cb14. */
 .section .text.text_sub_25cb14, "ax", %progbits
@@ -619180,6 +620644,7 @@ text_sub_25cd90:
 
 /* VA 0x0025cefc, file offset 0x15cefc. */
 .section .text.text_sub_25cefc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25cefc
 .type text_sub_25cefc, %function
 text_sub_25cefc:
@@ -619208,6 +620673,7 @@ text_sub_25cefc:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00001322
 .size text_sub_25cefc, . - text_sub_25cefc
+#endif
 
 /* VA 0x0025d20c, file offset 0x15d20c. */
 .section .text.text_sub_25d20c, "ax", %progbits
@@ -619246,6 +620712,7 @@ text_sub_25d20c:
 
 /* VA 0x0025d27c, file offset 0x15d27c. */
 .section .text.text_sub_25d27c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25d27c
 .type text_sub_25d27c, %function
 text_sub_25d27c:
@@ -619278,6 +620745,7 @@ text_sub_25d27c:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0000131e
 .size text_sub_25d27c, . - text_sub_25d27c
+#endif
 
 /* VA 0x0025d2ec, file offset 0x15d2ec. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -619310,6 +620778,7 @@ text_sub_25d2ec:
 
 /* VA 0x0025d47c, file offset 0x15d47c. */
 .section .text.text_sub_25d47c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25d47c
 .type text_sub_25d47c, %function
 text_sub_25d47c:
@@ -619340,6 +620809,7 @@ text_sub_25d47c:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0000131e
 .size text_sub_25d47c, . - text_sub_25d47c
+#endif
 
 /* VA 0x0025d4e4, file offset 0x15d4e4. */
 .section .text.text_sub_25d4e4, "ax", %progbits
@@ -619445,6 +620915,7 @@ text_sub_25d4e4:
 
 /* VA 0x0025d660, file offset 0x15d660. */
 .section .text.text_sub_25d660, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25d660
 .type text_sub_25d660, %function
 text_sub_25d660:
@@ -619477,6 +620948,7 @@ text_sub_25d660:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0000131e
 .size text_sub_25d660, . - text_sub_25d660
+#endif
 
 /* VA 0x0025d6d0, file offset 0x15d6d0. */
 .section .text.text_sub_25d6d0, "ax", %progbits
@@ -619535,6 +621007,7 @@ text_sub_25d6d0:
 
 /* VA 0x0025d790, file offset 0x15d790. */
 .section .text.text_sub_25d790, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25d790
 .type text_sub_25d790, %function
 text_sub_25d790:
@@ -619569,6 +621042,7 @@ text_sub_25d790:
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
     .word 0x0000131e
 .size text_sub_25d790, . - text_sub_25d790
+#endif
 
 /* VA 0x0025d808, file offset 0x15d808. */
 .section .text.text_sub_25d808, "ax", %progbits
@@ -621786,6 +623260,7 @@ text_sub_260210:
 
 /* VA 0x00260280, file offset 0x160280. */
 .section .text.text_sub_260280, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_260280
 .type text_sub_260280, %function
 text_sub_260280:
@@ -621805,6 +623280,7 @@ text_sub_260280:
     .inst 0xe5c40008 @ strb	r0, [r4, #8]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_260280, . - text_sub_260280
+#endif
 
 /* VA 0x002602bc, file offset 0x1602bc. */
 .section .text.text_sub_2602bc, "ax", %progbits
@@ -623137,6 +624613,7 @@ text_sub_2627a4:
 
 /* VA 0x00262870, file offset 0x162870. */
 .section .text.text_sub_262870, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_262870
 .type text_sub_262870, %function
 text_sub_262870:
@@ -623157,6 +624634,7 @@ text_sub_262870:
     .word 0x000007d4
     .word 0x00615b54
 .size text_sub_262870, . - text_sub_262870
+#endif
 
 /* VA 0x002628bc, file offset 0x1628bc. */
 .section .text.text_sub_2628bc, "ax", %progbits
@@ -624768,6 +626246,7 @@ text_sub_264358:
 
 /* VA 0x00264444, file offset 0x164444. */
 .section .text.text_sub_264444, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_264444
 .type text_sub_264444, %function
 text_sub_264444:
@@ -624781,6 +626260,7 @@ text_sub_264444:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00615be8
 .size text_sub_264444, . - text_sub_264444
+#endif
 
 /* VA 0x0026446c, file offset 0x16446c. */
 .section .text.text_sub_26446c, "ax", %progbits
@@ -626181,6 +627661,7 @@ text_sub_269128:
 
 /* VA 0x002691f0, file offset 0x1691f0. */
 .section .text.text_nn_jpeg_ctr_jpegmpdecoder_initialize_2691f0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nn_jpeg_ctr_jpegmpdecoder_initialize_2691f0
 .type text_nn_jpeg_ctr_jpegmpdecoder_initialize_2691f0, %function
 text_nn_jpeg_ctr_jpegmpdecoder_initialize_2691f0:
@@ -626206,6 +627687,7 @@ text_nn_jpeg_ctr_jpegmpdecoder_initialize_2691f0:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00002370
 .size text_nn_jpeg_ctr_jpegmpdecoder_initialize_2691f0, . - text_nn_jpeg_ctr_jpegmpdecoder_initialize_2691f0
+#endif
 
 /* VA 0x00269244, file offset 0x169244. */
 .section .text.text_sub_269244, "ax", %progbits
@@ -626553,6 +628035,7 @@ text_nn_jpeg_ctr_jpegmpencoder_initialize_269624:
 
 /* VA 0x00269730, file offset 0x169730. */
 .section .text.text_sub_269730, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_269730
 .type text_sub_269730, %function
 text_sub_269730:
@@ -626571,9 +628054,11 @@ text_sub_269730:
     .inst 0x18800006 @ stmne	r0, {r1, r2}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_269730, . - text_sub_269730
+#endif
 
 /* VA 0x00269804, file offset 0x169804. */
 .section .text.text_sub_269804, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_269804
 .type text_sub_269804, %function
 text_sub_269804:
@@ -626589,6 +628074,7 @@ text_sub_269804:
     .inst 0x18800006 @ stmne	r0, {r1, r2}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_269804, . - text_sub_269804
+#endif
 
 /* VA 0x00269830, file offset 0x169830. */
 .section .text.text_nn_jpeg_ctr_jpegmpencoder_startjpegencoder_269830, "ax", %progbits
@@ -631200,6 +632686,7 @@ text_sub_26c304:
 
 /* VA 0x0026f2ec, file offset 0x16f2ec. */
 .section .text.text_sub_26f2ec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_26f2ec
 .type text_sub_26f2ec, %function
 text_sub_26f2ec:
@@ -631224,6 +632711,7 @@ text_sub_26f2ec:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005c50dd
 .size text_sub_26f2ec, . - text_sub_26f2ec
+#endif
 
 /* VA 0x00270650, file offset 0x170650. */
 .section .text.text_sub_270650, "ax", %progbits
@@ -637936,6 +639424,7 @@ text_sub_276b78:
 
 /* VA 0x00276bd4, file offset 0x176bd4. */
 .section .text.text_sub_276bd4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_276bd4
 .type text_sub_276bd4, %function
 text_sub_276bd4:
@@ -637958,6 +639447,7 @@ text_sub_276bd4:
     .inst 0xe5801004 @ str	r1, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_276bd4, . - text_sub_276bd4
+#endif
 
 /* VA 0x00276c1c, file offset 0x176c1c. */
 .section .text.text_sub_276c1c, "ax", %progbits
@@ -639836,6 +641326,7 @@ text_sub_278f04:
 
 /* VA 0x00278f1c, file offset 0x178f1c. */
 .section .text.text_sub_278f1c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_278f1c
 .type text_sub_278f1c, %function
 text_sub_278f1c:
@@ -639869,6 +641360,7 @@ text_sub_278f1c:
     .inst 0xe5841014 @ str	r1, [r4, #20]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_278f1c, . - text_sub_278f1c
+#endif
 
 /* VA 0x00278f90, file offset 0x178f90. */
 .section .text.text_sub_278f90, "ax", %progbits
@@ -641529,6 +643021,7 @@ text_sub_27bfcc:
 
 /* VA 0x0027bff0, file offset 0x17bff0. */
 .section .text.text_sub_27bff0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_27bff0
 .type text_sub_27bff0, %function
 text_sub_27bff0:
@@ -641538,6 +643031,7 @@ text_sub_27bff0:
     .inst 0xebfbd4b4 @ bl	0x1712d4
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_27bff0, . - text_sub_27bff0
+#endif
 
 /* VA 0x0027c004, file offset 0x17c004. */
 .section .text.text_sub_27c004, "ax", %progbits
@@ -641739,6 +643233,7 @@ text_sub_27c1fc:
 
 /* VA 0x0027c2c8, file offset 0x17c2c8. */
 .section .text.text_sub_27c2c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_27c2c8
 .type text_sub_27c2c8, %function
 text_sub_27c2c8:
@@ -641752,6 +643247,7 @@ text_sub_27c2c8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_27c2c8, . - text_sub_27c2c8
+#endif
 
 /* VA 0x0027c2ec, file offset 0x17c2ec. */
 .section .text.text_sub_27c2ec, "ax", %progbits
@@ -641977,6 +643473,7 @@ text_sub_27cf14:
 
 /* VA 0x003e6c40, file offset 0x2e6c40. */
 .section .text.text_sub_3e6c40, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3e6c40
 .type text_sub_3e6c40, %function
 text_sub_3e6c40:
@@ -641991,6 +643488,7 @@ text_sub_3e6c40:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0063ee70
 .size text_sub_3e6c40, . - text_sub_3e6c40
+#endif
 
 /* VA 0x002494c4, file offset 0x1494c4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -651222,6 +652720,7 @@ text_sub_287fc0:
 
 /* VA 0x00288018, file offset 0x188018. */
 .section .text.text_sub_288018, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_288018
 .type text_sub_288018, %function
 text_sub_288018:
@@ -651239,6 +652738,7 @@ text_sub_288018:
     .inst 0xe5845004 @ str	r5, [r4, #4]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_288018, . - text_sub_288018
+#endif
 
 /* VA 0x00288090, file offset 0x188090. */
 .section .text.text_sub_288090, "ax", %progbits
@@ -658485,6 +659985,7 @@ text_sub_297050:
 
 /* VA 0x00297318, file offset 0x197318. */
 .section .text.text_sub_297318, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_297318
 .type text_sub_297318, %function
 text_sub_297318:
@@ -658548,6 +660049,7 @@ text_sub_297318:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x3f800000
 .size text_sub_297318, . - text_sub_297318
+#endif
 
 /* VA 0x00297404, file offset 0x197404. */
 .section .text.text_sub_297404, "ax", %progbits
@@ -658826,6 +660328,7 @@ text_sub_297a5c:
 
 /* VA 0x00297b7c, file offset 0x197b7c. */
 .section .text.text_sub_297b7c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_297b7c
 .type text_sub_297b7c, %function
 text_sub_297b7c:
@@ -658861,6 +660364,7 @@ text_sub_297b7c:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x3f800000
 .size text_sub_297b7c, . - text_sub_297b7c
+#endif
 
 /* VA 0x00297c38, file offset 0x197c38. */
 .section .text.text_sub_297c38, "ax", %progbits
@@ -666964,6 +668468,7 @@ text_sub_29e758:
 
 /* VA 0x0029e824, file offset 0x19e824. */
 .section .text.text_sub_29e824, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_29e824
 .type text_sub_29e824, %function
 text_sub_29e824:
@@ -666979,6 +668484,7 @@ text_sub_29e824:
     .inst 0xe5c0402c @ strb	r4, [r0, #44]	; 0x2c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_29e824, . - text_sub_29e824
+#endif
 
 /* VA 0x0029e850, file offset 0x19e850. */
 .section .text.text_sub_29e850, "ax", %progbits
@@ -667007,6 +668513,7 @@ text_sub_29e850:
 
 /* VA 0x0029e898, file offset 0x19e898. */
 .section .text.text_sub_29e898, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_29e898
 .type text_sub_29e898, %function
 text_sub_29e898:
@@ -667031,6 +668538,7 @@ text_sub_29e898:
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
     .word 0x74696d67
 .size text_sub_29e898, . - text_sub_29e898
+#endif
 
 /* VA 0x0029e8e8, file offset 0x19e8e8. */
 .section .text.text_sub_29e8e8, "ax", %progbits
@@ -668603,6 +670111,7 @@ text_sub_29ff4c:
 
 /* VA 0x0029ffc8, file offset 0x19ffc8. */
 .section .text.text_sub_29ffc8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_29ffc8
 .type text_sub_29ffc8, %function
 text_sub_29ffc8:
@@ -668620,6 +670129,7 @@ text_sub_29ffc8:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00615edc
 .size text_sub_29ffc8, . - text_sub_29ffc8
+#endif
 
 /* VA 0x0029fffc, file offset 0x19fffc. */
 .section .text.text_sub_29fffc, "ax", %progbits
@@ -669154,6 +670664,7 @@ text_sub_2a041c:
 
 /* VA 0x002a0850, file offset 0x1a0850. */
 .section .text.text_sub_2a0850, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a0850
 .type text_sub_2a0850, %function
 text_sub_2a0850:
@@ -669180,9 +670691,11 @@ text_sub_2a0850:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2a0850, . - text_sub_2a0850
+#endif
 
 /* VA 0x002a08a8, file offset 0x1a08a8. */
 .section .text.text_sub_2a08a8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a08a8
 .type text_sub_2a08a8, %function
 text_sub_2a08a8:
@@ -669209,9 +670722,11 @@ text_sub_2a08a8:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2a08a8, . - text_sub_2a08a8
+#endif
 
 /* VA 0x002a0900, file offset 0x1a0900. */
 .section .text.text_sub_2a0900, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a0900
 .type text_sub_2a0900, %function
 text_sub_2a0900:
@@ -669238,6 +670753,7 @@ text_sub_2a0900:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2a0900, . - text_sub_2a0900
+#endif
 
 /* VA 0x002a0998, file offset 0x1a0998. */
 .section .text.text_sub_2a0998, "ax", %progbits
@@ -670730,6 +672246,7 @@ text_sub_2a1c84:
 
 /* VA 0x002a1fa0, file offset 0x1a1fa0. */
 .section .text.text_sub_2a1fa0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a1fa0
 .type text_sub_2a1fa0, %function
 text_sub_2a1fa0:
@@ -670759,6 +672276,7 @@ text_sub_2a1fa0:
     .word 0x00000628
     .word 0x005cc0cc
 .size text_sub_2a1fa0, . - text_sub_2a1fa0
+#endif
 
 /* VA 0x002a2004, file offset 0x1a2004. */
 .section .text.text_sub_2a2004, "ax", %progbits
@@ -673879,6 +675397,7 @@ text_sub_2a5a70:
 
 /* VA 0x002a5a98, file offset 0x1a5a98. */
 .section .text.text_sub_2a5a98, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a5a98
 .type text_sub_2a5a98, %function
 text_sub_2a5a98:
@@ -673906,6 +675425,7 @@ text_sub_2a5a98:
     .inst 0xea007fca @ b	0x2c5a1c
     .word 0x00000628
 .size text_sub_2a5a98, . - text_sub_2a5a98
+#endif
 
 /* VA 0x002a5b44, file offset 0x1a5b44. */
 .section .text.text_sub_2a5b44, "ax", %progbits
@@ -673935,6 +675455,7 @@ text_sub_2a5b5c:
 
 /* VA 0x002a5d8c, file offset 0x1a5d8c. */
 .section .text.text_sub_2a5d8c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a5d8c
 .type text_sub_2a5d8c, %function
 text_sub_2a5d8c:
@@ -673957,6 +675478,7 @@ text_sub_2a5d8c:
     .inst 0xe28dd01c @ add	sp, sp, #28
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_2a5d8c, . - text_sub_2a5d8c
+#endif
 
 /* VA 0x002a5dd4, file offset 0x1a5dd4. */
 .section .text.text_nw_lyt_layout_setallocator_2a5dd4, "ax", %progbits
@@ -675974,6 +677496,7 @@ text_sub_2a8014:
 
 /* VA 0x002a8120, file offset 0x1a8120. */
 .section .text.text_sub_2a8120, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a8120
 .type text_sub_2a8120, %function
 text_sub_2a8120:
@@ -676006,6 +677529,7 @@ text_sub_2a8120:
     .inst 0xe5805008 @ str	r5, [r0, #8]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2a8120, . - text_sub_2a8120
+#endif
 
 /* VA 0x002a81a4, file offset 0x1a81a4. */
 .section .text.text_sub_2a81a4, "ax", %progbits
@@ -676698,6 +678222,7 @@ text_sub_2a8fd0:
 
 /* VA 0x002a8fe0, file offset 0x1a8fe0. */
 .section .text.text_sub_2a8fe0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a8fe0
 .type text_sub_2a8fe0, %function
 text_sub_2a8fe0:
@@ -676756,6 +678281,7 @@ text_sub_2a8fe0:
     .inst 0xeaffe212 @ b	0x2a1900
     .word 0x00616168
 .size text_sub_2a8fe0, . - text_sub_2a8fe0
+#endif
 
 /* VA 0x002a90ec, file offset 0x1a90ec. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -676891,6 +678417,7 @@ text_sub_2a9100:
 
 /* VA 0x0029dd2c, file offset 0x19dd2c. */
 .section .text.text_sub_29dd2c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_29dd2c
 .type text_sub_29dd2c, %function
 text_sub_29dd2c:
@@ -676920,6 +678447,7 @@ text_sub_29dd2c:
     .inst 0xe8800006 @ stm	r0, {r1, r2}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_29dd2c, . - text_sub_29dd2c
+#endif
 
 /* VA 0x0029e634, file offset 0x19e634. */
 .section .text.text_sub_29e634, "ax", %progbits
@@ -678382,6 +679910,7 @@ text_sub_2aa7a4:
 
 /* VA 0x002aa7dc, file offset 0x1aa7dc. */
 .section .text.text_sub_2aa7dc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2aa7dc
 .type text_sub_2aa7dc, %function
 text_sub_2aa7dc:
@@ -678399,6 +679928,7 @@ text_sub_2aa7dc:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061625c
 .size text_sub_2aa7dc, . - text_sub_2aa7dc
+#endif
 
 /* VA 0x002aa8b8, file offset 0x1aa8b8. */
 .section .text.text_sub_2aa8b8, "ax", %progbits
@@ -678850,6 +680380,7 @@ text_sub_2aae08:
 
 /* VA 0x002aaea4, file offset 0x1aaea4. */
 .section .text.text_sub_2aaea4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2aaea4
 .type text_sub_2aaea4, %function
 text_sub_2aaea4:
@@ -678878,9 +680409,11 @@ text_sub_2aaea4:
     .inst 0xe3e01102 @ mvn	r1, #-2147483648	; 0x80000000
     .inst 0xeafffff2 @ b	0x2aaed0
 .size text_sub_2aaea4, . - text_sub_2aaea4
+#endif
 
 /* VA 0x002aaf04, file offset 0x1aaf04. */
 .section .text.text_sub_2aaf04, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2aaf04
 .type text_sub_2aaf04, %function
 text_sub_2aaf04:
@@ -678901,6 +680434,7 @@ text_sub_2aaf04:
     .inst 0xe28dd010 @ add	sp, sp, #16
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2aaf04, . - text_sub_2aaf04
+#endif
 
 /* VA 0x002aafcc, file offset 0x1aafcc. */
 .section .text.text_sub_2aafcc, "ax", %progbits
@@ -678924,6 +680458,7 @@ text_sub_2aafcc:
 
 /* VA 0x002ab000, file offset 0x1ab000. */
 .section .text.text_sub_2ab000, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2ab000
 .type text_sub_2ab000, %function
 text_sub_2ab000:
@@ -678945,6 +680480,7 @@ text_sub_2ab000:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_2ab000, . - text_sub_2ab000
+#endif
 
 /* VA 0x002ab044, file offset 0x1ab044. */
 .section .text.text_sub_2ab044, "ax", %progbits
@@ -679111,6 +680647,7 @@ text_sub_2ab2ac:
 
 /* VA 0x002ab318, file offset 0x1ab318. */
 .section .text.text_sub_2ab318, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2ab318
 .type text_sub_2ab318, %function
 text_sub_2ab318:
@@ -679130,6 +680667,7 @@ text_sub_2ab318:
     .inst 0x1afffff7 @ bne	0x2ab330
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2ab318, . - text_sub_2ab318
+#endif
 
 /* VA 0x002ab37c, file offset 0x1ab37c. */
 .section .text.text_sub_2ab37c, "ax", %progbits
@@ -679644,6 +681182,7 @@ text_sub_2abca0:
 
 /* VA 0x002abd2c, file offset 0x1abd2c. */
 .section .text.text_sub_2abd2c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2abd2c
 .type text_sub_2abd2c, %function
 text_sub_2abd2c:
@@ -679664,6 +681203,7 @@ text_sub_2abd2c:
     .inst 0xe5846064 @ str	r6, [r4, #100]	; 0x64
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2abd2c, . - text_sub_2abd2c
+#endif
 
 /* VA 0x0048ed98, file offset 0x38ed98. */
 .section .text.text_app_util_g2dutil_getpanerect_48ed98, "ax", %progbits
@@ -679917,6 +681457,7 @@ text_sub_2abfdc:
 
 /* VA 0x002ac104, file offset 0x1ac104. */
 .section .text.text_sub_2ac104, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2ac104
 .type text_sub_2ac104, %function
 text_sub_2ac104:
@@ -679933,6 +681474,7 @@ text_sub_2ac104:
     .inst 0xeafffc1d @ b	0x2ab1a8
     .word 0x00616294
 .size text_sub_2ac104, . - text_sub_2ac104
+#endif
 
 /* VA 0x002ac160, file offset 0x1ac160. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -681195,6 +682737,7 @@ text_sub_2ad540:
 
 /* VA 0x002ad6c8, file offset 0x1ad6c8. */
 .section .text.text_sub_2ad6c8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2ad6c8
 .type text_sub_2ad6c8, %function
 text_sub_2ad6c8:
@@ -681213,6 +682756,7 @@ text_sub_2ad6c8:
     .inst 0xe5802000 @ str	r2, [r0]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2ad6c8, . - text_sub_2ad6c8
+#endif
 
 /* VA 0x002ad700, file offset 0x1ad700. */
 .section .text.text_sub_2ad700, "ax", %progbits
@@ -681260,6 +682804,7 @@ text_sub_2ad700:
 
 /* VA 0x002ac134, file offset 0x1ac134. */
 .section .text.text_sub_2ac134, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2ac134
 .type text_sub_2ac134, %function
 text_sub_2ac134:
@@ -681275,9 +682820,11 @@ text_sub_2ac134:
     .inst 0xe12fff1e @ bx	lr
     .word 0x3f000000
 .size text_sub_2ac134, . - text_sub_2ac134
+#endif
 
 /* VA 0x002ad43c, file offset 0x1ad43c. */
 .section .text.text_sub_2ad43c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2ad43c
 .type text_sub_2ad43c, %function
 text_sub_2ad43c:
@@ -681299,6 +682846,7 @@ text_sub_2ad43c:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00000000
 .size text_sub_2ad43c, . - text_sub_2ad43c
+#endif
 
 /* VA 0x002ad5a4, file offset 0x1ad5a4. */
 .section .text.text_sub_2ad5a4, "ax", %progbits
@@ -681379,6 +682927,7 @@ text_sub_2ad5a4:
 
 /* VA 0x002ad794, file offset 0x1ad794. */
 .section .text.text_sub_2ad794, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2ad794
 .type text_sub_2ad794, %function
 text_sub_2ad794:
@@ -681413,6 +682962,7 @@ text_sub_2ad794:
     .inst 0xe584511c @ str	r5, [r4, #284]	; 0x11c
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2ad794, . - text_sub_2ad794
+#endif
 
 /* VA 0x002ad880, file offset 0x1ad880. */
 .section .text.text_sub_2ad880, "ax", %progbits
@@ -684076,6 +685626,7 @@ text_sub_2b091c:
 
 /* VA 0x002b09ac, file offset 0x1b09ac. */
 .section .text.text_sub_2b09ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b09ac
 .type text_sub_2b09ac, %function
 text_sub_2b09ac:
@@ -684097,6 +685648,7 @@ text_sub_2b09ac:
     .inst 0xe12fff1e @ bx	lr
     .word 0x3f000000
 .size text_sub_2b09ac, . - text_sub_2b09ac
+#endif
 
 /* VA 0x002b09f4, file offset 0x1b09f4. */
 .section .text.text_sub_2b09f4, "ax", %progbits
@@ -685173,6 +686725,7 @@ text_sub_2b163c:
 
 /* VA 0x002b1908, file offset 0x1b1908. */
 .section .text.text_sub_2b1908, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b1908
 .type text_sub_2b1908, %function
 text_sub_2b1908:
@@ -685184,6 +686737,7 @@ text_sub_2b1908:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00000000
 .size text_sub_2b1908, . - text_sub_2b1908
+#endif
 
 /* VA 0x002b1bf4, file offset 0x1b1bf4. */
 .section .text.text_sub_2b1bf4, "ax", %progbits
@@ -685323,6 +686877,7 @@ text_sub_2b214c:
 
 /* VA 0x002b2464, file offset 0x1b2464. */
 .section .text.text_sub_2b2464, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b2464
 .type text_sub_2b2464, %function
 text_sub_2b2464:
@@ -685357,6 +686912,7 @@ text_sub_2b2464:
     .word 0x3c000000
     .word 0x42700000
 .size text_sub_2b2464, . - text_sub_2b2464
+#endif
 
 /* VA 0x002b2608, file offset 0x1b2608. */
 .section .text.text_sub_2b2608, "ax", %progbits
@@ -685375,6 +686931,7 @@ text_sub_2b2608:
 
 /* VA 0x002b2628, file offset 0x1b2628. */
 .section .text.text_sub_2b2628, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b2628
 .type text_sub_2b2628, %function
 text_sub_2b2628:
@@ -685409,6 +686966,7 @@ text_sub_2b2628:
     .word 0x3c000000
     .word 0x42700000
 .size text_sub_2b2628, . - text_sub_2b2628
+#endif
 
 /* VA 0x002b26a0, file offset 0x1b26a0. */
 .section .text.text_sub_2b26a0, "ax", %progbits
@@ -685591,6 +687149,7 @@ text_sub_2b2898:
 
 /* VA 0x002b2914, file offset 0x1b2914. */
 .section .text.text_sub_2b2914, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b2914
 .type text_sub_2b2914, %function
 text_sub_2b2914:
@@ -685608,6 +687167,7 @@ text_sub_2b2914:
     .inst 0xe5840004 @ str	r0, [r4, #4]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2b2914, . - text_sub_2b2914
+#endif
 
 /* VA 0x002b2980, file offset 0x1b2980. */
 .section .text.text_sub_2b2980, "ax", %progbits
@@ -686542,6 +688102,7 @@ text_layout_work_queue_append_350784:
 
 /* VA 0x00350ca0, file offset 0x250ca0. */
 .section .text.text_layout_work_enqueue_if_ready_350ca0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_layout_work_enqueue_if_ready_350ca0
 .type text_layout_work_enqueue_if_ready_350ca0, %function
 text_layout_work_enqueue_if_ready_350ca0:
@@ -686560,6 +688121,7 @@ text_layout_work_enqueue_if_ready_350ca0:
     .inst 0xeafffeab @ b	0x350784
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_layout_work_enqueue_if_ready_350ca0, . - text_layout_work_enqueue_if_ready_350ca0
+#endif
 
 /* VA 0x002b1438, file offset 0x1b1438. */
 .section .text.text_sub_2b1438, "ax", %progbits
@@ -686759,6 +688321,7 @@ text_sub_2b2320:
 
 /* VA 0x002b37ec, file offset 0x1b37ec. */
 .section .text.text_sub_2b37ec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b37ec
 .type text_sub_2b37ec, %function
 text_sub_2b37ec:
@@ -686783,6 +688346,7 @@ text_sub_2b37ec:
     .inst 0xe5c46050 @ strb	r6, [r4, #80]	; 0x50
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2b37ec, . - text_sub_2b37ec
+#endif
 
 /* VA 0x002b383c, file offset 0x1b383c. */
 .section .text.text_sub_2b383c, "ax", %progbits
@@ -689385,6 +690949,7 @@ text_sub_2b6860:
 
 /* VA 0x002b6a5c, file offset 0x1b6a5c. */
 .section .text.text_sub_2b6a5c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b6a5c
 .type text_sub_2b6a5c, %function
 text_sub_2b6a5c:
@@ -689398,6 +690963,7 @@ text_sub_2b6a5c:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061667c
 .size text_sub_2b6a5c, . - text_sub_2b6a5c
+#endif
 
 /* VA 0x002b6a98, file offset 0x1b6a98. */
 .section .text.text_sub_2b6a98, "ax", %progbits
@@ -689474,6 +691040,7 @@ text_sub_2b6abc:
 
 /* VA 0x002b6b8c, file offset 0x1b6b8c. */
 .section .text.text_sub_2b6b8c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b6b8c
 .type text_sub_2b6b8c, %function
 text_sub_2b6b8c:
@@ -689493,6 +691060,7 @@ text_sub_2b6b8c:
     .inst 0x1afffff7 @ bne	0x2b6ba4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2b6b8c, . - text_sub_2b6b8c
+#endif
 
 /* VA 0x002b6bc8, file offset 0x1b6bc8. */
 .section .text.text_sub_2b6bc8, "ax", %progbits
@@ -690090,6 +691658,7 @@ text_sub_2b7548:
 
 /* VA 0x002b75c0, file offset 0x1b75c0. */
 .section .text.text_sub_2b75c0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b75c0
 .type text_sub_2b75c0, %function
 text_sub_2b75c0:
@@ -690123,6 +691692,7 @@ text_sub_2b75c0:
     .inst 0xe5850024 @ str	r0, [r5, #36]	; 0x24
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2b75c0, . - text_sub_2b75c0
+#endif
 
 /* VA 0x002b7744, file offset 0x1b7744. */
 .section .text.text_sub_2b7744, "ax", %progbits
@@ -690817,6 +692387,7 @@ text_float_lookup_leaves_2b7ebc:
 
 /* VA 0x002b7f58, file offset 0x1b7f58. */
 .section .text.text_sub_2b7f58, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b7f58
 .type text_sub_2b7f58, %function
 text_sub_2b7f58:
@@ -690839,6 +692410,7 @@ text_sub_2b7f58:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x006166fc
 .size text_sub_2b7f58, . - text_sub_2b7f58
+#endif
 
 /* VA 0x002b7fb4, file offset 0x1b7fb4. */
 .section .text.text_sub_2b7fb4, "ax", %progbits
@@ -690984,6 +692556,7 @@ text_sub_2b8534:
 
 /* VA 0x002b87c0, file offset 0x1b87c0. */
 .section .text.text_sub_2b87c0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b87c0
 .type text_sub_2b87c0, %function
 text_sub_2b87c0:
@@ -691010,6 +692583,7 @@ text_sub_2b87c0:
     .inst 0xcafffff7 @ bgt	0x2b87f4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2b87c0, . - text_sub_2b87c0
+#endif
 
 /* VA 0x002b8b28, file offset 0x1b8b28. */
 .section .text.text_sub_2b8b28, "ax", %progbits
@@ -691118,6 +692692,7 @@ text_sub_2b8ca4:
 
 /* VA 0x002b8cf8, file offset 0x1b8cf8. */
 .section .text.text_sub_2b8cf8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b8cf8
 .type text_sub_2b8cf8, %function
 text_sub_2b8cf8:
@@ -691147,9 +692722,11 @@ text_sub_2b8cf8:
     .inst 0xcaffffee @ bgt	0x2b8d14
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2b8cf8, . - text_sub_2b8cf8
+#endif
 
 /* VA 0x002b8d5c, file offset 0x1b8d5c. */
 .section .text.text_sub_2b8d5c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b8d5c
 .type text_sub_2b8d5c, %function
 text_sub_2b8d5c:
@@ -691172,6 +692749,7 @@ text_sub_2b8d5c:
     .inst 0xcafffff7 @ bgt	0x2b8d80
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2b8d5c, . - text_sub_2b8d5c
+#endif
 
 /* VA 0x002b8da4, file offset 0x1b8da4. */
 .section .text.text_sub_2b8da4, "ax", %progbits
@@ -692866,6 +694444,7 @@ text_sub_2ba710:
 
 /* VA 0x002ba7a8, file offset 0x1ba7a8. */
 .section .text.text_sub_2ba7a8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2ba7a8
 .type text_sub_2ba7a8, %function
 text_sub_2ba7a8:
@@ -692895,6 +694474,7 @@ text_sub_2ba7a8:
     .inst 0xe5c50005 @ strb	r0, [r5, #5]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2ba7a8, . - text_sub_2ba7a8
+#endif
 
 /* VA 0x002ba80c, file offset 0x1ba80c. */
 .section .text.text_sub_2ba80c, "ax", %progbits
@@ -693296,6 +694876,7 @@ text_sub_2bae10:
 
 /* VA 0x002bae90, file offset 0x1bae90. */
 .section .text.text_sub_2bae90, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2bae90
 .type text_sub_2bae90, %function
 text_sub_2bae90:
@@ -693330,6 +694911,7 @@ text_sub_2bae90:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00616710
 .size text_sub_2bae90, . - text_sub_2bae90
+#endif
 
 /* VA 0x002baf4c, file offset 0x1baf4c. */
 .section .text.text_sub_2baf4c, "ax", %progbits
@@ -694140,6 +695722,7 @@ text_sub_2b93c4:
 
 /* VA 0x002bbe60, file offset 0x1bbe60. */
 .section .text.text_sub_2bbe60, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2bbe60
 .type text_sub_2bbe60, %function
 text_sub_2bbe60:
@@ -694162,6 +695745,7 @@ text_sub_2bbe60:
     .inst 0xe5c450a2 @ strb	r5, [r4, #162]	; 0xa2
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2bbe60, . - text_sub_2bbe60
+#endif
 
 /* VA 0x002bbea8, file offset 0x1bbea8. */
 .section .text.text_sub_2bbea8, "ax", %progbits
@@ -694607,6 +696191,7 @@ text_sub_2bc7a4:
 
 /* VA 0x002bc8bc, file offset 0x1bc8bc. */
 .section .text.text_sub_2bc8bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2bc8bc
 .type text_sub_2bc8bc, %function
 text_sub_2bc8bc:
@@ -694637,6 +696222,7 @@ text_sub_2bc8bc:
     .word 0x3f800000
     .word 0x00000000
 .size text_sub_2bc8bc, . - text_sub_2bc8bc
+#endif
 
 /* VA 0x002bc93c, file offset 0x1bc93c. */
 .section .text.text_sub_2bc93c, "ax", %progbits
@@ -695136,6 +696722,7 @@ text_sub_2bd008:
 
 /* VA 0x002bd034, file offset 0x1bd034. */
 .section .text.text_sub_2bd034, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2bd034
 .type text_sub_2bd034, %function
 text_sub_2bd034:
@@ -695158,6 +696745,7 @@ text_sub_2bd034:
     .inst 0xe5840034 @ str	r0, [r4, #52]	; 0x34
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2bd034, . - text_sub_2bd034
+#endif
 
 /* VA 0x002bd07c, file offset 0x1bd07c. */
 .section .text.text_sub_2bd07c, "ax", %progbits
@@ -698887,6 +700475,7 @@ text_sub_2b8314:
 
 /* VA 0x002b86ac, file offset 0x1b86ac. */
 .section .text.text_sub_2b86ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b86ac
 .type text_sub_2b86ac, %function
 text_sub_2b86ac:
@@ -698900,6 +700489,7 @@ text_sub_2b86ac:
     .inst 0xe1c012b0 @ strh	r1, [r0, #32]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2b86ac, . - text_sub_2b86ac
+#endif
 
 /* VA 0x002b86f0, file offset 0x1b86f0. */
 .section .text.text_sub_2b86f0, "ax", %progbits
@@ -698937,6 +700527,7 @@ text_sub_2b86f0:
 
 /* VA 0x002b875c, file offset 0x1b875c. */
 .section .text.text_sub_2b875c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b875c
 .type text_sub_2b875c, %function
 text_sub_2b875c:
@@ -698958,9 +700549,11 @@ text_sub_2b875c:
     .word 0x3f800000
     .word 0x00000000
 .size text_sub_2b875c, . - text_sub_2b875c
+#endif
 
 /* VA 0x002b8be4, file offset 0x1b8be4. */
 .section .text.text_sub_2b8be4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b8be4
 .type text_sub_2b8be4, %function
 text_sub_2b8be4:
@@ -698974,6 +700567,7 @@ text_sub_2b8be4:
     .inst 0xe1c012b0 @ strh	r1, [r0, #32]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2b8be4, . - text_sub_2b8be4
+#endif
 
 /* VA 0x002b8c08, file offset 0x1b8c08. */
 .section .text.text_sub_2b8c08, "ax", %progbits
@@ -699010,6 +700604,7 @@ text_sub_2b8c08:
 
 /* VA 0x002b93e4, file offset 0x1b93e4. */
 .section .text.text_sub_2b93e4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b93e4
 .type text_sub_2b93e4, %function
 text_sub_2b93e4:
@@ -699022,9 +700617,11 @@ text_sub_2b93e4:
     .inst 0xe1c022b0 @ strh	r2, [r0, #32]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2b93e4, . - text_sub_2b93e4
+#endif
 
 /* VA 0x002b9404, file offset 0x1b9404. */
 .section .text.text_sub_2b9404, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b9404
 .type text_sub_2b9404, %function
 text_sub_2b9404:
@@ -699038,9 +700635,11 @@ text_sub_2b9404:
     .inst 0xe1c012b0 @ strh	r1, [r0, #32]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2b9404, . - text_sub_2b9404
+#endif
 
 /* VA 0x002b96e0, file offset 0x1b96e0. */
 .section .text.text_sub_2b96e0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b96e0
 .type text_sub_2b96e0, %function
 text_sub_2b96e0:
@@ -699054,9 +700653,11 @@ text_sub_2b96e0:
     .inst 0xe1c012b0 @ strh	r1, [r0, #32]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2b96e0, . - text_sub_2b96e0
+#endif
 
 /* VA 0x002b9704, file offset 0x1b9704. */
 .section .text.text_sub_2b9704, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b9704
 .type text_sub_2b9704, %function
 text_sub_2b9704:
@@ -699076,9 +700677,11 @@ text_sub_2b9704:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00000000
 .size text_sub_2b9704, . - text_sub_2b9704
+#endif
 
 /* VA 0x002b9740, file offset 0x1b9740. */
 .section .text.text_sub_2b9740, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b9740
 .type text_sub_2b9740, %function
 text_sub_2b9740:
@@ -699097,6 +700700,7 @@ text_sub_2b9740:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00000000
 .size text_sub_2b9740, . - text_sub_2b9740
+#endif
 
 /* VA 0x002baf08, file offset 0x1baf08. */
 .section .text.text_sub_2baf08, "ax", %progbits
@@ -699916,6 +701520,7 @@ text_sub_2c1fd8:
 
 /* VA 0x002c201c, file offset 0x1c201c. */
 .section .text.text_sub_2c201c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c201c
 .type text_sub_2c201c, %function
 text_sub_2c201c:
@@ -699926,6 +701531,7 @@ text_sub_2c201c:
     .inst 0xe12fff1e @ bx	lr
     .word 0x3c010204
 .size text_sub_2c201c, . - text_sub_2c201c
+#endif
 
 /* VA 0x002c2034, file offset 0x1c2034. */
 .section .text.text_sub_2c2034, "ax", %progbits
@@ -700236,6 +701842,7 @@ text_sub_2c2174:
 
 /* VA 0x002c23dc, file offset 0x1c23dc. */
 .section .text.text_sub_2c23dc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c23dc
 .type text_sub_2c23dc, %function
 text_sub_2c23dc:
@@ -700268,6 +701875,7 @@ text_sub_2c23dc:
     .inst 0xeaffe31b @ b	0x2bb0b8
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2c23dc, . - text_sub_2c23dc
+#endif
 
 /* VA 0x002c244c, file offset 0x1c244c. */
 .section .text.text_sub_2c244c, "ax", %progbits
@@ -700556,6 +702164,7 @@ text_sub_2c24dc:
 
 /* VA 0x002c2888, file offset 0x1c2888. */
 .section .text.text_sub_2c2888, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c2888
 .type text_sub_2c2888, %function
 text_sub_2c2888:
@@ -700580,9 +702189,11 @@ text_sub_2c2888:
     .inst 0xe5c40138 @ strb	r0, [r4, #312]	; 0x138
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2c2888, . - text_sub_2c2888
+#endif
 
 /* VA 0x002c28d8, file offset 0x1c28d8. */
 .section .text.text_sub_2c28d8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c28d8
 .type text_sub_2c28d8, %function
 text_sub_2c28d8:
@@ -700604,6 +702215,7 @@ text_sub_2c28d8:
     .inst 0xe5c40138 @ strb	r0, [r4, #312]	; 0x138
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2c28d8, . - text_sub_2c28d8
+#endif
 
 /* VA 0x002c291c, file offset 0x1c291c. */
 .section .text.text_sub_2c291c, "ax", %progbits
@@ -700942,6 +702554,7 @@ text_sub_2c2ed8:
 
 /* VA 0x002c2ee8, file offset 0x1c2ee8. */
 .section .text.text_sub_2c2ee8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c2ee8
 .type text_sub_2c2ee8, %function
 text_sub_2c2ee8:
@@ -700952,6 +702565,7 @@ text_sub_2c2ee8:
     .inst 0x15812000 @ strne	r2, [r1]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2c2ee8, . - text_sub_2c2ee8
+#endif
 
 /* VA 0x002c2f24, file offset 0x1c2f24. */
 .section .text.text_sub_2c2f24, "ax", %progbits
@@ -701749,6 +703363,7 @@ text_sub_2b241c:
 
 /* VA 0x002b24dc, file offset 0x1b24dc. */
 .section .text.text_sub_2b24dc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b24dc
 .type text_sub_2b24dc, %function
 text_sub_2b24dc:
@@ -701760,6 +703375,7 @@ text_sub_2b24dc:
     .inst 0xe12fff1e @ bx	lr
     .word 0x41200000
 .size text_sub_2b24dc, . - text_sub_2b24dc
+#endif
 
 /* VA 0x002b26b4, file offset 0x1b26b4. */
 .section .text.text_sub_2b26b4, "ax", %progbits
@@ -701889,6 +703505,7 @@ text_sub_2b82bc:
 
 /* VA 0x002c2d14, file offset 0x1c2d14. */
 .section .text.text_sub_2c2d14, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c2d14
 .type text_sub_2c2d14, %function
 text_sub_2c2d14:
@@ -701904,6 +703521,7 @@ text_sub_2c2d14:
     .word 0x00000000
     .word 0x3f800000
 .size text_sub_2c2d14, . - text_sub_2c2d14
+#endif
 
 /* VA 0x002c2d40, file offset 0x1c2d40. */
 .section .text.text_sub_2c2d40, "ax", %progbits
@@ -703384,6 +705002,7 @@ text_sub_2c4dc0:
 
 /* VA 0x002c4f2c, file offset 0x1c4f2c. */
 .section .text.text_sub_2c4f2c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c4f2c
 .type text_sub_2c4f2c, %function
 text_sub_2c4f2c:
@@ -703403,6 +705022,7 @@ text_sub_2c4f2c:
     .inst 0xe5c45032 @ strb	r5, [r4, #50]	; 0x32
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_2c4f2c, . - text_sub_2c4f2c
+#endif
 
 /* VA 0x002c4f68, file offset 0x1c4f68. */
 .section .text.text_sub_2c4f68, "ax", %progbits
@@ -703471,6 +705091,7 @@ text_sub_2c4f68:
 
 /* VA 0x002c5050, file offset 0x1c5050. */
 .section .text.text_sub_2c5050, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c5050
 .type text_sub_2c5050, %function
 text_sub_2c5050:
@@ -703486,9 +705107,11 @@ text_sub_2c5050:
     .inst 0xe5c41030 @ strb	r1, [r4, #48]	; 0x30
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_2c5050, . - text_sub_2c5050
+#endif
 
 /* VA 0x002c507c, file offset 0x1c507c. */
 .section .text.text_sub_2c507c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c507c
 .type text_sub_2c507c, %function
 text_sub_2c507c:
@@ -703508,6 +705131,7 @@ text_sub_2c507c:
     .inst 0xe5c45034 @ strb	r5, [r4, #52]	; 0x34
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_2c507c, . - text_sub_2c507c
+#endif
 
 /* VA 0x002c5150, file offset 0x1c5150. */
 .section .text.text_sub_2c5150, "ax", %progbits
@@ -704278,6 +705902,7 @@ text_sub_2c5b90:
 
 /* VA 0x002c5bf4, file offset 0x1c5bf4. */
 .section .text.text_sub_2c5bf4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c5bf4
 .type text_sub_2c5bf4, %function
 text_sub_2c5bf4:
@@ -704292,6 +705917,7 @@ text_sub_2c5bf4:
     .inst 0x03a00000 @ moveq	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2c5bf4, . - text_sub_2c5bf4
+#endif
 
 /* VA 0x002c5dbc, file offset 0x1c5dbc. */
 .section .text.text_sub_2c5dbc, "ax", %progbits
@@ -705300,6 +706926,7 @@ text_sub_2c6db4:
 
 /* VA 0x002c6de4, file offset 0x1c6de4. */
 .section .text.text_sub_2c6de4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c6de4
 .type text_sub_2c6de4, %function
 text_sub_2c6de4:
@@ -705316,6 +706943,7 @@ text_sub_2c6de4:
     .inst 0xeafffc36 @ b	0x2c5eec
     .word 0x00616af4
 .size text_sub_2c6de4, . - text_sub_2c6de4
+#endif
 
 /* VA 0x002c6e14, file offset 0x1c6e14. */
 .section .text.text_sub_2c6e14, "ax", %progbits
@@ -706022,6 +707650,7 @@ text_sub_2c7890:
 
 /* VA 0x002c7ca0, file offset 0x1c7ca0. */
 .section .text.text_app_box_boxappsetup_binlinkload_2c7ca0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_box_boxappsetup_binlinkload_2c7ca0
 .type text_app_box_boxappsetup_binlinkload_2c7ca0, %function
 text_app_box_boxappsetup_binlinkload_2c7ca0:
@@ -706051,6 +707680,7 @@ text_app_box_boxappsetup_binlinkload_2c7ca0:
     .inst 0xe28dd014 @ add	sp, sp, #20
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_app_box_boxappsetup_binlinkload_2c7ca0, . - text_app_box_boxappsetup_binlinkload_2c7ca0
+#endif
 
 /* VA 0x002c7d04, file offset 0x1c7d04. */
 .section .text.text_app_box_boxappsetup_getmovemode_2c7d04, "ax", %progbits
@@ -706128,6 +707758,7 @@ text_app_box_boxappsetup_getselectmode_2c7d80:
 
 /* VA 0x002c7dd0, file offset 0x1c7dd0. */
 .section .text.text_app_box_boxappsetup_isbinlinkload_2c7dd0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_box_boxappsetup_isbinlinkload_2c7dd0
 .type text_app_box_boxappsetup_isbinlinkload_2c7dd0, %function
 text_app_box_boxappsetup_isbinlinkload_2c7dd0:
@@ -706145,6 +707776,7 @@ text_app_box_boxappsetup_isbinlinkload_2c7dd0:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_box_boxappsetup_isbinlinkload_2c7dd0, . - text_app_box_boxappsetup_isbinlinkload_2c7dd0
+#endif
 
 /* VA 0x002c7e04, file offset 0x1c7e04. */
 .section .text.text_app_box_boxappsetup_getarcreadbuff_2c7e04, "ax", %progbits
@@ -706303,6 +707935,7 @@ text_sub_287fec:
 
 /* VA 0x002c5c1c, file offset 0x1c5c1c. */
 .section .text.text_sub_2c5c1c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c5c1c
 .type text_sub_2c5c1c, %function
 text_sub_2c5c1c:
@@ -706355,6 +707988,7 @@ text_sub_2c5c1c:
     .inst 0xe12fff1e @ bx	lr
     .word 0x554e4643
 .size text_sub_2c5c1c, . - text_sub_2c5c1c
+#endif
 
 /* VA 0x002c5d70, file offset 0x1c5d70. */
 .section .text.text_sub_2c5d70, "ax", %progbits
@@ -706728,6 +708362,7 @@ text_sub_2c8280:
 
 /* VA 0x002c82c0, file offset 0x1c82c0. */
 .section .text.text_app_box_boxappsetup_update_2c82c0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_box_boxappsetup_update_2c82c0
 .type text_app_box_boxappsetup_update_2c82c0, %function
 text_app_box_boxappsetup_update_2c82c0:
@@ -706754,6 +708389,7 @@ text_app_box_boxappsetup_update_2c82c0:
     .inst 0xbaffffef @ blt	0x2c82d4
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_app_box_boxappsetup_update_2c82c0, . - text_app_box_boxappsetup_update_2c82c0
+#endif
 
 /* VA 0x002c8360, file offset 0x1c8360. */
 .section .text.text_app_tool_itemeffect_initialize_2c8360, "ax", %progbits
@@ -708395,6 +710031,7 @@ text_app_tool_mapmanager_calciconposition_2c9d40:
 
 /* VA 0x002c9e20, file offset 0x1c9e20. */
 .section .text.text_app_tool_mapmanager_setvisibleheroicon_2c9e20, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_mapmanager_setvisibleheroicon_2c9e20
 .type text_app_tool_mapmanager_setvisibleheroicon_2c9e20, %function
 text_app_tool_mapmanager_setvisibleheroicon_2c9e20:
@@ -708409,6 +710046,7 @@ text_app_tool_mapmanager_setvisibleheroicon_2c9e20:
     .inst 0xe5c01044 @ strb	r1, [r0, #68]	; 0x44
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_tool_mapmanager_setvisibleheroicon_2c9e20, . - text_app_tool_mapmanager_setvisibleheroicon_2c9e20
+#endif
 
 /* VA 0x0029af08, file offset 0x19af08. */
 .section .text.text_sub_29af08, "ax", %progbits
@@ -708509,6 +710147,7 @@ text_app_tool_mapmanager_setvisibleeventicon_2c9e54:
 
 /* VA 0x002c9e94, file offset 0x1c9e94. */
 .section .text.text_app_tool_mapmanager_setvisibleheroarrow_2c9e94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_mapmanager_setvisibleheroarrow_2c9e94
 .type text_app_tool_mapmanager_setvisibleheroarrow_2c9e94, %function
 text_app_tool_mapmanager_setvisibleheroarrow_2c9e94:
@@ -708530,6 +710169,7 @@ text_app_tool_mapmanager_setvisibleheroarrow_2c9e94:
     .inst 0xe5c01044 @ strb	r1, [r0, #68]	; 0x44
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_app_tool_mapmanager_setvisibleheroarrow_2c9e94, . - text_app_tool_mapmanager_setvisibleheroarrow_2c9e94
+#endif
 
 /* VA 0x002c9ed8, file offset 0x1c9ed8. */
 .section .text.text_sub_2c9ed8, "ax", %progbits
@@ -708800,6 +710440,7 @@ text_app_tool_mapmanager_setup_2ca098:
 
 /* VA 0x002ca2b0, file offset 0x1ca2b0. */
 .section .text.text_app_tool_mapmanager_update_2ca2b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_mapmanager_update_2ca2b0
 .type text_app_tool_mapmanager_update_2ca2b0, %function
 text_app_tool_mapmanager_update_2ca2b0:
@@ -708815,6 +710456,7 @@ text_app_tool_mapmanager_update_2ca2b0:
     .inst 0xea021a7f @ b	0x350cd8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_tool_mapmanager_update_2ca2b0, . - text_app_tool_mapmanager_update_2ca2b0
+#endif
 
 /* VA 0x002ca478, file offset 0x1ca478. */
 .section .text.text_app_tool_mapmanager_mapmanager_2ca478, "ax", %progbits
@@ -709953,6 +711595,7 @@ text_sub_2cb7bc:
 
 /* VA 0x002cb7cc, file offset 0x1cb7cc. */
 .section .text.text_app_tool_newpanelist_getlistpos_2cb7cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_newpanelist_getlistpos_2cb7cc
 .type text_app_tool_newpanelist_getlistpos_2cb7cc, %function
 text_app_tool_newpanelist_getlistpos_2cb7cc:
@@ -709963,6 +711606,7 @@ text_app_tool_newpanelist_getlistpos_2cb7cc:
     .inst 0xe0800001 @ add	r0, r0, r1
     .inst 0xe12fff1e @ bx	lr
 .size text_app_tool_newpanelist_getlistpos_2cb7cc, . - text_app_tool_newpanelist_getlistpos_2cb7cc
+#endif
 
 /* VA 0x002cba70, file offset 0x1cba70. */
 .section .text.text_sub_2cba70, "ax", %progbits
@@ -710630,6 +712274,7 @@ text_app_tool_newpanelist_setupinputmode_2cc1bc:
 
 /* VA 0x002cc1cc, file offset 0x1cc1cc. */
 .section .text.text_app_tool_newpanelist_setuptoucharea_2cc1cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_newpanelist_setuptoucharea_2cc1cc
 .type text_app_tool_newpanelist_setuptoucharea_2cc1cc, %function
 text_app_tool_newpanelist_setuptoucharea_2cc1cc:
@@ -710640,6 +712285,7 @@ text_app_tool_newpanelist_setuptoucharea_2cc1cc:
     .inst 0xe1c0ccbe @ strh	ip, [r0, #206]	; 0xce
     .inst 0xe12fff1e @ bx	lr
 .size text_app_tool_newpanelist_setuptoucharea_2cc1cc, . - text_app_tool_newpanelist_setuptoucharea_2cc1cc
+#endif
 
 /* VA 0x002cc1e4, file offset 0x1cc1e4. */
 .section .text.text_sub_2cc1e4, "ax", %progbits
@@ -712121,6 +713767,7 @@ text_sub_2cd740:
 
 /* VA 0x002cd784, file offset 0x1cd784. */
 .section .text.text_sub_2cd784, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2cd784
 .type text_sub_2cd784, %function
 text_sub_2cd784:
@@ -712144,6 +713791,7 @@ text_sub_2cd784:
     .inst 0xe5c4012f @ strb	r0, [r4, #303]	; 0x12f
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2cd784, . - text_sub_2cd784
+#endif
 
 /* VA 0x002cd9dc, file offset 0x1cd9dc. */
 .section .text.text_app_tool_newpanelist_setupse_2cd9dc, "ax", %progbits
@@ -713842,6 +715490,7 @@ text_sub_2cf6fc:
 
 /* VA 0x002cf728, file offset 0x1cf728. */
 .section .text.text_sub_2cf728, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2cf728
 .type text_sub_2cf728, %function
 text_sub_2cf728:
@@ -713856,6 +715505,7 @@ text_sub_2cf728:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00616d7c
 .size text_sub_2cf728, . - text_sub_2cf728
+#endif
 
 /* VA 0x002cf750, file offset 0x1cf750. */
 .section .text.text_sub_2cf750, "ax", %progbits
@@ -718323,6 +719973,7 @@ text_sub_2d467c:
 
 /* VA 0x002d4778, file offset 0x1d4778. */
 .section .text.text_app_event_shopbuyevent_drawfunc_2d4778, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_event_shopbuyevent_drawfunc_2d4778
 .type text_app_event_shopbuyevent_drawfunc_2d4778, %function
 text_app_event_shopbuyevent_drawfunc_2d4778:
@@ -718340,6 +719991,7 @@ text_app_event_shopbuyevent_drawfunc_2d4778:
     .inst 0xea00d933 @ b	0x30ac78
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_app_event_shopbuyevent_drawfunc_2d4778, . - text_app_event_shopbuyevent_drawfunc_2d4778
+#endif
 
 /* VA 0x002d47ac, file offset 0x1d47ac. */
 .section .text.text_sub_2d47ac, "ax", %progbits
@@ -718978,6 +720630,7 @@ text_sub_2d50c8:
 
 /* VA 0x002d5114, file offset 0x1d5114. */
 .section .text.text_sub_2d5114, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d5114
 .type text_sub_2d5114, %function
 text_sub_2d5114:
@@ -719006,6 +720659,7 @@ text_sub_2d5114:
     .inst 0xe5840004 @ str	r0, [r4, #4]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2d5114, . - text_sub_2d5114
+#endif
 
 /* VA 0x002d5554, file offset 0x1d5554. */
 .section .text.text_sub_2d5554, "ax", %progbits
@@ -719532,6 +721186,7 @@ text_sub_2d6210:
 
 /* VA 0x002d622c, file offset 0x1d622c. */
 .section .text.text_sub_2d622c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d622c
 .type text_sub_2d622c, %function
 text_sub_2d622c:
@@ -719552,6 +721207,7 @@ text_sub_2d622c:
     .inst 0xe5841060 @ str	r1, [r4, #96]	; 0x60
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2d622c, . - text_sub_2d622c
+#endif
 
 /* VA 0x002d6980, file offset 0x1d6980. */
 .section .text.text_sub_2d6980, "ax", %progbits
@@ -720023,6 +721679,7 @@ text_sub_2d74b0:
 
 /* VA 0x002d75e4, file offset 0x1d75e4. */
 .section .text.text_sub_2d75e4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d75e4
 .type text_sub_2d75e4, %function
 text_sub_2d75e4:
@@ -720040,6 +721697,7 @@ text_sub_2d75e4:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2d75e4, . - text_sub_2d75e4
+#endif
 
 /* VA 0x002d7618, file offset 0x1d7618. */
 .section .text.text_sub_2d7618, "ax", %progbits
@@ -722041,6 +723699,7 @@ text_sub_2da170:
 
 /* VA 0x002da21c, file offset 0x1da21c. */
 .section .text.text_sub_2da21c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2da21c
 .type text_sub_2da21c, %function
 text_sub_2da21c:
@@ -722064,6 +723723,7 @@ text_sub_2da21c:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_2da21c, . - text_sub_2da21c
+#endif
 
 /* VA 0x002da2d0, file offset 0x1da2d0. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -723946,6 +725606,7 @@ text_sub_2dd4fc:
 
 /* VA 0x002dd598, file offset 0x1dd598. */
 .section .text.text_sub_2dd598, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2dd598
 .type text_sub_2dd598, %function
 text_sub_2dd598:
@@ -723989,9 +725650,11 @@ text_sub_2dd598:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafff06c @ b	0x2d97e8
 .size text_sub_2dd598, . - text_sub_2dd598
+#endif
 
 /* VA 0x002dd634, file offset 0x1dd634. */
 .section .text.text_sub_2dd634, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2dd634
 .type text_sub_2dd634, %function
 text_sub_2dd634:
@@ -724035,6 +725698,7 @@ text_sub_2dd634:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafff045 @ b	0x2d97e8
 .size text_sub_2dd634, . - text_sub_2dd634
+#endif
 
 /* VA 0x002dd6d0, file offset 0x1dd6d0. */
 .section .text.text_sub_2dd6d0, "ax", %progbits
@@ -724813,6 +726477,7 @@ text_sub_2de37c:
 
 /* VA 0x002de3a4, file offset 0x1de3a4. */
 .section .text.text_sub_2de3a4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2de3a4
 .type text_sub_2de3a4, %function
 text_sub_2de3a4:
@@ -724841,9 +726506,11 @@ text_sub_2de3a4:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2de3a4, . - text_sub_2de3a4
+#endif
 
 /* VA 0x002de404, file offset 0x1de404. */
 .section .text.text_sub_2de404, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2de404
 .type text_sub_2de404, %function
 text_sub_2de404:
@@ -724872,6 +726539,7 @@ text_sub_2de404:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2de404, . - text_sub_2de404
+#endif
 
 /* VA 0x002de464, file offset 0x1de464. */
 .section .text.text_sub_2de464, "ax", %progbits
@@ -726009,6 +727677,7 @@ text_sub_2df4a8:
 
 /* VA 0x002df680, file offset 0x1df680. */
 .section .text.text_sub_2df680, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2df680
 .type text_sub_2df680, %function
 text_sub_2df680:
@@ -726024,6 +727693,7 @@ text_sub_2df680:
     .inst 0xeaffa535 @ b	0x2c8b80
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2df680, . - text_sub_2df680
+#endif
 
 /* VA 0x002df6ac, file offset 0x1df6ac. */
 .section .text.text_sub_2df6ac, "ax", %progbits
@@ -726434,6 +728104,7 @@ text_sub_2dfc14:
 
 /* VA 0x002dfcac, file offset 0x1dfcac. */
 .section .text.text_sub_2dfcac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2dfcac
 .type text_sub_2dfcac, %function
 text_sub_2dfcac:
@@ -726454,6 +728125,7 @@ text_sub_2dfcac:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd80f8 @ pop	{r3, r4, r5, r6, r7, pc}
 .size text_sub_2dfcac, . - text_sub_2dfcac
+#endif
 
 /* VA 0x002dfcec, file offset 0x1dfcec. */
 .section .text.text_sub_2dfcec, "ax", %progbits
@@ -727441,6 +729113,7 @@ text_sub_2e13d4:
 
 /* VA 0x002e14b4, file offset 0x1e14b4. */
 .section .text.text_sub_2e14b4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e14b4
 .type text_sub_2e14b4, %function
 text_sub_2e14b4:
@@ -727460,6 +729133,7 @@ text_sub_2e14b4:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2e14b4, . - text_sub_2e14b4
+#endif
 
 /* VA 0x002e14f8, file offset 0x1e14f8. */
 .section .text.text_app_pokelist_pokelistbaseframe_rebootpokelist_2e14f8, "ax", %progbits
@@ -727685,6 +729359,7 @@ text_app_pokelist_intermediatedata_getmembercount_2e0fa0:
 
 /* VA 0x002e0ff4, file offset 0x1e0ff4. */
 .section .text.text_sub_2e0ff4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e0ff4
 .type text_sub_2e0ff4, %function
 text_sub_2e0ff4:
@@ -727700,6 +729375,7 @@ text_sub_2e0ff4:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2e0ff4, . - text_sub_2e0ff4
+#endif
 
 /* VA 0x002e1740, file offset 0x1e1740. */
 .section .text.text_sub_2e1740, "ax", %progbits
@@ -728784,6 +730460,7 @@ text_sub_2e29b8:
 
 /* VA 0x002e2c48, file offset 0x1e2c48. */
 .section .text.text_sub_2e2c48, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e2c48
 .type text_sub_2e2c48, %function
 text_sub_2e2c48:
@@ -728809,6 +730486,7 @@ text_sub_2e2c48:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeafff9cd @ b	0x2e13d4
 .size text_sub_2e2c48, . - text_sub_2e2c48
+#endif
 
 /* VA 0x002e2d64, file offset 0x1e2d64. */
 .section .text.text_app_pokelist_pokelistbaseframe_setup_2e2d64, "ax", %progbits
@@ -728856,6 +730534,7 @@ text_app_pokelist_pokelistbaseframe_setup_2e2d64:
 
 /* VA 0x002e2df8, file offset 0x1e2df8. */
 .section .text.text_sub_2e2df8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e2df8
 .type text_sub_2e2df8, %function
 text_sub_2e2df8:
@@ -728879,6 +730558,7 @@ text_sub_2e2df8:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeafff963 @ b	0x2e13d4
 .size text_sub_2e2df8, . - text_sub_2e2df8
+#endif
 
 /* VA 0x002e2e44, file offset 0x1e2e44. */
 .section .text.text_sub_2e2e44, "ax", %progbits
@@ -729663,6 +731343,7 @@ text_sub_2e2c9c:
 
 /* VA 0x002e3698, file offset 0x1e3698. */
 .section .text.text_sub_2e3698, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e3698
 .type text_sub_2e3698, %function
 text_sub_2e3698:
@@ -729681,6 +731362,7 @@ text_sub_2e3698:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x006175c8
 .size text_sub_2e3698, . - text_sub_2e3698
+#endif
 
 /* VA 0x002e36d0, file offset 0x1e36d0. */
 .section .text.text_sub_2e36d0, "ax", %progbits
@@ -730375,6 +732057,7 @@ text_sub_2e46a8:
 
 /* VA 0x002e4714, file offset 0x1e4714. */
 .section .text.text_sub_2e4714, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e4714
 .type text_sub_2e4714, %function
 text_sub_2e4714:
@@ -730409,6 +732092,7 @@ text_sub_2e4714:
     .inst 0xe5c4006c @ strb	r0, [r4, #108]	; 0x6c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2e4714, . - text_sub_2e4714
+#endif
 
 /* VA 0x002e47a0, file offset 0x1e47a0. */
 .section .text.text_app_pokelist_pokelistsimpleframe_pokelistsimpleframe_2e47a0, "ax", %progbits
@@ -731647,6 +733331,7 @@ text_sub_2e5cd0:
 
 /* VA 0x002e5dbc, file offset 0x1e5dbc. */
 .section .text.text_sub_2e5dbc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e5dbc
 .type text_sub_2e5dbc, %function
 text_sub_2e5dbc:
@@ -731658,6 +733343,7 @@ text_sub_2e5dbc:
     .inst 0xe5803004 @ str	r3, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2e5dbc, . - text_sub_2e5dbc
+#endif
 
 /* VA 0x002e5dd8, file offset 0x1e5dd8. */
 .section .text.text_sub_2e5dd8, "ax", %progbits
@@ -733123,6 +734809,7 @@ text_app_ui_uiview_doinputaction_2e74cc:
 
 /* VA 0x002e7590, file offset 0x1e7590. */
 .section .text.text_app_ui_uiview_updateg2dutil_2e7590, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_ui_uiview_updateg2dutil_2e7590
 .type text_app_ui_uiview_updateg2dutil_2e7590, %function
 text_app_ui_uiview_updateg2dutil_2e7590:
@@ -733140,6 +734827,7 @@ text_app_ui_uiview_updateg2dutil_2e7590:
     .inst 0xea00a876 @ b	0x31179c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_ui_uiview_updateg2dutil_2e7590, . - text_app_ui_uiview_updateg2dutil_2e7590
+#endif
 
 /* VA 0x002e75c4, file offset 0x1e75c4. */
 .section .text.text_app_ui_uiview_isexistsubview_2e75c4, "ax", %progbits
@@ -733896,6 +735584,7 @@ text_app_bag_playdata_setpocketdata_2e81e0:
 
 /* VA 0x002e8250, file offset 0x1e8250. */
 .section .text.text_app_sort_stringitem_loadsetup_2e8250, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_sort_stringitem_loadsetup_2e8250
 .type text_app_sort_stringitem_loadsetup_2e8250, %function
 text_app_sort_stringitem_loadsetup_2e8250:
@@ -733909,6 +735598,7 @@ text_app_sort_stringitem_loadsetup_2e8250:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_app_sort_stringitem_loadsetup_2e8250, . - text_app_sort_stringitem_loadsetup_2e8250
+#endif
 
 /* VA 0x002e8274, file offset 0x1e8274. */
 .section .text.text_app_sort_stringitem_stringitem_2e8274, "ax", %progbits
@@ -733940,6 +735630,7 @@ text_sub_2e828c:
 
 /* VA 0x002e829c, file offset 0x1e829c. */
 .section .text.text_app_sort_stringwaza_load_2e829c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_sort_stringwaza_load_2e829c
 .type text_app_sort_stringwaza_load_2e829c, %function
 text_app_sort_stringwaza_load_2e829c:
@@ -733951,9 +735642,11 @@ text_app_sort_stringwaza_load_2e829c:
     .inst 0xeb00008a @ bl	0x2e84e0
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_app_sort_stringwaza_load_2e829c, . - text_app_sort_stringwaza_load_2e829c
+#endif
 
 /* VA 0x002e82b8, file offset 0x1e82b8. */
 .section .text.text_app_sort_stringwaza_loadsetup_2e82b8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_sort_stringwaza_loadsetup_2e82b8
 .type text_app_sort_stringwaza_loadsetup_2e82b8, %function
 text_app_sort_stringwaza_loadsetup_2e82b8:
@@ -733967,6 +735660,7 @@ text_app_sort_stringwaza_loadsetup_2e82b8:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_app_sort_stringwaza_loadsetup_2e82b8, . - text_app_sort_stringwaza_loadsetup_2e82b8
+#endif
 
 /* VA 0x002e82dc, file offset 0x1e82dc. */
 .section .text.text_app_sort_stringwaza_stringwaza_2e82dc, "ax", %progbits
@@ -734164,6 +735858,7 @@ text_sub_2e86a0:
 
 /* VA 0x002e8704, file offset 0x1e8704. */
 .section .text.text_sub_2e8704, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e8704
 .type text_sub_2e8704, %function
 text_sub_2e8704:
@@ -734191,9 +735886,11 @@ text_sub_2e8704:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x006179f0
 .size text_sub_2e8704, . - text_sub_2e8704
+#endif
 
 /* VA 0x002e8760, file offset 0x1e8760. */
 .section .text.text_app_sort_stringtokusei_load_2e8760, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_sort_stringtokusei_load_2e8760
 .type text_app_sort_stringtokusei_load_2e8760, %function
 text_app_sort_stringtokusei_load_2e8760:
@@ -734205,6 +735902,7 @@ text_app_sort_stringtokusei_load_2e8760:
     .inst 0xebffff59 @ bl	0x2e84e0
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_app_sort_stringtokusei_load_2e8760, . - text_app_sort_stringtokusei_load_2e8760
+#endif
 
 /* VA 0x002e877c, file offset 0x1e877c. */
 .section .text.text_app_sort_stringtokusei_stringtokusei_2e877c, "ax", %progbits
@@ -734297,6 +735995,7 @@ text_sub_2e720c:
 
 /* VA 0x002e8630, file offset 0x1e8630. */
 .section .text.text_sub_2e8630, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e8630
 .type text_sub_2e8630, %function
 text_sub_2e8630:
@@ -734310,6 +736009,7 @@ text_sub_2e8630:
     .inst 0xedc00a0a @ vstr	s1, [r0, #40]	; 0x28
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2e8630, . - text_sub_2e8630
+#endif
 
 /* VA 0x002e8654, file offset 0x1e8654. */
 .section .text.text_sub_2e8654, "ax", %progbits
@@ -734339,6 +736039,7 @@ text_sub_2e8654:
 
 /* VA 0x002e87a8, file offset 0x1e87a8. */
 .section .text.text_sub_2e87a8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e87a8
 .type text_sub_2e87a8, %function
 text_sub_2e87a8:
@@ -734350,6 +736051,7 @@ text_sub_2e87a8:
     .inst 0xebffff47 @ bl	0x2e84e0
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_sub_2e87a8, . - text_sub_2e87a8
+#endif
 
 /* VA 0x002e87c4, file offset 0x1e87c4. */
 .section .text.text_sub_2e87c4, "ax", %progbits
@@ -734381,6 +736083,7 @@ text_sub_2e87dc:
 
 /* VA 0x002e8818, file offset 0x1e8818. */
 .section .text.text_sub_2e8818, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e8818
 .type text_sub_2e8818, %function
 text_sub_2e8818:
@@ -734395,6 +736098,7 @@ text_sub_2e8818:
     .inst 0xea069373 @ b	0x48d60c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2e8818, . - text_sub_2e8818
+#endif
 
 /* VA 0x002e8840, file offset 0x1e8840. */
 .section .text.text_app_tool_iconobject_replacetex_2e8840, "ax", %progbits
@@ -734550,6 +736254,7 @@ text_app_tool_iconobject_gettexdatactrl_2e89fc:
 
 /* VA 0x002e8a64, file offset 0x1e8a64. */
 .section .text.text_app_tool_iconobject_endfunc_2e8a64, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_iconobject_endfunc_2e8a64
 .type text_app_tool_iconobject_endfunc_2e8a64, %function
 text_app_tool_iconobject_endfunc_2e8a64:
@@ -734569,6 +736274,7 @@ text_app_tool_iconobject_endfunc_2e8a64:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_tool_iconobject_endfunc_2e8a64, . - text_app_tool_iconobject_endfunc_2e8a64
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x002e8aa0, file offset 0x1e8aa0. */
@@ -735327,6 +737033,7 @@ text_sub_2e95a8:
 
 /* VA 0x002e961c, file offset 0x1e961c. */
 .section .text.text_app_tool_menucursor_setvisible_2e961c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_menucursor_setvisible_2e961c
 .type text_app_tool_menucursor_setvisible_2e961c, %function
 text_app_tool_menucursor_setvisible_2e961c:
@@ -735368,6 +737075,7 @@ text_app_tool_menucursor_setvisible_2e961c:
     .inst 0xe1811005 @ orr	r1, r1, r5
     .inst 0xeafffff5 @ b	0x2e9688
 .size text_app_tool_menucursor_setvisible_2e961c, . - text_app_tool_menucursor_setvisible_2e961c
+#endif
 
 /* VA 0x002e96b0, file offset 0x1e96b0. */
 .section .text.text_app_tool_menucursor_startanime_2e96b0, "ax", %progbits
@@ -735695,6 +737403,7 @@ text_app_tool_menucursor_createlayoutwork_2e99f4:
 
 /* VA 0x002e9b3c, file offset 0x1e9b3c. */
 .section .text.text_app_tool_menucursor_deletelayoutwork_2e9b3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_menucursor_deletelayoutwork_2e9b3c
 .type text_app_tool_menucursor_deletelayoutwork_2e9b3c, %function
 text_app_tool_menucursor_deletelayoutwork_2e9b3c:
@@ -735722,6 +737431,7 @@ text_app_tool_menucursor_deletelayoutwork_2e9b3c:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_app_tool_menucursor_deletelayoutwork_2e9b3c, . - text_app_tool_menucursor_deletelayoutwork_2e9b3c
+#endif
 
 /* VA 0x002e9b98, file offset 0x1e9b98. */
 .section .text.text_app_tool_menucursor_loadresourcesync_2e9b98, "ax", %progbits
@@ -735797,6 +737507,7 @@ text_app_tool_menucursor_draw_2e9c08:
 
 /* VA 0x002e9c80, file offset 0x1e9c80. */
 .section .text.text_app_tool_menucursor_setpos_2e9c80, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_menucursor_setpos_2e9c80
 .type text_app_tool_menucursor_setpos_2e9c80, %function
 text_app_tool_menucursor_setpos_2e9c80:
@@ -735818,6 +737529,7 @@ text_app_tool_menucursor_setpos_2e9c80:
     .inst 0xe5c01044 @ strb	r1, [r0, #68]	; 0x44
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_tool_menucursor_setpos_2e9c80, . - text_app_tool_menucursor_setpos_2e9c80
+#endif
 
 /* VA 0x002e8fa4, file offset 0x1e8fa4. */
 .section .text.text_sub_2e8fa4, "ax", %progbits
@@ -735901,6 +737613,7 @@ text_app_tool_menucursor_setsize_2e9ce0:
 
 /* VA 0x002e9d4c, file offset 0x1e9d4c. */
 .section .text.text_app_tool_menucursor_isvisible_2e9d4c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_menucursor_isvisible_2e9d4c
 .type text_app_tool_menucursor_isvisible_2e9d4c, %function
 text_app_tool_menucursor_isvisible_2e9d4c:
@@ -735926,6 +737639,7 @@ text_app_tool_menucursor_isvisible_2e9d4c:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_app_tool_menucursor_isvisible_2e9d4c, . - text_app_tool_menucursor_isvisible_2e9d4c
+#endif
 
 /* VA 0x002e9da0, file offset 0x1e9da0. */
 .section .text.text_app_tool_menucursor_menucursor_2e9da0, "ax", %progbits
@@ -737925,6 +739639,7 @@ text_app_tool_buttonmanager_linkbutton_2ebf10:
 
 /* VA 0x002ebfec, file offset 0x1ebfec. */
 .section .text.text_sub_2ebfec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2ebfec
 .type text_sub_2ebfec, %function
 text_sub_2ebfec:
@@ -737934,6 +739649,7 @@ text_sub_2ebfec:
     .inst 0x05801004 @ streq	r1, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2ebfec, . - text_sub_2ebfec
+#endif
 
 /* VA 0x002ec084, file offset 0x1ec084. */
 .section .text.text_app_tool_buttonmanager_setbuttonactive_2ec084, "ax", %progbits
@@ -740338,6 +742054,7 @@ text_sub_2ee3c8:
 
 /* VA 0x002ee47c, file offset 0x1ee47c. */
 .section .text.text_app_tool_cursormanager_mainrepeat_2ee47c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_cursormanager_mainrepeat_2ee47c
 .type text_app_tool_cursormanager_mainrepeat_2ee47c, %function
 text_app_tool_cursormanager_mainrepeat_2ee47c:
@@ -740396,6 +742113,7 @@ text_app_tool_cursormanager_mainrepeat_2ee47c:
     .inst 0xe3e00002 @ mvn	r0, #2
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_tool_cursormanager_mainrepeat_2ee47c, . - text_app_tool_cursormanager_mainrepeat_2ee47c
+#endif
 
 /* VA 0x002ee554, file offset 0x1ee554. */
 .section .text.text_app_tool_cursormanager_setmoveenable_2ee554, "ax", %progbits
@@ -740580,6 +742298,7 @@ text_app_tool_cursormanager_cursormanager_2ee738:
 
 /* VA 0x002ee7b0, file offset 0x1ee7b0. */
 .section .text.text_app_tool_cursormanager_cursormanager_2ee7b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_cursormanager_cursormanager_2ee7b0
 .type text_app_tool_cursormanager_cursormanager_2ee7b0, %function
 text_app_tool_cursormanager_cursormanager_2ee7b0:
@@ -740593,6 +742312,7 @@ text_app_tool_cursormanager_cursormanager_2ee7b0:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_tool_cursormanager_cursormanager_2ee7b0, . - text_app_tool_cursormanager_cursormanager_2ee7b0
+#endif
 
 /* VA 0x002ee7d4, file offset 0x1ee7d4. */
 .section .text.text_sub_2ee7d4, "ax", %progbits
@@ -742076,6 +743796,7 @@ text_app_tool_pokeicontoolex_update_2efb24:
 
 /* VA 0x002eff84, file offset 0x1eff84. */
 .section .text.text_app_tool_pokeicontoolex_startanim_2eff84, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_pokeicontoolex_startanim_2eff84
 .type text_app_tool_pokeicontoolex_startanim_2eff84, %function
 text_app_tool_pokeicontoolex_startanim_2eff84:
@@ -742089,6 +743810,7 @@ text_app_tool_pokeicontoolex_startanim_2eff84:
     .inst 0xeb007da1 @ bl	0x30f62c
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_app_tool_pokeicontoolex_startanim_2eff84, . - text_app_tool_pokeicontoolex_startanim_2eff84
+#endif
 
 /* VA 0x002effa8, file offset 0x1effa8. */
 .section .text.text_app_tool_pokeicontoolex_pokeicontoolex_2effa8, "ax", %progbits
@@ -743544,6 +745266,7 @@ text_sub_2f1844:
 
 /* VA 0x002f1874, file offset 0x1f1874. */
 .section .text.text_app_tool_timericonuiview_seticonpos_2f1874, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_timericonuiview_seticonpos_2f1874
 .type text_app_tool_timericonuiview_seticonpos_2f1874, %function
 text_app_tool_timericonuiview_seticonpos_2f1874:
@@ -743562,6 +745285,7 @@ text_app_tool_timericonuiview_seticonpos_2f1874:
     .inst 0xe5c01044 @ strb	r1, [r0, #68]	; 0x44
     .inst 0xe12fff1e @ bx	lr
 .size text_app_tool_timericonuiview_seticonpos_2f1874, . - text_app_tool_timericonuiview_seticonpos_2f1874
+#endif
 
 /* VA 0x002f18ac, file offset 0x1f18ac. */
 .section .text.text_app_tool_timericonuiview_startanime_2f18ac, "ax", %progbits
@@ -743756,6 +745480,7 @@ text_sub_2f195c:
 
 /* VA 0x002f1b0c, file offset 0x1f1b0c. */
 .section .text.text_app_tool_timericonuiview_endanime_2f1b0c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_timericonuiview_endanime_2f1b0c
 .type text_app_tool_timericonuiview_endanime_2f1b0c, %function
 text_app_tool_timericonuiview_endanime_2f1b0c:
@@ -743767,6 +745492,7 @@ text_app_tool_timericonuiview_endanime_2f1b0c:
     .inst 0xe8800006 @ stm	r0, {r1, r2}
     .inst 0xe12fff1e @ bx	lr
 .size text_app_tool_timericonuiview_endanime_2f1b0c, . - text_app_tool_timericonuiview_endanime_2f1b0c
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x002f1b28, file offset 0x1f1b28. */
@@ -744033,6 +745759,7 @@ text_sub_2f1ec8:
 
 /* VA 0x002f1ef8, file offset 0x1f1ef8. */
 .section .text.text_app_tool_charasimplemodel_setvisible_2f1ef8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_charasimplemodel_setvisible_2f1ef8
 .type text_app_tool_charasimplemodel_setvisible_2f1ef8, %function
 text_app_tool_charasimplemodel_setvisible_2f1ef8:
@@ -744046,6 +745773,7 @@ text_app_tool_charasimplemodel_setvisible_2f1ef8:
     .inst 0xe5c4501e @ strb	r5, [r4, #30]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_app_tool_charasimplemodel_setvisible_2f1ef8, . - text_app_tool_charasimplemodel_setvisible_2f1ef8
+#endif
 
 /* VA 0x002f1f1c, file offset 0x1f1f1c. */
 .section .text.text_sub_2f1f1c, "ax", %progbits
@@ -744427,6 +746155,7 @@ text_sub_2f236c:
 
 /* VA 0x002f23bc, file offset 0x1f23bc. */
 .section .text.text_app_tool_charasimplemodel_setpos_2f23bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_charasimplemodel_setpos_2f23bc
 .type text_app_tool_charasimplemodel_setpos_2f23bc, %function
 text_app_tool_charasimplemodel_setpos_2f23bc:
@@ -744445,9 +746174,11 @@ text_app_tool_charasimplemodel_setpos_2f23bc:
     .inst 0xe5840030 @ str	r0, [r4, #48]	; 0x30
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_app_tool_charasimplemodel_setpos_2f23bc, . - text_app_tool_charasimplemodel_setpos_2f23bc
+#endif
 
 /* VA 0x002f23f4, file offset 0x1f23f4. */
 .section .text.text_app_tool_charasimplemodel_setrot_2f23f4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_charasimplemodel_setrot_2f23f4
 .type text_app_tool_charasimplemodel_setrot_2f23f4, %function
 text_app_tool_charasimplemodel_setrot_2f23f4:
@@ -744468,6 +746199,7 @@ text_app_tool_charasimplemodel_setrot_2f23f4:
     .inst 0xe584003c @ str	r0, [r4, #60]	; 0x3c
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_app_tool_charasimplemodel_setrot_2f23f4, . - text_app_tool_charasimplemodel_setrot_2f23f4
+#endif
 
 /* VA 0x002f2434, file offset 0x1f2434. */
 .section .text.text_app_tool_charasimplemodel_update_2f2434, "ax", %progbits
@@ -744917,6 +746649,7 @@ text_app_tool_charasimplemodel_update_2f2434:
 
 /* VA 0x002f2b10, file offset 0x1f2b10. */
 .section .text.text_app_tool_charasimplemodel_isready_2f2b10, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_charasimplemodel_isready_2f2b10
 .type text_app_tool_charasimplemodel_isready_2f2b10, %function
 text_app_tool_charasimplemodel_isready_2f2b10:
@@ -744936,9 +746669,11 @@ text_app_tool_charasimplemodel_isready_2f2b10:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_tool_charasimplemodel_isready_2f2b10, . - text_app_tool_charasimplemodel_isready_2f2b10
+#endif
 
 /* VA 0x002f2b4c, file offset 0x1f2b4c. */
 .section .text.text_app_tool_charasimplemodel_isdelete_2f2b4c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_charasimplemodel_isdelete_2f2b4c
 .type text_app_tool_charasimplemodel_isdelete_2f2b4c, %function
 text_app_tool_charasimplemodel_isdelete_2f2b4c:
@@ -744978,6 +746713,7 @@ text_app_tool_charasimplemodel_isdelete_2f2b4c:
     .inst 0xe2800001 @ add	r0, r0, #1
     .inst 0xeafffff4 @ b	0x2f2bac
 .size text_app_tool_charasimplemodel_isdelete_2f2b4c, . - text_app_tool_charasimplemodel_isdelete_2f2b4c
+#endif
 
 /* VA 0x002f2bd8, file offset 0x1f2bd8. */
 .section .text.text_app_tool_charasimplemodel_startload_2f2bd8, "ax", %progbits
@@ -745361,6 +747097,7 @@ text_sub_2f30c8:
 
 /* VA 0x002f3144, file offset 0x1f3144. */
 .section .text.text_sub_2f3144, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2f3144
 .type text_sub_2f3144, %function
 text_sub_2f3144:
@@ -745388,6 +747125,7 @@ text_sub_2f3144:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00050005
 .size text_sub_2f3144, . - text_sub_2f3144
+#endif
 
 /* VA 0x002f31c4, file offset 0x1f31c4. */
 .section .text.text_app_tool_cursorcontroller_setup_2f31c4, "ax", %progbits
@@ -745426,6 +747164,7 @@ text_app_tool_cursorcontroller_setup_2f31c4:
 
 /* VA 0x002f32c0, file offset 0x1f32c0. */
 .section .text.text_sub_2f32c0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2f32c0
 .type text_sub_2f32c0, %function
 text_sub_2f32c0:
@@ -745453,6 +747192,7 @@ text_sub_2f32c0:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00050005
 .size text_sub_2f32c0, . - text_sub_2f32c0
+#endif
 
 /* VA 0x002f3370, file offset 0x1f3370. */
 .section .text.text_app_tool_cursorcontroller_ondraw_2f3370, "ax", %progbits
@@ -745483,6 +747223,7 @@ text_app_tool_cursorcontroller_ondraw_2f3370:
 
 /* VA 0x002f33e8, file offset 0x1f33e8. */
 .section .text.text_app_tool_cursorcontroller_onupdate_2f33e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_cursorcontroller_onupdate_2f33e8
 .type text_app_tool_cursorcontroller_onupdate_2f33e8, %function
 text_app_tool_cursorcontroller_onupdate_2f33e8:
@@ -745494,6 +747235,7 @@ text_app_tool_cursorcontroller_onupdate_2f33e8:
     .inst 0xeaffda32 @ b	0x2e9ccc
     .inst 0xe12fff1e @ bx	lr
 .size text_app_tool_cursorcontroller_onupdate_2f33e8, . - text_app_tool_cursorcontroller_onupdate_2f33e8
+#endif
 
 /* VA 0x002f3404, file offset 0x1f3404. */
 .section .text.text_app_tool_cursorcontroller_cursorcontroller_2f3404, "ax", %progbits
@@ -746146,6 +747888,7 @@ text_sub_2f3c30:
 
 /* VA 0x002f4128, file offset 0x1f4128. */
 .section .text.text_sub_2f4128, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2f4128
 .type text_sub_2f4128, %function
 text_sub_2f4128:
@@ -746156,6 +747899,7 @@ text_sub_2f4128:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafffca9 @ b	0x2f33e8
 .size text_sub_2f4128, . - text_sub_2f4128
+#endif
 
 /* VA 0x002f4140, file offset 0x1f4140. */
 .section .text.text_app_tool_generallowerview_generallowerview_2f4140, "ax", %progbits
@@ -747041,6 +748785,7 @@ text_sub_2f4f4c:
 
 /* VA 0x002f5088, file offset 0x1f5088. */
 .section .text.text_app_tool_scrollpanemanager_setinputenabled_2f5088, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_scrollpanemanager_setinputenabled_2f5088
 .type text_app_tool_scrollpanemanager_setinputenabled_2f5088, %function
 text_app_tool_scrollpanemanager_setinputenabled_2f5088:
@@ -747057,6 +748802,7 @@ text_app_tool_scrollpanemanager_setinputenabled_2f5088:
     .inst 0xeaffd159 @ b	0x2e961c
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_app_tool_scrollpanemanager_setinputenabled_2f5088, . - text_app_tool_scrollpanemanager_setinputenabled_2f5088
+#endif
 
 /* VA 0x002f50b8, file offset 0x1f50b8. */
 .section .text.text_sub_2f50b8, "ax", %progbits
@@ -748529,6 +750275,7 @@ text_sub_2eb21c:
 
 /* VA 0x002eb22c, file offset 0x1eb22c. */
 .section .text.text_object_initialize_variant_2eb22c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_object_initialize_variant_2eb22c
 .type text_object_initialize_variant_2eb22c, %function
 text_object_initialize_variant_2eb22c:
@@ -748552,6 +750299,7 @@ text_object_initialize_variant_2eb22c:
     .word 0x00617adc
     .word 0x00000000
 .size text_object_initialize_variant_2eb22c, . - text_object_initialize_variant_2eb22c
+#endif
 
 /* VA 0x002eb278, file offset 0x1eb278. */
 .section .text.text_object_release_tail_2eb278, "ax", %progbits
@@ -750563,6 +752311,7 @@ text_sub_2f8ac0:
 
 /* VA 0x002f8b14, file offset 0x1f8b14. */
 .section .text.text_app_tool_commonmessageobject_hidemessage_2f8b14, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_commonmessageobject_hidemessage_2f8b14
 .type text_app_tool_commonmessageobject_hidemessage_2f8b14, %function
 text_app_tool_commonmessageobject_hidemessage_2f8b14:
@@ -750598,6 +752347,7 @@ text_app_tool_commonmessageobject_hidemessage_2f8b14:
     .inst 0xe5c40028 @ strb	r0, [r4, #40]	; 0x28
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_app_tool_commonmessageobject_hidemessage_2f8b14, . - text_app_tool_commonmessageobject_hidemessage_2f8b14
+#endif
 
 /* VA 0x002f8b90, file offset 0x1f8b90. */
 .section .text.text_app_tool_commonmessageobject_showmessage_2f8b90, "ax", %progbits
@@ -750969,6 +752719,7 @@ text_sub_436344:
 
 /* VA 0x005353ec, file offset 0x4353ec. */
 .section .text.text_sub_5353ec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5353ec
 .type text_sub_5353ec, %function
 text_sub_5353ec:
@@ -750996,6 +752747,7 @@ text_sub_5353ec:
     .word 0x0066d7a0
     .word 0x0066d770
 .size text_sub_5353ec, . - text_sub_5353ec
+#endif
 
 /* VA 0x00535900, file offset 0x435900. */
 .section .text.text_sub_535900, "ax", %progbits
@@ -751236,6 +752988,7 @@ text_nn_os_lightevent_signal_107590:
 
 /* VA 0x00107730, file offset 0x007730. */
 .section .text.text_nn_os_criticalsection_leave_107730, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nn_os_criticalsection_leave_107730
 .type text_nn_os_criticalsection_leave_107730, %function
 text_nn_os_criticalsection_leave_107730:
@@ -751248,6 +753001,7 @@ text_nn_os_criticalsection_leave_107730:
     .inst 0xea00033e @ b	0x108448
     .inst 0xe12fff1e @ bx	lr
 .size text_nn_os_criticalsection_leave_107730, . - text_nn_os_criticalsection_leave_107730
+#endif
 
 /* VA 0x0017059c, file offset 0x07059c. */
 .section .text.text_sub_17059c, "ax", %progbits
@@ -751958,6 +753712,7 @@ text_sub_2a90fc:
 
 /* VA 0x002abfb4, file offset 0x1abfb4. */
 .section .text.text_sub_2abfb4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2abfb4
 .type text_sub_2abfb4, %function
 text_sub_2abfb4:
@@ -751972,6 +753727,7 @@ text_sub_2abfb4:
     .inst 0xe581001c @ str	r0, [r1, #28]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2abfb4, . - text_sub_2abfb4
+#endif
 
 /* VA 0x002ac83c, file offset 0x1ac83c. */
 .section .text.text_sub_2ac83c, "ax", %progbits
@@ -752146,6 +753902,7 @@ text_sub_2b7634:
 
 /* VA 0x002b7668, file offset 0x1b7668. */
 .section .text.text_sub_2b7668, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b7668
 .type text_sub_2b7668, %function
 text_sub_2b7668:
@@ -752177,6 +753934,7 @@ text_sub_2b7668:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2b7668, . - text_sub_2b7668
+#endif
 
 /* VA 0x002b9e0c, file offset 0x1b9e0c. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -752190,6 +753948,7 @@ text_sub_2b9e0c:
 
 /* VA 0x002bc300, file offset 0x1bc300. */
 .section .text.text_sub_2bc300, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2bc300
 .type text_sub_2bc300, %function
 text_sub_2bc300:
@@ -752209,6 +753968,7 @@ text_sub_2bc300:
     .inst 0xeafff422 @ b	0x2b93c4
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2bc300, . - text_sub_2bc300
+#endif
 
 /* VA 0x00287b18, file offset 0x187b18. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -754023,6 +755783,7 @@ text_sub_2e57e8:
 
 /* VA 0x002e57fc, file offset 0x1e57fc. */
 .section .text.text_sub_2e57fc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e57fc
 .type text_sub_2e57fc, %function
 text_sub_2e57fc:
@@ -754045,9 +755806,11 @@ text_sub_2e57fc:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaffeee3 @ b	0x2e13d4
 .size text_sub_2e57fc, . - text_sub_2e57fc
+#endif
 
 /* VA 0x002e5930, file offset 0x1e5930. */
 .section .text.text_sub_2e5930, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e5930
 .type text_sub_2e5930, %function
 text_sub_2e5930:
@@ -754069,6 +755832,7 @@ text_sub_2e5930:
     .inst 0x0580205c @ streq	r2, [r0, #92]	; 0x5c
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2e5930, . - text_sub_2e5930
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x002e5974, file offset 0x1e5974. */
@@ -754116,6 +755880,7 @@ text_sub_2da8cc:
 
 /* VA 0x002da96c, file offset 0x1da96c. */
 .section .text.text_sub_2da96c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2da96c
 .type text_sub_2da96c, %function
 text_sub_2da96c:
@@ -754134,6 +755899,7 @@ text_sub_2da96c:
     .inst 0xe5c01040 @ strb	r1, [r0, #64]	; 0x40
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2da96c, . - text_sub_2da96c
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x002e478c, file offset 0x1e478c. */
@@ -754955,6 +756721,7 @@ text_app_tool_lyttexreplacesystem_replacetexture_2f983c:
 
 /* VA 0x002f98b8, file offset 0x1f98b8. */
 .section .text.text_sub_2f98b8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2f98b8
 .type text_sub_2f98b8, %function
 text_sub_2f98b8:
@@ -754969,6 +756736,7 @@ text_sub_2f98b8:
     .inst 0xebffbd08 @ bl	0x2e8d00
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_2f98b8, . - text_sub_2f98b8
+#endif
 
 /* VA 0x002f98e0, file offset 0x1f98e0. */
 .section .text.text_sub_2f98e0, "ax", %progbits
@@ -755165,6 +756933,7 @@ text_app_tool_lyttexreplacesystem_replacetexturestatic_2f9adc:
 
 /* VA 0x002f9ba0, file offset 0x1f9ba0. */
 .section .text.text_sub_2f9ba0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2f9ba0
 .type text_sub_2f9ba0, %function
 text_sub_2f9ba0:
@@ -755179,6 +756948,7 @@ text_sub_2f9ba0:
     .inst 0xebffbd6a @ bl	0x2e9170
     .inst 0xe8bd8038 @ pop	{r3, r4, r5, pc}
 .size text_sub_2f9ba0, . - text_sub_2f9ba0
+#endif
 
 /* VA 0x002f9bdc, file offset 0x1f9bdc. */
 .section .text.text_app_tool_lyttexreplacesystem_lyttexreplacesystem_2f9bdc, "ax", %progbits
@@ -755304,6 +757074,7 @@ text_sub_2f9cf8:
 
 /* VA 0x002f9d70, file offset 0x1f9d70. */
 .section .text.text_app_tool_modelviewersequence_updatefunc_2f9d70, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_modelviewersequence_updatefunc_2f9d70
 .type text_app_tool_modelviewersequence_updatefunc_2f9d70, %function
 text_app_tool_modelviewersequence_updatefunc_2f9d70:
@@ -755328,6 +757099,7 @@ text_app_tool_modelviewersequence_updatefunc_2f9d70:
     .inst 0xea000111 @ b	0x2fa204
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_tool_modelviewersequence_updatefunc_2f9d70, . - text_app_tool_modelviewersequence_updatefunc_2f9d70
+#endif
 
 /* VA 0x002f9dc0, file offset 0x1f9dc0. */
 .section .text.text_sub_2f9dc0, "ax", %progbits
@@ -755674,6 +757446,7 @@ text_app_tool_modelviewersequence_endfunc_2fa4a4:
 
 /* VA 0x002fa4b4, file offset 0x1fa4b4. */
 .section .text.text_app_tool_modelviewersequence_initfunc_2fa4b4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_modelviewersequence_initfunc_2fa4b4
 .type text_app_tool_modelviewersequence_initfunc_2fa4b4, %function
 text_app_tool_modelviewersequence_initfunc_2fa4b4:
@@ -755698,6 +757471,7 @@ text_app_tool_modelviewersequence_initfunc_2fa4b4:
     .word 0x00000000
     .word 0x3f060a92
 .size text_app_tool_modelviewersequence_initfunc_2fa4b4, . - text_app_tool_modelviewersequence_initfunc_2fa4b4
+#endif
 
 /* VA 0x002fa504, file offset 0x1fa504. */
 .section .text.text_app_tool_modelviewersequence_noticecmd_2fa504, "ax", %progbits
@@ -756945,6 +758719,7 @@ text_app_tool_pokesimplemodelinframe_initinframe_2fb390:
 
 /* VA 0x002fb3cc, file offset 0x1fb3cc. */
 .section .text.text_app_tool_pokesimplemodelinframe_setinframeframe_2fb3cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_pokesimplemodelinframe_setinframeframe_2fb3cc
 .type text_app_tool_pokesimplemodelinframe_setinframeframe_2fb3cc, %function
 text_app_tool_pokesimplemodelinframe_setinframeframe_2fb3cc:
@@ -756955,6 +758730,7 @@ text_app_tool_pokesimplemodelinframe_setinframeframe_2fb3cc:
     .inst 0xeb03b6d8 @ bl	0x3e8f44
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_app_tool_pokesimplemodelinframe_setinframeframe_2fb3cc, . - text_app_tool_pokesimplemodelinframe_setinframeframe_2fb3cc
+#endif
 
 /* VA 0x002fb3ec, file offset 0x1fb3ec. */
 .section .text.text_app_tool_pokesimplemodelinframe_setlightparamforinframe_2fb3ec, "ax", %progbits
@@ -761078,6 +762854,7 @@ text_app_tool_itemicon_fileclose_2ff8b0:
 
 /* VA 0x002ff8f4, file offset 0x1ff8f4. */
 .section .text.text_app_tool_itemicon_itemicon_2ff8f4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_itemicon_itemicon_2ff8f4
 .type text_app_tool_itemicon_itemicon_2ff8f4, %function
 text_app_tool_itemicon_itemicon_2ff8f4:
@@ -761109,6 +762886,7 @@ text_app_tool_itemicon_itemicon_2ff8f4:
     .word 0x00618204
     .word 0x00000828
 .size text_app_tool_itemicon_itemicon_2ff8f4, . - text_app_tool_itemicon_itemicon_2ff8f4
+#endif
 
 /* VA 0x002ff960, file offset 0x1ff960. */
 .section .text.text_aeabi_idivmod_2ff960, "ax", %progbits
@@ -762570,6 +764348,7 @@ text_sub_301c5c:
 
 /* VA 0x00301a20, file offset 0x201a20. */
 .section .text.text_sub_301a20, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_301a20
 .type text_sub_301a20, %function
 text_sub_301a20:
@@ -762594,6 +764373,7 @@ text_sub_301a20:
     .inst 0x1afffff4 @ bne	0x301a40
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_301a20, . - text_sub_301a20
+#endif
 
 /* VA 0x00302430, file offset 0x202430. */
 .section .text.text_app_tool_panelist_setcursordata_302430, "ax", %progbits
@@ -764400,6 +766180,7 @@ text_app_tool_panelist_putcursor_304bc4:
 
 /* VA 0x00304c04, file offset 0x204c04. */
 .section .text.text_app_tool_panelist_setconfig_304c04, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_panelist_setconfig_304c04
 .type text_app_tool_panelist_setconfig_304c04, %function
 text_app_tool_panelist_setconfig_304c04:
@@ -764413,6 +766194,7 @@ text_app_tool_panelist_setconfig_304c04:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_app_tool_panelist_setconfig_304c04, . - text_app_tool_panelist_setconfig_304c04
+#endif
 
 /* VA 0x00304c28, file offset 0x204c28. */
 .section .text.text_sub_304c28, "ax", %progbits
@@ -764873,6 +766655,7 @@ text_app_tool_pokeicon_getresourceindex_30516c:
 
 /* VA 0x003051c0, file offset 0x2051c0. */
 .section .text.text_app_tool_pokeicon_getresourceindex_3051c0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_pokeicon_getresourceindex_3051c0
 .type text_app_tool_pokeicon_getresourceindex_3051c0, %function
 text_app_tool_pokeicon_getresourceindex_3051c0:
@@ -764885,6 +766668,7 @@ text_app_tool_pokeicon_getresourceindex_3051c0:
     .inst 0xebffffad @ bl	0x305094
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_app_tool_pokeicon_getresourceindex_3051c0, . - text_app_tool_pokeicon_getresourceindex_3051c0
+#endif
 
 /* VA 0x003051e8, file offset 0x2051e8. */
 .section .text.text_app_tool_pokeicon_replacepanetexture_3051e8, "ax", %progbits
@@ -765048,6 +766832,7 @@ text_sub_2eb330:
 
 /* VA 0x00305388, file offset 0x205388. */
 .section .text.text_app_tool_pokeicon_replacepanetexture_305388, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_pokeicon_replacepanetexture_305388
 .type text_app_tool_pokeicon_replacepanetexture_305388, %function
 text_app_tool_pokeicon_replacepanetexture_305388:
@@ -765058,6 +766843,7 @@ text_app_tool_pokeicon_replacepanetexture_305388:
     .inst 0xebffd127 @ bl	0x2f983c
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_app_tool_pokeicon_replacepanetexture_305388, . - text_app_tool_pokeicon_replacepanetexture_305388
+#endif
 
 /* VA 0x003053a0, file offset 0x2053a0. */
 .section .text.text_app_tool_pokeicon_replacereadtexture_3053a0, "ax", %progbits
@@ -769657,6 +771443,7 @@ text_app_util_getpokenextlvexpnum_30c154:
 
 /* VA 0x0030c190, file offset 0x20c190. */
 .section .text.text_app_util_keyrepeatcontroller_updateinfo_30c190, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_keyrepeatcontroller_updateinfo_30c190
 .type text_app_util_keyrepeatcontroller_updateinfo_30c190, %function
 text_app_util_keyrepeatcontroller_updateinfo_30c190:
@@ -769666,6 +771453,7 @@ text_app_util_keyrepeatcontroller_updateinfo_30c190:
     .inst 0xe5802008 @ str	r2, [r0, #8]
     .inst 0xe12fff1e @ bx	lr
 .size text_app_util_keyrepeatcontroller_updateinfo_30c190, . - text_app_util_keyrepeatcontroller_updateinfo_30c190
+#endif
 
 /* VA 0x0030c1a4, file offset 0x20c1a4. */
 .section .text.text_app_util_keyrepeatcontroller_isrepeat_30c1a4, "ax", %progbits
@@ -769762,6 +771550,7 @@ text_app_util_keyrepeatcontroller_isrepeat_30c1a4:
 
 /* VA 0x0030c2fc, file offset 0x20c2fc. */
 .section .text.text_app_util_keyrepeatcontroller_setmaxpos_30c2fc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_keyrepeatcontroller_setmaxpos_30c2fc
 .type text_app_util_keyrepeatcontroller_setmaxpos_30c2fc, %function
 text_app_util_keyrepeatcontroller_setmaxpos_30c2fc:
@@ -769769,6 +771558,7 @@ text_app_util_keyrepeatcontroller_setmaxpos_30c2fc:
     .inst 0xe5801004 @ str	r1, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_app_util_keyrepeatcontroller_setmaxpos_30c2fc, . - text_app_util_keyrepeatcontroller_setmaxpos_30c2fc
+#endif
 
 /* VA 0x0030c308, file offset 0x20c308. */
 .section .text.text_app_util_keyrepeatcontroller_keyrepeatcontroller_30c308, "ax", %progbits
@@ -770806,6 +772596,7 @@ text_sub_30d000:
 
 /* VA 0x0030d038, file offset 0x20d038. */
 .section .text.text_sub_30d038, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_30d038
 .type text_sub_30d038, %function
 text_sub_30d038:
@@ -770823,6 +772614,7 @@ text_sub_30d038:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x006182d4
 .size text_sub_30d038, . - text_sub_30d038
+#endif
 
 /* VA 0x0030d06c, file offset 0x20d06c. */
 .section .text.text_app_util_outputpokemontypemanual_30d06c, "ax", %progbits
@@ -771244,6 +773036,7 @@ text_app_util_appcountryregionnameutility_getcountryname_30dd74:
 
 /* VA 0x0030ddd8, file offset 0x20ddd8. */
 .section .text.text_sub_30ddd8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_30ddd8
 .type text_sub_30ddd8, %function
 text_sub_30ddd8:
@@ -771288,6 +773081,7 @@ text_sub_30ddd8:
     .inst 0xeaf7e62e @ b	0x107730
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_30ddd8, . - text_sub_30ddd8
+#endif
 
 /* VA 0x0030de8c, file offset 0x20de8c. */
 .section .text.text_sub_30de8c, "ax", %progbits
@@ -771695,6 +773489,7 @@ text_app_util_outputspecialpointpokemseikaku_30e3c4:
 
 /* VA 0x0030e4b0, file offset 0x20e4b0. */
 .section .text.text_sub_30e4b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_30e4b0
 .type text_sub_30e4b0, %function
 text_sub_30e4b0:
@@ -771709,6 +773504,7 @@ text_sub_30e4b0:
     .inst 0xe5c40090 @ strb	r0, [r4, #144]	; 0x90
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_30e4b0, . - text_sub_30e4b0
+#endif
 
 /* VA 0x0030e510, file offset 0x20e510. */
 .section .text.text_sub_30e510, "ax", %progbits
@@ -772130,6 +773926,7 @@ text_sub_30ea98:
 
 /* VA 0x0030eba0, file offset 0x20eba0. */
 .section .text.text_sub_30eba0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_30eba0
 .type text_sub_30eba0, %function
 text_sub_30eba0:
@@ -772150,6 +773947,7 @@ text_sub_30eba0:
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_30eba0, . - text_sub_30eba0
+#endif
 
 /* VA 0x0030ebe0, file offset 0x20ebe0. */
 .section .text.text_sub_30ebe0, "ax", %progbits
@@ -772622,6 +774420,7 @@ text_app_util_heap_localheapcreate_30f19c:
 
 /* VA 0x0030f280, file offset 0x20f280. */
 .section .text.text_app_util_heap_create_30f280, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_heap_create_30f280
 .type text_app_util_heap_create_30f280, %function
 text_app_util_heap_create_30f280:
@@ -772633,6 +774432,7 @@ text_app_util_heap_create_30f280:
     .inst 0xec800a03 @ vstmia	r0, {s0-s2}
     .inst 0xe12fff1e @ bx	lr
 .size text_app_util_heap_create_30f280, . - text_app_util_heap_create_30f280
+#endif
 
 /* VA 0x0030f29c, file offset 0x20f29c. */
 .section .text.text_app_util_heap_create_30f29c, "ax", %progbits
@@ -773557,6 +775357,7 @@ text_app_util_g2dutil_createlayoutenv_30fdc4:
 
 /* VA 0x0030ff6c, file offset 0x20ff6c. */
 .section .text.text_app_util_g2dutil_createmsgcursor_30ff6c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_createmsgcursor_30ff6c
 .type text_app_util_g2dutil_createmsgcursor_30ff6c, %function
 text_app_util_g2dutil_createmsgcursor_30ff6c:
@@ -773572,6 +775373,7 @@ text_app_util_g2dutil_createmsgcursor_30ff6c:
     .inst 0xe5840038 @ str	r0, [r4, #56]	; 0x38
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_app_util_g2dutil_createmsgcursor_30ff6c, . - text_app_util_g2dutil_createmsgcursor_30ff6c
+#endif
 
 /* VA 0x0030ff98, file offset 0x20ff98. */
 .section .text.text_sub_30ff98, "ax", %progbits
@@ -773704,6 +775506,7 @@ text_app_util_g2dutil_setregisterword_3102a4:
 
 /* VA 0x003102bc, file offset 0x2102bc. */
 .section .text.text_app_util_g2dutil_setregisterword_3102bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_setregisterword_3102bc
 .type text_app_util_g2dutil_setregisterword_3102bc, %function
 text_app_util_g2dutil_setregisterword_3102bc:
@@ -773716,6 +775519,7 @@ text_app_util_g2dutil_setregisterword_3102bc:
     .inst 0xeb02c337 @ bl	0x3c0fb8
     .inst 0xe8bd8008 @ pop	{r3, pc}
 .size text_app_util_g2dutil_setregisterword_3102bc, . - text_app_util_g2dutil_setregisterword_3102bc
+#endif
 
 /* VA 0x003102dc, file offset 0x2102dc. */
 .section .text.text_app_util_g2dutil_createlayoutwork_3102dc, "ax", %progbits
@@ -774517,6 +776321,7 @@ text_app_util_g2dutil_settextboxpanecolor_310dd8:
 
 /* VA 0x00310e08, file offset 0x210e08. */
 .section .text.text_app_util_g2dutil_createapplytaccessor_310e08, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_createapplytaccessor_310e08
 .type text_app_util_g2dutil_createapplytaccessor_310e08, %function
 text_app_util_g2dutil_createapplytaccessor_310e08:
@@ -774530,6 +776335,7 @@ text_app_util_g2dutil_createapplytaccessor_310e08:
     .inst 0xe584003c @ str	r0, [r4, #60]	; 0x3c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_util_g2dutil_createapplytaccessor_310e08, . - text_app_util_g2dutil_createapplytaccessor_310e08
+#endif
 
 /* VA 0x00310e2c, file offset 0x210e2c. */
 .section .text.text_app_util_g2dutil_deleteapplytaccessor_310e2c, "ax", %progbits
@@ -774710,6 +776516,7 @@ text_app_util_g2dutil_settextboxpanestring_311070:
 
 /* VA 0x00311080, file offset 0x211080. */
 .section .text.text_app_util_g2dutil_settextboxpanestring_311080, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_settextboxpanestring_311080
 .type text_app_util_g2dutil_settextboxpanestring_311080, %function
 text_app_util_g2dutil_settextboxpanestring_311080:
@@ -774726,6 +776533,7 @@ text_app_util_g2dutil_settextboxpanestring_311080:
     .inst 0xe3a0200a @ mov	r2, #10
     .inst 0xea02bb95 @ b	0x3bff08
 .size text_app_util_g2dutil_settextboxpanestring_311080, . - text_app_util_g2dutil_settextboxpanestring_311080
+#endif
 
 /* VA 0x00311100, file offset 0x211100. */
 .section .text.text_app_util_g2dutil_settextboxpanestring_311100, "ax", %progbits
@@ -774882,6 +776690,7 @@ text_app_util_g2dutil_setup_message_cursor_layout_311218:
 
 /* VA 0x00311314, file offset 0x211314. */
 .section .text.text_app_util_g2dutil_settextboxpanestringexpand_311314, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_settextboxpanestringexpand_311314
 .type text_app_util_g2dutil_settextboxpanestringexpand_311314, %function
 text_app_util_g2dutil_settextboxpanestringexpand_311314:
@@ -774897,9 +776706,11 @@ text_app_util_g2dutil_settextboxpanestringexpand_311314:
     .inst 0xe3a0200a @ mov	r2, #10
     .inst 0xea02baf1 @ b	0x3bff08
 .size text_app_util_g2dutil_settextboxpanestringexpand_311314, . - text_app_util_g2dutil_settextboxpanestringexpand_311314
+#endif
 
 /* VA 0x00311340, file offset 0x211340. */
 .section .text.text_app_util_g2dutil_settextboxpanestringexpand_311340, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_settextboxpanestringexpand_311340
 .type text_app_util_g2dutil_settextboxpanestringexpand_311340, %function
 text_app_util_g2dutil_settextboxpanestringexpand_311340:
@@ -774920,6 +776731,7 @@ text_app_util_g2dutil_settextboxpanestringexpand_311340:
     .inst 0xe3a0200a @ mov	r2, #10
     .inst 0xea02bae1 @ b	0x3bff08
 .size text_app_util_g2dutil_settextboxpanestringexpand_311340, . - text_app_util_g2dutil_settextboxpanestringexpand_311340
+#endif
 
 /* VA 0x00311380, file offset 0x211380. */
 .section .text.text_app_util_g2dutil_settextboxpanestringexpand_311380, "ax", %progbits
@@ -775177,6 +776989,7 @@ text_app_util_g2dutil_setscale_311690:
 
 /* VA 0x003116d0, file offset 0x2116d0. */
 .section .text.text_app_util_g2dutil_setscale_3116d0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_setscale_3116d0
 .type text_app_util_g2dutil_setscale_3116d0, %function
 text_app_util_g2dutil_setscale_3116d0:
@@ -775195,6 +777008,7 @@ text_app_util_g2dutil_setscale_3116d0:
     .inst 0xe5c01044 @ strb	r1, [r0, #68]	; 0x44
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_util_g2dutil_setscale_3116d0, . - text_app_util_g2dutil_setscale_3116d0
+#endif
 
 /* VA 0x0031179c, file offset 0x21179c. */
 .section .text.text_app_util_g2dutil_update2d_31179c, "ax", %progbits
@@ -776808,6 +778622,7 @@ text_sub_2d7ab8:
 
 /* VA 0x002e5918, file offset 0x1e5918. */
 .section .text.text_sub_2e5918, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e5918
 .type text_sub_2e5918, %function
 text_sub_2e5918:
@@ -776818,6 +778633,7 @@ text_sub_2e5918:
     .inst 0xe5803004 @ str	r3, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2e5918, . - text_sub_2e5918
+#endif
 
 /* VA 0x00312368, file offset 0x212368. */
 .section .text.text_sub_312368, "ax", %progbits
@@ -778622,6 +780438,7 @@ text_sub_314b34:
 
 /* VA 0x00314bc4, file offset 0x214bc4. */
 .section .text.text_sub_314bc4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_314bc4
 .type text_sub_314bc4, %function
 text_sub_314bc4:
@@ -778642,6 +780459,7 @@ text_sub_314bc4:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061851c
 .size text_sub_314bc4, . - text_sub_314bc4
+#endif
 
 /* VA 0x00314c2c, file offset 0x214c2c. */
 .section .text.text_sub_314c2c, "ax", %progbits
@@ -778936,6 +780754,7 @@ text_sub_314ef4:
 
 /* VA 0x00315008, file offset 0x215008. */
 .section .text.text_sub_315008, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_315008
 .type text_sub_315008, %function
 text_sub_315008:
@@ -778954,6 +780773,7 @@ text_sub_315008:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_315008, . - text_sub_315008
+#endif
 
 /* VA 0x00315040, file offset 0x215040. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -779632,6 +781452,7 @@ text_sub_3151c0:
 
 /* VA 0x00315384, file offset 0x215384. */
 .section .text.text_sub_315384, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_315384
 .type text_sub_315384, %function
 text_sub_315384:
@@ -779652,6 +781473,7 @@ text_sub_315384:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061852c
 .size text_sub_315384, . - text_sub_315384
+#endif
 
 /* VA 0x00315630, file offset 0x215630. */
 .section .text.text_sub_315630, "ax", %progbits
@@ -779700,6 +781522,7 @@ text_sub_315630:
 
 /* VA 0x003157cc, file offset 0x2157cc. */
 .section .text.text_sub_3157cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3157cc
 .type text_sub_3157cc, %function
 text_sub_3157cc:
@@ -779719,6 +781542,7 @@ text_sub_3157cc:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061854c
 .size text_sub_3157cc, . - text_sub_3157cc
+#endif
 
 /* VA 0x00315ca8, file offset 0x215ca8. */
 .section .text.text_sub_315ca8, "ax", %progbits
@@ -780568,6 +782392,7 @@ text_sub_316970:
 
 /* VA 0x00316ac4, file offset 0x216ac4. */
 .section .text.text_sub_316ac4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_316ac4
 .type text_sub_316ac4, %function
 text_sub_316ac4:
@@ -780584,6 +782409,7 @@ text_sub_316ac4:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x006185ac
 .size text_sub_316ac4, . - text_sub_316ac4
+#endif
 
 /* VA 0x00316afc, file offset 0x216afc. */
 .section .text.text_sub_316afc, "ax", %progbits
@@ -781716,6 +783542,7 @@ text_sub_317c34:
 
 /* VA 0x00317c94, file offset 0x217c94. */
 .section .text.text_sub_317c94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_317c94
 .type text_sub_317c94, %function
 text_sub_317c94:
@@ -781752,6 +783579,7 @@ text_sub_317c94:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_317c94, . - text_sub_317c94
+#endif
 
 /* VA 0x00317d14, file offset 0x217d14. */
 .section .text.text_sub_317d14, "ax", %progbits
@@ -781774,6 +783602,7 @@ text_sub_317d14:
 
 /* VA 0x00317d3c, file offset 0x217d3c. */
 .section .text.text_sub_317d3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_317d3c
 .type text_sub_317d3c, %function
 text_sub_317d3c:
@@ -781798,6 +783627,7 @@ text_sub_317d3c:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xea05e8cd @ b	0x4920c4
 .size text_sub_317d3c, . - text_sub_317d3c
+#endif
 
 /* VA 0x00317d8c, file offset 0x217d8c. */
 .section .text.text_pml_pokepara_pokemonparam_copyfrom_317d8c, "ax", %progbits
@@ -783356,6 +785186,7 @@ text_sub_3193a8:
 
 /* VA 0x003193d4, file offset 0x2193d4. */
 .section .text.text_sub_3193d4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3193d4
 .type text_sub_3193d4, %function
 text_sub_3193d4:
@@ -783376,9 +785207,11 @@ text_sub_3193d4:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xea0003c8 @ b	0x31a338
 .size text_sub_3193d4, . - text_sub_3193d4
+#endif
 
 /* VA 0x00319414, file offset 0x219414. */
 .section .text.text_sub_319414, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_319414
 .type text_sub_319414, %function
 text_sub_319414:
@@ -783399,9 +785232,11 @@ text_sub_319414:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xea0003b8 @ b	0x31a338
 .size text_sub_319414, . - text_sub_319414
+#endif
 
 /* VA 0x00319454, file offset 0x219454. */
 .section .text.text_sub_319454, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_319454
 .type text_sub_319454, %function
 text_sub_319454:
@@ -783422,6 +785257,7 @@ text_sub_319454:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xea0003a8 @ b	0x31a338
 .size text_sub_319454, . - text_sub_319454
+#endif
 
 /* VA 0x0031957c, file offset 0x21957c. */
 .section .text.text_sub_31957c, "ax", %progbits
@@ -783661,6 +785497,7 @@ text_sub_319888:
 
 /* VA 0x003198ac, file offset 0x2198ac. */
 .section .text.text_sub_3198ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3198ac
 .type text_sub_3198ac, %function
 text_sub_3198ac:
@@ -783681,9 +785518,11 @@ text_sub_3198ac:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xea000292 @ b	0x31a338
 .size text_sub_3198ac, . - text_sub_3198ac
+#endif
 
 /* VA 0x003198ec, file offset 0x2198ec. */
 .section .text.text_sub_3198ec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3198ec
 .type text_sub_3198ec, %function
 text_sub_3198ec:
@@ -783704,6 +785543,7 @@ text_sub_3198ec:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xea000282 @ b	0x31a338
 .size text_sub_3198ec, . - text_sub_3198ec
+#endif
 
 /* VA 0x0031992c, file offset 0x21992c. */
 .section .text.text_sub_31992c, "ax", %progbits
@@ -784520,6 +786360,7 @@ text_sub_31a338:
 
 /* VA 0x0031a3b0, file offset 0x21a3b0. */
 .section .text.text_sub_31a3b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_31a3b0
 .type text_sub_31a3b0, %function
 text_sub_31a3b0:
@@ -784556,6 +786397,7 @@ text_sub_31a3b0:
     .inst 0xe1c010b4 @ strh	r1, [r0, #4]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_31a3b0, . - text_sub_31a3b0
+#endif
 
 /* VA 0x0031a45c, file offset 0x21a45c. */
 .section .text.text_sub_31a45c, "ax", %progbits
@@ -784837,6 +786679,7 @@ text_sub_31a828:
 
 /* VA 0x0031a94c, file offset 0x21a94c. */
 .section .text.text_sub_31a94c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_31a94c
 .type text_sub_31a94c, %function
 text_sub_31a94c:
@@ -784857,6 +786700,7 @@ text_sub_31a94c:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeafffe6a @ b	0x31a338
 .size text_sub_31a94c, . - text_sub_31a94c
+#endif
 
 /* VA 0x0031a9b8, file offset 0x21a9b8. */
 .section .text.text_sub_31a9b8, "ax", %progbits
@@ -785128,6 +786972,7 @@ text_pml_pokepara_coreparam_clear_31ad14:
 
 /* VA 0x0031ae54, file offset 0x21ae54. */
 .section .text.text_sub_31ae54, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_31ae54
 .type text_sub_31ae54, %function
 text_sub_31ae54:
@@ -785148,6 +786993,7 @@ text_sub_31ae54:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeafffd28 @ b	0x31a338
 .size text_sub_31ae54, . - text_sub_31ae54
+#endif
 
 /* VA 0x0031aea0, file offset 0x21aea0. */
 .section .text.text_sub_31aea0, "ax", %progbits
@@ -786849,6 +788695,7 @@ text_sub_31c9ac:
 
 /* VA 0x0031cccc, file offset 0x21cccc. */
 .section .text.text_sub_31cccc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_31cccc
 .type text_sub_31cccc, %function
 text_sub_31cccc:
@@ -786887,6 +788734,7 @@ text_sub_31cccc:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_31cccc, . - text_sub_31cccc
+#endif
 
 /* VA 0x0031cd54, file offset 0x21cd54. */
 .section .text.text_sub_31cd54, "ax", %progbits
@@ -786943,6 +788791,7 @@ text_sub_31cd54:
 
 /* VA 0x0031ce0c, file offset 0x21ce0c. */
 .section .text.text_pml_pokepara_coreparam_setdefaultnickname_31ce0c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokepara_coreparam_setdefaultnickname_31ce0c
 .type text_pml_pokepara_coreparam_setdefaultnickname_31ce0c, %function
 text_pml_pokepara_coreparam_setdefaultnickname_31ce0c:
@@ -786963,6 +788812,7 @@ text_pml_pokepara_coreparam_setdefaultnickname_31ce0c:
     .inst 0xe28dd020 @ add	sp, sp, #32
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_pml_pokepara_coreparam_setdefaultnickname_31ce0c, . - text_pml_pokepara_coreparam_setdefaultnickname_31ce0c
+#endif
 
 /* VA 0x0031ce4c, file offset 0x21ce4c. */
 .section .text.text_pml_pokepara_coreparam_addwazaifemptyexist_31ce4c, "ax", %progbits
@@ -788006,6 +789856,7 @@ text_pml_pokepara_coreparam_changesex_31dcd4:
 
 /* VA 0x0031dd84, file offset 0x21dd84. */
 .section .text.text_pml_pokepara_coreparam_recoverhp_31dd84, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokepara_coreparam_recoverhp_31dd84
 .type text_pml_pokepara_coreparam_recoverhp_31dd84, %function
 text_pml_pokepara_coreparam_recoverhp_31dd84:
@@ -788025,6 +789876,7 @@ text_pml_pokepara_coreparam_recoverhp_31dd84:
     .inst 0xe6ff1071 @ uxth	r1, r1
     .inst 0xeafff1a6 @ b	0x31a45c
 .size text_pml_pokepara_coreparam_recoverhp_31dd84, . - text_pml_pokepara_coreparam_recoverhp_31dd84
+#endif
 
 /* VA 0x0031ddc0, file offset 0x21ddc0. */
 .section .text.text_pml_pokepara_coreparam_setwazapp_31ddc0, "ax", %progbits
@@ -788288,6 +790140,7 @@ text_pml_wazadata_getweather_31e0bc:
 
 /* VA 0x0031e0f4, file offset 0x21e0f4. */
 .section .text.text_sub_31e0f4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_31e0f4
 .type text_sub_31e0f4, %function
 text_sub_31e0f4:
@@ -788321,6 +790174,7 @@ text_sub_31e0f4:
     .word 0x0065f260
     .word 0x0063e0c4
 .size text_sub_31e0f4, . - text_sub_31e0f4
+#endif
 
 /* VA 0x0031e168, file offset 0x21e168. */
 .section .text.text_pml_wazadata_getcategory_31e168, "ax", %progbits
@@ -788913,6 +790767,7 @@ text_sub_31ad5c:
 
 /* VA 0x0031e998, file offset 0x21e998. */
 .section .text.text_sub_31e998, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_31e998
 .type text_sub_31e998, %function
 text_sub_31e998:
@@ -788932,6 +790787,7 @@ text_sub_31e998:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00618618
 .size text_sub_31e998, . - text_sub_31e998
+#endif
 
 /* VA 0x0031e9fc, file offset 0x21e9fc. */
 .section .text.text_sub_31e9fc, "ax", %progbits
@@ -789448,6 +791304,7 @@ text_sub_31f09c:
 
 /* VA 0x0031f0f4, file offset 0x21f0f4. */
 .section .text.text_pml_pokeparty_deserializefromshortstruct_31f0f4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokeparty_deserializefromshortstruct_31f0f4
 .type text_pml_pokeparty_deserializefromshortstruct_31f0f4, %function
 text_pml_pokeparty_deserializefromshortstruct_31f0f4:
@@ -789476,6 +791333,7 @@ text_pml_pokeparty_deserializefromshortstruct_31f0f4:
     .inst 0x3affffee @ bcc	0x31f10c
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_pml_pokeparty_deserializefromshortstruct_31f0f4, . - text_pml_pokeparty_deserializefromshortstruct_31f0f4
+#endif
 
 /* VA 0x0031f154, file offset 0x21f154. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -789491,6 +791349,7 @@ text_pml_pokeparty_getserializeshortstructsize_31f154:
 
 /* VA 0x0031f160, file offset 0x21f160. */
 .section .text.text_pml_pokeparty_clear_31f160, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokeparty_clear_31f160
 .type text_pml_pokeparty_clear_31f160, %function
 text_pml_pokeparty_clear_31f160:
@@ -789507,6 +791366,7 @@ text_pml_pokeparty_clear_31f160:
     .inst 0xe5c50019 @ strb	r0, [r5, #25]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_pml_pokeparty_clear_31f160, . - text_pml_pokeparty_clear_31f160
+#endif
 
 /* VA 0x0031f1e8, file offset 0x21f1e8. */
 .section .text.text_pml_pokeparty_copyfrom_31f1e8, "ax", %progbits
@@ -790092,6 +791952,7 @@ text_sub_31fef8:
 
 /* VA 0x0031ff54, file offset 0x21ff54. */
 .section .text.text_sub_31ff54, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_31ff54
 .type text_sub_31ff54, %function
 text_sub_31ff54:
@@ -790117,6 +791978,7 @@ text_sub_31ff54:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_31ff54, . - text_sub_31ff54
+#endif
 
 /* VA 0x0031ffa8, file offset 0x21ffa8. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -790385,6 +792247,7 @@ text_gfl2_devicecamera_devicecamera_start_320830:
 
 /* VA 0x0032083c, file offset 0x22083c. */
 .section .text.text_gfl2_devicecamera_devicecamera_update_32083c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_devicecamera_devicecamera_update_32083c
 .type text_gfl2_devicecamera_devicecamera_update_32083c, %function
 text_gfl2_devicecamera_devicecamera_update_32083c:
@@ -790423,6 +792286,7 @@ text_gfl2_devicecamera_devicecamera_update_32083c:
     .inst 0xe5d40010 @ ldrb	r0, [r4, #16]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_gfl2_devicecamera_devicecamera_update_32083c, . - text_gfl2_devicecamera_devicecamera_update_32083c
+#endif
 
 /* VA 0x003208c4, file offset 0x2208c4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -793660,6 +795524,7 @@ text_sub_3254c8:
 
 /* VA 0x0032554c, file offset 0x22554c. */
 .section .text.text_gfl2_renderingengine_scenegraph_instance_drawenvnode_getlightset_32554c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_renderingengine_scenegraph_instance_drawenvnode_getlightset_32554c
 .type text_gfl2_renderingengine_scenegraph_instance_drawenvnode_getlightset_32554c, %function
 text_gfl2_renderingengine_scenegraph_instance_drawenvnode_getlightset_32554c:
@@ -793669,6 +795534,7 @@ text_gfl2_renderingengine_scenegraph_instance_drawenvnode_getlightset_32554c:
     .inst 0x35900168 @ ldrcc	r0, [r0, #360]	; 0x168
     .inst 0xe12fff1e @ bx	lr
 .size text_gfl2_renderingengine_scenegraph_instance_drawenvnode_getlightset_32554c, . - text_gfl2_renderingengine_scenegraph_instance_drawenvnode_getlightset_32554c
+#endif
 
 /* VA 0x00325560, file offset 0x225560. */
 .section .text.text_sub_325560, "ax", %progbits
@@ -795818,6 +797684,7 @@ text_sub_3276fc:
 
 /* VA 0x00327714, file offset 0x227714. */
 .section .text.text_gfl2_renderingengine_scenegraph_instance_instancecreator_createlightnode_327714, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_renderingengine_scenegraph_instance_instancecreator_createlightnode_327714
 .type text_gfl2_renderingengine_scenegraph_instance_instancecreator_createlightnode_327714, %function
 text_gfl2_renderingengine_scenegraph_instance_instancecreator_createlightnode_327714:
@@ -795835,6 +797702,7 @@ text_gfl2_renderingengine_scenegraph_instance_instancecreator_createlightnode_32
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_gfl2_renderingengine_scenegraph_instance_instancecreator_createlightnode_327714, . - text_gfl2_renderingengine_scenegraph_instance_instancecreator_createlightnode_327714
+#endif
 
 /* VA 0x00327748, file offset 0x227748. */
 .section .text.text_gfl2_renderingengine_scenegraph_instance_instancecreator_createcameranode_327748, "ax", %progbits
@@ -796268,6 +798136,7 @@ text_sub_4b2ff8:
 
 /* VA 0x00325340, file offset 0x225340. */
 .section .text.text_sub_325340, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_325340
 .type text_sub_325340, %function
 text_sub_325340:
@@ -796293,6 +798162,7 @@ text_sub_325340:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00618750
 .size text_sub_325340, . - text_sub_325340
+#endif
 
 /* VA 0x00327d5c, file offset 0x227d5c. */
 .section .text.text_gfl2_renderingengine_scenegraph_instance_instancecreator_createdrawenvnode_327d5c, "ax", %progbits
@@ -797071,6 +798941,7 @@ text_sub_3287a0:
 
 /* VA 0x00328898, file offset 0x228898. */
 .section .text.text_sub_328898, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_328898
 .type text_sub_328898, %function
 text_sub_328898:
@@ -797090,6 +798961,7 @@ text_sub_328898:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_328898, . - text_sub_328898
+#endif
 
 /* VA 0x003288f0, file offset 0x2288f0. */
 .section .text.text_sub_3288f0, "ax", %progbits
@@ -799574,6 +801446,7 @@ text_sub_323364:
 
 /* VA 0x003234e8, file offset 0x2234e8. */
 .section .text.text_sub_3234e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3234e8
 .type text_sub_3234e8, %function
 text_sub_3234e8:
@@ -799588,6 +801461,7 @@ text_sub_3234e8:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0063dfcc
 .size text_sub_3234e8, . - text_sub_3234e8
+#endif
 
 /* VA 0x00325098, file offset 0x225098. */
 .section .text.text_sub_325098, "ax", %progbits
@@ -799611,6 +801485,7 @@ text_sub_325098:
 
 /* VA 0x0032b044, file offset 0x22b044. */
 .section .text.text_gfl2_renderingengine_scenegraph_instance_modelinstancenode_postdraw_32b044, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_renderingengine_scenegraph_instance_modelinstancenode_postdraw_32b044
 .type text_gfl2_renderingengine_scenegraph_instance_modelinstancenode_postdraw_32b044, %function
 text_gfl2_renderingengine_scenegraph_instance_modelinstancenode_postdraw_32b044:
@@ -799624,6 +801499,7 @@ text_gfl2_renderingengine_scenegraph_instance_modelinstancenode_postdraw_32b044:
     .inst 0xeaffe0f8 @ b	0x323448
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_gfl2_renderingengine_scenegraph_instance_modelinstancenode_postdraw_32b044, . - text_gfl2_renderingengine_scenegraph_instance_modelinstancenode_postdraw_32b044
+#endif
 
 /* VA 0x0032b068, file offset 0x22b068. */
 .section .text.text_gfl2_renderingengine_scenegraph_instance_modelinstancenode_modelinstancenode_32b068, "ax", %progbits
@@ -800560,6 +802436,7 @@ text_gfl2_renderingengine_scenegraph_resource_gfbinarymdldata_gfbinarymdldata_32
 
 /* VA 0x0032ca20, file offset 0x22ca20. */
 .section .text.text_gfl2_renderingengine_scenegraph_resource_gfbinarymotdata_setmotiondata_32ca20, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_renderingengine_scenegraph_resource_gfbinarymotdata_setmotiondata_32ca20
 .type text_gfl2_renderingengine_scenegraph_resource_gfbinarymotdata_setmotiondata_32ca20, %function
 text_gfl2_renderingengine_scenegraph_resource_gfbinarymotdata_setmotiondata_32ca20:
@@ -800569,6 +802446,7 @@ text_gfl2_renderingengine_scenegraph_resource_gfbinarymotdata_setmotiondata_32ca
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_gfl2_renderingengine_scenegraph_resource_gfbinarymotdata_setmotiondata_32ca20, . - text_gfl2_renderingengine_scenegraph_resource_gfbinarymotdata_setmotiondata_32ca20
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x0032ca34, file offset 0x22ca34. */
@@ -800702,6 +802580,7 @@ text_sub_32cbfc:
 
 /* VA 0x0032b4b8, file offset 0x22b4b8. */
 .section .text.text_sub_32b4b8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_32b4b8
 .type text_sub_32b4b8, %function
 text_sub_32b4b8:
@@ -800712,6 +802591,7 @@ text_sub_32b4b8:
     .inst 0xe240007c @ sub	r0, r0, #124	; 0x7c
     .inst 0xeafff08a @ b	0x3276fc
 .size text_sub_32b4b8, . - text_sub_32b4b8
+#endif
 
 /* VA 0x0032c8b0, file offset 0x22c8b0. */
 .section .text.text_sub_32c8b0, "ax", %progbits
@@ -801048,6 +802928,7 @@ text_sub_32cea8:
 
 /* VA 0x0032cf88, file offset 0x22cf88. */
 .section .text.text_gfl2_renderingengine_scenegraph_resource_resourcemanager_createresourcenode_32cf88, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_renderingengine_scenegraph_resource_resourcemanager_createresourcenode_32cf88
 .type text_gfl2_renderingengine_scenegraph_resource_resourcemanager_createresourcenode_32cf88, %function
 text_gfl2_renderingengine_scenegraph_resource_resourcemanager_createresourcenode_32cf88:
@@ -801076,6 +802957,7 @@ text_gfl2_renderingengine_scenegraph_resource_resourcemanager_createresourcenode
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_gfl2_renderingengine_scenegraph_resource_resourcemanager_createresourcenode_32cf88, . - text_gfl2_renderingengine_scenegraph_resource_resourcemanager_createresourcenode_32cf88
+#endif
 
 /* VA 0x0032cfe8, file offset 0x22cfe8. */
 .section .text.text_gfl2_renderingengine_scenegraph_resource_resourcemanager_createresourcenode_32cfe8, "ax", %progbits
@@ -801801,6 +803683,7 @@ text_return_constant_32da84:
 
 /* VA 0x0032dacc, file offset 0x22dacc. */
 .section .text.text_sub_32dacc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_32dacc
 .type text_sub_32dacc, %function
 text_sub_32dacc:
@@ -801810,6 +803693,7 @@ text_sub_32dacc:
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_32dacc, . - text_sub_32dacc
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x0032dae0, file offset 0x22dae0. */
@@ -803373,6 +805257,7 @@ text_sub_32f44c:
 
 /* VA 0x0032f5c4, file offset 0x22f5c4. */
 .section .text.text_gfl2_renderingengine_scenegraph_resource_gfbinarymdldatapack_setmodeldata_32f5c4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_renderingengine_scenegraph_resource_gfbinarymdldatapack_setmodeldata_32f5c4
 .type text_gfl2_renderingengine_scenegraph_resource_gfbinarymdldatapack_setmodeldata_32f5c4, %function
 text_gfl2_renderingengine_scenegraph_resource_gfbinarymdldatapack_setmodeldata_32f5c4:
@@ -803382,6 +805267,7 @@ text_gfl2_renderingengine_scenegraph_resource_gfbinarymdldatapack_setmodeldata_3
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_gfl2_renderingengine_scenegraph_resource_gfbinarymdldatapack_setmodeldata_32f5c4, . - text_gfl2_renderingengine_scenegraph_resource_gfbinarymdldatapack_setmodeldata_32f5c4
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x0032f5d8, file offset 0x22f5d8. */
@@ -806586,6 +808472,7 @@ text_gfl2_renderingengine_renderer_drawmanager_removedrawenv_333bb8:
 
 /* VA 0x00333d1c, file offset 0x233d1c. */
 .section .text.text_sub_333d1c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_333d1c
 .type text_sub_333d1c, %function
 text_sub_333d1c:
@@ -806595,6 +808482,7 @@ text_sub_333d1c:
     .inst 0xe5c011bc @ strb	r1, [r0, #444]	; 0x1bc
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_333d1c, . - text_sub_333d1c
+#endif
 
 /* VA 0x00333df8, file offset 0x233df8. */
 .section .text.text_sub_333df8, "ax", %progbits
@@ -811971,6 +813859,7 @@ text_gfl2_renderingengine_renderer_util_stretchbltframebufferpath_createframebuf
 
 /* VA 0x00339414, file offset 0x239414. */
 .section .text.text_gfl2_renderingengine_renderer_util_stretchbltframebufferpath_stretchbltframebufferpath_339414, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_renderingengine_renderer_util_stretchbltframebufferpath_stretchbltframebufferpath_339414
 .type text_gfl2_renderingengine_renderer_util_stretchbltframebufferpath_stretchbltframebufferpath_339414, %function
 text_gfl2_renderingengine_renderer_util_stretchbltframebufferpath_stretchbltframebufferpath_339414:
@@ -811986,6 +813875,7 @@ text_gfl2_renderingengine_renderer_util_stretchbltframebufferpath_stretchbltfram
     .word 0x00000000
     .word 0x00619700
 .size text_gfl2_renderingengine_renderer_util_stretchbltframebufferpath_stretchbltframebufferpath_339414, . - text_gfl2_renderingengine_renderer_util_stretchbltframebufferpath_stretchbltframebufferpath_339414
+#endif
 
 /* VA 0x00339190, file offset 0x239190. */
 .section .text.text_sub_339190, "ax", %progbits
@@ -814659,6 +816549,7 @@ text_sub_33c018:
 
 /* VA 0x00339bc0, file offset 0x239bc0. */
 .section .text.text_sub_339bc0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_339bc0
 .type text_sub_339bc0, %function
 text_sub_339bc0:
@@ -814669,6 +816560,7 @@ text_sub_339bc0:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061974c
 .size text_sub_339bc0, . - text_sub_339bc0
+#endif
 
 /* VA 0x0033c03c, file offset 0x23c03c. */
 .section .text.text_sub_33c03c, "ax", %progbits
@@ -816029,6 +817921,7 @@ text_sub_33dbe0:
 
 /* VA 0x0033dc4c, file offset 0x23dc4c. */
 .section .text.text_sub_33dc4c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_33dc4c
 .type text_sub_33dc4c, %function
 text_sub_33dc4c:
@@ -816040,6 +817933,7 @@ text_sub_33dc4c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xea008568 @ b	0x35f20c
 .size text_sub_33dc4c, . - text_sub_33dc4c
+#endif
 
 /* VA 0x0033dc68, file offset 0x23dc68. */
 .section .text.text_sub_33dc68, "ax", %progbits
@@ -816593,6 +818487,7 @@ text_sub_33e470:
 
 /* VA 0x0033e4e8, file offset 0x23e4e8. */
 .section .text.text_sub_33e4e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_33e4e8
 .type text_sub_33e4e8, %function
 text_sub_33e4e8:
@@ -816611,6 +818506,7 @@ text_sub_33e4e8:
     .inst 0xe5845020 @ str	r5, [r4, #32]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_33e4e8, . - text_sub_33e4e8
+#endif
 
 /* VA 0x0033e520, file offset 0x23e520. */
 .section .text.text_sub_33e520, "ax", %progbits
@@ -816925,6 +818821,7 @@ text_sub_33e798:
 
 /* VA 0x0033e9ac, file offset 0x23e9ac. */
 .section .text.text_sub_33e9ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_33e9ac
 .type text_sub_33e9ac, %function
 text_sub_33e9ac:
@@ -816951,6 +818848,7 @@ text_sub_33e9ac:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xeaf7234a @ b	0x107730
 .size text_sub_33e9ac, . - text_sub_33e9ac
+#endif
 
 /* VA 0x0033ea04, file offset 0x23ea04. */
 .section .text.text_gfl2_fs_asyncfilemanager_syncarcfileopen_33ea04, "ax", %progbits
@@ -818118,6 +820016,7 @@ text_sub_33fba4:
 
 /* VA 0x0033fbdc, file offset 0x23fbdc. */
 .section .text.text_sub_33fbdc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_33fbdc
 .type text_sub_33fbdc, %function
 text_sub_33fbdc:
@@ -818135,6 +820034,7 @@ text_sub_33fbdc:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x006198e0
 .size text_sub_33fbdc, . - text_sub_33fbdc
+#endif
 
 /* VA 0x0033fcc0, file offset 0x23fcc0. */
 .section .text.text_gfl2_fs_asyncfilemanager_addarcfileloaddatareq_33fcc0, "ax", %progbits
@@ -818437,6 +820337,7 @@ text_sub_34008c:
 
 /* VA 0x00340104, file offset 0x240104. */
 .section .text.text_sub_340104, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_340104
 .type text_sub_340104, %function
 text_sub_340104:
@@ -818460,9 +820361,11 @@ text_sub_340104:
     .inst 0xe8bd40f8 @ pop	{r3, r4, r5, r6, r7, lr}
     .inst 0xeaf71d77 @ b	0x107730
 .size text_sub_340104, . - text_sub_340104
+#endif
 
 /* VA 0x003402c0, file offset 0x2402c0. */
 .section .text.text_sub_3402c0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3402c0
 .type text_sub_3402c0, %function
 text_sub_3402c0:
@@ -818486,6 +820389,7 @@ text_sub_3402c0:
     .inst 0xe8bd40f8 @ pop	{r3, r4, r5, r6, r7, lr}
     .inst 0xeaf71d08 @ b	0x107730
 .size text_sub_3402c0, . - text_sub_3402c0
+#endif
 
 /* VA 0x00340444, file offset 0x240444. */
 .section .text.text_sub_340444, "ax", %progbits
@@ -820142,6 +822046,7 @@ text_sub_341a98:
 
 /* VA 0x00341acc, file offset 0x241acc. */
 .section .text.text_sub_341acc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_341acc
 .type text_sub_341acc, %function
 text_sub_341acc:
@@ -820169,9 +822074,11 @@ text_sub_341acc:
     .inst 0x05801008 @ streq	r1, [r0, #8]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_341acc, . - text_sub_341acc
+#endif
 
 /* VA 0x00341b28, file offset 0x241b28. */
 .section .text.text_sub_341b28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_341b28
 .type text_sub_341b28, %function
 text_sub_341b28:
@@ -820187,6 +822094,7 @@ text_sub_341b28:
     .inst 0x05802008 @ streq	r2, [r0, #8]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_341b28, . - text_sub_341b28
+#endif
 
 /* VA 0x00341b90, file offset 0x241b90. */
 .section .text.text_sub_341b90, "ax", %progbits
@@ -822083,6 +823991,7 @@ text_sub_34343c:
 
 /* VA 0x0034346c, file offset 0x24346c. */
 .section .text.text_sub_34346c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_34346c
 .type text_sub_34346c, %function
 text_sub_34346c:
@@ -822099,6 +824008,7 @@ text_sub_34346c:
     .inst 0xe5845008 @ str	r5, [r4, #8]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_34346c, . - text_sub_34346c
+#endif
 
 /* VA 0x0034349c, file offset 0x24349c. */
 .section .text.text_sub_34349c, "ax", %progbits
@@ -822121,6 +824031,7 @@ text_sub_34349c:
 
 /* VA 0x003434c4, file offset 0x2434c4. */
 .section .text.text_sub_3434c4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3434c4
 .type text_sub_3434c4, %function
 text_sub_3434c4:
@@ -822137,9 +824048,11 @@ text_sub_3434c4:
     .inst 0xe5845008 @ str	r5, [r4, #8]
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3434c4, . - text_sub_3434c4
+#endif
 
 /* VA 0x00343580, file offset 0x243580. */
 .section .text.text_sub_343580, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_343580
 .type text_sub_343580, %function
 text_sub_343580:
@@ -822166,6 +824079,7 @@ text_sub_343580:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00619a58
 .size text_sub_343580, . - text_sub_343580
+#endif
 
 /* VA 0x003435d8, file offset 0x2435d8. */
 .section .text.text_sub_3435d8, "ax", %progbits
@@ -824235,6 +826149,7 @@ text_sub_3455fc:
 
 /* VA 0x0034560c, file offset 0x24560c. */
 .section .text.text_sub_34560c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_34560c
 .type text_sub_34560c, %function
 text_sub_34560c:
@@ -824261,6 +826176,7 @@ text_sub_34560c:
     .inst 0xe5c40004 @ strb	r0, [r4, #4]
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_34560c, . - text_sub_34560c
+#endif
 
 /* VA 0x00345664, file offset 0x245664. */
 .section .text.text_sub_345664, "ax", %progbits
@@ -824907,6 +826823,7 @@ text_sub_345e90:
 
 /* VA 0x00345fbc, file offset 0x245fbc. */
 .section .text.text_sub_345fbc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_345fbc
 .type text_sub_345fbc, %function
 text_sub_345fbc:
@@ -824933,9 +826850,11 @@ text_sub_345fbc:
     .inst 0xe5c40005 @ strb	r0, [r4, #5]
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_345fbc, . - text_sub_345fbc
+#endif
 
 /* VA 0x00346014, file offset 0x246014. */
 .section .text.text_sub_346014, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_346014
 .type text_sub_346014, %function
 text_sub_346014:
@@ -824962,6 +826881,7 @@ text_sub_346014:
     .inst 0xe5c40006 @ strb	r0, [r4, #6]
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_346014, . - text_sub_346014
+#endif
 
 /* VA 0x00346158, file offset 0x246158. */
 .section .text.text_sub_346158, "ax", %progbits
@@ -825446,6 +827366,7 @@ text_sub_346a50:
 
 /* VA 0x00346a70, file offset 0x246a70. */
 .section .text.text_gfl2_ui_button_addbuttonassignment_346a70, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_ui_button_addbuttonassignment_346a70
 .type text_gfl2_ui_button_addbuttonassignment_346a70, %function
 text_gfl2_ui_button_addbuttonassignment_346a70:
@@ -825456,9 +827377,11 @@ text_gfl2_ui_button_addbuttonassignment_346a70:
     .inst 0xe5801048 @ str	r1, [r0, #72]	; 0x48
     .inst 0xe12fff1e @ bx	lr
 .size text_gfl2_ui_button_addbuttonassignment_346a70, . - text_gfl2_ui_button_addbuttonassignment_346a70
+#endif
 
 /* VA 0x00346c08, file offset 0x246c08. */
 .section .text.text_gfl2_ui_button_removebuttonassignment_346c08, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_ui_button_removebuttonassignment_346c08
 .type text_gfl2_ui_button_removebuttonassignment_346c08, %function
 text_gfl2_ui_button_removebuttonassignment_346c08:
@@ -825469,6 +827392,7 @@ text_gfl2_ui_button_removebuttonassignment_346c08:
     .inst 0xe5801048 @ str	r1, [r0, #72]	; 0x48
     .inst 0xe12fff1e @ bx	lr
 .size text_gfl2_ui_button_removebuttonassignment_346c08, . - text_gfl2_ui_button_removebuttonassignment_346c08
+#endif
 
 /* VA 0x00344f68, file offset 0x244f68. */
 .section .text.text_sub_344f68, "ax", %progbits
@@ -826219,6 +828143,7 @@ text_sub_347460:
 
 /* VA 0x0034747c, file offset 0x24747c. */
 .section .text.text_sub_34747c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_34747c
 .type text_sub_34747c, %function
 text_sub_34747c:
@@ -826229,6 +828154,7 @@ text_sub_34747c:
     .inst 0xe5c0c021 @ strb	ip, [r0, #33]	; 0x21
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_34747c, . - text_sub_34747c
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x003474f4, file offset 0x2474f4. */
@@ -826829,6 +828755,7 @@ text_sub_348114:
 
 /* VA 0x003451c0, file offset 0x2451c0. */
 .section .text.text_sub_3451c0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3451c0
 .type text_sub_3451c0, %function
 text_sub_3451c0:
@@ -826844,6 +828771,7 @@ text_sub_3451c0:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00619af8
 .size text_sub_3451c0, . - text_sub_3451c0
+#endif
 
 /* VA 0x00345284, file offset 0x245284. */
 .section .text.text_sub_345284, "ax", %progbits
@@ -826875,6 +828803,7 @@ text_sub_345290:
 
 /* VA 0x003452ac, file offset 0x2452ac. */
 .section .text.text_sub_3452ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3452ac
 .type text_sub_3452ac, %function
 text_sub_3452ac:
@@ -826886,6 +828815,7 @@ text_sub_3452ac:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00619b08
 .size text_sub_3452ac, . - text_sub_3452ac
+#endif
 
 /* VA 0x00346c94, file offset 0x246c94. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -827334,6 +829264,7 @@ text_sub_348bfc:
 
 /* VA 0x00348c24, file offset 0x248c24. */
 .section .text.text_sub_348c24, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_348c24
 .type text_sub_348c24, %function
 text_sub_348c24:
@@ -827343,6 +829274,7 @@ text_sub_348c24:
     .inst 0xe5801054 @ str	r1, [r0, #84]	; 0x54
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_348c24, . - text_sub_348c24
+#endif
 
 /* VA 0x00348c38, file offset 0x248c38. */
 .section .text.text_sub_348c38, "ax", %progbits
@@ -827479,6 +829411,7 @@ text_sub_348dc4:
 
 /* VA 0x00348df0, file offset 0x248df0. */
 .section .text.text_sub_348df0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_348df0
 .type text_sub_348df0, %function
 text_sub_348df0:
@@ -827491,9 +829424,11 @@ text_sub_348df0:
     .inst 0xe5801054 @ str	r1, [r0, #84]	; 0x54
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_348df0, . - text_sub_348df0
+#endif
 
 /* VA 0x00348e10, file offset 0x248e10. */
 .section .text.text_sub_348e10, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_348e10
 .type text_sub_348e10, %function
 text_sub_348e10:
@@ -827502,6 +829437,7 @@ text_sub_348e10:
     .inst 0xe580203c @ str	r2, [r0, #60]	; 0x3c
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_348e10, . - text_sub_348e10
+#endif
 
 /* VA 0x00348e20, file offset 0x248e20. */
 .section .text.text_sub_348e20, "ax", %progbits
@@ -827535,6 +829471,7 @@ text_sub_348e20:
 
 /* VA 0x00348e9c, file offset 0x248e9c. */
 .section .text.text_sub_348e9c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_348e9c
 .type text_sub_348e9c, %function
 text_sub_348e9c:
@@ -827543,6 +829480,7 @@ text_sub_348e9c:
     .inst 0xe580204c @ str	r2, [r0, #76]	; 0x4c
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_348e9c, . - text_sub_348e9c
+#endif
 
 /* VA 0x00348eac, file offset 0x248eac. */
 .section .text.text_sub_348eac, "ax", %progbits
@@ -828149,6 +830087,7 @@ text_sub_3496d0:
 
 /* VA 0x00349794, file offset 0x249794. */
 .section .text.text_sub_349794, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_349794
 .type text_sub_349794, %function
 text_sub_349794:
@@ -828157,6 +830096,7 @@ text_sub_349794:
     .inst 0xe5802038 @ str	r2, [r0, #56]	; 0x38
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_349794, . - text_sub_349794
+#endif
 
 /* VA 0x00349c10, file offset 0x249c10. */
 .section .text.text_gfl2_gfx_ctr_ctrgl_settexture_349c10, "ax", %progbits
@@ -829449,6 +831389,7 @@ text_sub_34aea0:
 
 /* VA 0x0034b348, file offset 0x24b348. */
 .section .text.text_sub_34b348, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_34b348
 .type text_sub_34b348, %function
 text_sub_34b348:
@@ -829487,6 +831428,7 @@ text_sub_34b348:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0063dd30
 .size text_sub_34b348, . - text_sub_34b348
+#endif
 
 /* VA 0x0034b3d0, file offset 0x24b3d0. */
 .section .text.text_sub_34b3d0, "ax", %progbits
@@ -829884,6 +831826,7 @@ text_sub_347e44:
 
 /* VA 0x00349784, file offset 0x249784. */
 .section .text.text_sub_349784, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_349784
 .type text_sub_349784, %function
 text_sub_349784:
@@ -829892,6 +831835,7 @@ text_sub_349784:
     .inst 0xe5802040 @ str	r2, [r0, #64]	; 0x40
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_349784, . - text_sub_349784
+#endif
 
 /* VA 0x0034b700, file offset 0x24b700. */
 .section .text.text_sub_34b700, "ax", %progbits
@@ -830564,6 +832508,7 @@ text_sub_34c290:
 
 /* VA 0x0034c2e0, file offset 0x24c2e0. */
 .section .text.text_gfl2_gfx_commongl_setactivedisplay_34c2e0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_gfx_commongl_setactivedisplay_34c2e0
 .type text_gfl2_gfx_commongl_setactivedisplay_34c2e0, %function
 text_gfl2_gfx_commongl_setactivedisplay_34c2e0:
@@ -830576,6 +832521,7 @@ text_gfl2_gfx_commongl_setactivedisplay_34c2e0:
     .inst 0x13a00000 @ movne	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_gfl2_gfx_commongl_setactivedisplay_34c2e0, . - text_gfl2_gfx_commongl_setactivedisplay_34c2e0
+#endif
 
 /* VA 0x0034c300, file offset 0x24c300. */
 .section .text.text_sub_34c300, "ax", %progbits
@@ -832465,6 +834411,7 @@ text_sub_34ef78:
 
 /* VA 0x00349754, file offset 0x249754. */
 .section .text.text_sub_349754, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_349754
 .type text_sub_349754, %function
 text_sub_349754:
@@ -832473,6 +834420,7 @@ text_sub_349754:
     .inst 0xe5802044 @ str	r2, [r0, #68]	; 0x44
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_349754, . - text_sub_349754
+#endif
 
 /* VA 0x0034c528, file offset 0x24c528. */
 .section .text.text_sub_34c528, "ax", %progbits
@@ -833550,6 +835498,7 @@ text_sub_350648:
 
 /* VA 0x00350654, file offset 0x250654. */
 .section .text.text_sub_350654, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_350654
 .type text_sub_350654, %function
 text_sub_350654:
@@ -833561,6 +835510,7 @@ text_sub_350654:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x0061a270
 .size text_sub_350654, . - text_sub_350654
+#endif
 
 /* VA 0x00350a44, file offset 0x250a44. */
 .section .text.text_sub_350a44, "ax", %progbits
@@ -833795,6 +835745,7 @@ text_sub_354098:
 
 /* VA 0x00349764, file offset 0x249764. */
 .section .text.text_sub_349764, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_349764
 .type text_sub_349764, %function
 text_sub_349764:
@@ -833803,9 +835754,11 @@ text_sub_349764:
     .inst 0xe5802048 @ str	r2, [r0, #72]	; 0x48
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_349764, . - text_sub_349764
+#endif
 
 /* VA 0x00353890, file offset 0x253890. */
 .section .text.text_sub_353890, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_353890
 .type text_sub_353890, %function
 text_sub_353890:
@@ -833817,6 +835770,7 @@ text_sub_353890:
     .inst 0xe5801104 @ str	r1, [r0, #260]	; 0x104
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_353890, . - text_sub_353890
+#endif
 
 /* VA 0x00353ee0, file offset 0x253ee0. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -834904,6 +836858,7 @@ text_sub_35e42c:
 
 /* VA 0x0035e4bc, file offset 0x25e4bc. */
 .section .text.text_sub_35e4bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_35e4bc
 .type text_sub_35e4bc, %function
 text_sub_35e4bc:
@@ -834913,6 +836868,7 @@ text_sub_35e4bc:
     .inst 0xe1c020fc @ strd	r2, [r0, #12]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_35e4bc, . - text_sub_35e4bc
+#endif
 
 /* VA 0x0035ecd0, file offset 0x25ecd0. */
 .section .text.text_sub_35ecd0, "ax", %progbits
@@ -836103,6 +838059,7 @@ text_sub_390848:
 
 /* VA 0x00391750, file offset 0x291750. */
 .section .text.text_sub_391750, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_391750
 .type text_sub_391750, %function
 text_sub_391750:
@@ -836122,6 +838079,7 @@ text_sub_391750:
     .inst 0xe580106c @ str	r1, [r0, #108]	; 0x6c
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_391750, . - text_sub_391750
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x0039271c, file offset 0x29271c. */
@@ -836644,6 +838602,7 @@ text_sub_3c5880:
 
 /* VA 0x003c8350, file offset 0x2c8350. */
 .section .text.text_sub_3c8350, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3c8350
 .type text_sub_3c8350, %function
 text_sub_3c8350:
@@ -836654,6 +838613,7 @@ text_sub_3c8350:
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3c8350, . - text_sub_3c8350
+#endif
 
 /* VA 0x003c9304, file offset 0x2c9304. */
 .section .text.text_sub_3c9304, "ax", %progbits
@@ -837003,12 +838963,14 @@ text_sub_3da748:
 
 /* VA 0x003da758, file offset 0x2da758. */
 .section .text.text_sub_3da758, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3da758
 .type text_sub_3da758, %function
 text_sub_3da758:
     .inst 0xe1c022f0 @ strd	r2, [r0, #32]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3da758, . - text_sub_3da758
+#endif
 
 /* VA 0x003e0480, file offset 0x2e0480. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -837358,6 +839320,7 @@ text_sub_3f67ec:
 
 /* VA 0x003f6d2c, file offset 0x2f6d2c. */
 .section .text.text_sub_3f6d2c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3f6d2c
 .type text_sub_3f6d2c, %function
 text_sub_3f6d2c:
@@ -837371,6 +839334,7 @@ text_sub_3f6d2c:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_3f6d2c, . - text_sub_3f6d2c
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x003f6d70, file offset 0x2f6d70. */
@@ -838706,6 +840670,7 @@ text_sub_426a64:
 
 /* VA 0x003f6d78, file offset 0x2f6d78. */
 .section .text.text_sub_3f6d78, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3f6d78
 .type text_sub_3f6d78, %function
 text_sub_3f6d78:
@@ -838719,6 +840684,7 @@ text_sub_3f6d78:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_3f6d78, . - text_sub_3f6d78
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x00426c40, file offset 0x326c40. */
@@ -840467,6 +842433,7 @@ text_read_state_field_475358:
 
 /* VA 0x00475360, file offset 0x375360. */
 .section .text.text_sub_475360, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_475360
 .type text_sub_475360, %function
 text_sub_475360:
@@ -840476,6 +842443,7 @@ text_sub_475360:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_475360, . - text_sub_475360
+#endif
 
 /* VA 0x00475374, file offset 0x375374. */
 .section .text.text_sub_475374, "ax", %progbits
@@ -840497,6 +842465,7 @@ text_sub_475374:
 
 /* VA 0x004753b0, file offset 0x3753b0. */
 .section .text.text_sub_4753b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4753b0
 .type text_sub_4753b0, %function
 text_sub_4753b0:
@@ -840506,6 +842475,7 @@ text_sub_4753b0:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4753b0, . - text_sub_4753b0
+#endif
 
 /* VA 0x004753c4, file offset 0x3753c4. */
 .section .text.text_sub_4753c4, "ax", %progbits
@@ -840527,6 +842497,7 @@ text_sub_4753c4:
 
 /* VA 0x00475400, file offset 0x375400. */
 .section .text.text_sub_475400, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_475400
 .type text_sub_475400, %function
 text_sub_475400:
@@ -840536,6 +842507,7 @@ text_sub_475400:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_475400, . - text_sub_475400
+#endif
 
 /* VA 0x00475414, file offset 0x375414. */
 .section .text.text_sub_475414, "ax", %progbits
@@ -841413,6 +843385,7 @@ text_sub_4796c0:
 
 /* VA 0x00479724, file offset 0x379724. */
 .section .text.text_sub_479724, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_479724
 .type text_sub_479724, %function
 text_sub_479724:
@@ -841420,6 +843393,7 @@ text_sub_479724:
     .inst 0xe6bf0fb0 @ rev16	r0, r0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_479724, . - text_sub_479724
+#endif
 
 /* VA 0x0047996c, file offset 0x37996c. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -841811,6 +843785,7 @@ text_read_state_field_47a888:
 
 /* VA 0x0047a890, file offset 0x37a890. */
 .section .text.text_sub_47a890, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_47a890
 .type text_sub_47a890, %function
 text_sub_47a890:
@@ -841819,6 +843794,7 @@ text_sub_47a890:
     .inst 0xe1a00002 @ mov	r0, r2
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_47a890, . - text_sub_47a890
+#endif
 
 /* VA 0x0047a8a0, file offset 0x37a8a0. */
 .section .text.text_sub_47a8a0, "ax", %progbits
@@ -842089,6 +844065,7 @@ text_return_constant_47becc:
 
 /* VA 0x0047bed4, file offset 0x37bed4. */
 .section .text.text_sub_47bed4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_47bed4
 .type text_sub_47bed4, %function
 text_sub_47bed4:
@@ -842100,6 +844077,7 @@ text_sub_47bed4:
     .inst 0x15900008 @ ldrne	r0, [r0, #8]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_47bed4, . - text_sub_47bed4
+#endif
 
 /* VA 0x0047bef0, file offset 0x37bef0. */
 .section .text.text_sub_47bef0, "ax", %progbits
@@ -842301,6 +844279,7 @@ text_return_constant_47e510:
 
 /* VA 0x0047e6e4, file offset 0x37e6e4. */
 .section .text.text_sub_47e6e4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_47e6e4
 .type text_sub_47e6e4, %function
 text_sub_47e6e4:
@@ -842318,6 +844297,7 @@ text_sub_47e6e4:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00612de0
 .size text_sub_47e6e4, . - text_sub_47e6e4
+#endif
 
 /* VA 0x0047e7fc, file offset 0x37e7fc. */
 .section .text.text_sub_47e7fc, "ax", %progbits
@@ -842478,6 +844458,7 @@ text_sub_4800e8:
 
 /* VA 0x0048010c, file offset 0x38010c. */
 .section .text.text_sub_48010c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48010c
 .type text_sub_48010c, %function
 text_sub_48010c:
@@ -842489,6 +844470,7 @@ text_sub_48010c:
     .inst 0x01d002d0 @ ldrsbeq	r0, [r0, #32]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_48010c, . - text_sub_48010c
+#endif
 
 /* VA 0x00480128, file offset 0x380128. */
 .section .text.text_sub_480128, "ax", %progbits
@@ -843415,6 +845397,7 @@ text_return_constant_486bac:
 
 /* VA 0x00486e34, file offset 0x386e34. */
 .section .text.text_sub_486e34, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_486e34
 .type text_sub_486e34, %function
 text_sub_486e34:
@@ -843433,6 +845416,7 @@ text_sub_486e34:
     .word 0x00000000
     .word 0x3dcccccd
 .size text_sub_486e34, . - text_sub_486e34
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x00486ed8, file offset 0x386ed8. */
@@ -844149,6 +846133,7 @@ text_return_constant_488b50:
 
 /* VA 0x00488f7c, file offset 0x388f7c. */
 .section .text.text_sub_488f7c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_488f7c
 .type text_sub_488f7c, %function
 text_sub_488f7c:
@@ -844167,6 +846152,7 @@ text_sub_488f7c:
     .word 0x4d545343
     .word 0x00030100
 .size text_sub_488f7c, . - text_sub_488f7c
+#endif
 
 /* VA 0x00489140, file offset 0x389140. */
 .section .text.text_sub_489140, "ax", %progbits
@@ -845135,6 +847121,7 @@ text_sub_48d03c:
 
 /* VA 0x0048d074, file offset 0x38d074. */
 .section .text.text_sub_48d074, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48d074
 .type text_sub_48d074, %function
 text_sub_48d074:
@@ -845151,6 +847138,7 @@ text_sub_48d074:
     .inst 0x1afffff7 @ bne	0x48d080
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_48d074, . - text_sub_48d074
+#endif
 
 /* VA 0x0048d0f8, file offset 0x38d0f8. */
 .section .text.text_sub_48d0f8, "ax", %progbits
@@ -845470,6 +847458,7 @@ text_sub_48ddf0:
 
 /* VA 0x0048e594, file offset 0x38e594. */
 .section .text.text_sub_48e594, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48e594
 .type text_sub_48e594, %function
 text_sub_48e594:
@@ -845487,6 +847476,7 @@ text_sub_48e594:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_48e594, . - text_sub_48e594
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x0048e5c8, file offset 0x38e5c8. */
@@ -845529,6 +847519,7 @@ text_sub_48ec24:
 
 /* VA 0x0048f04c, file offset 0x38f04c. */
 .section .text.text_sub_48f04c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48f04c
 .type text_sub_48f04c, %function
 text_sub_48f04c:
@@ -845539,6 +847530,7 @@ text_sub_48f04c:
     .inst 0x13a00000 @ movne	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_48f04c, . - text_sub_48f04c
+#endif
 
 /* VA 0x0048fb04, file offset 0x38fb04. */
 .section .text.text_sub_48fb04, "ax", %progbits
@@ -846088,6 +848080,7 @@ text_sub_498128:
 
 /* VA 0x004982d4, file offset 0x3982d4. */
 .section .text.text_sub_4982d4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4982d4
 .type text_sub_4982d4, %function
 text_sub_4982d4:
@@ -846099,9 +848092,11 @@ text_sub_4982d4:
     .inst 0x83a00001 @ movhi	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4982d4, . - text_sub_4982d4
+#endif
 
 /* VA 0x00498304, file offset 0x398304. */
 .section .text.text_sub_498304, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_498304
 .type text_sub_498304, %function
 text_sub_498304:
@@ -846160,6 +848155,7 @@ text_sub_498304:
     .word 0x3f800000
     .word 0x00000000
 .size text_sub_498304, . - text_sub_498304
+#endif
 
 /* VA 0x00498630, file offset 0x398630. */
 .section .text.text_sub_498630, "ax", %progbits
@@ -846193,6 +848189,7 @@ text_sub_498630:
 
 /* VA 0x00498798, file offset 0x398798. */
 .section .text.text_sub_498798, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_498798
 .type text_sub_498798, %function
 text_sub_498798:
@@ -846200,6 +848197,7 @@ text_sub_498798:
     .inst 0xec810a07 @ vstmia	r1, {s0-s6}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_498798, . - text_sub_498798
+#endif
 
 /* VA 0x004988c8, file offset 0x3988c8. */
 .section .text.text_sub_4988c8, "ax", %progbits
@@ -846420,6 +848418,7 @@ text_sub_498edc:
 
 /* VA 0x004990cc, file offset 0x3990cc. */
 .section .text.text_sub_4990cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4990cc
 .type text_sub_4990cc, %function
 text_sub_4990cc:
@@ -846442,6 +848441,7 @@ text_sub_4990cc:
     .inst 0xe1c200b0 @ strh	r0, [r2]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4990cc, . - text_sub_4990cc
+#endif
 
 /* VA 0x00499114, file offset 0x399114. */
 .section .text.text_sub_499114, "ax", %progbits
@@ -847211,6 +849211,7 @@ text_sub_49f1a8:
 
 /* VA 0x0049f254, file offset 0x39f254. */
 .section .text.text_sub_49f254, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49f254
 .type text_sub_49f254, %function
 text_sub_49f254:
@@ -847221,6 +849222,7 @@ text_sub_49f254:
     .inst 0x03a00000 @ moveq	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_49f254, . - text_sub_49f254
+#endif
 
 /* VA 0x0049f26c, file offset 0x39f26c. */
 .section .text.text_sub_49f26c, "ax", %progbits
@@ -847446,6 +849448,7 @@ text_return_constant_497934:
 
 /* VA 0x0049f190, file offset 0x39f190. */
 .section .text.text_sub_49f190, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49f190
 .type text_sub_49f190, %function
 text_sub_49f190:
@@ -847456,6 +849459,7 @@ text_sub_49f190:
     .inst 0x03a00000 @ moveq	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_49f190, . - text_sub_49f190
+#endif
 
 /* VA 0x0049f2f8, file offset 0x39f2f8. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -847551,6 +849555,7 @@ text_sub_49fb44:
 
 /* VA 0x0049fb48, file offset 0x39fb48. */
 .section .text.text_sub_49fb48, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49fb48
 .type text_sub_49fb48, %function
 text_sub_49fb48:
@@ -847569,6 +849574,7 @@ text_sub_49fb48:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00000000
 .size text_sub_49fb48, . - text_sub_49fb48
+#endif
 
 /* VA 0x0049fb88, file offset 0x39fb88. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -847582,6 +849588,7 @@ text_sub_49fb88:
 
 /* VA 0x0049fb8c, file offset 0x39fb8c. */
 .section .text.text_sub_49fb8c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49fb8c
 .type text_sub_49fb8c, %function
 text_sub_49fb8c:
@@ -847606,6 +849613,7 @@ text_sub_49fb8c:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00000000
 .size text_sub_49fb8c, . - text_sub_49fb8c
+#endif
 
 /* VA 0x0049fbe4, file offset 0x39fbe4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -847619,6 +849627,7 @@ text_sub_49fbe4:
 
 /* VA 0x0049fbe8, file offset 0x39fbe8. */
 .section .text.text_sub_49fbe8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49fbe8
 .type text_sub_49fbe8, %function
 text_sub_49fbe8:
@@ -847638,6 +849647,7 @@ text_sub_49fbe8:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00000000
 .size text_sub_49fbe8, . - text_sub_49fbe8
+#endif
 
 /* VA 0x004a0d18, file offset 0x3a0d18. */
 .section .text.text_sub_4a0d18, "ax", %progbits
@@ -847863,6 +849873,7 @@ text_sub_4aa548:
 
 /* VA 0x004ac1e8, file offset 0x3ac1e8. */
 .section .text.text_sub_4ac1e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4ac1e8
 .type text_sub_4ac1e8, %function
 text_sub_4ac1e8:
@@ -847872,6 +849883,7 @@ text_sub_4ac1e8:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeaf338d3 @ b	0x17a54c
 .size text_sub_4ac1e8, . - text_sub_4ac1e8
+#endif
 
 /* VA 0x004ac4d8, file offset 0x3ac4d8. */
 .section .text.text_sub_4ac4d8, "ax", %progbits
@@ -847974,6 +849986,7 @@ text_sub_4a232c:
 
 /* VA 0x004a2430, file offset 0x3a2430. */
 .section .text.text_sub_4a2430, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a2430
 .type text_sub_4a2430, %function
 text_sub_4a2430:
@@ -848017,6 +850030,7 @@ text_sub_4a2430:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4a2430, . - text_sub_4a2430
+#endif
 
 /* VA 0x004a25f4, file offset 0x3a25f4. */
 .section .text.text_sub_4a25f4, "ax", %progbits
@@ -848044,6 +850058,7 @@ text_sub_4a25f4:
 
 /* VA 0x004a2750, file offset 0x3a2750. */
 .section .text.text_sub_4a2750, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a2750
 .type text_sub_4a2750, %function
 text_sub_4a2750:
@@ -848107,6 +850122,7 @@ text_sub_4a2750:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4a2750, . - text_sub_4a2750
+#endif
 
 /* VA 0x004acab4, file offset 0x3acab4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -849018,6 +851034,7 @@ text_sub_4b3e98:
 
 /* VA 0x004b4848, file offset 0x3b4848. */
 .section .text.text_sub_4b4848, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b4848
 .type text_sub_4b4848, %function
 text_sub_4b4848:
@@ -849030,6 +851047,7 @@ text_sub_4b4848:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4b4848, . - text_sub_4b4848
+#endif
 
 /* VA 0x004b4868, file offset 0x3b4868. */
 .section .text.text_sub_4b4868, "ax", %progbits
@@ -849118,6 +851136,7 @@ text_sub_5217dc:
 
 /* VA 0x00521810, file offset 0x421810. */
 .section .text.text_sub_521810, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_521810
 .type text_sub_521810, %function
 text_sub_521810:
@@ -849133,6 +851152,7 @@ text_sub_521810:
     .inst 0xd3e00000 @ mvnle	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_521810, . - text_sub_521810
+#endif
 
 /* VA 0x00521970, file offset 0x421970. */
 .section .text.text_sub_521970, "ax", %progbits
@@ -849211,6 +851231,7 @@ text_sub_52f880:
 
 /* VA 0x0052f930, file offset 0x42f930. */
 .section .text.text_sub_52f930, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_52f930
 .type text_sub_52f930, %function
 text_sub_52f930:
@@ -849236,9 +851257,11 @@ text_sub_52f930:
     .word 0x8f1bbcdc
     .word 0xca62c1d6
 .size text_sub_52f930, . - text_sub_52f930
+#endif
 
 /* VA 0x00530194, file offset 0x430194. */
 .section .text.text_sub_530194, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_530194
 .type text_sub_530194, %function
 text_sub_530194:
@@ -849264,6 +851287,7 @@ text_sub_530194:
     .word 0x1f83d9ab
     .word 0x5be0cd19
 .size text_sub_530194, . - text_sub_530194
+#endif
 
 /* VA 0x00534780, file offset 0x434780. */
 .section .text.text_sub_534780, "ax", %progbits
@@ -849604,6 +851628,7 @@ text_sub_53edc4:
 
 /* VA 0x0054018c, file offset 0x44018c. */
 .section .text.text_sub_54018c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54018c
 .type text_sub_54018c, %function
 text_sub_54018c:
@@ -849615,6 +851640,7 @@ text_sub_54018c:
     .inst 0xeaf0e8e9 @ b	0x17a54c
     .word 0x00610250
 .size text_sub_54018c, . - text_sub_54018c
+#endif
 
 /* VA 0x005401f4, file offset 0x4401f4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -851655,6 +853681,7 @@ text_sub_557ce4:
 
 /* VA 0x005653cc, file offset 0x4653cc. */
 .section .text.text_sub_5653cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5653cc
 .type text_sub_5653cc, %function
 text_sub_5653cc:
@@ -851674,9 +853701,11 @@ text_sub_5653cc:
     .inst 0x1afffff6 @ bne	0x5653e0
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_5653cc, . - text_sub_5653cc
+#endif
 
 /* VA 0x005721ec, file offset 0x4721ec. */
 .section .text.text_sub_5721ec, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5721ec
 .type text_sub_5721ec, %function
 text_sub_5721ec:
@@ -851696,6 +853725,7 @@ text_sub_5721ec:
     .inst 0x1afffff6 @ bne	0x572200
     .inst 0xe8bd8030 @ pop	{r4, r5, pc}
 .size text_sub_5721ec, . - text_sub_5721ec
+#endif
 
 /* VA 0x0057aff0, file offset 0x47aff0. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -852800,6 +854830,7 @@ text_sub_16876c:
 
 /* VA 0x00168ee4, file offset 0x068ee4. */
 .section .text.text_sub_168ee4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_168ee4
 .type text_sub_168ee4, %function
 text_sub_168ee4:
@@ -852815,6 +854846,7 @@ text_sub_168ee4:
     .word 0x0065ef18
     .word 0x0b0401c8
 .size text_sub_168ee4, . - text_sub_168ee4
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x00169e38, file offset 0x069e38. */
@@ -853883,6 +855915,7 @@ text_return_constant_181754:
 
 /* VA 0x00182b44, file offset 0x082b44. */
 .section .text.text_sub_182b44, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_182b44
 .type text_sub_182b44, %function
 text_sub_182b44:
@@ -853897,6 +855930,7 @@ text_sub_182b44:
     .inst 0xeaffde78 @ b	0x17a54c
     .word 0x00611420
 .size text_sub_182b44, . - text_sub_182b44
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x00182dc4, file offset 0x082dc4. */
@@ -853911,6 +855945,7 @@ text_return_constant_182dc4:
 
 /* VA 0x00182e28, file offset 0x082e28. */
 .section .text.text_sub_182e28, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_182e28
 .type text_sub_182e28, %function
 text_sub_182e28:
@@ -853923,6 +855958,7 @@ text_sub_182e28:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0065fce0
 .size text_sub_182e28, . - text_sub_182e28
+#endif
 
 /* VA 0x00182f50, file offset 0x082f50. */
 .section .text.text_sub_182f50, "ax", %progbits
@@ -854307,6 +856343,7 @@ text_sub_478e54:
 
 /* VA 0x00543388, file offset 0x443388. */
 .section .text.text_sub_543388, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_543388
 .type text_sub_543388, %function
 text_sub_543388:
@@ -854336,6 +856373,7 @@ text_sub_543388:
     .word 0xe0000016
     .word 0x005c042c
 .size text_sub_543388, . - text_sub_543388
+#endif
 
 /* VA 0x00555f64, file offset 0x455f64. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -854493,6 +856531,7 @@ text_sub_18f1dc:
 
 /* VA 0x0018f23c, file offset 0x08f23c. */
 .section .text.text_sub_18f23c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_18f23c
 .type text_sub_18f23c, %function
 text_sub_18f23c:
@@ -854509,6 +856548,7 @@ text_sub_18f23c:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0065fce0
 .size text_sub_18f23c, . - text_sub_18f23c
+#endif
 
 /* VA 0x0018f374, file offset 0x08f374. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -855386,6 +857426,7 @@ text_sub_1ca4c8:
 
 /* VA 0x001ca884, file offset 0x0ca884. */
 .section .text.text_sub_1ca884, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1ca884
 .type text_sub_1ca884, %function
 text_sub_1ca884:
@@ -855400,6 +857441,7 @@ text_sub_1ca884:
     .inst 0xeafebf28 @ b	0x17a54c
     .word 0x00611420
 .size text_sub_1ca884, . - text_sub_1ca884
+#endif
 
 /* VA 0x001ca948, file offset 0x0ca948. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -855413,6 +857455,7 @@ text_sub_1ca948:
 
 /* VA 0x001caac0, file offset 0x0caac0. */
 .section .text.text_sub_1caac0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1caac0
 .type text_sub_1caac0, %function
 text_sub_1caac0:
@@ -855429,6 +857472,7 @@ text_sub_1caac0:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0065fce0
 .size text_sub_1caac0, . - text_sub_1caac0
+#endif
 
 /* VA 0x001cab00, file offset 0x0cab00. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -855442,6 +857486,7 @@ text_sub_1cab00:
 
 /* VA 0x001cace8, file offset 0x0cace8. */
 .section .text.text_sub_1cace8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1cace8
 .type text_sub_1cace8, %function
 text_sub_1cace8:
@@ -855458,6 +857503,7 @@ text_sub_1cace8:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0065fce0
 .size text_sub_1cace8, . - text_sub_1cace8
+#endif
 
 /* VA 0x001cad28, file offset 0x0cad28. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -855491,6 +857537,7 @@ text_sub_1cdca8:
 
 /* VA 0x001cdcac, file offset 0x0cdcac. */
 .section .text.text_sub_1cdcac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1cdcac
 .type text_sub_1cdcac, %function
 text_sub_1cdcac:
@@ -855504,6 +857551,7 @@ text_sub_1cdcac:
     .inst 0xeafeb21f @ b	0x17a54c
     .word 0x00611638
 .size text_sub_1cdcac, . - text_sub_1cdcac
+#endif
 
 /* VA 0x001cdcf8, file offset 0x0cdcf8. */
 .section .text.text_sub_1cdcf8, "ax", %progbits
@@ -855578,6 +857626,7 @@ text_sub_1d1d08:
 
 /* VA 0x001d1d94, file offset 0x0d1d94. */
 .section .text.text_sub_1d1d94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1d1d94
 .type text_sub_1d1d94, %function
 text_sub_1d1d94:
@@ -855594,6 +857643,7 @@ text_sub_1d1d94:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0065fce0
 .size text_sub_1d1d94, . - text_sub_1d1d94
+#endif
 
 /* VA 0x001d1dd4, file offset 0x0d1dd4. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -856486,6 +858536,7 @@ text_sub_1f832c:
 
 /* VA 0x001f83cc, file offset 0x0f83cc. */
 .section .text.text_sub_1f83cc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1f83cc
 .type text_sub_1f83cc, %function
 text_sub_1f83cc:
@@ -856502,6 +858553,7 @@ text_sub_1f83cc:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0065fce0
 .size text_sub_1f83cc, . - text_sub_1f83cc
+#endif
 
 /* VA 0x001f8504, file offset 0x0f8504. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -856907,6 +858959,7 @@ text_sub_210f44:
 
 /* VA 0x00210f48, file offset 0x110f48. */
 .section .text.text_sub_210f48, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_210f48
 .type text_sub_210f48, %function
 text_sub_210f48:
@@ -856918,6 +858971,7 @@ text_sub_210f48:
     .inst 0xeafda57a @ b	0x17a54c
     .word 0x00613a54
 .size text_sub_210f48, . - text_sub_210f48
+#endif
 
 /* VA 0x00214e38, file offset 0x114e38. */
 .section .text.text_sub_214e38, "ax", %progbits
@@ -857193,6 +859247,7 @@ text_sub_21f660:
 
 /* VA 0x0021f710, file offset 0x11f710. */
 .section .text.text_sub_21f710, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_21f710
 .type text_sub_21f710, %function
 text_sub_21f710:
@@ -857209,6 +859264,7 @@ text_sub_21f710:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0065fce0
 .size text_sub_21f710, . - text_sub_21f710
+#endif
 
 /* VA 0x0021f750, file offset 0x11f750. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -858257,6 +860313,7 @@ text_sub_278830:
 
 /* VA 0x00279f1c, file offset 0x179f1c. */
 .section .text.text_sub_279f1c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_279f1c
 .type text_sub_279f1c, %function
 text_sub_279f1c:
@@ -858266,9 +860323,11 @@ text_sub_279f1c:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0066adf0
 .size text_sub_279f1c, . - text_sub_279f1c
+#endif
 
 /* VA 0x00279f98, file offset 0x179f98. */
 .section .text.text_sub_279f98, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_279f98
 .type text_sub_279f98, %function
 text_sub_279f98:
@@ -858278,6 +860337,7 @@ text_sub_279f98:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0066adf0
 .size text_sub_279f98, . - text_sub_279f98
+#endif
 
 /* VA 0x0027ca6c, file offset 0x17ca6c. */
 .section .text.text_sub_27ca6c, "ax", %progbits
@@ -858679,6 +860739,7 @@ text_sub_4988c0:
 
 /* VA 0x00176430, file offset 0x076430. */
 .section .text.text_sub_176430, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_176430
 .type text_sub_176430, %function
 text_sub_176430:
@@ -858693,6 +860754,7 @@ text_sub_176430:
     .inst 0xe8bd01f0 @ pop	{r4, r5, r6, r7, r8}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_176430, . - text_sub_176430
+#endif
 
 /* VA 0x00217e7c, file offset 0x117e7c. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -859193,6 +861255,7 @@ text_dispatch_via_vtable_361c58:
 
 /* VA 0x0036a144, file offset 0x26a144. */
 .section .text.text_sub_36a144, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_36a144
 .type text_sub_36a144, %function
 text_sub_36a144:
@@ -859215,6 +861278,7 @@ text_sub_36a144:
     .inst 0xeafffe0a @ b	0x3699b4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_36a144, . - text_sub_36a144
+#endif
 
 /* VA 0x0036a304, file offset 0x26a304. */
 .section .text.text_sub_36a304, "ax", %progbits
@@ -860967,6 +863031,7 @@ text_sub_486eac:
 
 /* VA 0x0048958c, file offset 0x38958c. */
 .section .text.text_sub_48958c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48958c
 .type text_sub_48958c, %function
 text_sub_48958c:
@@ -860979,6 +863044,7 @@ text_sub_48958c:
     .inst 0xeafffc71 @ b	0x488770
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_48958c, . - text_sub_48958c
+#endif
 
 /* VA 0x0048d9e8, file offset 0x38d9e8. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -861741,6 +863807,7 @@ text_sub_1b5bd4:
 
 /* VA 0x001f745c, file offset 0x0f745c. */
 .section .text.text_sub_1f745c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1f745c
 .type text_sub_1f745c, %function
 text_sub_1f745c:
@@ -861764,6 +863831,7 @@ text_sub_1f745c:
     .inst 0xeaff4f36 @ b	0x1cb180
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_1f745c, . - text_sub_1f745c
+#endif
 
 /* VA 0x0023ff04, file offset 0x13ff04. */
 .section .text.text_sub_23ff04, "ax", %progbits
@@ -862202,6 +864270,7 @@ text_sub_2a2768:
 
 /* VA 0x002a5af4, file offset 0x1a5af4. */
 .section .text.text_sub_2a5af4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a5af4
 .type text_sub_2a5af4, %function
 text_sub_2a5af4:
@@ -862226,6 +864295,7 @@ text_sub_2a5af4:
     .inst 0xea007d5d @ b	0x2c50b8
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_2a5af4, . - text_sub_2a5af4
+#endif
 
 /* VA 0x002c0010, file offset 0x1c0010. */
 .section .text.text_dispatch_via_vtable_2c0010, "ax", %progbits
@@ -863712,6 +865782,7 @@ text_sub_489f2c:
 
 /* VA 0x00489fa0, file offset 0x389fa0. */
 .section .text.text_sub_489fa0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_489fa0
 .type text_sub_489fa0, %function
 text_sub_489fa0:
@@ -863762,6 +865833,7 @@ text_sub_489fa0:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00002068
 .size text_sub_489fa0, . - text_sub_489fa0
+#endif
 
 /* VA 0x0048d028, file offset 0x38d028. */
 .section .text.text_sub_48d028, "ax", %progbits
@@ -864161,6 +866233,7 @@ text_sub_48fe38:
 
 /* VA 0x00490be8, file offset 0x390be8. */
 .section .text.text_sub_490be8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_490be8
 .type text_sub_490be8, %function
 text_sub_490be8:
@@ -864176,6 +866249,7 @@ text_sub_490be8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_490be8, . - text_sub_490be8
+#endif
 
 /* VA 0x00490cb8, file offset 0x390cb8. */
 .section .text.text_sub_490cb8, "ax", %progbits
@@ -864198,6 +866272,7 @@ text_sub_490cb8:
 
 /* VA 0x00490ce8, file offset 0x390ce8. */
 .section .text.text_sub_490ce8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_490ce8
 .type text_sub_490ce8, %function
 text_sub_490ce8:
@@ -864213,9 +866288,11 @@ text_sub_490ce8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_490ce8, . - text_sub_490ce8
+#endif
 
 /* VA 0x00490ebc, file offset 0x390ebc. */
 .section .text.text_sub_490ebc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_490ebc
 .type text_sub_490ebc, %function
 text_sub_490ebc:
@@ -864231,9 +866308,11 @@ text_sub_490ebc:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_490ebc, . - text_sub_490ebc
+#endif
 
 /* VA 0x00490ee8, file offset 0x390ee8. */
 .section .text.text_sub_490ee8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_490ee8
 .type text_sub_490ee8, %function
 text_sub_490ee8:
@@ -864249,9 +866328,11 @@ text_sub_490ee8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_490ee8, . - text_sub_490ee8
+#endif
 
 /* VA 0x00490f14, file offset 0x390f14. */
 .section .text.text_sub_490f14, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_490f14
 .type text_sub_490f14, %function
 text_sub_490f14:
@@ -864267,9 +866348,11 @@ text_sub_490f14:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_490f14, . - text_sub_490f14
+#endif
 
 /* VA 0x00490f40, file offset 0x390f40. */
 .section .text.text_sub_490f40, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_490f40
 .type text_sub_490f40, %function
 text_sub_490f40:
@@ -864285,6 +866368,7 @@ text_sub_490f40:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_490f40, . - text_sub_490f40
+#endif
 
 /* VA 0x00490f6c, file offset 0x390f6c. */
 .section .text.text_sub_490f6c, "ax", %progbits
@@ -864348,6 +866432,7 @@ text_sub_490fd4:
 
 /* VA 0x00491084, file offset 0x391084. */
 .section .text.text_sub_491084, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491084
 .type text_sub_491084, %function
 text_sub_491084:
@@ -864363,9 +866448,11 @@ text_sub_491084:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491084, . - text_sub_491084
+#endif
 
 /* VA 0x004910b0, file offset 0x3910b0. */
 .section .text.text_sub_4910b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4910b0
 .type text_sub_4910b0, %function
 text_sub_4910b0:
@@ -864381,9 +866468,11 @@ text_sub_4910b0:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4910b0, . - text_sub_4910b0
+#endif
 
 /* VA 0x0049115c, file offset 0x39115c. */
 .section .text.text_sub_49115c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49115c
 .type text_sub_49115c, %function
 text_sub_49115c:
@@ -864399,9 +866488,11 @@ text_sub_49115c:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_49115c, . - text_sub_49115c
+#endif
 
 /* VA 0x00491188, file offset 0x391188. */
 .section .text.text_sub_491188, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491188
 .type text_sub_491188, %function
 text_sub_491188:
@@ -864417,6 +866508,7 @@ text_sub_491188:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491188, . - text_sub_491188
+#endif
 
 /* VA 0x00491224, file offset 0x391224. */
 .section .text.text_sub_491224, "ax", %progbits
@@ -864460,6 +866552,7 @@ text_sub_491258:
 
 /* VA 0x004912c4, file offset 0x3912c4. */
 .section .text.text_sub_4912c4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4912c4
 .type text_sub_4912c4, %function
 text_sub_4912c4:
@@ -864475,9 +866568,11 @@ text_sub_4912c4:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4912c4, . - text_sub_4912c4
+#endif
 
 /* VA 0x004912f0, file offset 0x3912f0. */
 .section .text.text_sub_4912f0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4912f0
 .type text_sub_4912f0, %function
 text_sub_4912f0:
@@ -864493,9 +866588,11 @@ text_sub_4912f0:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4912f0, . - text_sub_4912f0
+#endif
 
 /* VA 0x0049131c, file offset 0x39131c. */
 .section .text.text_sub_49131c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49131c
 .type text_sub_49131c, %function
 text_sub_49131c:
@@ -864511,9 +866608,11 @@ text_sub_49131c:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_49131c, . - text_sub_49131c
+#endif
 
 /* VA 0x00491348, file offset 0x391348. */
 .section .text.text_sub_491348, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491348
 .type text_sub_491348, %function
 text_sub_491348:
@@ -864529,9 +866628,11 @@ text_sub_491348:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491348, . - text_sub_491348
+#endif
 
 /* VA 0x00491484, file offset 0x391484. */
 .section .text.text_sub_491484, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491484
 .type text_sub_491484, %function
 text_sub_491484:
@@ -864547,9 +866648,11 @@ text_sub_491484:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491484, . - text_sub_491484
+#endif
 
 /* VA 0x004914f4, file offset 0x3914f4. */
 .section .text.text_sub_4914f4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4914f4
 .type text_sub_4914f4, %function
 text_sub_4914f4:
@@ -864565,9 +866668,11 @@ text_sub_4914f4:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4914f4, . - text_sub_4914f4
+#endif
 
 /* VA 0x0049189c, file offset 0x39189c. */
 .section .text.text_sub_49189c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49189c
 .type text_sub_49189c, %function
 text_sub_49189c:
@@ -864583,9 +866688,11 @@ text_sub_49189c:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_49189c, . - text_sub_49189c
+#endif
 
 /* VA 0x00491930, file offset 0x391930. */
 .section .text.text_sub_491930, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491930
 .type text_sub_491930, %function
 text_sub_491930:
@@ -864601,9 +866708,11 @@ text_sub_491930:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491930, . - text_sub_491930
+#endif
 
 /* VA 0x0049195c, file offset 0x39195c. */
 .section .text.text_sub_49195c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_49195c
 .type text_sub_49195c, %function
 text_sub_49195c:
@@ -864619,9 +866728,11 @@ text_sub_49195c:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_49195c, . - text_sub_49195c
+#endif
 
 /* VA 0x00491988, file offset 0x391988. */
 .section .text.text_sub_491988, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491988
 .type text_sub_491988, %function
 text_sub_491988:
@@ -864637,9 +866748,11 @@ text_sub_491988:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491988, . - text_sub_491988
+#endif
 
 /* VA 0x004919e8, file offset 0x3919e8. */
 .section .text.text_sub_4919e8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4919e8
 .type text_sub_4919e8, %function
 text_sub_4919e8:
@@ -864655,6 +866768,7 @@ text_sub_4919e8:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_4919e8, . - text_sub_4919e8
+#endif
 
 /* VA 0x00491af8, file offset 0x391af8. */
 .section .text.text_sub_491af8, "ax", %progbits
@@ -864684,6 +866798,7 @@ text_sub_491af8:
 
 /* VA 0x00491c10, file offset 0x391c10. */
 .section .text.text_sub_491c10, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491c10
 .type text_sub_491c10, %function
 text_sub_491c10:
@@ -864699,9 +866814,11 @@ text_sub_491c10:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491c10, . - text_sub_491c10
+#endif
 
 /* VA 0x00491c78, file offset 0x391c78. */
 .section .text.text_sub_491c78, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491c78
 .type text_sub_491c78, %function
 text_sub_491c78:
@@ -864717,9 +866834,11 @@ text_sub_491c78:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491c78, . - text_sub_491c78
+#endif
 
 /* VA 0x00491ec4, file offset 0x391ec4. */
 .section .text.text_sub_491ec4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491ec4
 .type text_sub_491ec4, %function
 text_sub_491ec4:
@@ -864735,9 +866854,11 @@ text_sub_491ec4:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491ec4, . - text_sub_491ec4
+#endif
 
 /* VA 0x00491fe4, file offset 0x391fe4. */
 .section .text.text_sub_491fe4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491fe4
 .type text_sub_491fe4, %function
 text_sub_491fe4:
@@ -864753,6 +866874,7 @@ text_sub_491fe4:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491fe4, . - text_sub_491fe4
+#endif
 
 /* VA 0x0049aafc, file offset 0x39aafc. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -873662,6 +875784,7 @@ text_sub_117b78:
 
 /* VA 0x00171478, file offset 0x071478. */
 .section .text.text_sub_171478, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_171478
 .type text_sub_171478, %function
 text_sub_171478:
@@ -873669,6 +875792,7 @@ text_sub_171478:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00100000
 .size text_sub_171478, . - text_sub_171478
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x0018b518, file offset 0x08b518. */
@@ -873876,6 +876000,7 @@ text_dispatch_via_vtable_1f95ec:
 
 /* VA 0x001fb4b0, file offset 0x0fb4b0. */
 .section .text.text_sub_1fb4b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1fb4b0
 .type text_sub_1fb4b0, %function
 text_sub_1fb4b0:
@@ -873898,9 +876023,11 @@ text_sub_1fb4b0:
     .inst 0xe5900010 @ ldr	r0, [r0, #16]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_1fb4b0, . - text_sub_1fb4b0
+#endif
 
 /* VA 0x001fb4f8, file offset 0x0fb4f8. */
 .section .text.text_sub_1fb4f8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1fb4f8
 .type text_sub_1fb4f8, %function
 text_sub_1fb4f8:
@@ -873923,6 +876050,7 @@ text_sub_1fb4f8:
     .inst 0xe590000c @ ldr	r0, [r0, #12]
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_1fb4f8, . - text_sub_1fb4f8
+#endif
 
 /* VA 0x00205e58, file offset 0x105e58. */
 .section .text.text_sub_205e58, "ax", %progbits
@@ -878076,6 +880204,7 @@ text_sub_1177d4:
 
 /* VA 0x001ba194, file offset 0x0ba194. */
 .section .text.text_sub_1ba194, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1ba194
 .type text_sub_1ba194, %function
 text_sub_1ba194:
@@ -878086,6 +880215,7 @@ text_sub_1ba194:
     .inst 0x13a00000 @ movne	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_1ba194, . - text_sub_1ba194
+#endif
 
 /* VA 0x0024e36c, file offset 0x14e36c. */
 .section .text.text_sub_24e36c, "ax", %progbits
@@ -878156,6 +880286,7 @@ text_sub_279638:
 
 /* VA 0x0027d5dc, file offset 0x17d5dc. */
 .section .text.text_sub_27d5dc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_27d5dc
 .type text_sub_27d5dc, %function
 text_sub_27d5dc:
@@ -878176,6 +880307,7 @@ text_sub_27d5dc:
     .word 0x0066d75c
     .word 0xc9405001
 .size text_sub_27d5dc, . - text_sub_27d5dc
+#endif
 
 /* VA 0x0027f9d4, file offset 0x17f9d4. */
 .section .text.text_dispatch_via_vtable_27f9d4, "ax", %progbits
@@ -881921,6 +884053,7 @@ text_sub_2b6d50:
 
 /* VA 0x002b7e9c, file offset 0x1b7e9c. */
 .section .text.text_sub_2b7e9c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b7e9c
 .type text_sub_2b7e9c, %function
 text_sub_2b7e9c:
@@ -881933,6 +884066,7 @@ text_sub_2b7e9c:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x37800080
 .size text_sub_2b7e9c, . - text_sub_2b7e9c
+#endif
 
 /* VA 0x002bb608, file offset 0x1bb608. */
 .section .text.text_sub_2bb608, "ax", %progbits
@@ -882207,6 +884341,7 @@ text_sub_2c51c8:
 
 /* VA 0x002cdf60, file offset 0x1cdf60. */
 .section .text.text_sub_2cdf60, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2cdf60
 .type text_sub_2cdf60, %function
 text_sub_2cdf60:
@@ -882217,6 +884352,7 @@ text_sub_2cdf60:
     .inst 0xe1c0c1ba @ strh	ip, [r0, #26]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2cdf60, . - text_sub_2cdf60
+#endif
 
 /* VA 0x004860b8, file offset 0x3860b8. */
 .section .text.text_sub_4860b8, "ax", %progbits
@@ -884208,6 +886344,7 @@ text_sub_34030c:
 
 /* VA 0x003456a0, file offset 0x2456a0. */
 .section .text.text_sub_3456a0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3456a0
 .type text_sub_3456a0, %function
 text_sub_3456a0:
@@ -884234,9 +886371,11 @@ text_sub_3456a0:
     .inst 0xe5c40009 @ strb	r0, [r4, #9]
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_3456a0, . - text_sub_3456a0
+#endif
 
 /* VA 0x00345990, file offset 0x245990. */
 .section .text.text_sub_345990, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_345990
 .type text_sub_345990, %function
 text_sub_345990:
@@ -884263,6 +886402,7 @@ text_sub_345990:
     .inst 0xe5c40008 @ strb	r0, [r4, #8]
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_sub_345990, . - text_sub_345990
+#endif
 
 /* VA 0x00347e50, file offset 0x247e50. */
 .section .text.text_sub_347e50, "ax", %progbits
@@ -884310,6 +886450,7 @@ text_sub_347e50:
 
 /* VA 0x002a0fcc, file offset 0x1a0fcc. */
 .section .text.text_sub_2a0fcc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a0fcc
 .type text_sub_2a0fcc, %function
 text_sub_2a0fcc:
@@ -884323,6 +886464,7 @@ text_sub_2a0fcc:
     .inst 0xe5c01044 @ strb	r1, [r0, #68]	; 0x44
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2a0fcc, . - text_sub_2a0fcc
+#endif
 
 /* VA 0x002d1c18, file offset 0x1d1c18. */
 .section .text.text_sub_2d1c18, "ax", %progbits
@@ -886379,6 +888521,7 @@ text_sub_375594:
 
 /* VA 0x0037578c, file offset 0x27578c. */
 .section .text.text_sub_37578c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_37578c
 .type text_sub_37578c, %function
 text_sub_37578c:
@@ -886394,6 +888537,7 @@ text_sub_37578c:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_37578c, . - text_sub_37578c
+#endif
 
 /* VA 0x003757b8, file offset 0x2757b8. */
 .section .text.text_sub_3757b8, "ax", %progbits
@@ -886847,6 +888991,7 @@ text_sub_354994:
 
 /* VA 0x0035e498, file offset 0x25e498. */
 .section .text.text_sub_35e498, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_35e498
 .type text_sub_35e498, %function
 text_sub_35e498:
@@ -886858,6 +889003,7 @@ text_sub_35e498:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0061a798
 .size text_sub_35e498, . - text_sub_35e498
+#endif
 
 /* VA 0x0035e4ec, file offset 0x25e4ec. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -888650,6 +890796,7 @@ text_sub_378c18:
 
 /* VA 0x00378c84, file offset 0x278c84. */
 .section .text.text_sub_378c84, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_378c84
 .type text_sub_378c84, %function
 text_sub_378c84:
@@ -888663,6 +890810,7 @@ text_sub_378c84:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_378c84, . - text_sub_378c84
+#endif
 
 /* VA 0x00378ca8, file offset 0x278ca8. */
 .section .text.text_sub_378ca8, "ax", %progbits
@@ -888743,6 +890891,7 @@ text_sub_378ccc:
 
 /* VA 0x00378e38, file offset 0x278e38. */
 .section .text.text_sub_378e38, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_378e38
 .type text_sub_378e38, %function
 text_sub_378e38:
@@ -888761,9 +890910,11 @@ text_sub_378e38:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_378e38, . - text_sub_378e38
+#endif
 
 /* VA 0x00378e70, file offset 0x278e70. */
 .section .text.text_sub_378e70, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_378e70
 .type text_sub_378e70, %function
 text_sub_378e70:
@@ -888777,6 +890928,7 @@ text_sub_378e70:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_378e70, . - text_sub_378e70
+#endif
 
 /* VA 0x00378e94, file offset 0x278e94. */
 .section .text.text_sub_378e94, "ax", %progbits
@@ -889558,6 +891710,7 @@ text_sub_37a5e8:
 
 /* VA 0x0037a6a4, file offset 0x27a6a4. */
 .section .text.text_sub_37a6a4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_37a6a4
 .type text_sub_37a6a4, %function
 text_sub_37a6a4:
@@ -889591,6 +891744,7 @@ text_sub_37a6a4:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_37a6a4, . - text_sub_37a6a4
+#endif
 
 /* VA 0x0037a718, file offset 0x27a718. */
 .section .text.text_sub_37a718, "ax", %progbits
@@ -889731,6 +891885,7 @@ text_sub_37a84c:
 
 /* VA 0x0037a8c4, file offset 0x27a8c4. */
 .section .text.text_sub_37a8c4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_37a8c4
 .type text_sub_37a8c4, %function
 text_sub_37a8c4:
@@ -889762,6 +891917,7 @@ text_sub_37a8c4:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_37a8c4, . - text_sub_37a8c4
+#endif
 
 /* VA 0x0037a930, file offset 0x27a930. */
 .section .text.text_sub_37a930, "ax", %progbits
@@ -889912,6 +892068,7 @@ text_sub_37ab34:
 
 /* VA 0x0037ab74, file offset 0x27ab74. */
 .section .text.text_sub_37ab74, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_37ab74
 .type text_sub_37ab74, %function
 text_sub_37ab74:
@@ -889925,6 +892082,7 @@ text_sub_37ab74:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_37ab74, . - text_sub_37ab74
+#endif
 
 /* VA 0x0037ab98, file offset 0x27ab98. */
 .section .text.text_sub_37ab98, "ax", %progbits
@@ -890611,6 +892769,7 @@ text_sub_3873d8:
 
 /* VA 0x00387494, file offset 0x287494. */
 .section .text.text_sub_387494, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_387494
 .type text_sub_387494, %function
 text_sub_387494:
@@ -890640,6 +892799,7 @@ text_sub_387494:
     .inst 0xe8bd00f0 @ pop	{r4, r5, r6, r7}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_387494, . - text_sub_387494
+#endif
 
 /* VA 0x003943b8, file offset 0x2943b8. */
 .section .text.text_sub_3943b8, "ax", %progbits
@@ -890865,6 +893025,7 @@ text_sub_396520:
 
 /* VA 0x00396e94, file offset 0x296e94. */
 .section .text.text_sub_396e94, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_396e94
 .type text_sub_396e94, %function
 text_sub_396e94:
@@ -890880,6 +893041,7 @@ text_sub_396e94:
     .inst 0xe5c01005 @ strb	r1, [r0, #5]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_396e94, . - text_sub_396e94
+#endif
 
 /* VA 0x00397044, file offset 0x297044. */
 .section .text.text_sub_397044, "ax", %progbits
@@ -890972,6 +893134,7 @@ text_sub_1597e0:
 
 /* VA 0x002d4554, file offset 0x1d4554. */
 .section .text.text_sub_2d4554, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d4554
 .type text_sub_2d4554, %function
 text_sub_2d4554:
@@ -890984,6 +893147,7 @@ text_sub_2d4554:
     .inst 0xec800a06 @ vstmia	r0, {s0-s5}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2d4554, . - text_sub_2d4554
+#endif
 
 /* VA 0x00394428, file offset 0x294428. */
 .section .text.text_sub_394428, "ax", %progbits
@@ -891009,6 +893173,7 @@ text_sub_394428:
 
 /* VA 0x00394490, file offset 0x294490. */
 .section .text.text_sub_394490, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_394490
 .type text_sub_394490, %function
 text_sub_394490:
@@ -891032,6 +893197,7 @@ text_sub_394490:
     .inst 0xe28dd010 @ add	sp, sp, #16
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_394490, . - text_sub_394490
+#endif
 
 /* VA 0x003980cc, file offset 0x2980cc. */
 .section .text.text_sub_3980cc, "ax", %progbits
@@ -891075,6 +893241,7 @@ text_sub_3998c0:
 
 /* VA 0x00399b10, file offset 0x299b10. */
 .section .text.text_sub_399b10, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_399b10
 .type text_sub_399b10, %function
 text_sub_399b10:
@@ -891094,6 +893261,7 @@ text_sub_399b10:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_399b10, . - text_sub_399b10
+#endif
 
 /* VA 0x0039a374, file offset 0x29a374. */
 .section .text.text_sub_39a374, "ax", %progbits
@@ -929537,6 +931705,7 @@ text_sub_4a3418:
 
 /* VA 0x004a3558, file offset 0x3a3558. */
 .section .text.text_sub_4a3558, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a3558
 .type text_sub_4a3558, %function
 text_sub_4a3558:
@@ -929553,6 +931722,7 @@ text_sub_4a3558:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4a3558, . - text_sub_4a3558
+#endif
 
 /* VA 0x004a76c4, file offset 0x3a76c4. */
 .section .text.text_sub_4a76c4, "ax", %progbits
@@ -930930,6 +933100,7 @@ text_sub_30b6fc:
 
 /* VA 0x0033cb48, file offset 0x23cb48. */
 .section .text.text_sub_33cb48, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_33cb48
 .type text_sub_33cb48, %function
 text_sub_33cb48:
@@ -930948,9 +933119,11 @@ text_sub_33cb48:
     .inst 0xea000252 @ b	0x33d4c8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_33cb48, . - text_sub_33cb48
+#endif
 
 /* VA 0x0033cc3c, file offset 0x23cc3c. */
 .section .text.text_sub_33cc3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_33cc3c
 .type text_sub_33cc3c, %function
 text_sub_33cc3c:
@@ -930971,6 +933144,7 @@ text_sub_33cc3c:
     .inst 0xeaffffc1 @ b	0x33cb80
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_33cc3c, . - text_sub_33cc3c
+#endif
 
 /* VA 0x0033cc7c, file offset 0x23cc7c. */
 .section .text.text_sub_33cc7c, "ax", %progbits
@@ -932541,6 +934715,7 @@ text_sub_2c0ed0:
 
 /* VA 0x002c0ee8, file offset 0x1c0ee8. */
 .section .text.text_sub_2c0ee8, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c0ee8
 .type text_sub_2c0ee8, %function
 text_sub_2c0ee8:
@@ -932550,6 +934725,7 @@ text_sub_2c0ee8:
     .inst 0xd5900090 @ ldrle	r0, [r0, #144]	; 0x90
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2c0ee8, . - text_sub_2c0ee8
+#endif
 
 /* VA 0x002c0efc, file offset 0x1c0efc. */
 .section .text.text_sub_2c0efc, "ax", %progbits
@@ -932663,6 +934839,7 @@ text_sub_2c1340:
 
 /* VA 0x002c13bc, file offset 0x1c13bc. */
 .section .text.text_sub_2c13bc, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c13bc
 .type text_sub_2c13bc, %function
 text_sub_2c13bc:
@@ -932684,6 +934861,7 @@ text_sub_2c13bc:
     .inst 0xe580106c @ str	r1, [r0, #108]	; 0x6c
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2c13bc, . - text_sub_2c13bc
+#endif
 
 /* VA 0x002c2c7c, file offset 0x1c2c7c. */
 .section .text.text_sub_2c2c7c, "ax", %progbits
@@ -932720,6 +934898,7 @@ text_sub_2c834c:
 
 /* VA 0x002d4da4, file offset 0x1d4da4. */
 .section .text.text_sub_2d4da4, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d4da4
 .type text_sub_2d4da4, %function
 text_sub_2d4da4:
@@ -932727,6 +934906,7 @@ text_sub_2d4da4:
     .inst 0xe1c022f0 @ strd	r2, [r0, #32]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2d4da4, . - text_sub_2d4da4
+#endif
 
 /* VA 0x002d5500, file offset 0x1d5500. */
 .section .text.text_sub_2d5500, "ax", %progbits
@@ -933324,6 +935504,7 @@ text_sub_3196ac:
 
 /* VA 0x0031cc88, file offset 0x21cc88. */
 .section .text.text_sub_31cc88, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_31cc88
 .type text_sub_31cc88, %function
 text_sub_31cc88:
@@ -933345,6 +935526,7 @@ text_sub_31cc88:
     .inst 0xe28dd038 @ add	sp, sp, #56	; 0x38
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_31cc88, . - text_sub_31cc88
+#endif
 
 /* VA 0x0033cb80, file offset 0x23cb80. */
 .section .text.text_sub_33cb80, "ax", %progbits
@@ -935101,6 +937283,7 @@ thumb_sub_1006ee:
 
 /* VA 0x00100764, file offset 0x000764. */
 .section .text.thumb_sub_100764, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_sub_100764
 .type thumb_sub_100764, %function
 .thumb
@@ -935110,6 +937293,7 @@ thumb_sub_100764:
     .inst.w 0xf001f909 @ bl	0x10197c
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_sub_100764, . - thumb_sub_100764
+#endif
 
 /* VA 0x0010076c, file offset 0x00076c. */
 .section .text.thumb_sub_10076c, "ax", %progbits
@@ -935177,6 +937361,7 @@ thumb_sub_10076c:
 
 /* VA 0x001008de, file offset 0x0008de. */
 .section .text.thumb_sub_1008de, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_sub_1008de
 .type thumb_sub_1008de, %function
 .thumb
@@ -935192,6 +937377,7 @@ thumb_sub_1008de:
     .inst.n 0x2001 @ movs	r0, #1
     .inst.n 0x4770 @ bx	lr
 .size thumb_sub_1008de, . - thumb_sub_1008de
+#endif
 
 /* VA 0x001008f0, file offset 0x0008f0. */
 .section .text.thumb_sub_1008f0, "ax", %progbits
@@ -935662,6 +937848,7 @@ thumb_aeabi_vec_dtor_100f1c:
 
 /* VA 0x00100f48, file offset 0x000f48. */
 .section .text.thumb_sub_100f48, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_sub_100f48
 .type thumb_sub_100f48, %function
 .thumb
@@ -935672,6 +937859,7 @@ thumb_sub_100f48:
     .inst.n 0x6800 @ ldr	r0, [r0, #0]
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_sub_100f48, . - thumb_sub_100f48
+#endif
 
 /* VA 0x00100f52, file offset 0x000f52. */
 .section .text.thumb_sub_100f52, "ax", %progbits
@@ -935759,6 +937947,7 @@ thumb_sub_102fe8:
 
 /* VA 0x0010318c, file offset 0x00318c. */
 .section .text.thumb_rw_rw_facet_base_c_initfacet_10318c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_rw_rw_facet_base_c_initfacet_10318c
 .type thumb_rw_rw_facet_base_c_initfacet_10318c, %function
 .thumb
@@ -935766,6 +937955,7 @@ thumb_sub_102fe8:
 thumb_rw_rw_facet_base_c_initfacet_10318c:
     .inst.n 0x4770 @ bx	lr
 .size thumb_rw_rw_facet_base_c_initfacet_10318c, . - thumb_rw_rw_facet_base_c_initfacet_10318c
+#endif
 
 /* VA 0x001031cc, file offset 0x0031cc. */
 .section .text.thumb_rw_rw_locale_imp_rw_locale_imp_1031cc, "ax", %progbits
@@ -935862,6 +938052,7 @@ thumb_rw_rw_locale_imp_rw_locale_imp_1031cc:
 
 /* VA 0x00103280, file offset 0x003280. */
 .section .text.thumb_rw_rw_punct_data_char_rw_punct_data_103280, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_rw_rw_punct_data_char_rw_punct_data_103280
 .type thumb_rw_rw_punct_data_char_rw_punct_data_103280, %function
 .thumb
@@ -935873,6 +938064,7 @@ thumb_rw_rw_punct_data_char_rw_punct_data_103280:
     .inst.n 0x1f00 @ subs	r0, r0, #4
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_rw_rw_punct_data_char_rw_punct_data_103280, . - thumb_rw_rw_punct_data_char_rw_punct_data_103280
+#endif
 
 /* VA 0x0010328c, file offset 0x00328c. */
 .section .text.thumb_rw_rw_numpunct_impl_data_char_rw_numpunct_impl_data_10328c, "ax", %progbits
@@ -936217,6 +938409,7 @@ thumb_sub_100950:
 
 /* VA 0x00100f5e, file offset 0x000f5e. */
 .section .text.thumb_sub_100f5e, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_sub_100f5e
 .type thumb_sub_100f5e, %function
 .thumb
@@ -936228,6 +938421,7 @@ thumb_sub_100f5e:
     .inst.n 0x0fc0 @ lsrs	r0, r0, #31
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_sub_100f5e, . - thumb_sub_100f5e
+#endif
 
 /* VA 0x0010190c, file offset 0x00190c. */
 .section .text.thumb_sub_10190c, "ax", %progbits
@@ -936473,6 +938667,7 @@ thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_encoding_103368:
 
 /* VA 0x00103384, file offset 0x003384. */
 .section .text.thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_max_length_103384, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_max_length_103384
 .type thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_max_length_103384, %function
 .thumb
@@ -936482,9 +938677,11 @@ thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_max_length_103384:
     .inst.w 0xf1fefc59 @ bl	0x301c3c
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_max_length_103384, . - thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_max_length_103384
+#endif
 
 /* VA 0x0010338c, file offset 0x00338c. */
 .section .text.thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_always_noconv_10338c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_always_noconv_10338c
 .type thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_always_noconv_10338c, %function
 .thumb
@@ -936493,6 +938690,7 @@ thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_always_noconv_10338c:
     .inst.n 0x2000 @ movs	r0, #0
     .inst.n 0x4770 @ bx	lr
 .size thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_always_noconv_10338c, . - thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_do_always_noconv_10338c
+#endif
 
 /* VA 0x00103390, file offset 0x003390. */
 .section .text.thumb_sub_103390, "ax", %progbits
@@ -936925,6 +939123,7 @@ thumb_std_ctype_byname_char_ctype_byname_103a5c:
 
 /* VA 0x00103a68, file offset 0x003a68. */
 .section .text.thumb_std_ctype_byname_char_ctype_byname_103a68, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_ctype_byname_char_ctype_byname_103a68
 .type thumb_std_ctype_byname_char_ctype_byname_103a68, %function
 .thumb
@@ -936934,6 +939133,7 @@ thumb_std_ctype_byname_char_ctype_byname_103a68:
     .inst.w 0xf1fefccd @ bl	0x302408
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_std_ctype_byname_char_ctype_byname_103a68, . - thumb_std_ctype_byname_char_ctype_byname_103a68
+#endif
 
 /* VA 0x00103af8, file offset 0x003af8. */
 .section .text.thumb_std_rw_exception_rw_exception_103af8, "ax", %progbits
@@ -937002,6 +939202,7 @@ thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_codecvt_byname_103b34:
 
 /* VA 0x00103b3c, file offset 0x003b3c. */
 .section .text.thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_codecvt_byname_103b3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_codecvt_byname_103b3c
 .type thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_codecvt_byname_103b3c, %function
 .thumb
@@ -937009,6 +939210,7 @@ thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_codecvt_byname_103b34:
 thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_codecvt_byname_103b3c:
     .inst.n 0x4770 @ bx	lr
 .size thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_codecvt_byname_103b3c, . - thumb_std_codecvt_byname_wchar_t_char_std_mbstate_t_codecvt_byname_103b3c
+#endif
 
 /* VA 0x00103b3e, file offset 0x003b3e. */
 .section .text.thumb_std_collate_byname_char_collate_byname_103b3e, "ax", %progbits
@@ -937065,6 +939267,7 @@ thumb_std_rw_open_cat_data_rw_open_cat_data_103b64:
 
 /* VA 0x00103b7e, file offset 0x003b7e. */
 .section .text.thumb_std_rw_open_cat_data_rw_open_cat_data_103b7e, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_rw_open_cat_data_rw_open_cat_data_103b7e
 .type thumb_std_rw_open_cat_data_rw_open_cat_data_103b7e, %function
 .thumb
@@ -937076,6 +939279,7 @@ thumb_std_rw_open_cat_data_rw_open_cat_data_103b7e:
     .inst.n 0x1f00 @ subs	r0, r0, #4
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_std_rw_open_cat_data_rw_open_cat_data_103b7e, . - thumb_std_rw_open_cat_data_rw_open_cat_data_103b7e
+#endif
 
 /* VA 0x00103b8a, file offset 0x003b8a. */
 .section .text.thumb_sub_103b8a, "ax", %progbits
@@ -937290,6 +939494,7 @@ thumb_std_locale_facet_facet_103d04:
 
 /* VA 0x00103d0c, file offset 0x003d0c. */
 .section .text.thumb_std_locale_facet_facet_103d0c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_locale_facet_facet_103d0c
 .type thumb_std_locale_facet_facet_103d0c, %function
 .thumb
@@ -937297,6 +939502,7 @@ thumb_std_locale_facet_facet_103d04:
 thumb_std_locale_facet_facet_103d0c:
     .inst.n 0x4770 @ bx	lr
 .size thumb_std_locale_facet_facet_103d0c, . - thumb_std_locale_facet_facet_103d0c
+#endif
 
 /* VA 0x00103d0e, file offset 0x003d0e. */
 .section .text.thumb_std_locale_locale_103d0e, "ax", %progbits
@@ -937639,6 +939845,7 @@ thumb_std_collate_char_collate_103d40:
 
 /* VA 0x00103d48, file offset 0x003d48. */
 .section .text.thumb_std_collate_char_collate_103d48, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_collate_char_collate_103d48
 .type thumb_std_collate_char_collate_103d48, %function
 .thumb
@@ -937646,6 +939853,7 @@ thumb_std_collate_char_collate_103d40:
 thumb_std_collate_char_collate_103d48:
     .inst.n 0x4770 @ bx	lr
 .size thumb_std_collate_char_collate_103d48, . - thumb_std_collate_char_collate_103d48
+#endif
 
 /* VA 0x00103d4a, file offset 0x003d4a. */
 .section .text.thumb_std_messages_char_messages_103d4a, "ax", %progbits
@@ -937705,6 +939913,7 @@ thumb_std_numpunct_char_numpunct_103d70:
 
 /* VA 0x00103d80, file offset 0x003d80. */
 .section .text.thumb_sub_103d80, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_sub_103d80
 .type thumb_sub_103d80, %function
 .thumb
@@ -937717,9 +939926,11 @@ thumb_sub_103d80:
     .hword 0xf764 @ data
     .hword 0x0061 @ data
 .size thumb_sub_103d80, . - thumb_sub_103d80
+#endif
 
 /* VA 0x00103d9a, file offset 0x003d9a. */
 .section .text.thumb_operator_delete_103d9a, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_operator_delete_103d9a
 .type thumb_operator_delete_103d9a, %function
 .thumb
@@ -937727,6 +939938,7 @@ thumb_sub_103d80:
 thumb_operator_delete_103d9a:
     .inst.n 0x4770 @ bx	lr
 .size thumb_operator_delete_103d9a, . - thumb_operator_delete_103d9a
+#endif
 
 /* VA 0x00103d9c, file offset 0x003d9c. */
 .thumb
@@ -937761,6 +939973,7 @@ thumb_sub_103e44:
 
 /* VA 0x00103e60, file offset 0x003e60. */
 .section .text.thumb_cxa_guard_release_103e60, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_cxa_guard_release_103e60
 .type thumb_cxa_guard_release_103e60, %function
 .thumb
@@ -937768,9 +939981,11 @@ thumb_sub_103e44:
 thumb_cxa_guard_release_103e60:
     .inst.n 0x4770 @ bx	lr
 .size thumb_cxa_guard_release_103e60, . - thumb_cxa_guard_release_103e60
+#endif
 
 /* VA 0x00103e62, file offset 0x003e62. */
 .section .text.thumb_cxa_pure_virtual_103e62, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_cxa_pure_virtual_103e62
 .type thumb_cxa_pure_virtual_103e62, %function
 .thumb
@@ -937781,6 +939996,7 @@ thumb_cxa_pure_virtual_103e62:
     .inst.w 0xf7fdff33 @ bl	0x101cd0
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_cxa_pure_virtual_103e62, . - thumb_cxa_pure_virtual_103e62
+#endif
 
 /* VA 0x00103f00, file offset 0x003f00. */
 .section .text.thumb_rw_rw_facet_maker_std_ctype_char_c_maker_func_103f00, "ax", %progbits
@@ -938185,6 +940401,7 @@ thumb_std_messages_char_do_close_10417a:
 
 /* VA 0x00104184, file offset 0x004184. */
 .section .text.thumb_std_numpunct_char_do_grouping_104184, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_numpunct_char_do_grouping_104184
 .type thumb_std_numpunct_char_do_grouping_104184, %function
 .thumb
@@ -938195,9 +940412,11 @@ thumb_std_numpunct_char_do_grouping_104184:
     .inst.w 0xf1fdfb9e @ bl	0x3018c8
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_std_numpunct_char_do_grouping_104184, . - thumb_std_numpunct_char_do_grouping_104184
+#endif
 
 /* VA 0x0010418e, file offset 0x00418e. */
 .section .text.thumb_std_numpunct_char_do_truename_10418e, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_numpunct_char_do_truename_10418e
 .type thumb_std_numpunct_char_do_truename_10418e, %function
 .thumb
@@ -938208,9 +940427,11 @@ thumb_std_numpunct_char_do_truename_10418e:
     .inst.w 0xf1fdfb99 @ bl	0x3018c8
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_std_numpunct_char_do_truename_10418e, . - thumb_std_numpunct_char_do_truename_10418e
+#endif
 
 /* VA 0x00104198, file offset 0x004198. */
 .section .text.thumb_std_numpunct_char_do_falsename_104198, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_numpunct_char_do_falsename_104198
 .type thumb_std_numpunct_char_do_falsename_104198, %function
 .thumb
@@ -938221,6 +940442,7 @@ thumb_std_numpunct_char_do_falsename_104198:
     .inst.w 0xf1fdfb94 @ bl	0x3018c8
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_std_numpunct_char_do_falsename_104198, . - thumb_std_numpunct_char_do_falsename_104198
+#endif
 
 /* VA 0x001041a2, file offset 0x0041a2. */
 .section .text.thumb_std_numpunct_char_do_decimal_point_1041a2, "ax", %progbits
@@ -938250,6 +940472,7 @@ thumb_std_numpunct_char_do_thousands_sep_1041a6:
 
 /* VA 0x001041aa, file offset 0x0041aa. */
 .section .text.thumb_std_allocator_rw_string_ref_char_std_char_traits_char_std_allocator_char_allocator_char_1041aa, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_allocator_rw_string_ref_char_std_char_traits_char_std_allocator_char_allocator_char_1041aa
 .type thumb_std_allocator_rw_string_ref_char_std_char_traits_char_std_allocator_char_allocator_char_1041aa, %function
 .thumb
@@ -938257,9 +940480,11 @@ thumb_std_numpunct_char_do_thousands_sep_1041a6:
 thumb_std_allocator_rw_string_ref_char_std_char_traits_char_std_allocator_char_allocator_char_1041aa:
     .inst.n 0x4770 @ bx	lr
 .size thumb_std_allocator_rw_string_ref_char_std_char_traits_char_std_allocator_char_allocator_char_1041aa, . - thumb_std_allocator_rw_string_ref_char_std_char_traits_char_std_allocator_char_allocator_char_1041aa
+#endif
 
 /* VA 0x001041ac, file offset 0x0041ac. */
 .section .text.thumb_std_allocator_char_allocator_1041ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_allocator_char_allocator_1041ac
 .type thumb_std_allocator_char_allocator_1041ac, %function
 .thumb
@@ -938267,9 +940492,11 @@ thumb_std_allocator_rw_string_ref_char_std_char_traits_char_std_allocator_char_a
 thumb_std_allocator_char_allocator_1041ac:
     .inst.n 0x4770 @ bx	lr
 .size thumb_std_allocator_char_allocator_1041ac, . - thumb_std_allocator_char_allocator_1041ac
+#endif
 
 /* VA 0x001041ae, file offset 0x0041ae. */
 .section .text.thumb_std_allocator_char_allocator_1041ae, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_allocator_char_allocator_1041ae
 .type thumb_std_allocator_char_allocator_1041ae, %function
 .thumb
@@ -938277,6 +940504,7 @@ thumb_std_allocator_char_allocator_1041ac:
 thumb_std_allocator_char_allocator_1041ae:
     .inst.n 0x4770 @ bx	lr
 .size thumb_std_allocator_char_allocator_1041ae, . - thumb_std_allocator_char_allocator_1041ae
+#endif
 
 /* VA 0x00101cd0, file offset 0x001cd0. */
 .section .text.thumb_sub_101cd0, "ax", %progbits
@@ -938819,6 +941047,7 @@ thumb_printf_pre_padding_2fe350:
 
 /* VA 0x002fe6b0, file offset 0x1fe6b0. */
 .section .text.thumb_is_digit_2fe6b0, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_is_digit_2fe6b0
 .type thumb_is_digit_2fe6b0, %function
 .thumb
@@ -938832,6 +941061,7 @@ thumb_is_digit_2fe6b0:
     .inst.n 0x2000 @ movs	r0, #0
     .inst.n 0x4770 @ bx	lr
 .size thumb_is_digit_2fe6b0, . - thumb_is_digit_2fe6b0
+#endif
 
 /* VA 0x002fe77c, file offset 0x1fe77c. */
 .section .text.thumb_sub_2fe77c, "ax", %progbits
@@ -939102,6 +941332,7 @@ thumb_sub_301820:
 
 /* VA 0x00301888, file offset 0x201888. */
 .section .text.thumb_sub_301888, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_sub_301888
 .type thumb_sub_301888, %function
 .thumb
@@ -939111,6 +941342,7 @@ thumb_sub_301888:
     .inst.w 0xf7ffffb1 @ bl	0x3017f0
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_sub_301888, . - thumb_sub_301888
+#endif
 
 /* VA 0x00301890, file offset 0x201890. */
 .section .text.thumb_std_basic_string_char_std_char_traits_char_std_allocator_char_basic_string_301890, "ax", %progbits
@@ -939270,6 +941502,7 @@ thumb_std_basic_string_char_std_char_traits_char_std_allocator_char_operator_301
 
 /* VA 0x00301a78, file offset 0x201a78. */
 .section .text.thumb_aeabi_vec_delete_301a78, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_aeabi_vec_delete_301a78
 .type thumb_aeabi_vec_delete_301a78, %function
 .thumb
@@ -939280,9 +941513,11 @@ thumb_aeabi_vec_delete_301a78:
     .inst.w 0xf056e92c @ blx	0x357cd8
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_aeabi_vec_delete_301a78, . - thumb_aeabi_vec_delete_301a78
+#endif
 
 /* VA 0x00301c3c, file offset 0x201c3c. */
 .section .text.thumb_sub_301c3c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_sub_301c3c
 .type thumb_sub_301c3c, %function
 .thumb
@@ -939303,6 +941538,7 @@ thumb_sub_301c3c:
     .inst.n 0x6880 @ ldr	r0, [r0, #8]
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_sub_301c3c, . - thumb_sub_301c3c
+#endif
 
 /* VA 0x00301f98, file offset 0x201f98. */
 .section .text.thumb_sub_301f98, "ax", %progbits
@@ -939534,6 +941770,7 @@ thumb_sub_302164:
 
 /* VA 0x003021ac, file offset 0x2021ac. */
 .section .text.thumb_std_ctype_char_is_3021ac, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_std_ctype_char_is_3021ac
 .type thumb_std_ctype_char_is_3021ac, %function
 .thumb
@@ -939547,6 +941784,7 @@ thumb_std_ctype_char_is_3021ac:
     .inst.n 0x2001 @ movs	r0, #1
     .inst.n 0x4770 @ bx	lr
 .size thumb_std_ctype_char_is_3021ac, . - thumb_std_ctype_char_is_3021ac
+#endif
 
 /* VA 0x003021ba, file offset 0x2021ba. */
 .section .text.thumb_rw_rw_locale_vector_rw_rw_facet_base_resize_3021ba, "ax", %progbits
@@ -941339,6 +943577,7 @@ text_netlib_error_nijinetworkerrormanager_commonnetworkerrorhandling_3df58c:
 /* VA 0x003e05dc, file offset 0x2e05dc. */
 .section .text.text_netlib_delivery_deliverymanager_preparefinalize_3e05dc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netlib_delivery_deliverymanager_preparefinalize_3e05dc
 .type text_netlib_delivery_deliverymanager_preparefinalize_3e05dc, %function
 text_netlib_delivery_deliverymanager_preparefinalize_3e05dc:
@@ -941376,6 +943615,7 @@ text_netlib_delivery_deliverymanager_preparefinalize_3e05dc:
     .inst 0x1affffee @ bne	0x3e0618
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_netlib_delivery_deliverymanager_preparefinalize_3e05dc, . - text_netlib_delivery_deliverymanager_preparefinalize_3e05dc
+#endif
 
 /* VA 0x00480dbc, file offset 0x380dbc. */
 .section .text.text_dispatch_via_vtable_480dbc, "ax", %progbits
@@ -942057,6 +944297,7 @@ text_app_tool_cursorcontroller_moveto_2f323c:
 /* VA 0x002f8d9c, file offset 0x1f8d9c. */
 .section .text.text_app_tool_commonmessageobject_update_2f8d9c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_commonmessageobject_update_2f8d9c
 .type text_app_tool_commonmessageobject_update_2f8d9c, %function
 text_app_tool_commonmessageobject_update_2f8d9c:
@@ -942083,6 +944324,7 @@ text_app_tool_commonmessageobject_update_2f8d9c:
     .inst 0xe12fff11 @ bx	r1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_tool_commonmessageobject_update_2f8d9c, . - text_app_tool_commonmessageobject_update_2f8d9c
+#endif
 
 /* VA 0x002f9200, file offset 0x1f9200. */
 .section .text.text_dispatch_via_vtable_2f9200, "ax", %progbits
@@ -943227,6 +945469,7 @@ text_print_gettagparam_354130:
 /* VA 0x003543ec, file offset 0x2543ec. */
 .section .text.text_savedata_gtsdata_getwantpokename_3543ec, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_gtsdata_getwantpokename_3543ec
 .type text_savedata_gtsdata_getwantpokename_3543ec, %function
 text_savedata_gtsdata_getwantpokename_3543ec:
@@ -943236,6 +945479,7 @@ text_savedata_gtsdata_getwantpokename_3543ec:
     .inst 0xe1a00002 @ mov	r0, r2
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_savedata_gtsdata_getwantpokename_3543ec, . - text_savedata_gtsdata_getwantpokename_3543ec
+#endif
 
 /* VA 0x002fe39e, file offset 0x1fe39e. */
 .section .text.thumb_sub_2fe39e, "ax", %progbits
@@ -973958,6 +976202,7 @@ text_sub_3d2920:
 /* VA 0x003d8220, file offset 0x2d8220. */
 .section .text.text_sub_3d8220, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3d8220
 .type text_sub_3d8220, %function
 text_sub_3d8220:
@@ -973975,6 +976220,7 @@ text_sub_3d8220:
     .inst 0xe28dd01c @ add	sp, sp, #28
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_3d8220, . - text_sub_3d8220
+#endif
 
 /* VA 0x003e2fe0, file offset 0x2e2fe0. */
 .section .text.text_sub_3e2fe0, "ax", %progbits
@@ -974211,6 +976457,7 @@ text_sub_443eb8:
 /* VA 0x0045ddd4, file offset 0x35ddd4. */
 .section .text.text_sub_45ddd4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_45ddd4
 .type text_sub_45ddd4, %function
 text_sub_45ddd4:
@@ -974222,6 +976469,7 @@ text_sub_45ddd4:
     .inst 0xeafa808d @ b	0x2fe024
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_45ddd4, . - text_sub_45ddd4
+#endif
 
 /* VA 0x00105570, file offset 0x005570. */
 .section .text.text_sub_105570, "ax", %progbits
@@ -975272,6 +977520,7 @@ text_sub_27cdf8:
 /* VA 0x002d7a9c, file offset 0x1d7a9c. */
 .section .text.text_sub_2d7a9c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d7a9c
 .type text_sub_2d7a9c, %function
 text_sub_2d7a9c:
@@ -975283,6 +977532,7 @@ text_sub_2d7a9c:
     .inst 0xe5c02040 @ strb	r2, [r0, #64]	; 0x40
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2d7a9c, . - text_sub_2d7a9c
+#endif
 
 /* VA 0x00312458, file offset 0x212458. */
 .section .text.text_sub_312458, "ax", %progbits
@@ -975319,6 +977569,7 @@ text_sub_312458:
 /* VA 0x0047983c, file offset 0x37983c. */
 .section .text.text_sub_47983c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_47983c
 .type text_sub_47983c, %function
 text_sub_47983c:
@@ -975329,6 +977580,7 @@ text_sub_47983c:
     .inst 0xe28ddf41 @ add	sp, sp, #260	; 0x104
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_47983c, . - text_sub_47983c
+#endif
 
 /* VA 0x00354a98, file offset 0x254a98. */
 .section .text.text_sub_354a98, "ax", %progbits
@@ -1008752,6 +1011004,7 @@ text_sub_3b6200:
 /* VA 0x003b6390, file offset 0x2b6390. */
 .section .text.text_sub_3b6390, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b6390
 .type text_sub_3b6390, %function
 text_sub_3b6390:
@@ -1008766,10 +1011019,12 @@ text_sub_3b6390:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3b6390, . - text_sub_3b6390
+#endif
 
 /* VA 0x003b63b8, file offset 0x2b63b8. */
 .section .text.text_sub_3b63b8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b63b8
 .type text_sub_3b63b8, %function
 text_sub_3b63b8:
@@ -1008783,6 +1011038,7 @@ text_sub_3b63b8:
     .inst 0xe49d4004 @ pop	{r4}		; (ldr r4, [sp], #4)
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_3b63b8, . - text_sub_3b63b8
+#endif
 
 /* VA 0x003b90cc, file offset 0x2b90cc. */
 .section .text.text_sub_3b90cc, "ax", %progbits
@@ -1009319,6 +1011575,7 @@ text_sub_176b7c:
 /* VA 0x0017ac78, file offset 0x07ac78. */
 .section .text.text_sub_17ac78, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17ac78
 .type text_sub_17ac78, %function
 text_sub_17ac78:
@@ -1009333,6 +1011590,7 @@ text_sub_17ac78:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005adc78
 .size text_sub_17ac78, . - text_sub_17ac78
+#endif
 
 /* VA 0x0017d8c0, file offset 0x07d8c0. */
 .section .text.text_sub_17d8c0, "ax", %progbits
@@ -1009371,6 +1011629,7 @@ text_sub_19b2b0:
 /* VA 0x001b62c8, file offset 0x0b62c8. */
 .section .text.text_sub_1b62c8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1b62c8
 .type text_sub_1b62c8, %function
 text_sub_1b62c8:
@@ -1009388,6 +1011647,7 @@ text_sub_1b62c8:
     .inst 0xe580100c @ str	r1, [r0, #12]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_1b62c8, . - text_sub_1b62c8
+#endif
 
 /* VA 0x001f6f1c, file offset 0x0f6f1c. */
 .arm
@@ -1009513,6 +1011773,7 @@ text_sub_2406e4:
 /* VA 0x00240700, file offset 0x140700. */
 .section .text.text_sub_240700, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_240700
 .type text_sub_240700, %function
 text_sub_240700:
@@ -1009521,10 +1011782,12 @@ text_sub_240700:
     .inst 0xe1c020f0 @ strd	r2, [r0]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_240700, . - text_sub_240700
+#endif
 
 /* VA 0x00240710, file offset 0x140710. */
 .section .text.text_sub_240710, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_240710
 .type text_sub_240710, %function
 text_sub_240710:
@@ -1009533,6 +1011796,7 @@ text_sub_240710:
     .inst 0xe1c020f0 @ strd	r2, [r0]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_240710, . - text_sub_240710
+#endif
 
 /* VA 0x001765b0, file offset 0x0765b0. */
 .section .text.text_sub_1765b0, "ax", %progbits
@@ -1012215,6 +1014479,7 @@ text_sub_466fe0:
 /* VA 0x0048e5d8, file offset 0x38e5d8. */
 .section .text.text_sub_48e5d8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48e5d8
 .type text_sub_48e5d8, %function
 text_sub_48e5d8:
@@ -1012225,6 +1014490,7 @@ text_sub_48e5d8:
     .inst 0x13a00000 @ movne	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_48e5d8, . - text_sub_48e5d8
+#endif
 
 /* VA 0x0013b120, file offset 0x03b120. */
 .arm
@@ -1015063,6 +1017329,7 @@ text_dispatch_via_vtable_1cb358:
 /* VA 0x001cb3bc, file offset 0x0cb3bc. */
 .section .text.text_dispatch_via_vtable_1cb3bc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_1cb3bc
 .type text_dispatch_via_vtable_1cb3bc, %function
 text_dispatch_via_vtable_1cb3bc:
@@ -1015090,10 +1017357,12 @@ text_dispatch_via_vtable_1cb3bc:
     .inst 0xe8bd41f0 @ pop	{r4, r5, r6, r7, r8, lr}
     .inst 0xe12fff11 @ bx	r1
 .size text_dispatch_via_vtable_1cb3bc, . - text_dispatch_via_vtable_1cb3bc
+#endif
 
 /* VA 0x001cb854, file offset 0x0cb854. */
 .section .text.text_dispatch_via_vtable_1cb854, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_1cb854
 .type text_dispatch_via_vtable_1cb854, %function
 text_dispatch_via_vtable_1cb854:
@@ -1015121,6 +1017390,7 @@ text_dispatch_via_vtable_1cb854:
     .inst 0xe8bd41f0 @ pop	{r4, r5, r6, r7, r8, lr}
     .inst 0xe12fff11 @ bx	r1
 .size text_dispatch_via_vtable_1cb854, . - text_dispatch_via_vtable_1cb854
+#endif
 
 /* VA 0x001cb8b0, file offset 0x0cb8b0. */
 .section .text.text_dispatch_via_vtable_1cb8b0, "ax", %progbits
@@ -1017597,6 +1019867,7 @@ text_dispatch_via_vtable_2a127c:
 /* VA 0x002b1964, file offset 0x1b1964. */
 .section .text.text_dispatch_via_vtable_2b1964, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_2b1964
 .type text_dispatch_via_vtable_2b1964, %function
 text_dispatch_via_vtable_2b1964:
@@ -1017613,6 +1019884,7 @@ text_dispatch_via_vtable_2b1964:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff11 @ bx	r1
 .size text_dispatch_via_vtable_2b1964, . - text_dispatch_via_vtable_2b1964
+#endif
 
 /* VA 0x002b4b68, file offset 0x1b4b68. */
 .section .text.text_dispatch_via_vtable_2b4b68, "ax", %progbits
@@ -1017882,6 +1020154,7 @@ text_dispatch_via_vtable_2d1a24:
 /* VA 0x002e1b2c, file offset 0x1e1b2c. */
 .section .text.text_dispatch_via_vtable_2e1b2c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_2e1b2c
 .type text_dispatch_via_vtable_2e1b2c, %function
 text_dispatch_via_vtable_2e1b2c:
@@ -1017909,6 +1020182,7 @@ text_dispatch_via_vtable_2e1b2c:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xe12fff11 @ bx	r1
 .size text_dispatch_via_vtable_2e1b2c, . - text_dispatch_via_vtable_2e1b2c
+#endif
 
 /* VA 0x002f5230, file offset 0x1f5230. */
 .section .text.text_dispatch_via_vtable_2f5230, "ax", %progbits
@@ -1018079,6 +1020353,7 @@ text_dispatch_via_vtable_2f5230:
 /* VA 0x0031da7c, file offset 0x21da7c. */
 .section .text.text_pml_pokepara_coreparam_copyfrom_31da7c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_pml_pokepara_coreparam_copyfrom_31da7c
 .type text_pml_pokepara_coreparam_copyfrom_31da7c, %function
 text_pml_pokepara_coreparam_copyfrom_31da7c:
@@ -1018096,6 +1020371,7 @@ text_pml_pokepara_coreparam_copyfrom_31da7c:
     .inst 0xe12fff12 @ bx	r2
     .word 0x00673394
 .size text_pml_pokepara_coreparam_copyfrom_31da7c, . - text_pml_pokepara_coreparam_copyfrom_31da7c
+#endif
 
 /* VA 0x0032723c, file offset 0x22723c. */
 .section .text.text_gfl2_renderingengine_scenegraph_instance_lightsetnode_addlight_32723c, "ax", %progbits
@@ -1019237,6 +1021513,7 @@ text_dispatch_via_vtable_3704cc:
 /* VA 0x00370b44, file offset 0x270b44. */
 .section .text.text_dispatch_via_vtable_370b44, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_370b44
 .type text_dispatch_via_vtable_370b44, %function
 text_dispatch_via_vtable_370b44:
@@ -1019264,6 +1021541,7 @@ text_dispatch_via_vtable_370b44:
     .inst 0xe12fff13 @ bx	r3
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_dispatch_via_vtable_370b44, . - text_dispatch_via_vtable_370b44
+#endif
 
 /* VA 0x00370e0c, file offset 0x270e0c. */
 .section .text.text_dispatch_via_vtable_370e0c, "ax", %progbits
@@ -1019314,6 +1021592,7 @@ text_dispatch_via_vtable_371a80:
 /* VA 0x0038575c, file offset 0x28575c. */
 .section .text.text_field_fieldsodateya_poketakeback_38575c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_fieldsodateya_poketakeback_38575c
 .type text_field_fieldsodateya_poketakeback_38575c, %function
 text_field_fieldsodateya_poketakeback_38575c:
@@ -1019359,6 +1021638,7 @@ text_field_fieldsodateya_poketakeback_38575c:
     .inst 0xe12fff11 @ bx	r1
     .inst 0xe8bd81f0 @ pop	{r4, r5, r6, r7, r8, pc}
 .size text_field_fieldsodateya_poketakeback_38575c, . - text_field_fieldsodateya_poketakeback_38575c
+#endif
 
 /* VA 0x00385964, file offset 0x285964. */
 .section .text.text_field_fieldsodateya_pokenamewordset_385964, "ax", %progbits
@@ -1019663,6 +1021943,7 @@ text_dispatch_via_vtable_3e4df0:
 /* VA 0x003ece18, file offset 0x2ece18. */
 .section .text.text_dispatch_via_vtable_3ece18, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_3ece18
 .type text_dispatch_via_vtable_3ece18, %function
 text_dispatch_via_vtable_3ece18:
@@ -1019687,6 +1021968,7 @@ text_dispatch_via_vtable_3ece18:
     .inst 0xe8bd41f0 @ pop	{r4, r5, r6, r7, r8, lr}
     .inst 0xe12fff1c @ bx	ip
 .size text_dispatch_via_vtable_3ece18, . - text_dispatch_via_vtable_3ece18
+#endif
 
 /* VA 0x003f04e0, file offset 0x2f04e0. */
 .section .text.text_dispatch_via_vtable_3f04e0, "ax", %progbits
@@ -1020111,6 +1022393,7 @@ text_dispatch_via_vtable_42bb88:
 /* VA 0x0042c814, file offset 0x32c814. */
 .section .text.text_dispatch_via_vtable_42c814, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_42c814
 .type text_dispatch_via_vtable_42c814, %function
 text_dispatch_via_vtable_42c814:
@@ -1020134,6 +1022417,7 @@ text_dispatch_via_vtable_42c814:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff11 @ bx	r1
 .size text_dispatch_via_vtable_42c814, . - text_dispatch_via_vtable_42c814
+#endif
 
 /* VA 0x0042cef8, file offset 0x32cef8. */
 .section .text.text_poketool_personalsort_getsortedmonsno_42cef8, "ax", %progbits
@@ -1020294,6 +1022578,7 @@ text_dispatch_via_vtable_432024:
 /* VA 0x00432730, file offset 0x332730. */
 .section .text.text_dispatch_via_vtable_432730, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_432730
 .type text_dispatch_via_vtable_432730, %function
 text_dispatch_via_vtable_432730:
@@ -1020313,6 +1022598,7 @@ text_dispatch_via_vtable_432730:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0000129c
 .size text_dispatch_via_vtable_432730, . - text_dispatch_via_vtable_432730
+#endif
 
 /* VA 0x0043544c, file offset 0x33544c. */
 .section .text.text_dispatch_via_vtable_43544c, "ax", %progbits
@@ -1020580,6 +1022866,7 @@ text_savedata_resortsave_resultboxhotspa_43857c:
 /* VA 0x004442a8, file offset 0x3442a8. */
 .section .text.text_dispatch_via_vtable_4442a8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_4442a8
 .type text_dispatch_via_vtable_4442a8, %function
 text_dispatch_via_vtable_4442a8:
@@ -1020605,6 +1022892,7 @@ text_dispatch_via_vtable_4442a8:
     .inst 0xe12fff12 @ bx	r2
     .word 0x000699d4
 .size text_dispatch_via_vtable_4442a8, . - text_dispatch_via_vtable_4442a8
+#endif
 
 /* VA 0x00499710, file offset 0x399710. */
 .section .text.text_gfl2_lyt_lytres_gettexture_499710, "ax", %progbits
@@ -1022613,6 +1024901,7 @@ text_app_tool_itemicon_isfileclose_306874:
 /* VA 0x00314a70, file offset 0x214a70. */
 .section .text.text_sub_314a70, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_314a70
 .type text_sub_314a70, %function
 text_sub_314a70:
@@ -1022622,6 +1024911,7 @@ text_sub_314a70:
     .inst 0xe1a00003 @ mov	r0, r3
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_314a70, . - text_sub_314a70
+#endif
 
 /* VA 0x00335964, file offset 0x235964. */
 .section .text.text_sub_335964, "ax", %progbits
@@ -1022690,12 +1024980,14 @@ text_gfl2_heap_manager_deleteheap_358200:
 /* VA 0x003acad0, file offset 0x2acad0. */
 .section .text.text_field_fieldsound_changebgmvolume_3acad0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_fieldsound_changebgmvolume_3acad0
 .type text_field_fieldsound_changebgmvolume_3acad0, %function
 text_field_fieldsound_changebgmvolume_3acad0:
     .inst 0xe1a00001 @ mov	r0, r1
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_field_fieldsound_changebgmvolume_3acad0, . - text_field_fieldsound_changebgmvolume_3acad0
+#endif
 
 /* VA 0x003ad730, file offset 0x2ad730. */
 .section .text.text_field_fieldsound_startbattlebgm_3ad730, "ax", %progbits
@@ -1023033,12 +1025325,14 @@ text_sub_117618:
 /* VA 0x00223c9c, file offset 0x123c9c. */
 .section .text.text_sub_223c9c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_223c9c
 .type text_sub_223c9c, %function
 text_sub_223c9c:
     .inst 0xe2400068 @ sub	r0, r0, #104	; 0x68
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_223c9c, . - text_sub_223c9c
+#endif
 
 /* VA 0x00287f58, file offset 0x187f58. */
 .section .text.text_sub_287f58, "ax", %progbits
@@ -1032520,6 +1034814,7 @@ text_dispatch_via_callback_16023c:
 /* VA 0x00169234, file offset 0x069234. */
 .section .text.text_dispatch_via_callback_169234, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_169234
 .type text_dispatch_via_callback_169234, %function
 text_dispatch_via_callback_169234:
@@ -1032535,6 +1034830,7 @@ text_dispatch_via_callback_169234:
     .inst 0xe12fff1e @ bx	lr
     .word 0xe0e046bc
 .size text_dispatch_via_callback_169234, . - text_dispatch_via_callback_169234
+#endif
 
 /* VA 0x00169260, file offset 0x069260. */
 .section .text.text_dispatch_via_callback_169260, "ax", %progbits
@@ -1032557,6 +1034853,7 @@ text_dispatch_via_callback_169260:
 /* VA 0x001694f4, file offset 0x0694f4. */
 .section .text.text_dispatch_via_callback_1694f4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_1694f4
 .type text_dispatch_via_callback_1694f4, %function
 text_dispatch_via_callback_1694f4:
@@ -1032569,6 +1034866,7 @@ text_dispatch_via_callback_1694f4:
     .inst 0xe12fff1e @ bx	lr
     .word 0xe0e046bc
 .size text_dispatch_via_callback_1694f4, . - text_dispatch_via_callback_1694f4
+#endif
 
 /* VA 0x00473bd0, file offset 0x373bd0. */
 .section .text.text_dispatch_via_callback_473bd0, "ax", %progbits
@@ -1032921,6 +1035219,7 @@ text_dispatch_via_callback_145bd4:
 /* VA 0x00145d44, file offset 0x045d44. */
 .section .text.text_dispatch_via_callback_145d44, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_145d44
 .type text_dispatch_via_callback_145d44, %function
 text_dispatch_via_callback_145d44:
@@ -1032941,10 +1035240,12 @@ text_dispatch_via_callback_145d44:
     .word 0x0000271f
     .word 0x0000271b
 .size text_dispatch_via_callback_145d44, . - text_dispatch_via_callback_145d44
+#endif
 
 /* VA 0x00145dd0, file offset 0x045dd0. */
 .section .text.text_dispatch_via_callback_145dd0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_145dd0
 .type text_dispatch_via_callback_145dd0, %function
 text_dispatch_via_callback_145dd0:
@@ -1032965,10 +1035266,12 @@ text_dispatch_via_callback_145dd0:
     .word 0x0000271f
     .word 0x0000271b
 .size text_dispatch_via_callback_145dd0, . - text_dispatch_via_callback_145dd0
+#endif
 
 /* VA 0x00145e10, file offset 0x045e10. */
 .section .text.text_dispatch_via_callback_145e10, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_145e10
 .type text_dispatch_via_callback_145e10, %function
 text_dispatch_via_callback_145e10:
@@ -1032989,6 +1035292,7 @@ text_dispatch_via_callback_145e10:
     .word 0x0000271f
     .word 0x0000271b
 .size text_dispatch_via_callback_145e10, . - text_dispatch_via_callback_145e10
+#endif
 
 /* VA 0x00145e50, file offset 0x045e50. */
 .section .text.text_dispatch_via_callback_145e50, "ax", %progbits
@@ -1033019,6 +1035323,7 @@ text_dispatch_via_callback_145e50:
 /* VA 0x00145e90, file offset 0x045e90. */
 .section .text.text_dispatch_via_callback_145e90, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_145e90
 .type text_dispatch_via_callback_145e90, %function
 text_dispatch_via_callback_145e90:
@@ -1033039,6 +1035344,7 @@ text_dispatch_via_callback_145e90:
     .word 0x0000271f
     .word 0x0000271b
 .size text_dispatch_via_callback_145e90, . - text_dispatch_via_callback_145e90
+#endif
 
 /* VA 0x00145ed0, file offset 0x045ed0. */
 .section .text.text_dispatch_via_callback_145ed0, "ax", %progbits
@@ -1033093,6 +1035399,7 @@ text_dispatch_via_callback_1460ac:
 /* VA 0x00146140, file offset 0x046140. */
 .section .text.text_dispatch_via_callback_146140, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_146140
 .type text_dispatch_via_callback_146140, %function
 text_dispatch_via_callback_146140:
@@ -1033113,6 +1035420,7 @@ text_dispatch_via_callback_146140:
     .word 0x0000271f
     .word 0x0000271b
 .size text_dispatch_via_callback_146140, . - text_dispatch_via_callback_146140
+#endif
 
 /* VA 0x001461a0, file offset 0x0461a0. */
 .section .text.text_dispatch_via_callback_1461a0, "ax", %progbits
@@ -1033164,6 +1035472,7 @@ text_dispatch_via_callback_1461d0:
 /* VA 0x00147d78, file offset 0x047d78. */
 .section .text.text_dispatch_via_callback_147d78, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_147d78
 .type text_dispatch_via_callback_147d78, %function
 text_dispatch_via_callback_147d78:
@@ -1033180,6 +1035489,7 @@ text_dispatch_via_callback_147d78:
     .word 0x0000271c
     .word 0x0000271f
 .size text_dispatch_via_callback_147d78, . - text_dispatch_via_callback_147d78
+#endif
 
 /* VA 0x00148134, file offset 0x048134. */
 .section .text.text_dispatch_via_callback_148134, "ax", %progbits
@@ -1033524,6 +1035834,7 @@ text_dispatch_via_callback_1afe4c:
 /* VA 0x001afea8, file offset 0x0afea8. */
 .section .text.text_dispatch_via_callback_1afea8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_1afea8
 .type text_dispatch_via_callback_1afea8, %function
 text_dispatch_via_callback_1afea8:
@@ -1033542,10 +1035853,12 @@ text_dispatch_via_callback_1afea8:
     .inst 0xe3a01064 @ mov	r1, #100	; 0x64
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_callback_1afea8, . - text_dispatch_via_callback_1afea8
+#endif
 
 /* VA 0x001b5c9c, file offset 0x0b5c9c. */
 .section .text.text_dispatch_via_callback_1b5c9c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_1b5c9c
 .type text_dispatch_via_callback_1b5c9c, %function
 text_dispatch_via_callback_1b5c9c:
@@ -1033583,6 +1035896,7 @@ text_dispatch_via_callback_1b5c9c:
     .inst 0xe12fff13 @ bx	r3
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_dispatch_via_callback_1b5c9c, . - text_dispatch_via_callback_1b5c9c
+#endif
 
 /* VA 0x001d042c, file offset 0x0d042c. */
 .section .text.text_dispatch_via_callback_1d042c, "ax", %progbits
@@ -1034288,6 +1036602,7 @@ text_app_tool_commonmessagewindowview_commonmessagewindowmanipulator_onevent_2d1
 /* VA 0x002d2288, file offset 0x1d2288. */
 .section .text.text_app_tool_commonmessagewindowmanipulator_updatewindow_2d2288, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_tool_commonmessagewindowmanipulator_updatewindow_2d2288
 .type text_app_tool_commonmessagewindowmanipulator_updatewindow_2d2288, %function
 text_app_tool_commonmessagewindowmanipulator_updatewindow_2d2288:
@@ -1034325,6 +1036640,7 @@ text_app_tool_commonmessagewindowmanipulator_updatewindow_2d2288:
     .inst 0xe12fff12 @ bx	r2
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_tool_commonmessagewindowmanipulator_updatewindow_2d2288, . - text_app_tool_commonmessagewindowmanipulator_updatewindow_2d2288
+#endif
 
 /* VA 0x002d32e0, file offset 0x1d32e0. */
 .section .text.text_dispatch_via_callback_2d32e0, "ax", %progbits
@@ -1034568,6 +1036884,7 @@ text_dispatch_via_callback_313f10:
 /* VA 0x00313f40, file offset 0x213f40. */
 .section .text.text_dispatch_via_callback_313f40, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_313f40
 .type text_dispatch_via_callback_313f40, %function
 text_dispatch_via_callback_313f40:
@@ -1034583,6 +1036900,7 @@ text_dispatch_via_callback_313f40:
     .word 0x0065f260
     .word 0x0065f240
 .size text_dispatch_via_callback_313f40, . - text_dispatch_via_callback_313f40
+#endif
 
 /* VA 0x0034742c, file offset 0x24742c. */
 .section .text.text_dispatch_via_callback_34742c, "ax", %progbits
@@ -1035264,6 +1037582,7 @@ text_dispatch_via_callback_4302f8:
 /* VA 0x00438088, file offset 0x338088. */
 .section .text.text_savedata_resortsave_getgimpokemon_438088, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_getgimpokemon_438088
 .type text_savedata_resortsave_getgimpokemon_438088, %function
 text_savedata_resortsave_getgimpokemon_438088:
@@ -1035282,10 +1037601,12 @@ text_savedata_resortsave_getgimpokemon_438088:
     .inst 0xe320f000 @ nop	{0}
     .inst 0xeafb8b14 @ b	0x31ad14
 .size text_savedata_resortsave_getgimpokemon_438088, . - text_savedata_resortsave_getgimpokemon_438088
+#endif
 
 /* VA 0x004381f0, file offset 0x3381f0. */
 .section .text.text_savedata_resortsave_getfarmpokemon_4381f0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_getfarmpokemon_4381f0
 .type text_savedata_resortsave_getfarmpokemon_4381f0, %function
 text_savedata_resortsave_getfarmpokemon_4381f0:
@@ -1035304,6 +1037625,7 @@ text_savedata_resortsave_getfarmpokemon_4381f0:
     .inst 0xe320f000 @ nop	{0}
     .inst 0xeafb8aba @ b	0x31ad14
 .size text_savedata_resortsave_getfarmpokemon_4381f0, . - text_savedata_resortsave_getfarmpokemon_4381f0
+#endif
 
 /* VA 0x00438228, file offset 0x338228. */
 .section .text.text_savedata_resortsave_getwildpokemon_438228, "ax", %progbits
@@ -1035344,6 +1037666,7 @@ text_savedata_resortsave_getwildpokemon_438228:
 /* VA 0x00438940, file offset 0x338940. */
 .section .text.text_savedata_resortsave_gethotspapokemon_438940, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_resortsave_gethotspapokemon_438940
 .type text_savedata_resortsave_gethotspapokemon_438940, %function
 text_savedata_resortsave_gethotspapokemon_438940:
@@ -1035362,6 +1037685,7 @@ text_savedata_resortsave_gethotspapokemon_438940:
     .inst 0xe320f000 @ nop	{0}
     .inst 0xeafb88e6 @ b	0x31ad14
 .size text_savedata_resortsave_gethotspapokemon_438940, . - text_savedata_resortsave_gethotspapokemon_438940
+#endif
 
 /* VA 0x00438d08, file offset 0x338d08. */
 .section .text.text_savedata_resortsave_getadventurepokemon_438d08, "ax", %progbits
@@ -1036742,6 +1039066,7 @@ text_sub_164c08:
 /* VA 0x00164d54, file offset 0x064d54. */
 .section .text.text_sub_164d54, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_164d54
 .type text_sub_164d54, %function
 text_sub_164d54:
@@ -1036754,6 +1039079,7 @@ text_sub_164d54:
     .inst 0xe12fff1e @ bx	lr
     .word 0xe0409fff
 .size text_sub_164d54, . - text_sub_164d54
+#endif
 
 /* VA 0x0016ea70, file offset 0x06ea70. */
 .section .text.text_sub_16ea70, "ax", %progbits
@@ -1037525,6 +1039851,7 @@ text_sub_54b420:
 /* VA 0x00464994, file offset 0x364994. */
 .section .text.text_sub_464994, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_464994
 .type text_sub_464994, %function
 text_sub_464994:
@@ -1037537,10 +1039864,12 @@ text_sub_464994:
     .inst 0xeafffb76 @ b	0x46378c
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_464994, . - text_sub_464994
+#endif
 
 /* VA 0x0046378c, file offset 0x36378c. */
 .section .text.text_sub_46378c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_46378c
 .type text_sub_46378c, %function
 text_sub_46378c:
@@ -1037562,6 +1039891,7 @@ text_sub_46378c:
     .inst 0xe1a00005 @ mov	r0, r5
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_46378c, . - text_sub_46378c
+#endif
 
 /* VA 0x00104d28, file offset 0x004d28. */
 .section .text.text_sub_104d28, "ax", %progbits
@@ -1037600,6 +1039930,7 @@ text_sub_104d28:
 /* VA 0x00106a70, file offset 0x006a70. */
 .section .text.text_sub_106a70, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_106a70
 .type text_sub_106a70, %function
 text_sub_106a70:
@@ -1037617,6 +1039948,7 @@ text_sub_106a70:
     .word 0xd8a067f8
     .word 0xd9006405
 .size text_sub_106a70, . - text_sub_106a70
+#endif
 
 /* VA 0x00268b68, file offset 0x168b68. */
 .section .text.text_sub_268b68, "ax", %progbits
@@ -1037682,6 +1040014,7 @@ text_sub_164c20:
 /* VA 0x001652c4, file offset 0x0652c4. */
 .section .text.text_sub_1652c4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1652c4
 .type text_sub_1652c4, %function
 text_sub_1652c4:
@@ -1037700,6 +1040033,7 @@ text_sub_1652c4:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0xc9209f84
 .size text_sub_1652c4, . - text_sub_1652c4
+#endif
 
 /* VA 0x00164b24, file offset 0x064b24. */
 .section .text.text_sub_164b24, "ax", %progbits
@@ -1040084,6 +1042418,7 @@ text_sub_31b7bc:
 
 /* VA 0x0010014c, file offset 0x00014c. */
 .section .text.thumb_sub_10014c, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_sub_10014c
 .type thumb_sub_10014c, %function
 .thumb
@@ -1040091,6 +1042426,7 @@ text_sub_31b7bc:
 thumb_sub_10014c:
     .inst.n 0x4770 @ bx	lr
 .size thumb_sub_10014c, . - thumb_sub_10014c
+#endif
 
 /* VA 0x00268b98, file offset 0x168b98. */
 .section .text.text_sub_268b98, "ax", %progbits
@@ -1062026,6 +1064362,7 @@ text_sub_25bca4:
 /* VA 0x0025c440, file offset 0x15c440. */
 .section .text.text_sub_25c440, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25c440
 .type text_sub_25c440, %function
 text_sub_25c440:
@@ -1062051,6 +1064388,7 @@ text_sub_25c440:
     .inst 0xeafc5fad @ b	0x174348
     .word 0x00001322
 .size text_sub_25c440, . - text_sub_25c440
+#endif
 
 /* VA 0x0025d33c, file offset 0x15d33c. */
 .section .text.text_sub_25d33c, "ax", %progbits
@@ -1062098,6 +1064436,7 @@ text_sub_25d33c:
 /* VA 0x0025d41c, file offset 0x15d41c. */
 .section .text.text_sub_25d41c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25d41c
 .type text_sub_25d41c, %function
 text_sub_25d41c:
@@ -1062126,10 +1064465,12 @@ text_sub_25d41c:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x00001322
 .size text_sub_25d41c, . - text_sub_25d41c
+#endif
 
 /* VA 0x0025d900, file offset 0x15d900. */
 .section .text.text_sub_25d900, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_25d900
 .type text_sub_25d900, %function
 text_sub_25d900:
@@ -1062160,6 +1064501,7 @@ text_sub_25d900:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0000131e
 .size text_sub_25d900, . - text_sub_25d900
+#endif
 
 /* VA 0x0025dd40, file offset 0x15dd40. */
 .section .text.text_sub_25dd40, "ax", %progbits
@@ -1063532,6 +1065874,7 @@ text_sub_252fc8:
 /* VA 0x00253034, file offset 0x153034. */
 .section .text.text_sub_253034, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_253034
 .type text_sub_253034, %function
 text_sub_253034:
@@ -1063559,6 +1065902,7 @@ text_sub_253034:
     .inst 0xe8bd0030 @ pop	{r4, r5}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_253034, . - text_sub_253034
+#endif
 
 /* VA 0x002531a0, file offset 0x1531a0. */
 .section .text.text_sub_2531a0, "ax", %progbits
@@ -1063665,6 +1066009,7 @@ text_sub_25e584:
 /* VA 0x00278ccc, file offset 0x178ccc. */
 .section .text.text_sub_278ccc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_278ccc
 .type text_sub_278ccc, %function
 text_sub_278ccc:
@@ -1063687,6 +1066032,7 @@ text_sub_278ccc:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafa3a86 @ b	0x107730
 .size text_sub_278ccc, . - text_sub_278ccc
+#endif
 
 /* VA 0x00279144, file offset 0x179144. */
 .section .text.text_sub_279144, "ax", %progbits
@@ -1067214,6 +1069560,7 @@ text_sub_2ab0b0:
 /* VA 0x002b0f4c, file offset 0x1b0f4c. */
 .section .text.text_sub_2b0f4c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b0f4c
 .type text_sub_2b0f4c, %function
 text_sub_2b0f4c:
@@ -1067224,6 +1069571,7 @@ text_sub_2b0f4c:
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2b0f4c, . - text_sub_2b0f4c
+#endif
 
 /* VA 0x002b0f64, file offset 0x1b0f64. */
 .section .text.text_sub_2b0f64, "ax", %progbits
@@ -1067441,6 +1069789,7 @@ text_sub_2bfa04:
 /* VA 0x002c2dfc, file offset 0x1c2dfc. */
 .section .text.text_sub_2c2dfc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2c2dfc
 .type text_sub_2c2dfc, %function
 text_sub_2c2dfc:
@@ -1067460,6 +1069809,7 @@ text_sub_2c2dfc:
     .word 0x00000000
     .word 0x3f800000
 .size text_sub_2c2dfc, . - text_sub_2c2dfc
+#endif
 
 /* VA 0x002c731c, file offset 0x1c731c. */
 .section .text.text_dispatch_via_vtable_2c731c, "ax", %progbits
@@ -1068824,6 +1071174,7 @@ text_sub_31f760:
 /* VA 0x003434f4, file offset 0x2434f4. */
 .section .text.text_sub_3434f4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3434f4
 .type text_sub_3434f4, %function
 text_sub_3434f4:
@@ -1068840,6 +1071191,7 @@ text_sub_3434f4:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00619a58
 .size text_sub_3434f4, . - text_sub_3434f4
+#endif
 
 /* VA 0x00343a44, file offset 0x243a44. */
 .section .text.text_sub_343a44, "ax", %progbits
@@ -1072737,6 +1075089,7 @@ text_sub_1ec980:
 /* VA 0x00250c40, file offset 0x150c40. */
 .section .text.text_sub_250c40, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_250c40
 .type text_sub_250c40, %function
 text_sub_250c40:
@@ -1072760,6 +1075113,7 @@ text_sub_250c40:
     .word 0xe0a1482b
     .word 0xe0a14827
 .size text_sub_250c40, . - text_sub_250c40
+#endif
 
 /* VA 0x00252e74, file offset 0x152e74. */
 .section .text.text_sub_252e74, "ax", %progbits
@@ -1074048,6 +1076402,7 @@ text_sub_45f770:
 /* VA 0x00490c8c, file offset 0x390c8c. */
 .section .text.text_sub_490c8c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_490c8c
 .type text_sub_490c8c, %function
 text_sub_490c8c:
@@ -1074063,6 +1076418,7 @@ text_sub_490c8c:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_490c8c, . - text_sub_490c8c
+#endif
 
 /* VA 0x00490e10, file offset 0x390e10. */
 .section .text.text_sub_490e10, "ax", %progbits
@@ -1074087,6 +1076443,7 @@ text_sub_490e10:
 /* VA 0x00490e90, file offset 0x390e90. */
 .section .text.text_sub_490e90, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_490e90
 .type text_sub_490e90, %function
 text_sub_490e90:
@@ -1074102,6 +1076459,7 @@ text_sub_490e90:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_490e90, . - text_sub_490e90
+#endif
 
 /* VA 0x004910dc, file offset 0x3910dc. */
 .section .text.text_sub_4910dc, "ax", %progbits
@@ -1074127,6 +1076485,7 @@ text_sub_4910dc:
 /* VA 0x00491790, file offset 0x391790. */
 .section .text.text_sub_491790, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491790
 .type text_sub_491790, %function
 text_sub_491790:
@@ -1074142,6 +1076501,7 @@ text_sub_491790:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491790, . - text_sub_491790
+#endif
 
 /* VA 0x004918c8, file offset 0x3918c8. */
 .section .text.text_sub_4918c8, "ax", %progbits
@@ -1075865,6 +1078225,7 @@ text_sub_4a180c:
 /* VA 0x004a665c, file offset 0x3a665c. */
 .section .text.text_sub_4a665c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a665c
 .type text_sub_4a665c, %function
 text_sub_4a665c:
@@ -1075873,6 +1078234,7 @@ text_sub_4a665c:
     .inst 0xe1a00f20 @ lsr	r0, r0, #30
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4a665c, . - text_sub_4a665c
+#endif
 
 /* VA 0x004a9a60, file offset 0x3a9a60. */
 .section .text.text_sub_4a9a60, "ax", %progbits
@@ -1076502,6 +1078864,7 @@ text_sub_532248:
 /* VA 0x00532c50, file offset 0x432c50. */
 .section .text.text_sub_532c50, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_532c50
 .type text_sub_532c50, %function
 text_sub_532c50:
@@ -1076530,6 +1078893,7 @@ text_sub_532c50:
     .inst 0xe28dd008 @ add	sp, sp, #8
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_532c50, . - text_sub_532c50
+#endif
 
 /* VA 0x00532db4, file offset 0x432db4. */
 .section .text.text_sub_532db4, "ax", %progbits
@@ -1076753,6 +1079117,7 @@ text_sub_534390:
 /* VA 0x00534588, file offset 0x434588. */
 .section .text.text_sub_534588, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_534588
 .type text_sub_534588, %function
 text_sub_534588:
@@ -1076786,6 +1079151,7 @@ text_sub_534588:
     .word 0x00000111
     .word 0x00002715
 .size text_sub_534588, . - text_sub_534588
+#endif
 
 /* VA 0x00534648, file offset 0x434648. */
 .section .text.text_sub_534648, "ax", %progbits
@@ -1077376,6 +1079742,7 @@ text_sub_3784b8:
 /* VA 0x00491e64, file offset 0x391e64. */
 .section .text.text_sub_491e64, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_491e64
 .type text_sub_491e64, %function
 text_sub_491e64:
@@ -1077391,6 +1079758,7 @@ text_sub_491e64:
     .inst 0xe1a00004 @ mov	r0, r4
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_491e64, . - text_sub_491e64
+#endif
 
 /* VA 0x00531118, file offset 0x431118. */
 .section .text.text_sub_531118, "ax", %progbits
@@ -1077787,6 +1080155,7 @@ text_sub_5342b8:
 /* VA 0x00534714, file offset 0x434714. */
 .section .text.text_sub_534714, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_534714
 .type text_sub_534714, %function
 text_sub_534714:
@@ -1077804,6 +1080173,7 @@ text_sub_534714:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00002715
 .size text_sub_534714, . - text_sub_534714
+#endif
 
 /* VA 0x00537c80, file offset 0x437c80. */
 .section .text.text_sub_537c80, "ax", %progbits
@@ -1078469,6 +1080839,7 @@ text_sub_57e5d8:
 /* VA 0x0057ea40, file offset 0x47ea40. */
 .section .text.text_sub_57ea40, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_57ea40
 .type text_sub_57ea40, %function
 text_sub_57ea40:
@@ -1078488,6 +1080859,7 @@ text_sub_57ea40:
     .word 0x3f800000
     .word 0x40490fdb
 .size text_sub_57ea40, . - text_sub_57ea40
+#endif
 
 /* VA 0x00532528, file offset 0x432528. */
 .section .text.text_sub_532528, "ax", %progbits
@@ -1086271,6 +1088643,7 @@ text_pml_personal_loadgrowtable_315158:
 /* VA 0x00437a8c, file offset 0x337a8c. */
 .section .text.text_savedata_configsave_setkanjimode_437a8c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_savedata_configsave_setkanjimode_437a8c
 .type text_savedata_configsave_setkanjimode_437a8c, %function
 text_savedata_configsave_setkanjimode_437a8c:
@@ -1086291,6 +1088664,7 @@ text_savedata_configsave_setkanjimode_437a8c:
     .inst 0xeafe2048 @ b	0x3bfbec
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_savedata_configsave_setkanjimode_437a8c, . - text_savedata_configsave_setkanjimode_437a8c
+#endif
 
 /* VA 0x0045b124, file offset 0x35b124. */
 .section .text.text_netapplib_util_bossutility_createxybossattribute1_45b124, "ax", %progbits
@@ -1089064,6 +1091438,7 @@ text_sub_2dcc90:
 /* VA 0x002e87f0, file offset 0x1e87f0. */
 .section .text.text_sub_2e87f0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2e87f0
 .type text_sub_2e87f0, %function
 text_sub_2e87f0:
@@ -1089078,6 +1091453,7 @@ text_sub_2e87f0:
     .inst 0xea000138 @ b	0x2e8cf8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_2e87f0, . - text_sub_2e87f0
+#endif
 
 /* VA 0x00307c68, file offset 0x207c68. */
 .section .text.text_app_util_apprenderingmanager_unsetcamera_307c68, "ax", %progbits
@@ -1090196,6 +1092572,7 @@ text_sub_2b49cc:
 /* VA 0x002b6d30, file offset 0x1b6d30. */
 .section .text.text_sub_2b6d30, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b6d30
 .type text_sub_2b6d30, %function
 text_sub_2b6d30:
@@ -1090208,6 +1092585,7 @@ text_sub_2b6d30:
     .inst 0xe580100c @ str	r1, [r0, #12]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2b6d30, . - text_sub_2b6d30
+#endif
 
 /* VA 0x002b7cd0, file offset 0x1b7cd0. */
 .arm
@@ -1090229,6 +1092607,7 @@ text_sub_2b7cd0:
 /* VA 0x002b9ff4, file offset 0x1b9ff4. */
 .section .text.text_sub_2b9ff4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b9ff4
 .type text_sub_2b9ff4, %function
 text_sub_2b9ff4:
@@ -1090237,6 +1092616,7 @@ text_sub_2b9ff4:
     .inst 0xe5801020 @ str	r1, [r0, #32]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_2b9ff4, . - text_sub_2b9ff4
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x002ba2a0, file offset 0x1ba2a0. */
@@ -1092985,6 +1095365,7 @@ text_sub_4a3594:
 /* VA 0x004a5d40, file offset 0x3a5d40. */
 .section .text.text_sub_4a5d40, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a5d40
 .type text_sub_4a5d40, %function
 text_sub_4a5d40:
@@ -1092994,6 +1095375,7 @@ text_sub_4a5d40:
     .inst 0x3590001c @ ldrcc	r0, [r0, #28]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4a5d40, . - text_sub_4a5d40
+#endif
 
 /* VA 0x004a7bf8, file offset 0x3a7bf8. */
 .arm
@@ -1093442,6 +1095824,7 @@ text_mw_qre_qrencoder_getqrdata_163b30:
 /* VA 0x0054ed60, file offset 0x44ed60. */
 .section .text.text_sub_54ed60, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54ed60
 .type text_sub_54ed60, %function
 text_sub_54ed60:
@@ -1093456,10 +1095839,12 @@ text_sub_54ed60:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_54ed60, . - text_sub_54ed60
+#endif
 
 /* VA 0x0054ee44, file offset 0x44ee44. */
 .section .text.text_sub_54ee44, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54ee44
 .type text_sub_54ee44, %function
 text_sub_54ee44:
@@ -1093474,10 +1095859,12 @@ text_sub_54ee44:
     .inst 0xe28dd014 @ add	sp, sp, #20
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_54ee44, . - text_sub_54ee44
+#endif
 
 /* VA 0x0054fa04, file offset 0x44fa04. */
 .section .text.text_sub_54fa04, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54fa04
 .type text_sub_54fa04, %function
 text_sub_54fa04:
@@ -1093491,6 +1095878,7 @@ text_sub_54fa04:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_54fa04, . - text_sub_54fa04
+#endif
 
 /* VA 0x00100e9c, file offset 0x000e9c. */
 .section .text.text_sub_100e9c, "ax", %progbits
@@ -1094936,6 +1097324,7 @@ text_sub_3f1550:
 /* VA 0x0054ee6c, file offset 0x44ee6c. */
 .section .text.text_sub_54ee6c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54ee6c
 .type text_sub_54ee6c, %function
 text_sub_54ee6c:
@@ -1094950,6 +1097339,7 @@ text_sub_54ee6c:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_54ee6c, . - text_sub_54ee6c
+#endif
 
 /* VA 0x0054fa28, file offset 0x44fa28. */
 .section .text.text_sub_54fa28, "ax", %progbits
@@ -1096351,6 +1098741,7 @@ text_sub_10fa0c:
 /* VA 0x0054ee94, file offset 0x44ee94. */
 .section .text.text_sub_54ee94, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54ee94
 .type text_sub_54ee94, %function
 text_sub_54ee94:
@@ -1096363,6 +1098754,7 @@ text_sub_54ee94:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_54ee94, . - text_sub_54ee94
+#endif
 
 /* VA 0x0010fa14, file offset 0x00fa14. */
 .section .text.text_sub_10fa14, "ax", %progbits
@@ -1096737,6 +1099129,7 @@ text_sub_10fb7c:
 /* VA 0x0054eeb4, file offset 0x44eeb4. */
 .section .text.text_sub_54eeb4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_54eeb4
 .type text_sub_54eeb4, %function
 text_sub_54eeb4:
@@ -1096749,6 +1099142,7 @@ text_sub_54eeb4:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_54eeb4, . - text_sub_54eeb4
+#endif
 
 /* VA 0x0010fb84, file offset 0x00fb84. */
 .section .text.text_sub_10fb84, "ax", %progbits
@@ -1096873,6 +1099267,7 @@ text_sub_10fbec:
 /* VA 0x001a9268, file offset 0x0a9268. */
 .section .text.text_sub_1a9268, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1a9268
 .type text_sub_1a9268, %function
 text_sub_1a9268:
@@ -1096885,6 +1099280,7 @@ text_sub_1a9268:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_1a9268, . - text_sub_1a9268
+#endif
 
 /* VA 0x001a9c44, file offset 0x0a9c44. */
 .section .text.text_sub_1a9c44, "ax", %progbits
@@ -1097498,6 +1099894,7 @@ text_sub_4adec8:
 /* VA 0x004b41b4, file offset 0x3b41b4. */
 .section .text.text_sub_4b41b4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b41b4
 .type text_sub_4b41b4, %function
 text_sub_4b41b4:
@@ -1097513,10 +1099910,12 @@ text_sub_4b41b4:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_4b41b4, . - text_sub_4b41b4
+#endif
 
 /* VA 0x004b4220, file offset 0x3b4220. */
 .section .text.text_sub_4b4220, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b4220
 .type text_sub_4b4220, %function
 text_sub_4b4220:
@@ -1097532,6 +1099931,7 @@ text_sub_4b4220:
     .inst 0xe28dd014 @ add	sp, sp, #20
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_4b4220, . - text_sub_4b4220
+#endif
 
 /* VA 0x004b4468, file offset 0x3b4468. */
 .section .text.text_sub_4b4468, "ax", %progbits
@@ -1097802,6 +1100202,7 @@ text_write_state_field_3c3398:
 /* VA 0x004b424c, file offset 0x3b424c. */
 .section .text.text_sub_4b424c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b424c
 .type text_sub_4b424c, %function
 text_sub_4b424c:
@@ -1097817,6 +1100218,7 @@ text_sub_4b424c:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_4b424c, . - text_sub_4b424c
+#endif
 
 /* VA 0x004b44a0, file offset 0x3b44a0. */
 .section .text.text_sub_4b44a0, "ax", %progbits
@@ -1097899,6 +1100301,7 @@ text_sub_394798:
 /* VA 0x004b4278, file offset 0x3b4278. */
 .section .text.text_sub_4b4278, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b4278
 .type text_sub_4b4278, %function
 text_sub_4b4278:
@@ -1097912,6 +1100315,7 @@ text_sub_4b4278:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_4b4278, . - text_sub_4b4278
+#endif
 
 /* VA 0x004b44d8, file offset 0x3b44d8. */
 .section .text.text_sub_4b44d8, "ax", %progbits
@@ -1097975,6 +1100379,7 @@ text_sub_394800:
 /* VA 0x004b429c, file offset 0x3b429c. */
 .section .text.text_sub_4b429c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b429c
 .type text_sub_4b429c, %function
 text_sub_4b429c:
@@ -1097988,6 +1100393,7 @@ text_sub_4b429c:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_4b429c, . - text_sub_4b429c
+#endif
 
 /* VA 0x00394820, file offset 0x294820. */
 .section .text.text_sub_394820, "ax", %progbits
@@ -1098026,6 +1100432,7 @@ text_sub_394820:
 /* VA 0x004b42c0, file offset 0x3b42c0. */
 .section .text.text_sub_4b42c0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b42c0
 .type text_sub_4b42c0, %function
 text_sub_4b42c0:
@@ -1098040,10 +1100447,12 @@ text_sub_4b42c0:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_4b42c0, . - text_sub_4b42c0
+#endif
 
 /* VA 0x004b42e8, file offset 0x3b42e8. */
 .section .text.text_sub_4b42e8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b42e8
 .type text_sub_4b42e8, %function
 text_sub_4b42e8:
@@ -1098060,6 +1100469,7 @@ text_sub_4b42e8:
     .inst 0xe28dd00c @ add	sp, sp, #12
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
 .size text_sub_4b42e8, . - text_sub_4b42e8
+#endif
 
 /* VA 0x004b4318, file offset 0x3b4318. */
 .section .text.text_sub_4b4318, "ax", %progbits
@@ -1098705,6 +1101115,7 @@ text_sub_1793a4:
 /* VA 0x0017a53c, file offset 0x07a53c. */
 .section .text.text_sub_17a53c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17a53c
 .type text_sub_17a53c, %function
 text_sub_17a53c:
@@ -1098713,6 +1101124,7 @@ text_sub_17a53c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_17a53c, . - text_sub_17a53c
+#endif
 
 /* VA 0x0017ab60, file offset 0x07ab60. */
 .section .text.text_sub_17ab60, "ax", %progbits
@@ -1100457,6 +1102869,7 @@ text_sub_2f331c:
 /* VA 0x002f33d0, file offset 0x1f33d0. */
 .section .text.text_sub_2f33d0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2f33d0
 .type text_sub_2f33d0, %function
 text_sub_2f33d0:
@@ -1100467,6 +1102880,7 @@ text_sub_2f33d0:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_2f33d0, . - text_sub_2f33d0
+#endif
 
 /* VA 0x002f45f8, file offset 0x1f45f8. */
 .section .text.text_sub_2f45f8, "ax", %progbits
@@ -1100903,6 +1103317,7 @@ text_sub_306ae4:
 /* VA 0x0030ac48, file offset 0x20ac48. */
 .section .text.text_sub_30ac48, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_30ac48
 .type text_sub_30ac48, %function
 text_sub_30ac48:
@@ -1100919,10 +1103334,12 @@ text_sub_30ac48:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_30ac48, . - text_sub_30ac48
+#endif
 
 /* VA 0x0030b828, file offset 0x20b828. */
 .section .text.text_sub_30b828, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_30b828
 .type text_sub_30b828, %function
 text_sub_30b828:
@@ -1100934,6 +1103351,7 @@ text_sub_30b828:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_30b828, . - text_sub_30b828
+#endif
 
 /* VA 0x0030c398, file offset 0x20c398. */
 .section .text.text_sub_30c398, "ax", %progbits
@@ -1102354,6 +1104772,7 @@ text_sub_35e90c:
 /* VA 0x0035f130, file offset 0x25f130. */
 .section .text.text_sub_35f130, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_35f130
 .type text_sub_35f130, %function
 text_sub_35f130:
@@ -1102369,6 +1104788,7 @@ text_sub_35f130:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_35f130, . - text_sub_35f130
+#endif
 
 /* VA 0x0035f1c4, file offset 0x25f1c4. */
 .section .text.text_sub_35f1c4, "ax", %progbits
@@ -1103253,6 +1105673,7 @@ text_sub_3d28b4:
 /* VA 0x003df448, file offset 0x2df448. */
 .section .text.text_sub_3df448, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3df448
 .type text_sub_3df448, %function
 text_sub_3df448:
@@ -1103265,10 +1105686,12 @@ text_sub_3df448:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_3df448, . - text_sub_3df448
+#endif
 
 /* VA 0x003df568, file offset 0x2df568. */
 .section .text.text_sub_3df568, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3df568
 .type text_sub_3df568, %function
 text_sub_3df568:
@@ -1103279,6 +1105702,7 @@ text_sub_3df568:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_3df568, . - text_sub_3df568
+#endif
 
 /* VA 0x003e6c0c, file offset 0x2e6c0c. */
 .section .text.text_sub_3e6c0c, "ax", %progbits
@@ -1104251,6 +1106675,7 @@ text_sub_445d8c:
 /* VA 0x00492080, file offset 0x392080. */
 .section .text.text_sub_492080, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_492080
 .type text_sub_492080, %function
 text_sub_492080:
@@ -1104272,6 +1106697,7 @@ text_sub_492080:
     .inst 0xe8bd4070 @ pop	{r4, r5, r6, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_492080, . - text_sub_492080
+#endif
 
 /* VA 0x00492724, file offset 0x392724. */
 .section .text.text_pml_pokepara_pokemonparam_serialize_core_492724, "ax", %progbits
@@ -1106183,6 +1108609,7 @@ text_dispatch_via_callback_18dd50:
 /* VA 0x0018de9c, file offset 0x08de9c. */
 .section .text.text_dispatch_via_callback_18de9c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_18de9c
 .type text_dispatch_via_callback_18de9c, %function
 text_dispatch_via_callback_18de9c:
@@ -1106196,6 +1108623,7 @@ text_dispatch_via_callback_18de9c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xea05c2f9 @ b	0x2feaa8
 .size text_dispatch_via_callback_18de9c, . - text_dispatch_via_callback_18de9c
+#endif
 
 /* VA 0x0018dfb8, file offset 0x08dfb8. */
 .section .text.text_dispatch_via_callback_18dfb8, "ax", %progbits
@@ -1106901,6 +1109329,7 @@ text_dispatch_via_callback_1c9640:
 /* VA 0x001c9890, file offset 0x0c9890. */
 .section .text.text_dispatch_via_callback_1c9890, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_1c9890
 .type text_dispatch_via_callback_1c9890, %function
 text_dispatch_via_callback_1c9890:
@@ -1106914,6 +1109343,7 @@ text_dispatch_via_callback_1c9890:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xea04d47c @ b	0x2feaa8
 .size text_dispatch_via_callback_1c9890, . - text_dispatch_via_callback_1c9890
+#endif
 
 /* VA 0x001ca09c, file offset 0x0ca09c. */
 .section .text.text_dispatch_via_callback_1ca09c, "ax", %progbits
@@ -1113974,6 +1116404,7 @@ text_write_state_field_546078:
 /* VA 0x005461a0, file offset 0x4461a0. */
 .section .text.text_sub_5461a0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5461a0
 .type text_sub_5461a0, %function
 text_sub_5461a0:
@@ -1113992,6 +1116423,7 @@ text_sub_5461a0:
     .inst 0xe5812014 @ str	r2, [r1, #20]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_5461a0, . - text_sub_5461a0
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x00546308, file offset 0x446308. */
@@ -1116100,6 +1118532,7 @@ text_dispatch_via_vtable_488e9c:
 /* VA 0x00488ea8, file offset 0x388ea8. */
 .section .text.text_sub_488ea8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_488ea8
 .type text_sub_488ea8, %function
 text_sub_488ea8:
@@ -1116127,6 +1118560,7 @@ text_sub_488ea8:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_488ea8, . - text_sub_488ea8
+#endif
 
 /* VA 0x0048bae0, file offset 0x38bae0. */
 .section .text.text_sub_48bae0, "ax", %progbits
@@ -1118764,6 +1121198,7 @@ text_sub_3f9578:
 /* VA 0x0040373c, file offset 0x30373c. */
 .section .text.text_sub_40373c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_40373c
 .type text_sub_40373c, %function
 text_sub_40373c:
@@ -1118775,6 +1121210,7 @@ text_sub_40373c:
     .inst 0xeaf60b6c @ b	0x186508
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_40373c, . - text_sub_40373c
+#endif
 
 /* VA 0x0040f448, file offset 0x30f448. */
 .section .text.text_sub_40f448, "ax", %progbits
@@ -1119137,12 +1121573,14 @@ text_gfl2_renderingengine_scenegraph_instance_instancenode_instancenode_324c98:
 /* VA 0x0032b1c8, file offset 0x22b1c8. */
 .section .text.text_sub_32b1c8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_32b1c8
 .type text_sub_32b1c8, %function
 text_sub_32b1c8:
     .inst 0xe24000bc @ sub	r0, r0, #188	; 0xbc
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_32b1c8, . - text_sub_32b1c8
+#endif
 
 /* VA 0x001459f4, file offset 0x0459f4. */
 .arm
@@ -1119307,6 +1121745,7 @@ text_sub_17cf20:
 /* VA 0x0017d6a0, file offset 0x07d6a0. */
 .section .text.text_sub_17d6a0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17d6a0
 .type text_sub_17d6a0, %function
 text_sub_17d6a0:
@@ -1119321,6 +1121760,7 @@ text_sub_17d6a0:
     .word 0x0060f6e0
     .word 0x00610f08
 .size text_sub_17d6a0, . - text_sub_17d6a0
+#endif
 
 /* VA 0x0017ea04, file offset 0x07ea04. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -1120134,6 +1122574,7 @@ text_dispatch_via_callback_18b364:
 /* VA 0x005435f4, file offset 0x4435f4. */
 .section .text.text_sub_5435f4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_5435f4
 .type text_sub_5435f4, %function
 text_sub_5435f4:
@@ -1120163,6 +1122604,7 @@ text_sub_5435f4:
     .word 0xe0000016
     .word 0x005c042c
 .size text_sub_5435f4, . - text_sub_5435f4
+#endif
 
 /* VA 0x001459dc, file offset 0x0459dc. */
 .arm
@@ -1120748,6 +1123190,7 @@ text_dispatch_via_callback_18f65c:
 /* VA 0x0018f6a4, file offset 0x08f6a4. */
 .section .text.text_sub_18f6a4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_18f6a4
 .type text_sub_18f6a4, %function
 text_sub_18f6a4:
@@ -1120764,6 +1123207,7 @@ text_sub_18f6a4:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0065fce0
 .size text_sub_18f6a4, . - text_sub_18f6a4
+#endif
 
 /* VA 0x0018fab8, file offset 0x08fab8. */
 .arm
@@ -1120917,6 +1123361,7 @@ text_sub_19f4c4:
 /* VA 0x001a0ca8, file offset 0x0a0ca8. */
 .section .text.text_sub_1a0ca8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1a0ca8
 .type text_sub_1a0ca8, %function
 text_sub_1a0ca8:
@@ -1120928,6 +1123373,7 @@ text_sub_1a0ca8:
     .inst 0xeaff6622 @ b	0x17a54c
     .word 0x00610600
 .size text_sub_1a0ca8, . - text_sub_1a0ca8
+#endif
 
 /* VA 0x0047be18, file offset 0x37be18. */
 .section .text.text_sub_47be18, "ax", %progbits
@@ -1121682,6 +1124128,7 @@ text_sub_1bbe48:
 /* VA 0x001bc548, file offset 0x0bc548. */
 .section .text.text_sub_1bc548, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1bc548
 .type text_sub_1bc548, %function
 text_sub_1bc548:
@@ -1121689,6 +1124136,7 @@ text_sub_1bc548:
     .inst 0xe12fff1e @ bx	lr
     .word 0xbf800000
 .size text_sub_1bc548, . - text_sub_1bc548
+#endif
 
 /* VA 0x001f5e2c, file offset 0x0f5e2c. */
 .section .text.text_sub_1f5e2c, "ax", %progbits
@@ -1121991,6 +1124439,7 @@ text_sub_1b7a84:
 /* VA 0x001bc874, file offset 0x0bc874. */
 .section .text.text_sub_1bc874, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1bc874
 .type text_sub_1bc874, %function
 text_sub_1bc874:
@@ -1122002,6 +1124451,7 @@ text_sub_1bc874:
     .inst 0xe12fff1e @ bx	lr
     .word 0x005bfa10
 .size text_sub_1bc874, . - text_sub_1bc874
+#endif
 
 /* VA 0x001bca08, file offset 0x0bca08. */
 .arm
@@ -1122067,6 +1124517,7 @@ text_sub_1bffd4:
 /* VA 0x001c0500, file offset 0x0c0500. */
 .section .text.text_sub_1c0500, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1c0500
 .type text_sub_1c0500, %function
 text_sub_1c0500:
@@ -1122074,6 +1124525,7 @@ text_sub_1c0500:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00000000
 .size text_sub_1c0500, . - text_sub_1c0500
+#endif
 
 /* VA 0x001c10b4, file offset 0x0c10b4. */
 .arm
@@ -1122131,6 +1124583,7 @@ text_sub_1c3358:
 /* VA 0x001c5d14, file offset 0x0c5d14. */
 .section .text.text_sub_1c5d14, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1c5d14
 .type text_sub_1c5d14, %function
 text_sub_1c5d14:
@@ -1122142,6 +1124595,7 @@ text_sub_1c5d14:
     .inst 0xeafed207 @ b	0x17a54c
     .word 0x00611100
 .size text_sub_1c5d14, . - text_sub_1c5d14
+#endif
 
 /* VA 0x001c5d30, file offset 0x0c5d30. */
 .section .text.text_sub_1c5d30, "ax", %progbits
@@ -1122160,6 +1124614,7 @@ text_sub_1c5d30:
 /* VA 0x001c8c88, file offset 0x0c8c88. */
 .section .text.text_sub_1c8c88, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1c8c88
 .type text_sub_1c8c88, %function
 text_sub_1c8c88:
@@ -1122174,6 +1124629,7 @@ text_sub_1c8c88:
     .inst 0xea01b46a @ b	0x235e58
     .word 0x00611234
 .size text_sub_1c8c88, . - text_sub_1c8c88
+#endif
 
 /* VA 0x0047b130, file offset 0x37b130. */
 .arm
@@ -1122258,6 +1124714,7 @@ text_sub_1c94b0:
 /* VA 0x001c9be4, file offset 0x0c9be4. */
 .section .text.text_sub_1c9be4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1c9be4
 .type text_sub_1c9be4, %function
 text_sub_1c9be4:
@@ -1122266,6 +1124723,7 @@ text_sub_1c9be4:
     .inst 0xe3a00001 @ mov	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_1c9be4, . - text_sub_1c9be4
+#endif
 
 /* VA 0x001c9e14, file offset 0x0c9e14. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -1122750,6 +1125208,7 @@ text_sub_1d9230:
 /* VA 0x001d936c, file offset 0x0d936c. */
 .section .text.text_sub_1d936c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1d936c
 .type text_sub_1d936c, %function
 text_sub_1d936c:
@@ -1122763,6 +1125222,7 @@ text_sub_1d936c:
     .inst 0xeafe846f @ b	0x17a54c
     .word 0x00611968
 .size text_sub_1d936c, . - text_sub_1d936c
+#endif
 
 /* VA 0x00268698, file offset 0x168698. */
 .section .text.text_sub_268698, "ax", %progbits
@@ -1124216,6 +1126676,7 @@ text_sub_1f11d4:
 /* VA 0x001f1680, file offset 0x0f1680. */
 .section .text.text_sub_1f1680, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1f1680
 .type text_sub_1f1680, %function
 text_sub_1f1680:
@@ -1124227,6 +1126688,7 @@ text_sub_1f1680:
     .inst 0xeafe23ac @ b	0x17a54c
     .word 0x00612b8c
 .size text_sub_1f1680, . - text_sub_1f1680
+#endif
 
 /* VA 0x001f169c, file offset 0x0f169c. */
 .section .text.text_sub_1f169c, "ax", %progbits
@@ -1125239,6 +1127701,7 @@ text_sub_1fb438:
 /* VA 0x001fb87c, file offset 0x0fb87c. */
 .section .text.text_sub_1fb87c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1fb87c
 .type text_sub_1fb87c, %function
 text_sub_1fb87c:
@@ -1125250,6 +1127713,7 @@ text_sub_1fb87c:
     .inst 0xe5801004 @ str	r1, [r0, #4]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_1fb87c, . - text_sub_1fb87c
+#endif
 
 /* VA 0x001fc450, file offset 0x0fc450. */
 .section .text.text_sub_1fc450, "ax", %progbits
@@ -1129368,6 +1131832,7 @@ text_sub_21fe6c:
 /* VA 0x00220068, file offset 0x120068. */
 .section .text.text_sub_220068, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_220068
 .type text_sub_220068, %function
 text_sub_220068:
@@ -1129381,10 +1131846,12 @@ text_sub_220068:
     .inst 0xeafd6930 @ b	0x17a54c
     .word 0x00614460
 .size text_sub_220068, . - text_sub_220068
+#endif
 
 /* VA 0x0022008c, file offset 0x12008c. */
 .section .text.text_sub_22008c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_22008c
 .type text_sub_22008c, %function
 text_sub_22008c:
@@ -1129397,6 +1131864,7 @@ text_sub_22008c:
     .inst 0xea001a97 @ b	0x226b08
     .word 0x00614460
 .size text_sub_22008c, . - text_sub_22008c
+#endif
 
 /* VA 0x0047f2c4, file offset 0x37f2c4. */
 .arm
@@ -1129847,6 +1132315,7 @@ text_sub_224240:
 /* VA 0x0022426c, file offset 0x12426c. */
 .section .text.text_sub_22426c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_22426c
 .type text_sub_22426c, %function
 text_sub_22426c:
@@ -1129861,6 +1132330,7 @@ text_sub_22426c:
     .inst 0xeafe5715 @ b	0x1b9ee8
     .word 0x00614814
 .size text_sub_22426c, . - text_sub_22426c
+#endif
 
 /* VA 0x00226518, file offset 0x126518. */
 .section .text.text_sub_226518, "ax", %progbits
@@ -1130524,6 +1132994,7 @@ text_sub_252914:
 /* VA 0x00252b2c, file offset 0x152b2c. */
 .section .text.text_sub_252b2c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_252b2c
 .type text_sub_252b2c, %function
 text_sub_252b2c:
@@ -1130543,10 +1133014,12 @@ text_sub_252b2c:
     .inst 0xe12fff1e @ bx	lr
     .word 0x0066b6a0
 .size text_sub_252b2c, . - text_sub_252b2c
+#endif
 
 /* VA 0x00252e2c, file offset 0x152e2c. */
 .section .text.text_sub_252e2c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_252e2c
 .type text_sub_252e2c, %function
 text_sub_252e2c:
@@ -1130569,6 +1133042,7 @@ text_sub_252e2c:
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
     .word 0x0066b6a0
 .size text_sub_252e2c, . - text_sub_252e2c
+#endif
 
 /* VA 0x00252f3c, file offset 0x152f3c. */
 .section .text.text_sub_252f3c, "ax", %progbits
@@ -1131675,6 +1134149,7 @@ text_sub_2b23ec:
 /* VA 0x002b2404, file offset 0x1b2404. */
 .section .text.text_sub_2b2404, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2b2404
 .type text_sub_2b2404, %function
 text_sub_2b2404:
@@ -1131685,6 +1134160,7 @@ text_sub_2b2404:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00616408
 .size text_sub_2b2404, . - text_sub_2b2404
+#endif
 
 /* VA 0x002b31ac, file offset 0x1b31ac. */
 .section .text.text_sub_2b31ac, "ax", %progbits
@@ -1132789,6 +1135265,7 @@ text_sub_2d2758:
 /* VA 0x002d4b14, file offset 0x1d4b14. */
 .section .text.text_sub_2d4b14, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d4b14
 .type text_sub_2d4b14, %function
 text_sub_2d4b14:
@@ -1132801,10 +1135278,12 @@ text_sub_2d4b14:
     .inst 0xea047ede @ b	0x3f46ac
     .word 0x00616f74
 .size text_sub_2d4b14, . - text_sub_2d4b14
+#endif
 
 /* VA 0x002d552c, file offset 0x1d552c. */
 .section .text.text_sub_2d552c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d552c
 .type text_sub_2d552c, %function
 text_sub_2d552c:
@@ -1132819,6 +1135298,7 @@ text_sub_2d552c:
     .inst 0xea047c56 @ b	0x3f46ac
     .word 0x00616fbc
 .size text_sub_2d552c, . - text_sub_2d552c
+#endif
 
 /* VA 0x002d5d2c, file offset 0x1d5d2c. */
 .section .text.text_sub_2d5d2c, "ax", %progbits
@@ -1132891,6 +1135371,7 @@ text_sub_2d6ab8:
 /* VA 0x002d6ae4, file offset 0x1d6ae4. */
 .section .text.text_sub_2d6ae4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d6ae4
 .type text_sub_2d6ae4, %function
 text_sub_2d6ae4:
@@ -1132905,10 +1135386,12 @@ text_sub_2d6ae4:
     .inst 0xea0476e8 @ b	0x3f46ac
     .word 0x006170b8
 .size text_sub_2d6ae4, . - text_sub_2d6ae4
+#endif
 
 /* VA 0x002d77a4, file offset 0x1d77a4. */
 .section .text.text_sub_2d77a4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d77a4
 .type text_sub_2d77a4, %function
 text_sub_2d77a4:
@@ -1132921,10 +1135404,12 @@ text_sub_2d77a4:
     .inst 0xea0473ba @ b	0x3f46ac
     .word 0x006171a0
 .size text_sub_2d77a4, . - text_sub_2d77a4
+#endif
 
 /* VA 0x002d7dec, file offset 0x1d7dec. */
 .section .text.text_sub_2d7dec, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2d7dec
 .type text_sub_2d7dec, %function
 text_sub_2d7dec:
@@ -1132937,6 +1135422,7 @@ text_sub_2d7dec:
     .inst 0xea047228 @ b	0x3f46ac
     .word 0x006171c4
 .size text_sub_2d7dec, . - text_sub_2d7dec
+#endif
 
 /* VA 0x002d8a0c, file offset 0x1d8a0c. */
 .section .text.text_sub_2d8a0c, "ax", %progbits
@@ -1133633,6 +1136119,7 @@ text_sub_3129b4:
 /* VA 0x003129f8, file offset 0x2129f8. */
 .section .text.text_sub_3129f8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3129f8
 .type text_sub_3129f8, %function
 text_sub_3129f8:
@@ -1133653,10 +1136140,12 @@ text_sub_3129f8:
     .inst 0xea03871d @ b	0x3f46ac
     .word 0x00618434
 .size text_sub_3129f8, . - text_sub_3129f8
+#endif
 
 /* VA 0x00312e64, file offset 0x212e64. */
 .section .text.text_sub_312e64, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_312e64
 .type text_sub_312e64, %function
 text_sub_312e64:
@@ -1133669,6 +1136158,7 @@ text_sub_312e64:
     .inst 0xea03860a @ b	0x3f46ac
     .word 0x0061847c
 .size text_sub_312e64, . - text_sub_312e64
+#endif
 
 /* VA 0x00313498, file offset 0x213498. */
 .section .text.text_sub_313498, "ax", %progbits
@@ -1133698,6 +1136188,7 @@ text_sub_313498:
 /* VA 0x003134dc, file offset 0x2134dc. */
 .section .text.text_sub_3134dc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3134dc
 .type text_sub_3134dc, %function
 text_sub_3134dc:
@@ -1133718,6 +1136209,7 @@ text_sub_3134dc:
     .inst 0xea038464 @ b	0x3f46ac
     .word 0x006184c4
 .size text_sub_3134dc, . - text_sub_3134dc
+#endif
 
 /* VA 0x00314308, file offset 0x214308. */
 .section .text.text_sub_314308, "ax", %progbits
@@ -1134660,6 +1137152,7 @@ text_dispatch_via_vtable_330bc4:
 /* VA 0x00330d68, file offset 0x230d68. */
 .section .text.text_sub_330d68, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_330d68
 .type text_sub_330d68, %function
 text_sub_330d68:
@@ -1134670,6 +1137163,7 @@ text_sub_330d68:
     .inst 0xe240002c @ sub	r0, r0, #44	; 0x2c
     .inst 0xeaffed61 @ b	0x32c308
 .size text_sub_330d68, . - text_sub_330d68
+#endif
 
 /* VA 0x00330f90, file offset 0x230f90. */
 .section .text.text_dispatch_via_vtable_330f90, "ax", %progbits
@@ -1135776,6 +1138270,7 @@ text_sub_34865c:
 /* VA 0x00348e7c, file offset 0x248e7c. */
 .section .text.text_sub_348e7c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_348e7c
 .type text_sub_348e7c, %function
 text_sub_348e7c:
@@ -1135784,6 +1138279,7 @@ text_sub_348e7c:
     .inst 0xe5802040 @ str	r2, [r0, #64]	; 0x40
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_348e7c, . - text_sub_348e7c
+#endif
 
 /* VA 0x00350670, file offset 0x250670. */
 .section .text.text_sub_350670, "ax", %progbits
@@ -1136757,6 +1139253,7 @@ text_sub_38d558:
 /* VA 0x0038e2a0, file offset 0x28e2a0. */
 .section .text.text_sub_38e2a0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_38e2a0
 .type text_sub_38e2a0, %function
 text_sub_38e2a0:
@@ -1136770,10 +1139267,12 @@ text_sub_38e2a0:
     .word 0x0039445c
     .word 0x00357160
 .size text_sub_38e2a0, . - text_sub_38e2a0
+#endif
 
 /* VA 0x0038e2c4, file offset 0x28e2c4. */
 .section .text.text_sub_38e2c4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_38e2c4
 .type text_sub_38e2c4, %function
 text_sub_38e2c4:
@@ -1136787,6 +1139286,7 @@ text_sub_38e2c4:
     .word 0x003946a8
     .word 0x00357160
 .size text_sub_38e2c4, . - text_sub_38e2c4
+#endif
 
 /* VA 0x0038e2e8, file offset 0x28e2e8. */
 .arm
@@ -1136816,6 +1139316,7 @@ text_write_state_field_38e570:
 /* VA 0x0038eb6c, file offset 0x28eb6c. */
 .section .text.text_sub_38eb6c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_38eb6c
 .type text_sub_38eb6c, %function
 text_sub_38eb6c:
@@ -1136829,10 +1139330,12 @@ text_sub_38eb6c:
     .word 0x003944dc
     .word 0x00357160
 .size text_sub_38eb6c, . - text_sub_38eb6c
+#endif
 
 /* VA 0x0038ebd0, file offset 0x28ebd0. */
 .section .text.text_sub_38ebd0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_38ebd0
 .type text_sub_38ebd0, %function
 text_sub_38ebd0:
@@ -1136846,6 +1139349,7 @@ text_sub_38ebd0:
     .word 0x00394798
     .word 0x00357160
 .size text_sub_38ebd0, . - text_sub_38ebd0
+#endif
 
 /* VA 0x0038ebf4, file offset 0x28ebf4. */
 .arm
@@ -1136892,6 +1139396,7 @@ text_sub_38ff5c:
 /* VA 0x00390774, file offset 0x290774. */
 .section .text.text_sub_390774, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_390774
 .type text_sub_390774, %function
 text_sub_390774:
@@ -1136900,6 +1139405,7 @@ text_sub_390774:
     .inst 0xec800a04 @ vstmia	r0, {s0-s3}
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_390774, . - text_sub_390774
+#endif
 
 /* VA 0x00392700, file offset 0x292700. */
 .arm
@@ -1137395,6 +1139901,7 @@ text_sub_38eb90:
 /* VA 0x0038ebac, file offset 0x28ebac. */
 .section .text.text_sub_38ebac, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_38ebac
 .type text_sub_38ebac, %function
 text_sub_38ebac:
@@ -1137408,6 +1139915,7 @@ text_sub_38ebac:
     .word 0x00394730
     .word 0x0039447c
 .size text_sub_38ebac, . - text_sub_38ebac
+#endif
 
 /* VA 0x0039f190, file offset 0x29f190. */
 .arm
@@ -1140752,6 +1143260,7 @@ text_sub_426474:
 /* VA 0x00426658, file offset 0x326658. */
 .section .text.text_sub_426658, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_426658
 .type text_sub_426658, %function
 text_sub_426658:
@@ -1140764,6 +1143273,7 @@ text_sub_426658:
     .inst 0xeaff380d @ b	0x3f46ac
     .word 0x0061dc08
 .size text_sub_426658, . - text_sub_426658
+#endif
 
 /* VA 0x00426e08, file offset 0x326e08. */
 .section .text.text_sub_426e08, "ax", %progbits
@@ -1143002,6 +1145512,7 @@ text_sub_457d00:
 /* VA 0x00457ec8, file offset 0x357ec8. */
 .section .text.text_sub_457ec8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_457ec8
 .type text_sub_457ec8, %function
 text_sub_457ec8:
@@ -1143020,10 +1145531,12 @@ text_sub_457ec8:
     .word 0x00119e8c
     .word 0x00119e8d
 .size text_sub_457ec8, . - text_sub_457ec8
+#endif
 
 /* VA 0x00457f00, file offset 0x357f00. */
 .section .text.text_sub_457f00, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_457f00
 .type text_sub_457f00, %function
 text_sub_457f00:
@@ -1143042,6 +1145555,7 @@ text_sub_457f00:
     .word 0x00119e94
     .word 0x00119e95
 .size text_sub_457f00, . - text_sub_457f00
+#endif
 
 /* VA 0x00458f74, file offset 0x358f74. */
 .section .text.text_sub_458f74, "ax", %progbits
@@ -1143385,6 +1145899,7 @@ text_sub_361c64:
 /* VA 0x00456ed0, file offset 0x356ed0. */
 .section .text.text_sub_456ed0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_456ed0
 .type text_sub_456ed0, %function
 text_sub_456ed0:
@@ -1143403,10 +1145918,12 @@ text_sub_456ed0:
     .word 0x00119e7c
     .word 0x00119e7d
 .size text_sub_456ed0, . - text_sub_456ed0
+#endif
 
 /* VA 0x00456f08, file offset 0x356f08. */
 .section .text.text_sub_456f08, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_456f08
 .type text_sub_456f08, %function
 text_sub_456f08:
@@ -1143418,6 +1145935,7 @@ text_sub_456f08:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00119e7c
 .size text_sub_456f08, . - text_sub_456f08
+#endif
 
 /* VA 0x0049c5c4, file offset 0x39c5c4. */
 .section .text.text_sub_49c5c4, "ax", %progbits
@@ -1144238,6 +1146756,7 @@ text_sub_361ab4:
 /* VA 0x00456e74, file offset 0x356e74. */
 .section .text.text_sub_456e74, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_456e74
 .type text_sub_456e74, %function
 text_sub_456e74:
@@ -1144265,10 +1146784,12 @@ text_sub_456e74:
     .word 0x00119e84
     .word 0x00119e86
 .size text_sub_456e74, . - text_sub_456e74
+#endif
 
 /* VA 0x00457dec, file offset 0x357dec. */
 .section .text.text_sub_457dec, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_457dec
 .type text_sub_457dec, %function
 text_sub_457dec:
@@ -1144285,6 +1146806,7 @@ text_sub_457dec:
     .word 0x00119e84
     .word 0x00119e86
 .size text_sub_457dec, . - text_sub_457dec
+#endif
 
 /* VA 0x0049beb0, file offset 0x39beb0. */
 .section .text.text_sub_49beb0, "ax", %progbits
@@ -1144932,6 +1147454,7 @@ text_sub_4b3f18:
 /* VA 0x00456da0, file offset 0x356da0. */
 .section .text.text_sub_456da0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_456da0
 .type text_sub_456da0, %function
 text_sub_456da0:
@@ -1144943,6 +1147466,7 @@ text_sub_456da0:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00119cd1
 .size text_sub_456da0, . - text_sub_456da0
+#endif
 
 /* VA 0x00458518, file offset 0x358518. */
 .section .text.text_sub_458518, "ax", %progbits
@@ -1146343,6 +1148867,7 @@ text_sub_329430:
 /* VA 0x0032c228, file offset 0x22c228. */
 .section .text.text_sub_32c228, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_32c228
 .type text_sub_32c228, %function
 text_sub_32c228:
@@ -1146353,10 +1148878,12 @@ text_sub_32c228:
     .inst 0xe24000b4 @ sub	r0, r0, #180	; 0xb4
     .inst 0xeafff2d3 @ b	0x328d90
 .size text_sub_32c228, . - text_sub_32c228
+#endif
 
 /* VA 0x0032c2f0, file offset 0x22c2f0. */
 .section .text.text_sub_32c2f0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_32c2f0
 .type text_sub_32c2f0, %function
 text_sub_32c2f0:
@@ -1146367,6 +1148894,7 @@ text_sub_32c2f0:
     .inst 0xe240002c @ sub	r0, r0, #44	; 0x2c
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_32c2f0, . - text_sub_32c2f0
+#endif
 
 /* VA 0x0032e2b8, file offset 0x22e2b8. */
 .section .text.text_sub_32e2b8, "ax", %progbits
@@ -1146404,6 +1148932,7 @@ text_sub_32e2b8:
 /* VA 0x0032f55c, file offset 0x22f55c. */
 .section .text.text_sub_32f55c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_32f55c
 .type text_sub_32f55c, %function
 text_sub_32f55c:
@@ -1146414,10 +1148943,12 @@ text_sub_32f55c:
     .inst 0xe240002c @ sub	r0, r0, #44	; 0x2c
     .inst 0xeafff364 @ b	0x32c308
 .size text_sub_32f55c, . - text_sub_32f55c
+#endif
 
 /* VA 0x0032f7d4, file offset 0x22f7d4. */
 .section .text.text_sub_32f7d4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_32f7d4
 .type text_sub_32f7d4, %function
 text_sub_32f7d4:
@@ -1146428,6 +1148959,7 @@ text_sub_32f7d4:
     .inst 0xe240002c @ sub	r0, r0, #44	; 0x2c
     .inst 0xeafff2c6 @ b	0x32c308
 .size text_sub_32f7d4, . - text_sub_32f7d4
+#endif
 
 /* VA 0x0049be90, file offset 0x39be90. */
 .section .text.text_sub_49be90, "ax", %progbits
@@ -1146570,6 +1149102,7 @@ text_sub_49be60:
 /* VA 0x0016bad8, file offset 0x06bad8. */
 .section .text.text_clear_handle_tag_and_dispatch_16bad8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_clear_handle_tag_and_dispatch_16bad8
 .type text_clear_handle_tag_and_dispatch_16bad8, %function
 text_clear_handle_tag_and_dispatch_16bad8:
@@ -1146579,6 +1149112,7 @@ text_clear_handle_tag_and_dispatch_16bad8:
     .inst 0xe3c10001 @ bic	r0, r1, #1
     .inst 0xeafff689 @ b	0x169514
 .size text_clear_handle_tag_and_dispatch_16bad8, . - text_clear_handle_tag_and_dispatch_16bad8
+#endif
 
 /* VA 0x00169514, file offset 0x069514. */
 .section .text.text_dispatch_handle_slot_14_or_return_error_169514, "ax", %progbits
@@ -1146714,6 +1149248,7 @@ text_sub_160570:
 /* VA 0x0054010c, file offset 0x44010c. */
 .section .text.text_dispatch_via_callback_54010c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_callback_54010c
 .type text_dispatch_via_callback_54010c, %function
 text_dispatch_via_callback_54010c:
@@ -1146728,6 +1149263,7 @@ text_dispatch_via_callback_54010c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeaf6fa5c @ b	0x2feaa8
 .size text_dispatch_via_callback_54010c, . - text_dispatch_via_callback_54010c
+#endif
 
 /* VA 0x0047b3d0, file offset 0x37b3d0. */
 #ifdef VERIFY_APP_ASSEMBLY
@@ -1146806,6 +1149342,7 @@ text_sub_47e884:
 /* VA 0x004847b8, file offset 0x3847b8. */
 .section .text.text_sub_4847b8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4847b8
 .type text_sub_4847b8, %function
 text_sub_4847b8:
@@ -1146820,6 +1149357,7 @@ text_sub_4847b8:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00615128
 .size text_sub_4847b8, . - text_sub_4847b8
+#endif
 
 /* VA 0x0048be2c, file offset 0x38be2c. */
 .section .text.text_sub_48be2c, "ax", %progbits
@@ -1148363,6 +1150901,7 @@ text_sub_346240:
 /* VA 0x003bfef8, file offset 0x2bfef8. */
 .section .text.text_app_ui_uiview_settextboxpanemessage_3bfef8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_ui_uiview_settextboxpanemessage_3bfef8
 .type text_app_ui_uiview_settextboxpanemessage_3bfef8, %function
 text_app_ui_uiview_settextboxpanemessage_3bfef8:
@@ -1148371,6 +1150910,7 @@ text_app_ui_uiview_settextboxpanemessage_3bfef8:
     .inst 0xe3a0200a @ mov	r2, #10
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_app_ui_uiview_settextboxpanemessage_3bfef8, . - text_app_ui_uiview_settextboxpanemessage_3bfef8
+#endif
 
 /* VA 0x00106af0, file offset 0x006af0. */
 .section .text.text_sub_106af0, "ax", %progbits
@@ -1148974,6 +1151514,7 @@ text_dispatch_via_callback_182ac4:
 /* VA 0x00182b70, file offset 0x082b70. */
 .section .text.text_sub_182b70, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_182b70
 .type text_sub_182b70, %function
 text_sub_182b70:
@@ -1148985,6 +1151526,7 @@ text_sub_182b70:
     .inst 0xe2400030 @ sub	r0, r0, #48	; 0x30
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_182b70, . - text_sub_182b70
+#endif
 
 /* VA 0x001855e4, file offset 0x0855e4. */
 .section .text.text_sub_1855e4, "ax", %progbits
@@ -1150180,6 +1152722,7 @@ text_sub_1a1634:
 /* VA 0x001a1864, file offset 0x0a1864. */
 .section .text.text_sub_1a1864, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1a1864
 .type text_sub_1a1864, %function
 text_sub_1a1864:
@@ -1150198,6 +1152741,7 @@ text_sub_1a1864:
     .inst 0xe2400008 @ sub	r0, r0, #8
     .inst 0xeaff632b @ b	0x17a54c
 .size text_sub_1a1864, . - text_sub_1a1864
+#endif
 
 /* VA 0x001a18a4, file offset 0x0a18a4. */
 .section .text.text_sub_1a18a4, "ax", %progbits
@@ -1150586,6 +1153130,7 @@ text_sub_1ca190:
 /* VA 0x001cd784, file offset 0x0cd784. */
 .section .text.text_sub_1cd784, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1cd784
 .type text_sub_1cd784, %function
 text_sub_1cd784:
@@ -1150598,6 +1153143,7 @@ text_sub_1cd784:
     .inst 0xe2400008 @ sub	r0, r0, #8
     .inst 0xeafeb369 @ b	0x17a54c
 .size text_sub_1cd784, . - text_sub_1cd784
+#endif
 
 /* VA 0x001cd7ac, file offset 0x0cd7ac. */
 .section .text.text_sub_1cd7ac, "ax", %progbits
@@ -1150898,6 +1153444,7 @@ text_sub_1df5bc:
 /* VA 0x001df608, file offset 0x0df608. */
 .section .text.text_sub_1df608, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1df608
 .type text_sub_1df608, %function
 text_sub_1df608:
@@ -1150916,6 +1153463,7 @@ text_sub_1df608:
     .inst 0xe2400008 @ sub	r0, r0, #8
     .inst 0xeafe6bc2 @ b	0x17a54c
 .size text_sub_1df608, . - text_sub_1df608
+#endif
 
 /* VA 0x001df648, file offset 0x0df648. */
 .section .text.text_sub_1df648, "ax", %progbits
@@ -1150978,6 +1153526,7 @@ text_sub_1e3c08:
 /* VA 0x001e3e20, file offset 0x0e3e20. */
 .section .text.text_sub_1e3e20, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1e3e20
 .type text_sub_1e3e20, %function
 text_sub_1e3e20:
@@ -1150993,6 +1153542,7 @@ text_sub_1e3e20:
     .inst 0xe2400008 @ sub	r0, r0, #8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_1e3e20, . - text_sub_1e3e20
+#endif
 
 /* VA 0x001e3fb8, file offset 0x0e3fb8. */
 .section .text.text_dispatch_via_callback_1e3fb8, "ax", %progbits
@@ -1151438,6 +1153988,7 @@ text_sub_1e9108:
 /* VA 0x001ea54c, file offset 0x0ea54c. */
 .section .text.text_sub_1ea54c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1ea54c
 .type text_sub_1ea54c, %function
 text_sub_1ea54c:
@@ -1151455,10 +1154006,12 @@ text_sub_1ea54c:
     .inst 0xe2400010 @ sub	r0, r0, #16
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_1ea54c, . - text_sub_1ea54c
+#endif
 
 /* VA 0x001eedcc, file offset 0x0eedcc. */
 .section .text.text_sub_1eedcc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1eedcc
 .type text_sub_1eedcc, %function
 text_sub_1eedcc:
@@ -1151474,6 +1154027,7 @@ text_sub_1eedcc:
     .inst 0xe2400008 @ sub	r0, r0, #8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_1eedcc, . - text_sub_1eedcc
+#endif
 
 /* VA 0x001eedfc, file offset 0x0eedfc. */
 .section .text.text_sub_1eedfc, "ax", %progbits
@@ -1151747,6 +1154301,7 @@ text_sub_1f673c:
 /* VA 0x001f6920, file offset 0x0f6920. */
 .section .text.text_sub_1f6920, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1f6920
 .type text_sub_1f6920, %function
 text_sub_1f6920:
@@ -1151761,6 +1154316,7 @@ text_sub_1f6920:
     .inst 0xe240000c @ sub	r0, r0, #12
     .inst 0xeafe0f00 @ b	0x17a54c
 .size text_sub_1f6920, . - text_sub_1f6920
+#endif
 
 /* VA 0x001f6950, file offset 0x0f6950. */
 .section .text.text_sub_1f6950, "ax", %progbits
@@ -1151925,6 +1154481,7 @@ text_sub_1fb864:
 /* VA 0x001fc4d4, file offset 0x0fc4d4. */
 .section .text.text_sub_1fc4d4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1fc4d4
 .type text_sub_1fc4d4, %function
 text_sub_1fc4d4:
@@ -1151937,10 +1154494,12 @@ text_sub_1fc4d4:
     .inst 0xe2400008 @ sub	r0, r0, #8
     .inst 0xeafdf815 @ b	0x17a54c
 .size text_sub_1fc4d4, . - text_sub_1fc4d4
+#endif
 
 /* VA 0x001fc4fc, file offset 0x0fc4fc. */
 .section .text.text_sub_1fc4fc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1fc4fc
 .type text_sub_1fc4fc, %function
 text_sub_1fc4fc:
@@ -1151952,6 +1154511,7 @@ text_sub_1fc4fc:
     .inst 0xe2400008 @ sub	r0, r0, #8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_1fc4fc, . - text_sub_1fc4fc
+#endif
 
 /* VA 0x001fcbe0, file offset 0x0fcbe0. */
 .section .text.text_sub_1fcbe0, "ax", %progbits
@@ -1152176,6 +1154736,7 @@ text_sub_215c3c:
 /* VA 0x00218884, file offset 0x118884. */
 .section .text.text_sub_218884, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_218884
 .type text_sub_218884, %function
 text_sub_218884:
@@ -1152190,6 +1154751,7 @@ text_sub_218884:
     .inst 0xe240000c @ sub	r0, r0, #12
     .inst 0xeafd8727 @ b	0x17a54c
 .size text_sub_218884, . - text_sub_218884
+#endif
 
 /* VA 0x002188b4, file offset 0x1188b4. */
 .section .text.text_sub_2188b4, "ax", %progbits
@@ -1152315,6 +1154877,7 @@ text_sub_220414:
 /* VA 0x00220be4, file offset 0x120be4. */
 .section .text.text_sub_220be4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_220be4
 .type text_sub_220be4, %function
 text_sub_220be4:
@@ -1152333,6 +1154896,7 @@ text_sub_220be4:
     .inst 0xe240000c @ sub	r0, r0, #12
     .inst 0xeafd664b @ b	0x17a54c
 .size text_sub_220be4, . - text_sub_220be4
+#endif
 
 /* VA 0x00220c60, file offset 0x120c60. */
 .section .text.text_sub_220c60, "ax", %progbits
@@ -1153033,6 +1155597,7 @@ text_sub_22fde0:
 /* VA 0x0022ff20, file offset 0x12ff20. */
 .section .text.text_sub_22ff20, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_22ff20
 .type text_sub_22ff20, %function
 text_sub_22ff20:
@@ -1153045,6 +1155610,7 @@ text_sub_22ff20:
     .inst 0xe2400010 @ sub	r0, r0, #16
     .inst 0xeafd2982 @ b	0x17a54c
 .size text_sub_22ff20, . - text_sub_22ff20
+#endif
 
 /* VA 0x0022ff48, file offset 0x12ff48. */
 .section .text.text_sub_22ff48, "ax", %progbits
@@ -1153117,6 +1155683,7 @@ text_sub_2317f8:
 /* VA 0x00231928, file offset 0x131928. */
 .section .text.text_sub_231928, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_231928
 .type text_sub_231928, %function
 text_sub_231928:
@@ -1153129,6 +1155696,7 @@ text_sub_231928:
     .inst 0xe2400010 @ sub	r0, r0, #16
     .inst 0xeafd2300 @ b	0x17a54c
 .size text_sub_231928, . - text_sub_231928
+#endif
 
 /* VA 0x00231950, file offset 0x131950. */
 .section .text.text_sub_231950, "ax", %progbits
@@ -1153164,6 +1155732,7 @@ text_sub_2321a8:
 /* VA 0x00237438, file offset 0x137438. */
 .section .text.text_sub_237438, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_237438
 .type text_sub_237438, %function
 text_sub_237438:
@@ -1153177,10 +1155746,12 @@ text_sub_237438:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeafd0c3b @ b	0x17a54c
 .size text_sub_237438, . - text_sub_237438
+#endif
 
 /* VA 0x00237464, file offset 0x137464. */
 .section .text.text_sub_237464, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_237464
 .type text_sub_237464, %function
 text_sub_237464:
@@ -1153193,6 +1155764,7 @@ text_sub_237464:
     .inst 0xe240000c @ sub	r0, r0, #12
     .inst 0xeafe477a @ b	0x1c9270
 .size text_sub_237464, . - text_sub_237464
+#endif
 
 /* VA 0x00243524, file offset 0x143524. */
 .section .text.text_dispatch_via_callback_243524, "ax", %progbits
@@ -1154770,6 +1157342,7 @@ text_sub_294b58:
 /* VA 0x002460d8, file offset 0x1460d8. */
 .section .text.text_sub_2460d8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2460d8
 .type text_sub_2460d8, %function
 text_sub_2460d8:
@@ -1154785,10 +1157358,12 @@ text_sub_2460d8:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_2460d8, . - text_sub_2460d8
+#endif
 
 /* VA 0x002585ac, file offset 0x1585ac. */
 .section .text.text_sub_2585ac, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2585ac
 .type text_sub_2585ac, %function
 text_sub_2585ac:
@@ -1154802,6 +1157377,7 @@ text_sub_2585ac:
     .inst 0xe8bd8010 @ pop	{r4, pc}
     .word 0x00615a58
 .size text_sub_2585ac, . - text_sub_2585ac
+#endif
 
 /* VA 0x00277320, file offset 0x177320. */
 .section .text.text_sub_277320, "ax", %progbits
@@ -1156596,6 +1159172,7 @@ text_dispatch_via_vtable_32e5e0:
 /* VA 0x0032f28c, file offset 0x22f28c. */
 .section .text.text_dispatch_via_vtable_32f28c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_32f28c
 .type text_dispatch_via_vtable_32f28c, %function
 text_dispatch_via_vtable_32f28c:
@@ -1156610,6 +1159187,7 @@ text_dispatch_via_vtable_32f28c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_32f28c, . - text_dispatch_via_vtable_32f28c
+#endif
 
 /* VA 0x002ceb14, file offset 0x1ceb14. */
 .section .text.text_netapplib_ui_netappmessagemenu_setup_2ceb14, "ax", %progbits
@@ -1156757,6 +1159335,7 @@ text_dispatch_via_vtable_32f354:
 /* VA 0x0032f534, file offset 0x22f534. */
 .section .text.text_dispatch_via_vtable_32f534, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_32f534
 .type text_dispatch_via_vtable_32f534, %function
 text_dispatch_via_vtable_32f534:
@@ -1156771,10 +1159350,12 @@ text_dispatch_via_vtable_32f534:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_32f534, . - text_dispatch_via_vtable_32f534
+#endif
 
 /* VA 0x0032f7ac, file offset 0x22f7ac. */
 .section .text.text_dispatch_via_vtable_32f7ac, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_32f7ac
 .type text_dispatch_via_vtable_32f7ac, %function
 text_dispatch_via_vtable_32f7ac:
@@ -1156789,6 +1159370,7 @@ text_dispatch_via_vtable_32f7ac:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_32f7ac, . - text_dispatch_via_vtable_32f7ac
+#endif
 
 /* VA 0x0032fc4c, file offset 0x22fc4c. */
 .section .text.text_dispatch_via_vtable_32fc4c, "ax", %progbits
@@ -1156828,6 +1159410,7 @@ text_dispatch_via_vtable_32fc4c:
 /* VA 0x00330d40, file offset 0x230d40. */
 .section .text.text_dispatch_via_vtable_330d40, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_330d40
 .type text_dispatch_via_vtable_330d40, %function
 text_dispatch_via_vtable_330d40:
@@ -1156842,6 +1159425,7 @@ text_dispatch_via_vtable_330d40:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_330d40, . - text_dispatch_via_vtable_330d40
+#endif
 
 /* VA 0x00331038, file offset 0x231038. */
 .section .text.text_dispatch_via_vtable_331038, "ax", %progbits
@@ -1158323,6 +1160907,7 @@ text_sub_3e6c6c:
 /* VA 0x003e6d3c, file offset 0x2e6d3c. */
 .section .text.text_sub_3e6d3c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3e6d3c
 .type text_sub_3e6d3c, %function
 text_sub_3e6d3c:
@@ -1158346,6 +1160931,7 @@ text_sub_3e6d3c:
     .inst 0x13a00002 @ movne	r0, #2
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_3e6d3c, . - text_sub_3e6d3c
+#endif
 
 /* VA 0x003f4a30, file offset 0x2f4a30. */
 .section .text.text_dispatch_via_vtable_3f4a30, "ax", %progbits
@@ -1160105,6 +1162691,7 @@ text_dispatch_via_vtable_4b2f7c:
 /* VA 0x004b3148, file offset 0x3b3148. */
 .section .text.text_dispatch_via_vtable_4b3148, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_4b3148
 .type text_dispatch_via_vtable_4b3148, %function
 text_dispatch_via_vtable_4b3148:
@@ -1160128,6 +1162715,7 @@ text_dispatch_via_vtable_4b3148:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_4b3148, . - text_dispatch_via_vtable_4b3148
+#endif
 
 /* VA 0x004b31dc, file offset 0x3b31dc. */
 .section .text.text_forward_owner_to_vtable_slot_10_4b31dc, "ax", %progbits
@@ -1160150,6 +1162738,7 @@ text_forward_owner_to_vtable_slot_10_4b31dc:
 /* VA 0x004b3208, file offset 0x3b3208. */
 .section .text.text_dispatch_via_vtable_4b3208, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_4b3208
 .type text_dispatch_via_vtable_4b3208, %function
 text_dispatch_via_vtable_4b3208:
@@ -1160164,6 +1162753,7 @@ text_dispatch_via_vtable_4b3208:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_4b3208, . - text_dispatch_via_vtable_4b3208
+#endif
 
 /* VA 0x004b3234, file offset 0x3b3234. */
 .section .text.text_sub_4b3234, "ax", %progbits
@@ -1160246,6 +1162836,7 @@ text_sub_4b32bc:
 /* VA 0x004b3318, file offset 0x3b3318. */
 .section .text.text_dispatch_via_vtable_4b3318, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_4b3318
 .type text_dispatch_via_vtable_4b3318, %function
 text_dispatch_via_vtable_4b3318:
@@ -1160260,6 +1162851,7 @@ text_dispatch_via_vtable_4b3318:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_4b3318, . - text_dispatch_via_vtable_4b3318
+#endif
 
 /* VA 0x004b3344, file offset 0x3b3344. */
 .section .text.text_sub_4b3344, "ax", %progbits
@@ -1160279,6 +1162871,7 @@ text_sub_4b3344:
 /* VA 0x004b335c, file offset 0x3b335c. */
 .section .text.text_dispatch_via_vtable_4b335c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_4b335c
 .type text_dispatch_via_vtable_4b335c, %function
 text_dispatch_via_vtable_4b335c:
@@ -1160293,6 +1162886,7 @@ text_dispatch_via_vtable_4b335c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_4b335c, . - text_dispatch_via_vtable_4b335c
+#endif
 
 /* VA 0x004b3388, file offset 0x3b3388. */
 .section .text.text_sub_4b3388, "ax", %progbits
@@ -1160366,6 +1162960,7 @@ text_forward_owner_to_vtable_slot_10_4b34c8:
 /* VA 0x004b34f4, file offset 0x3b34f4. */
 .section .text.text_dispatch_via_vtable_4b34f4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_dispatch_via_vtable_4b34f4
 .type text_dispatch_via_vtable_4b34f4, %function
 text_dispatch_via_vtable_4b34f4:
@@ -1160380,6 +1162975,7 @@ text_dispatch_via_vtable_4b34f4:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe12fff12 @ bx	r2
 .size text_dispatch_via_vtable_4b34f4, . - text_dispatch_via_vtable_4b34f4
+#endif
 
 /* VA 0x004b3520, file offset 0x3b3520. */
 .section .text.text_sub_4b3520, "ax", %progbits
@@ -1160772,6 +1163368,7 @@ text_sub_4b46a0:
 /* VA 0x004b46d8, file offset 0x3b46d8. */
 .section .text.text_sub_4b46d8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b46d8
 .type text_sub_4b46d8, %function
 text_sub_4b46d8:
@@ -1160785,6 +1163382,7 @@ text_sub_4b46d8:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeaf7daaa @ b	0x2ab1a8
 .size text_sub_4b46d8, . - text_sub_4b46d8
+#endif
 
 /* VA 0x004b656c, file offset 0x3b656c. */
 .section .text.text_sub_4b656c, "ax", %progbits
@@ -1162354,6 +1164952,7 @@ text_sub_260504:
 /* VA 0x0040c930, file offset 0x30c930. */
 .section .text.text_sub_40c930, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_40c930
 .type text_sub_40c930, %function
 text_sub_40c930:
@@ -1162365,6 +1164964,7 @@ text_sub_40c930:
     .inst 0xa3a00001 @ movge	r0, #1
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_40c930, . - text_sub_40c930
+#endif
 
 /* VA 0x00103700, file offset 0x003700. */
 .section .text.thumb_sub_103700, "ax", %progbits
@@ -1162886,6 +1165486,7 @@ text_dispatch_via_callback_54b530:
 /* VA 0x00251db4, file offset 0x151db4. */
 .section .text.text_sub_251db4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_251db4
 .type text_sub_251db4, %function
 text_sub_251db4:
@@ -1162899,6 +1165500,7 @@ text_sub_251db4:
     .inst 0xe12fff1e @ bx	lr
     .word 0xe0e14826
 .size text_sub_251db4, . - text_sub_251db4
+#endif
 
 /* VA 0x00182824, file offset 0x082824. */
 .section .text.text_sub_182824, "ax", %progbits
@@ -1164918,6 +1167520,7 @@ text_sub_4b30e4:
 /* VA 0x0016be54, file offset 0x06be54. */
 .section .text.text_sub_16be54, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_16be54
 .type text_sub_16be54, %function
 text_sub_16be54:
@@ -1164944,6 +1167547,7 @@ text_sub_16be54:
     .inst 0xea00014a @ b	0x16c3d4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_16be54, . - text_sub_16be54
+#endif
 
 /* VA 0x0016c37c, file offset 0x06c37c. */
 .section .text.text_sub_16c37c, "ax", %progbits
@@ -1165313,6 +1167917,7 @@ text_sub_16c4d8:
 /* VA 0x0016dd78, file offset 0x06dd78. */
 .section .text.text_sub_16dd78, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_16dd78
 .type text_sub_16dd78, %function
 text_sub_16dd78:
@@ -1165332,6 +1167937,7 @@ text_sub_16dd78:
     .inst 0xe5802008 @ str	r2, [r0, #8]
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_16dd78, . - text_sub_16dd78
+#endif
 
 /* VA 0x00472f08, file offset 0x372f08. */
 .section .text.text_sub_472f08, "ax", %progbits
@@ -1165354,6 +1167960,7 @@ text_sub_472f08:
 /* VA 0x00484858, file offset 0x384858. */
 .section .text.text_sub_484858, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_484858
 .type text_sub_484858, %function
 text_sub_484858:
@@ -1165373,6 +1167980,7 @@ text_sub_484858:
     .word 0xe0e0ebf6
     .word 0xe0e0ebec
 .size text_sub_484858, . - text_sub_484858
+#endif
 
 /* VA 0x0014d3f4, file offset 0x04d3f4. */
 .section .text.text_sub_14d3f4, "ax", %progbits
@@ -1165490,6 +1168098,7 @@ text_sub_1794d4:
 /* VA 0x0017cf04, file offset 0x07cf04. */
 .section .text.text_sub_17cf04, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17cf04
 .type text_sub_17cf04, %function
 text_sub_17cf04:
@@ -1165501,6 +1168110,7 @@ text_sub_17cf04:
     .inst 0xea015304 @ b	0x1d1b30
     .word 0x00610eb4
 .size text_sub_17cf04, . - text_sub_17cf04
+#endif
 
 /* VA 0x00183dfc, file offset 0x083dfc. */
 .section .text.text_sub_183dfc, "ax", %progbits
@@ -1165743,6 +1168353,7 @@ text_sub_18cb68:
 /* VA 0x001bb238, file offset 0x0bb238. */
 .section .text.text_sub_1bb238, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1bb238
 .type text_sub_1bb238, %function
 text_sub_1bb238:
@@ -1165754,10 +1168365,12 @@ text_sub_1bb238:
     .inst 0xea005a37 @ b	0x1d1b30
     .word 0x00610eb4
 .size text_sub_1bb238, . - text_sub_1bb238
+#endif
 
 /* VA 0x001bb3cc, file offset 0x0bb3cc. */
 .section .text.text_sub_1bb3cc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1bb3cc
 .type text_sub_1bb3cc, %function
 text_sub_1bb3cc:
@@ -1165769,6 +1168382,7 @@ text_sub_1bb3cc:
     .inst 0xea0059d2 @ b	0x1d1b30
     .word 0x00610f08
 .size text_sub_1bb3cc, . - text_sub_1bb3cc
+#endif
 
 /* VA 0x001c0b18, file offset 0x0c0b18. */
 .section .text.text_sub_1c0b18, "ax", %progbits
@@ -1167396,6 +1170010,7 @@ text_sub_2de8cc:
 /* VA 0x002e0f48, file offset 0x1e0f48. */
 .section .text.text_app_pokelist_intermediatedata_issickmoudoku_2e0f48, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_pokelist_intermediatedata_issickmoudoku_2e0f48
 .type text_app_pokelist_intermediatedata_issickmoudoku_2e0f48, %function
 text_app_pokelist_intermediatedata_issickmoudoku_2e0f48:
@@ -1167408,6 +1170023,7 @@ text_app_pokelist_intermediatedata_issickmoudoku_2e0f48:
     .inst 0xeaf8b88b @ b	0x10f194
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_app_pokelist_intermediatedata_issickmoudoku_2e0f48, . - text_app_pokelist_intermediatedata_issickmoudoku_2e0f48
+#endif
 
 /* VA 0x002e2748, file offset 0x1e2748. */
 .section .text.text_sub_2e2748, "ax", %progbits
@@ -1168107,6 +1170723,7 @@ text_sub_347898:
 /* VA 0x00358fdc, file offset 0x258fdc. */
 .section .text.text_gfl2_math_random_initialize_358fdc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_math_random_initialize_358fdc
 .type text_gfl2_math_random_initialize_358fdc, %function
 text_gfl2_math_random_initialize_358fdc:
@@ -1168120,6 +1170737,7 @@ text_gfl2_math_random_initialize_358fdc:
     .word 0xfc78ff1f
     .word 0x3793fdff
 .size text_gfl2_math_random_initialize_358fdc, . - text_gfl2_math_random_initialize_358fdc
+#endif
 
 /* VA 0x00359000, file offset 0x259000. */
 .section .text.text_gfl2_math_random_initialize_359000, "ax", %progbits
@@ -1168240,6 +1170858,7 @@ text_field_encount_encounteffect_isstart_397ad8:
 /* VA 0x0039fddc, file offset 0x29fddc. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_isinputstick_39fddc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelplayer_isinputstick_39fddc
 .type text_field_movemodel_fieldmovemodelplayer_isinputstick_39fddc, %function
 text_field_movemodel_fieldmovemodelplayer_isinputstick_39fddc:
@@ -1168252,10 +1170871,12 @@ text_field_movemodel_fieldmovemodelplayer_isinputstick_39fddc:
     .inst 0xeaf5beb4 @ b	0x10f8cc
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_movemodel_fieldmovemodelplayer_isinputstick_39fddc, . - text_field_movemodel_fieldmovemodelplayer_isinputstick_39fddc
+#endif
 
 /* VA 0x0039fdfc, file offset 0x29fdfc. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_isrunendstate_39fdfc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelplayer_isrunendstate_39fdfc
 .type text_field_movemodel_fieldmovemodelplayer_isrunendstate_39fdfc, %function
 text_field_movemodel_fieldmovemodelplayer_isrunendstate_39fdfc:
@@ -1168270,10 +1170891,12 @@ text_field_movemodel_fieldmovemodelplayer_isrunendstate_39fdfc:
     .inst 0xeaf5beac @ b	0x10f8d4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_movemodel_fieldmovemodelplayer_isrunendstate_39fdfc, . - text_field_movemodel_fieldmovemodelplayer_isrunendstate_39fdfc
+#endif
 
 /* VA 0x0039fe48, file offset 0x29fe48. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_isrunloopstate_39fe48, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelplayer_isrunloopstate_39fe48
 .type text_field_movemodel_fieldmovemodelplayer_isrunloopstate_39fe48, %function
 text_field_movemodel_fieldmovemodelplayer_isrunloopstate_39fe48:
@@ -1168288,10 +1170911,12 @@ text_field_movemodel_fieldmovemodelplayer_isrunloopstate_39fe48:
     .inst 0xeaf5be9b @ b	0x10f8dc
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_movemodel_fieldmovemodelplayer_isrunloopstate_39fe48, . - text_field_movemodel_fieldmovemodelplayer_isrunloopstate_39fe48
+#endif
 
 /* VA 0x0039fe70, file offset 0x29fe70. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_iswalkendstate_39fe70, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelplayer_iswalkendstate_39fe70
 .type text_field_movemodel_fieldmovemodelplayer_iswalkendstate_39fe70, %function
 text_field_movemodel_fieldmovemodelplayer_iswalkendstate_39fe70:
@@ -1168306,10 +1170931,12 @@ text_field_movemodel_fieldmovemodelplayer_iswalkendstate_39fe70:
     .inst 0xeaf5be93 @ b	0x10f8e4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_movemodel_fieldmovemodelplayer_iswalkendstate_39fe70, . - text_field_movemodel_fieldmovemodelplayer_iswalkendstate_39fe70
+#endif
 
 /* VA 0x0039fe98, file offset 0x29fe98. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_iswalkloopstate_39fe98, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelplayer_iswalkloopstate_39fe98
 .type text_field_movemodel_fieldmovemodelplayer_iswalkloopstate_39fe98, %function
 text_field_movemodel_fieldmovemodelplayer_iswalkloopstate_39fe98:
@@ -1168324,10 +1170951,12 @@ text_field_movemodel_fieldmovemodelplayer_iswalkloopstate_39fe98:
     .inst 0xeaf5be8b @ b	0x10f8ec
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_movemodel_fieldmovemodelplayer_iswalkloopstate_39fe98, . - text_field_movemodel_fieldmovemodelplayer_iswalkloopstate_39fe98
+#endif
 
 /* VA 0x003a1188, file offset 0x2a1188. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_isinputdashbutton_3a1188, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelplayer_isinputdashbutton_3a1188
 .type text_field_movemodel_fieldmovemodelplayer_isinputdashbutton_3a1188, %function
 text_field_movemodel_fieldmovemodelplayer_isinputdashbutton_3a1188:
@@ -1168340,10 +1170969,12 @@ text_field_movemodel_fieldmovemodelplayer_isinputdashbutton_3a1188:
     .inst 0xeaf5b9e5 @ b	0x10f93c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_movemodel_fieldmovemodelplayer_isinputdashbutton_3a1188, . - text_field_movemodel_fieldmovemodelplayer_isinputdashbutton_3a1188
+#endif
 
 /* VA 0x003a16c0, file offset 0x2a16c0. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_islockdirfromoutside_3a16c0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelplayer_islockdirfromoutside_3a16c0
 .type text_field_movemodel_fieldmovemodelplayer_islockdirfromoutside_3a16c0, %function
 text_field_movemodel_fieldmovemodelplayer_islockdirfromoutside_3a16c0:
@@ -1168358,10 +1170989,12 @@ text_field_movemodel_fieldmovemodelplayer_islockdirfromoutside_3a16c0:
     .inst 0xeaf5b899 @ b	0x10f94c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_movemodel_fieldmovemodelplayer_islockdirfromoutside_3a16c0, . - text_field_movemodel_fieldmovemodelplayer_islockdirfromoutside_3a16c0
+#endif
 
 /* VA 0x003a1c6c, file offset 0x2a1c6c. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_isenbaleinputmovecode_3a1c6c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelplayer_isenbaleinputmovecode_3a1c6c
 .type text_field_movemodel_fieldmovemodelplayer_isenbaleinputmovecode_3a1c6c, %function
 text_field_movemodel_fieldmovemodelplayer_isenbaleinputmovecode_3a1c6c:
@@ -1168376,6 +1171009,7 @@ text_field_movemodel_fieldmovemodelplayer_isenbaleinputmovecode_3a1c6c:
     .inst 0xeaf5b730 @ b	0x10f954
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_movemodel_fieldmovemodelplayer_isenbaleinputmovecode_3a1c6c, . - text_field_movemodel_fieldmovemodelplayer_isenbaleinputmovecode_3a1c6c
+#endif
 
 /* VA 0x003a6080, file offset 0x2a6080. */
 .section .text.text_sub_3a6080, "ax", %progbits
@@ -1168408,6 +1171042,7 @@ text_sub_3a6080:
 /* VA 0x003b99bc, file offset 0x2b99bc. */
 .section .text.text_sub_3b99bc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3b99bc
 .type text_sub_3b99bc, %function
 text_sub_3b99bc:
@@ -1168424,10 +1171059,12 @@ text_sub_3b99bc:
     .inst 0xea00057b @ b	0x3bafd8
     .inst 0xe8bd8070 @ pop	{r4, r5, r6, pc}
 .size text_sub_3b99bc, . - text_sub_3b99bc
+#endif
 
 /* VA 0x003dc4f0, file offset 0x2dc4f0. */
 .section .text.text_sub_3dc4f0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_3dc4f0
 .type text_sub_3dc4f0, %function
 text_sub_3dc4f0:
@@ -1168442,6 +1171079,7 @@ text_sub_3dc4f0:
     .inst 0xea031bf7 @ b	0x4a34f4
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_3dc4f0, . - text_sub_3dc4f0
+#endif
 
 /* VA 0x003e4560, file offset 0x2e4560. */
 .section .text.text_system_envaccessor_changeanimation_3e4560, "ax", %progbits
@@ -1168977,6 +1171615,7 @@ text_sub_3fddbc:
 /* VA 0x003ffbdc, file offset 0x2ffbdc. */
 .section .text.text_gflnet2_nex_nexerror_getnetworkfunctionerrorcode_3ffbdc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gflnet2_nex_nexerror_getnetworkfunctionerrorcode_3ffbdc
 .type text_gflnet2_nex_nexerror_getnetworkfunctionerrorcode_3ffbdc, %function
 text_gflnet2_nex_nexerror_getnetworkfunctionerrorcode_3ffbdc:
@@ -1168994,6 +1171633,7 @@ text_gflnet2_nex_nexerror_getnetworkfunctionerrorcode_3ffbdc:
     .inst 0xeaf74936 @ b	0x1d20e8
     .word 0xe000001e
 .size text_gflnet2_nex_nexerror_getnetworkfunctionerrorcode_3ffbdc, . - text_gflnet2_nex_nexerror_getnetworkfunctionerrorcode_3ffbdc
+#endif
 
 /* VA 0x00426a68, file offset 0x326a68. */
 .section .text.text_sub_426a68, "ax", %progbits
@@ -1169522,6 +1172162,7 @@ text_sub_445e80:
 /* VA 0x00492bf8, file offset 0x392bf8. */
 .section .text.text_sub_492bf8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_492bf8
 .type text_sub_492bf8, %function
 text_sub_492bf8:
@@ -1169538,6 +1172179,7 @@ text_sub_492bf8:
     .inst 0xeafa156c @ b	0x3181d8
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_492bf8, . - text_sub_492bf8
+#endif
 
 /* VA 0x004931f4, file offset 0x3931f4. */
 .section .text.text_pml_pokepara_coreparam_gettype1_4931f4, "ax", %progbits
@@ -1169632,6 +1172274,7 @@ text_pml_pokepara_coreparam_gettype2_493288:
 /* VA 0x0049f478, file offset 0x39f478. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_ismovestate_49f478, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelplayer_ismovestate_49f478
 .type text_field_movemodel_fieldmovemodelplayer_ismovestate_49f478, %function
 text_field_movemodel_fieldmovemodelplayer_ismovestate_49f478:
@@ -1169646,6 +1172289,7 @@ text_field_movemodel_fieldmovemodelplayer_ismovestate_49f478:
     .inst 0xeaf1c1e3 @ b	0x10fc2c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_movemodel_fieldmovemodelplayer_ismovestate_49f478, . - text_field_movemodel_fieldmovemodelplayer_ismovestate_49f478
+#endif
 
 /* VA 0x0049f4a0, file offset 0x39f4a0. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_ismuurandosearchstate_49f4a0, "ax", %progbits
@@ -1170407,6 +1173051,7 @@ text_sub_1789b0:
 /* VA 0x00178d7c, file offset 0x078d7c. */
 .section .text.text_sub_178d7c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_178d7c
 .type text_sub_178d7c, %function
 text_sub_178d7c:
@@ -1170419,6 +1173064,7 @@ text_sub_178d7c:
     .inst 0xe12fff1e @ bx	lr
     .word 0xd8e06bed
 .size text_sub_178d7c, . - text_sub_178d7c
+#endif
 
 /* VA 0x0017bd78, file offset 0x07bd78. */
 .section .text.text_sub_17bd78, "ax", %progbits
@@ -1171098,6 +1173744,7 @@ text_sub_258eb8:
 /* VA 0x00289da0, file offset 0x189da0. */
 .section .text.text_sub_289da0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_289da0
 .type text_sub_289da0, %function
 text_sub_289da0:
@@ -1171140,6 +1173787,7 @@ text_sub_289da0:
     .inst 0xe581214c @ str	r2, [r1, #332]	; 0x14c
     .inst 0xeafffff4 @ b	0x289e0c
 .size text_sub_289da0, . - text_sub_289da0
+#endif
 
 /* VA 0x002c4ed0, file offset 0x1c4ed0. */
 .section .text.text_sub_2c4ed0, "ax", %progbits
@@ -1171211,6 +1173859,7 @@ text_sub_1c0678:
 /* VA 0x001d1b20, file offset 0x0d1b20. */
 .section .text.text_sub_1d1b20, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1d1b20
 .type text_sub_1d1b20, %function
 text_sub_1d1b20:
@@ -1171219,6 +1173868,7 @@ text_sub_1d1b20:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_1d1b20, . - text_sub_1d1b20
+#endif
 
 /* VA 0x0015707c, file offset 0x05707c. */
 .section .text.text_sub_15707c, "ax", %progbits
@@ -1172383,6 +1175033,7 @@ text_sub_446a14:
 /* VA 0x004936b4, file offset 0x3936b4. */
 .section .text.text_sub_4936b4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4936b4
 .type text_sub_4936b4, %function
 text_sub_4936b4:
@@ -1172393,6 +1175044,7 @@ text_sub_4936b4:
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4936b4, . - text_sub_4936b4
+#endif
 
 /* VA 0x004936f4, file offset 0x3936f4. */
 .section .text.text_sub_4936f4, "ax", %progbits
@@ -1172694,6 +1175346,7 @@ text_sub_4a34fc:
 /* VA 0x004a4f38, file offset 0x3a4f38. */
 .section .text.text_sub_4a4f38, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4a4f38
 .type text_sub_4a4f38, %function
 text_sub_4a4f38:
@@ -1172703,6 +1175356,7 @@ text_sub_4a4f38:
     .inst 0x13a00001 @ movne	r0, #1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_4a4f38, . - text_sub_4a4f38
+#endif
 
 /* VA 0x00582ed0, file offset 0x482ed0. */
 .section .text.text_sub_582ed0, "ax", %progbits
@@ -1174213,6 +1176867,7 @@ thumb_sub_101390:
 
 /* VA 0x0010287e, file offset 0x00287e. */
 .section .text.thumb_sub_10287e, "ax", %progbits
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_sub_10287e
 .type thumb_sub_10287e, %function
 .thumb
@@ -1174222,6 +1176877,7 @@ thumb_sub_10287e:
     .inst.w 0xf1fefcac @ bl	0x3011dc
     .inst.n 0xbd10 @ pop	{r4, pc}
 .size thumb_sub_10287e, . - thumb_sub_10287e
+#endif
 
 /* VA 0x00102d08, file offset 0x002d08. */
 .section .text.thumb_sub_102d08, "ax", %progbits
@@ -1175722,6 +1178378,7 @@ text_sub_1f5a4c:
 /* VA 0x00220484, file offset 0x120484. */
 .section .text.text_sub_220484, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_220484
 .type text_sub_220484, %function
 text_sub_220484:
@@ -1175739,6 +1178396,7 @@ text_sub_220484:
     .inst 0xe12fff1e @ bx	lr
     .word 0x006144ec
 .size text_sub_220484, . - text_sub_220484
+#endif
 
 /* VA 0x002abfa0, file offset 0x1abfa0. */
 .section .text.text_sub_2abfa0, "ax", %progbits
@@ -1187937,6 +1190595,7 @@ text_sub_17bd6c:
 /* VA 0x001b0820, file offset 0x0b0820. */
 .section .text.text_sub_1b0820, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1b0820
 .type text_sub_1b0820, %function
 text_sub_1b0820:
@@ -1187949,10 +1190608,12 @@ text_sub_1b0820:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00647e00
 .size text_sub_1b0820, . - text_sub_1b0820
+#endif
 
 /* VA 0x001b0840, file offset 0x0b0840. */
 .section .text.text_sub_1b0840, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1b0840
 .type text_sub_1b0840, %function
 text_sub_1b0840:
@@ -1187965,6 +1190626,7 @@ text_sub_1b0840:
     .inst 0xe12fff1e @ bx	lr
     .word 0x00647e00
 .size text_sub_1b0840, . - text_sub_1b0840
+#endif
 
 /* VA 0x001b08bc, file offset 0x0b08bc. */
 .section .text.text_dispatch_via_callback_1b08bc, "ax", %progbits
@@ -1188122,6 +1190784,7 @@ text_sub_3bc198:
 /* VA 0x0017b7e0, file offset 0x07b7e0. */
 .section .text.text_sub_17b7e0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17b7e0
 .type text_sub_17b7e0, %function
 text_sub_17b7e0:
@@ -1188136,6 +1190799,7 @@ text_sub_17b7e0:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005af24e
 .size text_sub_17b7e0, . - text_sub_17b7e0
+#endif
 
 /* VA 0x001b6bec, file offset 0x0b6bec. */
 .section .text.text_sub_1b6bec, "ax", %progbits
@@ -1205218,6 +1207882,7 @@ text_sub_1176a0:
 /* VA 0x0017ac00, file offset 0x07ac00. */
 .section .text.text_sub_17ac00, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17ac00
 .type text_sub_17ac00, %function
 text_sub_17ac00:
@@ -1205232,10 +1207897,12 @@ text_sub_17ac00:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005af202
 .size text_sub_17ac00, . - text_sub_17ac00
+#endif
 
 /* VA 0x0017aca0, file offset 0x07aca0. */
 .section .text.text_sub_17aca0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_17aca0
 .type text_sub_17aca0, %function
 text_sub_17aca0:
@@ -1205250,6 +1207917,7 @@ text_sub_17aca0:
     .inst 0xe49df004 @ pop	{pc}		; (ldr pc, [sp], #4)
     .word 0x005ade78
 .size text_sub_17aca0, . - text_sub_17aca0
+#endif
 
 /* VA 0x0017be20, file offset 0x07be20. */
 .arm
@@ -1209200,12 +1211868,14 @@ thumb_std_basic_string_char_std_char_traits_char_std_allocator_char_c_getrep_302
 /* VA 0x004715dc, file offset 0x3715dc. */
 .section .text.text_netapplib_joinfesta_joinfestaattractionmanager_getplayattractiondata_4715dc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapplib_joinfesta_joinfestaattractionmanager_getplayattractiondata_4715dc
 .type text_netapplib_joinfesta_joinfestaattractionmanager_getplayattractiondata_4715dc, %function
 text_netapplib_joinfesta_joinfestaattractionmanager_getplayattractiondata_4715dc:
     .inst 0xe5d1200a @ ldrb	r2, [r1, #10]
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_netapplib_joinfesta_joinfestaattractionmanager_getplayattractiondata_4715dc, . - text_netapplib_joinfesta_joinfestaattractionmanager_getplayattractiondata_4715dc
+#endif
 
 /* VA 0x0047cf38, file offset 0x37cf38. */
 .section .text.text_sub_47cf38, "ax", %progbits
@@ -1209231,12 +1211901,14 @@ text_sub_47e880:
 /* VA 0x0048d374, file offset 0x38d374. */
 .section .text.text_sub_48d374, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_48d374
 .type text_sub_48d374, %function
 text_sub_48d374:
     .inst 0xe5900000 @ ldr	r0, [r0]
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_48d374, . - text_sub_48d374
+#endif
 
 /* VA 0x001767cc, file offset 0x0767cc. */
 .section .text.text_sub_1767cc, "ax", %progbits
@@ -1209337,6 +1212009,7 @@ text_sub_1bb78c:
 /* VA 0x001f07a0, file offset 0x0f07a0. */
 .section .text.text_sub_1f07a0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1f07a0
 .type text_sub_1f07a0, %function
 text_sub_1f07a0:
@@ -1209344,6 +1212017,7 @@ text_sub_1f07a0:
     .inst 0xe5900058 @ ldr	r0, [r0, #88]	; 0x58
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_1f07a0, . - text_sub_1f07a0
+#endif
 
 /* VA 0x001f6978, file offset 0x0f6978. */
 .section .text.text_sub_1f6978, "ax", %progbits
@@ -1209796,6 +1212470,7 @@ text_sub_35f25c:
 /* VA 0x00361acc, file offset 0x261acc. */
 .section .text.text_gfl2_animation_animationslotbase_setanimationresource_361acc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_gfl2_animation_animationslotbase_setanimationresource_361acc
 .type text_gfl2_animation_animationslotbase_setanimationresource_361acc, %function
 text_gfl2_animation_animationslotbase_setanimationresource_361acc:
@@ -1209803,6 +1212478,7 @@ text_gfl2_animation_animationslotbase_setanimationresource_361acc:
     .inst 0xe5901020 @ ldr	r1, [r0, #32]
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_gfl2_animation_animationslotbase_setanimationresource_361acc, . - text_gfl2_animation_animationslotbase_setanimationresource_361acc
+#endif
 
 /* VA 0x003663bc, file offset 0x2663bc. */
 .section .text.text_sub_3663bc, "ax", %progbits
@@ -1209895,12 +1212571,14 @@ text_app_util_g2dutil_setregistertokuseiname_3c192c:
 /* VA 0x003c1a6c, file offset 0x2c1a6c. */
 .section .text.text_app_util_g2dutil_setregistermonsname_3c1a6c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_app_util_g2dutil_setregistermonsname_3c1a6c
 .type text_app_util_g2dutil_setregistermonsname_3c1a6c, %function
 text_app_util_g2dutil_setregistermonsname_3c1a6c:
     .inst 0xe5900028 @ ldr	r0, [r0, #40]	; 0x28
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_app_util_g2dutil_setregistermonsname_3c1a6c, . - text_app_util_g2dutil_setregistermonsname_3c1a6c
+#endif
 
 /* VA 0x003c1ad0, file offset 0x2c1ad0. */
 .section .text.text_app_util_g2dutil_setregisterpokenickname_3c1ad0, "ax", %progbits
@@ -1210475,6 +1213153,7 @@ text_sub_471af0:
 /* VA 0x0047396c, file offset 0x37396c. */
 .section .text.text_sub_47396c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_47396c
 .type text_sub_47396c, %function
 text_sub_47396c:
@@ -1210485,6 +1213164,7 @@ text_sub_47396c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_47396c, . - text_sub_47396c
+#endif
 
 /* VA 0x002585d4, file offset 0x1585d4. */
 .section .text.text_sub_2585d4, "ax", %progbits
@@ -1219211,6 +1221891,7 @@ text_sub_18fa7c:
 /* VA 0x001c97f0, file offset 0x0c97f0. */
 .section .text.text_sub_1c97f0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1c97f0
 .type text_sub_1c97f0, %function
 text_sub_1c97f0:
@@ -1219223,6 +1221904,7 @@ text_sub_1c97f0:
     .inst 0xea01a421 @ b	0x232894
     .word 0x006130b0
 .size text_sub_1c97f0, . - text_sub_1c97f0
+#endif
 
 /* VA 0x001ca508, file offset 0x0ca508. */
 .section .text.text_sub_1ca508, "ax", %progbits
@@ -1219250,6 +1221932,7 @@ text_sub_1ca508:
 /* VA 0x001d1dfc, file offset 0x0d1dfc. */
 .section .text.text_sub_1d1dfc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1d1dfc
 .type text_sub_1d1dfc, %function
 text_sub_1d1dfc:
@@ -1219262,10 +1221945,12 @@ text_sub_1d1dfc:
     .inst 0xea01829e @ b	0x232894
     .word 0x00613910
 .size text_sub_1d1dfc, . - text_sub_1d1dfc
+#endif
 
 /* VA 0x001df52c, file offset 0x0df52c. */
 .section .text.text_sub_1df52c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1df52c
 .type text_sub_1df52c, %function
 text_sub_1df52c:
@@ -1219285,6 +1221970,7 @@ text_sub_1df52c:
     .word 0x00611adc
     .word 0x00611420
 .size text_sub_1df52c, . - text_sub_1df52c
+#endif
 
 /* VA 0x001f7a20, file offset 0x0f7a20. */
 .section .text.text_sub_1f7a20, "ax", %progbits
@@ -1219314,6 +1222000,7 @@ text_sub_1f7a20:
 /* VA 0x001f80f0, file offset 0x0f80f0. */
 .section .text.text_sub_1f80f0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_1f80f0
 .type text_sub_1f80f0, %function
 text_sub_1f80f0:
@@ -1219326,10 +1222013,12 @@ text_sub_1f80f0:
     .inst 0xea00e9e1 @ b	0x232894
     .word 0x006130b0
 .size text_sub_1f80f0, . - text_sub_1f80f0
+#endif
 
 /* VA 0x00210374, file offset 0x110374. */
 .section .text.text_sub_210374, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_210374
 .type text_sub_210374, %function
 text_sub_210374:
@@ -1219342,6 +1222031,7 @@ text_sub_210374:
     .inst 0xea008940 @ b	0x232894
     .word 0x00613910
 .size text_sub_210374, . - text_sub_210374
+#endif
 
 /* VA 0x00215250, file offset 0x115250. */
 .section .text.text_sub_215250, "ax", %progbits
@@ -1219384,6 +1222074,7 @@ text_sub_220cc0:
 /* VA 0x0022ea68, file offset 0x12ea68. */
 .section .text.text_sub_22ea68, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_22ea68
 .type text_sub_22ea68, %function
 text_sub_22ea68:
@@ -1219396,6 +1222087,7 @@ text_sub_22ea68:
     .inst 0xea000f83 @ b	0x232894
     .word 0x006130b0
 .size text_sub_22ea68, . - text_sub_22ea68
+#endif
 
 /* VA 0x0017cf50, file offset 0x07cf50. */
 .section .text.text_sub_17cf50, "ax", %progbits
@@ -1225991,6 +1228683,7 @@ text_sub_486854:
 /* VA 0x004892c8, file offset 0x3892c8. */
 .section .text.text_sub_4892c8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4892c8
 .type text_sub_4892c8, %function
 text_sub_4892c8:
@@ -1226010,6 +1228703,7 @@ text_sub_4892c8:
     .inst 0xeafffc65 @ b	0x488498
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_sub_4892c8, . - text_sub_4892c8
+#endif
 
 /* VA 0x0048cee0, file offset 0x38cee0. */
 .section .text.text_sub_48cee0, "ax", %progbits
@@ -1226120,6 +1228814,7 @@ text_sub_48d1a0:
 /* VA 0x00488498, file offset 0x388498. */
 .section .text.text_sub_488498, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_488498
 .type text_sub_488498, %function
 text_sub_488498:
@@ -1226135,6 +1228830,7 @@ text_sub_488498:
     .inst 0xe0800001 @ add	r0, r0, r1
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_488498, . - text_sub_488498
+#endif
 
 /* VA 0x00489bf0, file offset 0x389bf0. */
 .section .text.text_sub_489bf0, "ax", %progbits
@@ -1226207,6 +1228903,7 @@ text_sub_48d15c:
 /* VA 0x0046ad6c, file offset 0x36ad6c. */
 .section .text.text_netapplib_joinfesta_joinfestapacketmanager_requestallupdatingwithsubscription_46ad6c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_netapplib_joinfesta_joinfestapacketmanager_requestallupdatingwithsubscription_46ad6c
 .type text_netapplib_joinfesta_joinfestapacketmanager_requestallupdatingwithsubscription_46ad6c, %function
 text_netapplib_joinfesta_joinfestapacketmanager_requestallupdatingwithsubscription_46ad6c:
@@ -1226226,6 +1228923,7 @@ text_netapplib_joinfesta_joinfestapacketmanager_requestallupdatingwithsubscripti
     .inst 0xeafdc1b5 @ b	0x3db47c
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_netapplib_joinfesta_joinfestapacketmanager_requestallupdatingwithsubscription_46ad6c, . - text_netapplib_joinfesta_joinfestapacketmanager_requestallupdatingwithsubscription_46ad6c
+#endif
 
 /* VA 0x00107750, file offset 0x007750. */
 .section .text.text_nn_os_ctr_detail_handleinternalerror_107750, "ax", %progbits
@@ -1226743,6 +1229441,7 @@ text_sub_2421d0_continuation_242270:
 /* VA 0x002a03dc, file offset 0x1a03dc. */
 .section .text.text_sub_2a03dc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_2a03dc
 .type text_sub_2a03dc, %function
 text_sub_2a03dc:
@@ -1226763,6 +1229462,7 @@ text_sub_2a03dc:
     .inst 0xeafff95b @ b	0x29e988
     .word 0x00615f34
 .size text_sub_2a03dc, . - text_sub_2a03dc
+#endif
 
 /* VA 0x002eb4d0, file offset 0x1eb4d0. */
 .section .text.text_sub_2eb4d0, "ax", %progbits
@@ -1226924,6 +1229624,7 @@ text_sub_34c038:
 /* VA 0x003a13ac, file offset 0x2a13ac. */
 .section .text.text_field_movemodel_fieldmovemodelplayer_lockdirfromoutside_3a13ac, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_field_movemodel_fieldmovemodelplayer_lockdirfromoutside_3a13ac
 .type text_field_movemodel_fieldmovemodelplayer_lockdirfromoutside_3a13ac, %function
 text_field_movemodel_fieldmovemodelplayer_lockdirfromoutside_3a13ac:
@@ -1226939,6 +1229640,7 @@ text_field_movemodel_fieldmovemodelplayer_lockdirfromoutside_3a13ac:
     .inst 0xeaf5b95b @ b	0x10f944
     .inst 0xe8bd8010 @ pop	{r4, pc}
 .size text_field_movemodel_fieldmovemodelplayer_lockdirfromoutside_3a13ac, . - text_field_movemodel_fieldmovemodelplayer_lockdirfromoutside_3a13ac
+#endif
 
 /* VA 0x003aac54, file offset 0x2aac54. */
 .section .text.text_sub_3aac54, "ax", %progbits
@@ -1229129,6 +1231831,7 @@ text_sub_346238:
 /* VA 0x00489e20, file offset 0x389e20. */
 .section .text.text_nullable_owner_read_value_489e20, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_nullable_owner_read_value_489e20
 .type text_nullable_owner_read_value_489e20, %function
 text_nullable_owner_read_value_489e20:
@@ -1229138,6 +1231841,7 @@ text_nullable_owner_read_value_489e20:
     .inst 0xeaffeb67 @ b	0x484bd0
     .inst 0xe12fff1e @ bx	lr
 .size text_nullable_owner_read_value_489e20, . - text_nullable_owner_read_value_489e20
+#endif
 
 /* VA 0x00484bd0, file offset 0x384bd0. */
 .section .text.text_owner_state_read_value_484bd0, "ax", %progbits
@@ -1230524,12 +1233228,14 @@ text_dispatch_via_callback_41db98:
 /* VA 0x0041db90, file offset 0x31db90. */
 .section .text.text_sub_41db90, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_41db90
 .type text_sub_41db90, %function
 text_sub_41db90:
     .inst 0xe5900020 @ ldr	r0, [r0, #32]
     .inst 0xe1a00000 @ nop			; (mov r0, r0)
 .size text_sub_41db90, . - text_sub_41db90
+#endif
 
 /* VA 0x001005e0, file offset 0x0005e0. */
 .section .text.thumb_sub_1005e0, "ax", %progbits
@@ -1383144,12 +1385850,14 @@ text_sub_57ec40_continuation_57ecd0:
 /* VA 0x0057ece4, file offset 0x47ece4. */
 .section .text.text_sub_57ece4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_57ece4
 .type text_sub_57ece4, %function
 text_sub_57ece4:
     .inst 0xee200a00 @ vmul.f32	s0, s0, s0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_57ece4, . - text_sub_57ece4
+#endif
 
 /* VA 0x0057ecec, file offset 0x47ecec. */
 .section .text.text_sub_57ecec, "ax", %progbits
@@ -1383320,6 +1386028,7 @@ text_sub_57edc0_continuation_57ee34:
 /* VA 0x0057ee44, file offset 0x47ee44. */
 .section .text.text_sub_57ee44, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_57ee44
 .type text_sub_57ee44, %function
 text_sub_57ee44:
@@ -1383327,6 +1386036,7 @@ text_sub_57ee44:
     .inst 0xee200a80 @ vmul.f32	s0, s1, s0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_57ee44, . - text_sub_57ee44
+#endif
 
 /* VA 0x0057ee50, file offset 0x47ee50. */
 .section .text.text_sub_57ee50, "ax", %progbits
@@ -1383393,6 +1386103,7 @@ text_sub_57ee6c_continuation_57eebc:
 /* VA 0x0057eec8, file offset 0x47eec8. */
 .section .text.text_sub_57eec8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_57eec8
 .type text_sub_57eec8, %function
 text_sub_57eec8:
@@ -1383401,6 +1386112,7 @@ text_sub_57eec8:
     .inst 0xee200a80 @ vmul.f32	s0, s1, s0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_57eec8, . - text_sub_57eec8
+#endif
 
 /* VA 0x0057eed8, file offset 0x47eed8. */
 .section .text.text_sub_57eed8, "ax", %progbits
@@ -1383470,6 +1386182,7 @@ text_sub_57eef8_continuation_57ef50:
 /* VA 0x0057ef5c, file offset 0x47ef5c. */
 .section .text.text_sub_57ef5c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_57ef5c
 .type text_sub_57ef5c, %function
 text_sub_57ef5c:
@@ -1383479,6 +1386192,7 @@ text_sub_57ef5c:
     .inst 0xee200a80 @ vmul.f32	s0, s1, s0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_57ef5c, . - text_sub_57ef5c
+#endif
 
 /* VA 0x0057ef70, file offset 0x47ef70. */
 .section .text.text_sub_57ef70, "ax", %progbits
@@ -1396291,6 +1399005,7 @@ text_sub_24a780:
 /* VA 0x0024a7c0, file offset 0x14a7c0. */
 .section .text.text_sub_24a7c0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_24a7c0
 .type text_sub_24a7c0, %function
 text_sub_24a7c0:
@@ -1396308,6 +1399023,7 @@ text_sub_24a7c0:
     .inst 0xe3a00000 @ mov	r0, #0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_24a7c0, . - text_sub_24a7c0
+#endif
 
 /* VA 0x0024a7f4, file offset 0x14a7f4. */
 .arm
@@ -1397809,6 +1400525,7 @@ text_sub_1bbe34_continuation_1bbe44:
 /* VA 0x0052195c, file offset 0x42195c. */
 .section .text.text_sub_52195c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_52195c
 .type text_sub_52195c, %function
 text_sub_52195c:
@@ -1397818,10 +1400535,12 @@ text_sub_52195c:
     .inst 0xee100a10 @ vmov	r0, s0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_52195c, . - text_sub_52195c
+#endif
 
 /* VA 0x00521aa4, file offset 0x421aa4. */
 .section .text.text_sub_521aa4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_521aa4
 .type text_sub_521aa4, %function
 text_sub_521aa4:
@@ -1397831,6 +1400550,7 @@ text_sub_521aa4:
     .inst 0xee100a10 @ vmov	r0, s0
     .inst 0xe12fff1e @ bx	lr
 .size text_sub_521aa4, . - text_sub_521aa4
+#endif
 
 /* VA 0x002bab1c, file offset 0x1bab1c. */
 .section .text.text_sub_2bab1c, "ax", %progbits
@@ -1412958,6 +1415678,7 @@ thread_stack_switch_tail_137dc0:
 /* VA 0x00137e14, file offset 0x037e14. */
 .section .text.text_copy_constant_floats_137e14, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137e14
 .type text_copy_constant_floats_137e14, %function
 text_copy_constant_floats_137e14:
@@ -1412966,18 +1415687,14 @@ text_copy_constant_floats_137e14:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137e14, . - text_copy_constant_floats_137e14
-
-/* VA 0x00137e24, file offset 0x037e24. */
-.section .text.text_copy_constant_floats_137e14_continuation_137e24, "ax", %progbits
-.global text_copy_constant_floats_137e14_continuation_137e24
-.type text_copy_constant_floats_137e14_continuation_137e24, %object
-text_copy_constant_floats_137e14_continuation_137e24:
-    .byte 0x90, 0xf6, 0x59, 0x00
-.size text_copy_constant_floats_137e14_continuation_137e24, . - text_copy_constant_floats_137e14_continuation_137e24
+/* Private literal pool at VA 0x00137e24, file offset 0x037e24. */
+    .word 0x0059f690
+#endif
 
 /* VA 0x00137e28, file offset 0x037e28. */
 .section .text.text_copy_constant_floats_137e28, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137e28
 .type text_copy_constant_floats_137e28, %function
 text_copy_constant_floats_137e28:
@@ -1412986,18 +1415703,14 @@ text_copy_constant_floats_137e28:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137e28, . - text_copy_constant_floats_137e28
-
-/* VA 0x00137e38, file offset 0x037e38. */
-.section .text.text_copy_constant_floats_137e28_continuation_137e38, "ax", %progbits
-.global text_copy_constant_floats_137e28_continuation_137e38
-.type text_copy_constant_floats_137e28_continuation_137e38, %object
-text_copy_constant_floats_137e28_continuation_137e38:
-    .byte 0xb0, 0xf6, 0x59, 0x00
-.size text_copy_constant_floats_137e28_continuation_137e38, . - text_copy_constant_floats_137e28_continuation_137e38
+/* Private literal pool at VA 0x00137e38, file offset 0x037e38. */
+    .word 0x0059f6b0
+#endif
 
 /* VA 0x00137e5c, file offset 0x037e5c. */
 .section .text.text_copy_constant_floats_137e5c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137e5c
 .type text_copy_constant_floats_137e5c, %function
 text_copy_constant_floats_137e5c:
@@ -1413006,18 +1415719,14 @@ text_copy_constant_floats_137e5c:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137e5c, . - text_copy_constant_floats_137e5c
-
-/* VA 0x00137e6c, file offset 0x037e6c. */
-.section .text.text_copy_constant_floats_137e5c_continuation_137e6c, "ax", %progbits
-.global text_copy_constant_floats_137e5c_continuation_137e6c
-.type text_copy_constant_floats_137e5c_continuation_137e6c, %object
-text_copy_constant_floats_137e5c_continuation_137e6c:
-    .byte 0xd0, 0xf6, 0x59, 0x00
-.size text_copy_constant_floats_137e5c_continuation_137e6c, . - text_copy_constant_floats_137e5c_continuation_137e6c
+/* Private literal pool at VA 0x00137e6c, file offset 0x037e6c. */
+    .word 0x0059f6d0
+#endif
 
 /* VA 0x00137e70, file offset 0x037e70. */
 .section .text.text_copy_constant_floats_137e70, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137e70
 .type text_copy_constant_floats_137e70, %function
 text_copy_constant_floats_137e70:
@@ -1413026,18 +1415735,14 @@ text_copy_constant_floats_137e70:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137e70, . - text_copy_constant_floats_137e70
-
-/* VA 0x00137e80, file offset 0x037e80. */
-.section .text.text_copy_constant_floats_137e70_continuation_137e80, "ax", %progbits
-.global text_copy_constant_floats_137e70_continuation_137e80
-.type text_copy_constant_floats_137e70_continuation_137e80, %object
-text_copy_constant_floats_137e70_continuation_137e80:
-    .byte 0xf0, 0xf6, 0x59, 0x00
-.size text_copy_constant_floats_137e70_continuation_137e80, . - text_copy_constant_floats_137e70_continuation_137e80
+/* Private literal pool at VA 0x00137e80, file offset 0x037e80. */
+    .word 0x0059f6f0
+#endif
 
 /* VA 0x00137e84, file offset 0x037e84. */
 .section .text.text_copy_constant_floats_137e84, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137e84
 .type text_copy_constant_floats_137e84, %function
 text_copy_constant_floats_137e84:
@@ -1413046,18 +1415751,14 @@ text_copy_constant_floats_137e84:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137e84, . - text_copy_constant_floats_137e84
-
-/* VA 0x00137e94, file offset 0x037e94. */
-.section .text.text_copy_constant_floats_137e84_continuation_137e94, "ax", %progbits
-.global text_copy_constant_floats_137e84_continuation_137e94
-.type text_copy_constant_floats_137e84_continuation_137e94, %object
-text_copy_constant_floats_137e84_continuation_137e94:
-    .byte 0x10, 0xf7, 0x59, 0x00
-.size text_copy_constant_floats_137e84_continuation_137e94, . - text_copy_constant_floats_137e84_continuation_137e94
+/* Private literal pool at VA 0x00137e94, file offset 0x037e94. */
+    .word 0x0059f710
+#endif
 
 /* VA 0x00137e98, file offset 0x037e98. */
 .section .text.text_copy_constant_floats_137e98, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137e98
 .type text_copy_constant_floats_137e98, %function
 text_copy_constant_floats_137e98:
@@ -1413066,18 +1415767,14 @@ text_copy_constant_floats_137e98:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137e98, . - text_copy_constant_floats_137e98
-
-/* VA 0x00137ea8, file offset 0x037ea8. */
-.section .text.text_copy_constant_floats_137e98_continuation_137ea8, "ax", %progbits
-.global text_copy_constant_floats_137e98_continuation_137ea8
-.type text_copy_constant_floats_137e98_continuation_137ea8, %object
-text_copy_constant_floats_137e98_continuation_137ea8:
-    .byte 0x30, 0xf7, 0x59, 0x00
-.size text_copy_constant_floats_137e98_continuation_137ea8, . - text_copy_constant_floats_137e98_continuation_137ea8
+/* Private literal pool at VA 0x00137ea8, file offset 0x037ea8. */
+    .word 0x0059f730
+#endif
 
 /* VA 0x00137eac, file offset 0x037eac. */
 .section .text.text_copy_constant_floats_137eac, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137eac
 .type text_copy_constant_floats_137eac, %function
 text_copy_constant_floats_137eac:
@@ -1413086,18 +1415783,14 @@ text_copy_constant_floats_137eac:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137eac, . - text_copy_constant_floats_137eac
-
-/* VA 0x00137ebc, file offset 0x037ebc. */
-.section .text.text_copy_constant_floats_137eac_continuation_137ebc, "ax", %progbits
-.global text_copy_constant_floats_137eac_continuation_137ebc
-.type text_copy_constant_floats_137eac_continuation_137ebc, %object
-text_copy_constant_floats_137eac_continuation_137ebc:
-    .byte 0x50, 0xf7, 0x59, 0x00
-.size text_copy_constant_floats_137eac_continuation_137ebc, . - text_copy_constant_floats_137eac_continuation_137ebc
+/* Private literal pool at VA 0x00137ebc, file offset 0x037ebc. */
+    .word 0x0059f750
+#endif
 
 /* VA 0x00137ec0, file offset 0x037ec0. */
 .section .text.text_copy_constant_floats_137ec0, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137ec0
 .type text_copy_constant_floats_137ec0, %function
 text_copy_constant_floats_137ec0:
@@ -1413106,18 +1415799,14 @@ text_copy_constant_floats_137ec0:
     .inst 0xec800a07 @ vstmia	r0, {s0-s6}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137ec0, . - text_copy_constant_floats_137ec0
-
-/* VA 0x00137ed0, file offset 0x037ed0. */
-.section .text.text_copy_constant_floats_137ec0_continuation_137ed0, "ax", %progbits
-.global text_copy_constant_floats_137ec0_continuation_137ed0
-.type text_copy_constant_floats_137ec0_continuation_137ed0, %object
-text_copy_constant_floats_137ec0_continuation_137ed0:
-    .byte 0x58, 0xed, 0x5c, 0x00
-.size text_copy_constant_floats_137ec0_continuation_137ed0, . - text_copy_constant_floats_137ec0_continuation_137ed0
+/* Private literal pool at VA 0x00137ed0, file offset 0x037ed0. */
+    .word 0x005ced58
+#endif
 
 /* VA 0x00137ed4, file offset 0x037ed4. */
 .section .text.text_copy_constant_floats_137ed4, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137ed4
 .type text_copy_constant_floats_137ed4, %function
 text_copy_constant_floats_137ed4:
@@ -1413126,18 +1415815,14 @@ text_copy_constant_floats_137ed4:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137ed4, . - text_copy_constant_floats_137ed4
-
-/* VA 0x00137ee4, file offset 0x037ee4. */
-.section .text.text_copy_constant_floats_137ed4_continuation_137ee4, "ax", %progbits
-.global text_copy_constant_floats_137ed4_continuation_137ee4
-.type text_copy_constant_floats_137ed4_continuation_137ee4, %object
-text_copy_constant_floats_137ed4_continuation_137ee4:
-    .byte 0x70, 0xf7, 0x59, 0x00
-.size text_copy_constant_floats_137ed4_continuation_137ee4, . - text_copy_constant_floats_137ed4_continuation_137ee4
+/* Private literal pool at VA 0x00137ee4, file offset 0x037ee4. */
+    .word 0x0059f770
+#endif
 
 /* VA 0x00137ee8, file offset 0x037ee8. */
 .section .text.text_copy_constant_floats_137ee8, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137ee8
 .type text_copy_constant_floats_137ee8, %function
 text_copy_constant_floats_137ee8:
@@ -1413146,18 +1415831,14 @@ text_copy_constant_floats_137ee8:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137ee8, . - text_copy_constant_floats_137ee8
-
-/* VA 0x00137ef8, file offset 0x037ef8. */
-.section .text.text_copy_constant_floats_137ee8_continuation_137ef8, "ax", %progbits
-.global text_copy_constant_floats_137ee8_continuation_137ef8
-.type text_copy_constant_floats_137ee8_continuation_137ef8, %object
-text_copy_constant_floats_137ee8_continuation_137ef8:
-    .byte 0x90, 0xf7, 0x59, 0x00
-.size text_copy_constant_floats_137ee8_continuation_137ef8, . - text_copy_constant_floats_137ee8_continuation_137ef8
+/* Private literal pool at VA 0x00137ef8, file offset 0x037ef8. */
+    .word 0x0059f790
+#endif
 
 /* VA 0x00137efc, file offset 0x037efc. */
 .section .text.text_copy_constant_floats_137efc, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137efc
 .type text_copy_constant_floats_137efc, %function
 text_copy_constant_floats_137efc:
@@ -1413166,18 +1415847,14 @@ text_copy_constant_floats_137efc:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137efc, . - text_copy_constant_floats_137efc
-
-/* VA 0x00137f0c, file offset 0x037f0c. */
-.section .text.text_copy_constant_floats_137efc_continuation_137f0c, "ax", %progbits
-.global text_copy_constant_floats_137efc_continuation_137f0c
-.type text_copy_constant_floats_137efc_continuation_137f0c, %object
-text_copy_constant_floats_137efc_continuation_137f0c:
-    .byte 0xb0, 0xf7, 0x59, 0x00
-.size text_copy_constant_floats_137efc_continuation_137f0c, . - text_copy_constant_floats_137efc_continuation_137f0c
+/* Private literal pool at VA 0x00137f0c, file offset 0x037f0c. */
+    .word 0x0059f7b0
+#endif
 
 /* VA 0x00137f2c, file offset 0x037f2c. */
 .section .text.text_copy_constant_floats_137f2c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137f2c
 .type text_copy_constant_floats_137f2c, %function
 text_copy_constant_floats_137f2c:
@@ -1413186,18 +1415863,14 @@ text_copy_constant_floats_137f2c:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137f2c, . - text_copy_constant_floats_137f2c
-
-/* VA 0x00137f3c, file offset 0x037f3c. */
-.section .text.text_copy_constant_floats_137f2c_continuation_137f3c, "ax", %progbits
-.global text_copy_constant_floats_137f2c_continuation_137f3c
-.type text_copy_constant_floats_137f2c_continuation_137f3c, %object
-text_copy_constant_floats_137f2c_continuation_137f3c:
-    .byte 0xd0, 0xf7, 0x59, 0x00
-.size text_copy_constant_floats_137f2c_continuation_137f3c, . - text_copy_constant_floats_137f2c_continuation_137f3c
+/* Private literal pool at VA 0x00137f3c, file offset 0x037f3c. */
+    .word 0x0059f7d0
+#endif
 
 /* VA 0x00137f40, file offset 0x037f40. */
 .section .text.text_copy_constant_floats_137f40, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137f40
 .type text_copy_constant_floats_137f40, %function
 text_copy_constant_floats_137f40:
@@ -1413206,18 +1415879,14 @@ text_copy_constant_floats_137f40:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137f40, . - text_copy_constant_floats_137f40
-
-/* VA 0x00137f50, file offset 0x037f50. */
-.section .text.text_copy_constant_floats_137f40_continuation_137f50, "ax", %progbits
-.global text_copy_constant_floats_137f40_continuation_137f50
-.type text_copy_constant_floats_137f40_continuation_137f50, %object
-text_copy_constant_floats_137f40_continuation_137f50:
-    .byte 0xf0, 0xf7, 0x59, 0x00
-.size text_copy_constant_floats_137f40_continuation_137f50, . - text_copy_constant_floats_137f40_continuation_137f50
+/* Private literal pool at VA 0x00137f50, file offset 0x037f50. */
+    .word 0x0059f7f0
+#endif
 
 /* VA 0x00137f54, file offset 0x037f54. */
 .section .text.text_copy_constant_floats_137f54, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137f54
 .type text_copy_constant_floats_137f54, %function
 text_copy_constant_floats_137f54:
@@ -1413226,18 +1415895,14 @@ text_copy_constant_floats_137f54:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137f54, . - text_copy_constant_floats_137f54
-
-/* VA 0x00137f64, file offset 0x037f64. */
-.section .text.text_copy_constant_floats_137f54_continuation_137f64, "ax", %progbits
-.global text_copy_constant_floats_137f54_continuation_137f64
-.type text_copy_constant_floats_137f54_continuation_137f64, %object
-text_copy_constant_floats_137f54_continuation_137f64:
-    .byte 0x10, 0xf8, 0x59, 0x00
-.size text_copy_constant_floats_137f54_continuation_137f64, . - text_copy_constant_floats_137f54_continuation_137f64
+/* Private literal pool at VA 0x00137f64, file offset 0x037f64. */
+    .word 0x0059f810
+#endif
 
 /* VA 0x00137f68, file offset 0x037f68. */
 .section .text.text_copy_constant_floats_137f68, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137f68
 .type text_copy_constant_floats_137f68, %function
 text_copy_constant_floats_137f68:
@@ -1413246,18 +1415911,14 @@ text_copy_constant_floats_137f68:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137f68, . - text_copy_constant_floats_137f68
-
-/* VA 0x00137f78, file offset 0x037f78. */
-.section .text.text_copy_constant_floats_137f68_continuation_137f78, "ax", %progbits
-.global text_copy_constant_floats_137f68_continuation_137f78
-.type text_copy_constant_floats_137f68_continuation_137f78, %object
-text_copy_constant_floats_137f68_continuation_137f78:
-    .byte 0x30, 0xf8, 0x59, 0x00
-.size text_copy_constant_floats_137f68_continuation_137f78, . - text_copy_constant_floats_137f68_continuation_137f78
+/* Private literal pool at VA 0x00137f78, file offset 0x037f78. */
+    .word 0x0059f830
+#endif
 
 /* VA 0x00137f7c, file offset 0x037f7c. */
 .section .text.text_copy_constant_floats_137f7c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137f7c
 .type text_copy_constant_floats_137f7c, %function
 text_copy_constant_floats_137f7c:
@@ -1413266,18 +1415927,14 @@ text_copy_constant_floats_137f7c:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137f7c, . - text_copy_constant_floats_137f7c
-
-/* VA 0x00137f8c, file offset 0x037f8c. */
-.section .text.text_copy_constant_floats_137f7c_continuation_137f8c, "ax", %progbits
-.global text_copy_constant_floats_137f7c_continuation_137f8c
-.type text_copy_constant_floats_137f7c_continuation_137f8c, %object
-text_copy_constant_floats_137f7c_continuation_137f8c:
-    .byte 0x50, 0xf8, 0x59, 0x00
-.size text_copy_constant_floats_137f7c_continuation_137f8c, . - text_copy_constant_floats_137f7c_continuation_137f8c
+/* Private literal pool at VA 0x00137f8c, file offset 0x037f8c. */
+    .word 0x0059f850
+#endif
 
 /* VA 0x00137f90, file offset 0x037f90. */
 .section .text.text_copy_constant_floats_137f90, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_copy_constant_floats_137f90
 .type text_copy_constant_floats_137f90, %function
 text_copy_constant_floats_137f90:
@@ -1413286,14 +1415943,9 @@ text_copy_constant_floats_137f90:
     .inst 0xec800a08 @ vstmia	r0, {s0-s7}
     .inst 0xe12fff1e @ bx	lr
 .size text_copy_constant_floats_137f90, . - text_copy_constant_floats_137f90
-
-/* VA 0x00137fa0, file offset 0x037fa0. */
-.section .text.text_copy_constant_floats_137f90_continuation_137fa0, "ax", %progbits
-.global text_copy_constant_floats_137f90_continuation_137fa0
-.type text_copy_constant_floats_137f90_continuation_137fa0, %object
-text_copy_constant_floats_137f90_continuation_137fa0:
-    .byte 0x70, 0xf8, 0x59, 0x00
-.size text_copy_constant_floats_137f90_continuation_137fa0, . - text_copy_constant_floats_137f90_continuation_137fa0
+/* Private literal pool at VA 0x00137fa0, file offset 0x037fa0. */
+    .word 0x0059f870
+#endif
 
 /* VA 0x00497df8, file offset 0x397df8. */
 .section .text.text_compute_property_flags_497df8, "ax", %progbits
@@ -1418102,6 +1420754,7 @@ text_sub_3e779c:
 /* VA 0x004b319c, file offset 0x3b319c. */
 .section .text.text_sub_4b319c, "ax", %progbits
 .arm
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global text_sub_4b319c
 .type text_sub_4b319c, %function
 text_sub_4b319c:
@@ -1418120,6 +1420773,7 @@ text_sub_4b319c:
     .inst 0xe8bd4010 @ pop	{r4, lr}
     .inst 0xeaf9e44c @ b	0x32c308
 .size text_sub_4b319c, . - text_sub_4b319c
+#endif
 
 
 /* VA 0x00145128, file offset 0x045128. paired callback restores r4 and returns through PC after storing a two-word state. */

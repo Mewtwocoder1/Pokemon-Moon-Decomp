@@ -1,4 +1,4 @@
-"""Resolve recovered ARM calls to Thumb functions and relax adjacent tail branches."""
+"""Resolve recovered ARM/Thumb interworking calls and adjacent ARM tail branches."""
 
 import argparse
 import re
@@ -9,6 +9,7 @@ from pathlib import Path
 IMAGE_BASE = 0x00100000
 ARM_BRANCH_RELOCATION = 29
 ARM_CALL_RELOCATION = 28
+THUMB_CALL_RELOCATION = 10
 ARM_BRANCH_WITHOUT_ADDEND = 0xEAFFFFFE
 ARM_MOV_NOP = 0xE1A00000
 ARM_BLX_IMMEDIATE = 0xFA000000
@@ -73,8 +74,10 @@ def relax(elf, addresses, thumb_addresses=None):
         section_name = string_at(elf, section_strings, target[0])
         if not section_name.startswith(".text."):
             continue
-        source_address = addresses.get(section_name.removeprefix(".text."))
-        if source_address is None:
+        source_symbol = section_name.removeprefix(".text.")
+        source_address = addresses.get(source_symbol)
+        thumb_source = thumb_addresses.get(source_symbol)
+        if source_address is None and thumb_source is None:
             continue
         symbols = sections[relocation_section[6]]
         symbol_strings = sections[symbols[6]]
@@ -84,15 +87,38 @@ def relax(elf, addresses, thumb_addresses=None):
         for entry in range(start, end, RELOCATION.size):
             offset, info = RELOCATION.unpack_from(elf, entry)
             relocation_type = info & 0xFF
-            if relocation_type not in (ARM_BRANCH_RELOCATION, ARM_CALL_RELOCATION):
+            allowed = (THUMB_CALL_RELOCATION,) if thumb_source is not None else (
+                ARM_BRANCH_RELOCATION, ARM_CALL_RELOCATION
+            )
+            if relocation_type not in allowed:
                 continue
-            if offset % 4 or offset + 4 > target[5]:
-                raise ValueError(f"invalid ARM branch offset in {section_name}")
+            alignment = 2 if thumb_source is not None else 4
+            if offset % alignment or offset + 4 > target[5]:
+                raise ValueError(f"invalid branch offset in {section_name}")
             symbol_index = info >> 8
             name_index, _, _, _, _, _ = SYMBOL.unpack_from(
                 elf, symbols[4] + symbol_index * SYMBOL.size
             )
             symbol = string_at(elf, symbol_strings, name_index)
+            if thumb_source is not None:
+                if symbol not in addresses:
+                    continue
+                instruction = target[4] + offset
+                first, second = struct.unpack_from("<HH", elf, instruction)
+                if first & 0xF800 != 0xF000 or second & 0xF800 != 0xF800:
+                    continue
+                addend = 0x1000 * (((first & 0x7FF) ^ 0x400) - 0x400)
+                addend += 2 * (second & 0x7FF)
+                site = thumb_source + offset
+                displacement = addresses[symbol] - (site & ~3) + addend
+                if displacement % 4 or not -0x400000 <= displacement < 0x400000:
+                    raise ValueError(f"out-of-range Thumb-to-ARM call in {section_name}")
+                first = 0xF000 | ((displacement >> 12) & 0x7FF)
+                second = 0xE800 | ((displacement >> 1) & 0x7FE)
+                struct.pack_into("<HH", elf, instruction, first, second)
+                RELOCATION.pack_into(elf, entry, offset, 0)
+                changed += 1
+                continue
             if relocation_type == ARM_CALL_RELOCATION and symbol in thumb_addresses:
                 instruction = target[4] + offset
                 word = struct.unpack_from("<I", elf, instruction)[0]

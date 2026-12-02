@@ -12,7 +12,7 @@ struct gfx_skybox {
     void *cached_resource; /* Offset 0x08. Set when resource creation succeeds. */
 };
 
-/* VA 0x003eb778, code.bin offset 0x2eb778. */
+/* VA 0x003eb778, dump/content0.game/exefs/.code offset 0x2eb778. */
 void gfx_init_skybox(struct gfx_skybox *skybox, struct gfx_heap *heap);
 
 #endif

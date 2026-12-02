@@ -1,0 +1,14 @@
+#include "layout.inc"
+
+@ Original CRO digests for header, code, metadata, and initialized data.
+    .word 0x4644f16e, 0x03c29921, 0x947b3ad6, 0x07a42d05
+    .word 0xe1c0a47f, 0xceaa541e, 0x352b6f3b, 0x76d40a92
+    .word 0x7fd0fd70, 0xe5cf8b47, 0xce0fa62f, 0x730efa6b
+    .word 0x49b21102, 0x2fed7b23, 0xd15eafdd, 0x2a0c3561
+    .word 0x68298976, 0x70fb78bf, 0xa4b8ea11, 0x845ba0d0
+    .word 0xb8413d85, 0x466ad99c, 0x3868c493, 0x3706eddf
+    .word 0x98613fdf, 0xdb2fa904, 0x2d195740, 0x48d73dc4
+    .word 0xdc8a77ea, 0x8c49bc52, 0xc02405e8, 0x1911b814
+
+#define MODULE_NAME "IslandTest"
+#include "control_only.inc"

@@ -1,6 +1,6 @@
 # Initialized-data field attribution
 
-The [original inventory](data-fields/unattributed-fields.tsv) contains 878 initialized-data spans totaling 5,332 bytes. The [field audit](data-fields/data-fields.tsv) covers the same byte addresses and cites the evidence for each classification. All addresses in the audit are virtual addresses. Subtract `0x00100000` to obtain an offset in `code.bin`.
+The [original inventory](data-fields/unattributed-fields.tsv) contains 878 initialized-data spans totaling 5,332 bytes. The [field audit](data-fields/data-fields.tsv) covers the same byte addresses and cites the evidence for each classification. All addresses in the audit are virtual addresses. Subtract `0x00100000` to obtain an offset in `dump/content0.game/exefs/.code`.
 
 ## Current per-field status
 

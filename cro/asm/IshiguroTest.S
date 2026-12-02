@@ -1,0 +1,14 @@
+#include "layout.inc"
+
+@ Original CRO digests for header, code, metadata, and initialized data.
+    .word 0x37cdd6b0, 0x6a54628e, 0x3f61ece7, 0x84d1e6ca
+    .word 0xbddf953b, 0xba707085, 0xb3faba0d, 0x5f94ea7d
+    .word 0x7fd0fd70, 0xe5cf8b47, 0xce0fa62f, 0x730efa6b
+    .word 0x49b21102, 0x2fed7b23, 0xd15eafdd, 0x2a0c3561
+    .word 0x64ab1362, 0xaf8fdb87, 0x3ff909b5, 0x8a4576b4
+    .word 0x3a23a7df, 0x8f09ebf9, 0xa4023fca, 0x97827329
+    .word 0x98613fdf, 0xdb2fa904, 0x2d195740, 0x48d73dc4
+    .word 0xdc8a77ea, 0x8c49bc52, 0xc02405e8, 0x1911b814
+
+#define MODULE_NAME "IshiguroTest"
+#include "control_only.inc"

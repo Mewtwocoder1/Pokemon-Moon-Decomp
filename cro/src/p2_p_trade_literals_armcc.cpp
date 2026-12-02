@@ -1,0 +1,29 @@
+#include "leaf_fields.hpp"
+
+// The loader supplies the addresses of these external objects.
+extern "C" unsigned char cro_address_P2PTrade_001a40[];
+extern "C" uint32_t cro_target_P2PTrade_words_000370(uint32_t, uint32_t, uint32_t, uint32_t);
+extern "C" unsigned char cro_address_P2PTrade_001d98[];
+
+// CRO file offset 0x1a20, including its literal pool.
+extern "C" uint32_t p2_p_trade_write_fields_return_at_001a20(uint32_t first, uint32_t, uint32_t, uint32_t)
+{
+    cro::field<uint32_t>(reinterpret_cast<void *>(first), 4) = 0u;
+    cro::field<uint32_t>(reinterpret_cast<void *>(first), 0) = reinterpret_cast<uintptr_t>(cro_address_P2PTrade_001a40);
+    cro::field<uint32_t>(reinterpret_cast<void *>(first), 8) = 0u;
+    cro::field<uint32_t>(reinterpret_cast<void *>(first), 0xc) = 0u;
+    cro::field<uint32_t>(reinterpret_cast<void *>(first), 0x10) = 0u;
+    return first;
+}
+
+// CRO file offset 0x1d70, including its literal pool.
+extern "C" uint32_t p2_p_trade_write_fields_return_at_001d70(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
+{
+    uint32_t result_1 = cro_target_P2PTrade_words_000370(first, second, third, fourth);
+    cro::field<uint32_t>(reinterpret_cast<void *>(result_1), 0x50) = 0u;
+    cro::field<uint32_t>(reinterpret_cast<void *>(result_1), 0) = reinterpret_cast<uintptr_t>(cro_address_P2PTrade_001d98);
+    cro::field<uint32_t>(reinterpret_cast<void *>(result_1), 0x54) = 0u;
+    cro::field<uint32_t>(reinterpret_cast<void *>(result_1), 0x58) = 0u;
+    cro::field<uint32_t>(reinterpret_cast<void *>(result_1), 0x5c) = 0u;
+    return result_1;
+}

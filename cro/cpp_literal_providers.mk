@@ -1,0 +1,1246 @@
+# C++ bodies with CRO loader-bound literal pools.
+
+$(eval $(call register_cpp_literal,AppDemo,app_demo_literals_armcc,armcc, \
+    app_demo_write_fields_return_at_000920))
+
+$(eval $(call register_cpp_literal,Battle,battle_literals_armcc,armcc, \
+    battle_write_fields_return_at_028128 \
+    battle_write_fields_return_at_02d044 \
+    battle_write_fields_return_at_02d054 \
+    battle_initialize_and_forward_write_at_03c448 \
+    battle_write_fields_return_at_03c468 \
+    battle_write_fields_return_at_0414f8 \
+    battle_write_fields_return_at_0432ac \
+    battle_write_fields_return_at_045c78 \
+    battle_write_fields_return_at_046220 \
+    battle_write_fields_return_at_047590 \
+    battle_write_fields_return_at_049adc \
+    battle_write_fields_write_at_049eb0 \
+    battle_write_fields_return_at_0501b0 \
+    battle_write_fields_return_at_053464 \
+    battle_write_fields_write_at_0582d0 \
+    battle_write_fields_return_at_05b0f0 \
+    battle_write_fields_return_at_05b174 \
+    battle_initialize_and_forward_write_at_05b190 \
+    battle_initialize_and_forward_write_at_05ee68 \
+    battle_initialize_and_forward_write_at_05fb24 \
+    battle_initialize_and_forward_write_at_05fc00 \
+    battle_write_fields_return_at_070780 \
+    battle_write_fields_return_at_07849c \
+    battle_write_fields_return_at_079734 \
+    battle_initialize_and_forward_write_at_07d990 \
+    battle_initialize_and_forward_write_at_082c00 \
+    battle_initialize_and_forward_write_at_089bf0 \
+    battle_initialize_and_forward_write_at_08c338 \
+    battle_write_fields_return_at_09e65c \
+    battle_initialize_and_forward_write_at_0a9264 \
+    battle_write_fields_return_at_0a9274 \
+    battle_initialize_and_forward_write_at_0abb48 \
+    battle_initialize_and_forward_write_at_0b2a58 \
+    battle_initialize_and_forward_write_at_0b2ae8 \
+    battle_initialize_and_forward_write_at_0b2b78 \
+    battle_initialize_and_forward_write_at_0b2be4 \
+    battle_initialize_and_forward_write_at_0b2bf4 \
+    battle_initialize_and_forward_write_at_0b2c70 \
+    battle_initialize_and_forward_write_at_0b2c80 \
+    battle_initialize_and_forward_write_at_0b2c90 \
+    battle_initialize_and_forward_write_at_0b2ca0 \
+    battle_initialize_and_forward_write_at_0b2cb0 \
+    battle_initialize_and_forward_write_at_0b2cc0 \
+    battle_initialize_and_forward_write_at_0b2cd0 \
+    battle_write_fields_return_at_0b2d2c \
+    battle_initialize_and_forward_write_at_0b2d40 \
+    battle_initialize_and_forward_write_at_0b2d50 \
+    battle_initialize_and_forward_write_at_0b2d60 \
+    battle_initialize_and_forward_write_at_0b2d70 \
+    battle_initialize_and_forward_write_at_0b2d80 \
+    battle_initialize_and_forward_write_at_0b2e10 \
+    battle_write_fields_return_at_0b435c \
+    battle_write_fields_return_at_0b43cc \
+    battle_write_fields_return_at_0b43e0 \
+    battle_write_fields_return_at_0b454c \
+    battle_write_fields_return_at_0b4590 \
+    battle_write_fields_return_at_0b45a4 \
+    battle_write_fields_return_at_0b4b80 \
+    battle_write_fields_return_at_0b64fc \
+    battle_write_fields_return_at_0b6510 \
+    battle_write_fields_return_at_0b6524 \
+    battle_write_fields_return_at_0b6d6c \
+    battle_write_fields_return_at_0b6d80 \
+    battle_write_fields_return_at_0b6d94 \
+    battle_write_fields_return_at_0b6da8 \
+    battle_write_fields_return_at_0b6dbc \
+    battle_write_fields_return_at_0b6dd0 \
+    battle_write_fields_return_at_0b6de4 \
+    battle_write_fields_return_at_0b6df8 \
+    battle_write_fields_return_at_0b6e0c \
+    battle_write_fields_return_at_0b6e20 \
+    battle_write_fields_return_at_0b6e34 \
+    battle_write_fields_return_at_0b6e48 \
+    battle_write_fields_return_at_0b7518 \
+    battle_write_fields_return_at_0b752c \
+    battle_write_fields_return_at_0b7540 \
+    battle_write_fields_return_at_0b7554 \
+    battle_write_fields_return_at_0b7568 \
+    battle_write_fields_return_at_0b757c \
+    battle_write_fields_return_at_0b7590 \
+    battle_write_fields_return_at_0b75a4 \
+    battle_write_fields_return_at_0b75b8 \
+    battle_write_fields_return_at_0b75cc \
+    battle_write_fields_return_at_0b75e0 \
+    battle_write_fields_return_at_0b75f4 \
+    battle_write_fields_return_at_0b7608 \
+    battle_write_fields_return_at_0b761c \
+    battle_write_fields_return_at_0b7630 \
+    battle_write_fields_return_at_0b7644 \
+    battle_write_fields_return_at_0b7658 \
+    battle_write_fields_return_at_0b766c \
+    battle_write_fields_return_at_0b7680 \
+    battle_write_fields_return_at_0b7694 \
+    battle_write_fields_return_at_0b76a8 \
+    battle_write_fields_return_at_0b76bc \
+    battle_write_fields_return_at_0b76d0 \
+    battle_write_fields_return_at_0b76e4 \
+    battle_write_fields_return_at_0b76f8 \
+    battle_write_fields_return_at_0b770c \
+    battle_write_fields_return_at_0b7f28 \
+    battle_write_fields_return_at_0b7f3c \
+    battle_write_fields_return_at_0b7f50 \
+    battle_write_fields_return_at_0b7f64 \
+    battle_write_fields_return_at_0b7f78 \
+    battle_write_fields_return_at_0b7f8c \
+    battle_write_fields_return_at_0b7fa0 \
+    battle_write_fields_return_at_0b7fb4 \
+    battle_write_fields_return_at_0b7fc8 \
+    battle_write_fields_return_at_0b7fdc \
+    battle_write_fields_return_at_0b7ff0 \
+    battle_write_fields_return_at_0b8004 \
+    battle_write_fields_return_at_0b8018 \
+    battle_write_fields_return_at_0b802c \
+    battle_write_fields_return_at_0b8040 \
+    battle_write_fields_return_at_0b8054 \
+    battle_write_fields_return_at_0b8068 \
+    battle_write_fields_return_at_0b807c \
+    battle_write_fields_return_at_0b8090 \
+    battle_write_fields_return_at_0b80a4 \
+    battle_write_fields_return_at_0b80b8 \
+    battle_write_fields_return_at_0b80cc \
+    battle_write_fields_return_at_0b80e0 \
+    battle_write_fields_return_at_0b80f4 \
+    battle_write_fields_return_at_0b8108 \
+    battle_write_fields_return_at_0b811c \
+    battle_write_fields_return_at_0b8130 \
+    battle_write_fields_return_at_0b8144 \
+    battle_write_fields_return_at_0b8158 \
+    battle_write_fields_return_at_0b8720 \
+    battle_write_fields_return_at_0b8734 \
+    battle_write_fields_return_at_0b8748 \
+    battle_write_fields_return_at_0b875c \
+    battle_write_fields_return_at_0b8770 \
+    battle_write_fields_return_at_0b8784 \
+    battle_write_fields_return_at_0b8798 \
+    battle_write_fields_return_at_0b87ac \
+    battle_write_fields_return_at_0b87c0 \
+    battle_write_fields_return_at_0b87d4 \
+    battle_write_fields_return_at_0b87e8 \
+    battle_write_fields_return_at_0b87fc \
+    battle_write_fields_return_at_0b8810 \
+    battle_write_fields_return_at_0b8824 \
+    battle_write_fields_return_at_0b8838 \
+    battle_write_fields_return_at_0b884c \
+    battle_write_fields_return_at_0b8860 \
+    battle_write_fields_return_at_0b8874 \
+    battle_write_fields_return_at_0b8888 \
+    battle_write_fields_return_at_0b889c \
+    battle_write_fields_return_at_0b88b0 \
+    battle_write_fields_return_at_0b88c4 \
+    battle_write_fields_return_at_0b88d8 \
+    battle_write_fields_return_at_0b88ec \
+    battle_write_fields_return_at_0b8900 \
+    battle_write_fields_return_at_0b8914 \
+    battle_write_fields_return_at_0b8928 \
+    battle_write_fields_return_at_0b893c \
+    battle_write_fields_return_at_0b8950 \
+    battle_write_fields_return_at_0b8964 \
+    battle_write_fields_return_at_0b8978 \
+    battle_write_fields_return_at_0b898c \
+    battle_write_fields_return_at_0b89a0 \
+    battle_write_fields_return_at_0b89b4 \
+    battle_write_fields_return_at_0b89c8 \
+    battle_write_fields_return_at_0b89dc \
+    battle_write_fields_return_at_0b8fa4 \
+    battle_write_fields_return_at_0b8fb8 \
+    battle_write_fields_return_at_0b8fcc \
+    battle_write_fields_return_at_0b8fe0 \
+    battle_write_fields_return_at_0b8ff4 \
+    battle_write_fields_return_at_0b9008 \
+    battle_write_fields_return_at_0b901c \
+    battle_write_fields_return_at_0b9030 \
+    battle_write_fields_return_at_0b9044 \
+    battle_write_fields_return_at_0b9058 \
+    battle_write_fields_return_at_0b906c \
+    battle_write_fields_return_at_0b9080 \
+    battle_write_fields_return_at_0b9094 \
+    battle_write_fields_return_at_0b90a8 \
+    battle_write_fields_return_at_0b90bc \
+    battle_write_fields_return_at_0b90d0 \
+    battle_write_fields_return_at_0b90e4 \
+    battle_write_fields_return_at_0b90f8 \
+    battle_write_fields_return_at_0b910c \
+    battle_write_fields_return_at_0b9120 \
+    battle_write_fields_return_at_0b9134 \
+    battle_write_fields_return_at_0b9148 \
+    battle_write_fields_return_at_0b915c \
+    battle_write_fields_return_at_0b9170 \
+    battle_write_fields_return_at_0b9184 \
+    battle_write_fields_return_at_0b9198 \
+    battle_write_fields_return_at_0b91ac \
+    battle_write_fields_return_at_0b91c0 \
+    battle_write_fields_return_at_0b96b0 \
+    battle_write_fields_return_at_0b96c4 \
+    battle_write_fields_return_at_0b96d8 \
+    battle_write_fields_return_at_0b96ec \
+    battle_write_fields_return_at_0b9700 \
+    battle_write_fields_return_at_0b9714 \
+    battle_write_fields_return_at_0b9728 \
+    battle_write_fields_return_at_0b973c \
+    battle_write_fields_return_at_0b9750 \
+    battle_write_fields_return_at_0b9764 \
+    battle_write_fields_return_at_0b9778 \
+    battle_write_fields_return_at_0b978c \
+    battle_write_fields_return_at_0b97a0 \
+    battle_write_fields_return_at_0b97b4 \
+    battle_write_fields_return_at_0b97c8 \
+    battle_write_fields_return_at_0b97dc \
+    battle_write_fields_return_at_0b97f0 \
+    battle_write_fields_return_at_0b9804 \
+    battle_write_fields_return_at_0b9818 \
+    battle_write_fields_return_at_0b9c6c \
+    battle_write_fields_return_at_0b9c80 \
+    battle_write_fields_return_at_0b9c94 \
+    battle_write_fields_return_at_0b9ca8 \
+    battle_write_fields_return_at_0b9cbc \
+    battle_write_fields_return_at_0b9cd0 \
+    battle_write_fields_return_at_0b9ce4 \
+    battle_write_fields_return_at_0b9cf8 \
+    battle_write_fields_return_at_0b9d0c \
+    battle_write_fields_return_at_0b9d20 \
+    battle_write_fields_return_at_0b9d34 \
+    battle_write_fields_return_at_0b9d48 \
+    battle_write_fields_return_at_0b9d5c \
+    battle_write_fields_return_at_0b9d70 \
+    battle_write_fields_return_at_0b9d84 \
+    battle_write_fields_return_at_0b9d98 \
+    battle_write_fields_return_at_0b9dac \
+    battle_write_fields_return_at_0b9dc0 \
+    battle_write_fields_return_at_0b9dd4 \
+    battle_write_fields_return_at_0b9de8 \
+    battle_write_fields_return_at_0b9dfc \
+    battle_write_fields_return_at_0b9e10 \
+    battle_write_fields_return_at_0ba348 \
+    battle_write_fields_return_at_0ba35c \
+    battle_write_fields_return_at_0ba370 \
+    battle_write_fields_return_at_0ba384 \
+    battle_write_fields_return_at_0ba398 \
+    battle_write_fields_return_at_0ba3ac \
+    battle_write_fields_return_at_0ba6c4 \
+    battle_write_fields_return_at_0ba6d8 \
+    battle_write_fields_return_at_0ba6ec \
+    battle_write_fields_return_at_0baa3c \
+    battle_write_fields_return_at_0bab18 \
+    battle_write_fields_return_at_0bade8 \
+    battle_write_fields_return_at_0bb8ec \
+    battle_write_fields_return_at_0bb900 \
+    battle_write_fields_return_at_0bb968 \
+    battle_write_fields_return_at_0bb97c \
+    battle_write_fields_return_at_0bb990 \
+    battle_write_fields_return_at_0bb9a4 \
+    battle_write_fields_return_at_0bb9b8 \
+    battle_write_fields_return_at_0bba10 \
+    battle_write_fields_return_at_0bba24 \
+    battle_write_fields_return_at_0bba38 \
+    battle_write_fields_return_at_0bba4c \
+    battle_write_fields_return_at_0bba60 \
+    battle_write_fields_return_at_0bba74 \
+    battle_write_fields_return_at_0bba88 \
+    battle_write_fields_return_at_0bbae0 \
+    battle_write_fields_return_at_0bbaf4 \
+    battle_write_fields_return_at_0bbc54 \
+    battle_write_fields_return_at_0bbc68 \
+    battle_write_fields_return_at_0bbf84 \
+    battle_write_fields_return_at_0bccd0 \
+    battle_write_fields_return_at_0bcce4 \
+    battle_write_fields_return_at_0bccf8 \
+    battle_write_fields_return_at_0bcd0c \
+    battle_write_fields_return_at_0bcd20 \
+    battle_write_fields_return_at_0bcd34 \
+    battle_write_fields_return_at_0bcd48 \
+    battle_write_fields_return_at_0bcd5c \
+    battle_write_fields_return_at_0bcd70 \
+    battle_write_fields_return_at_0bcd84 \
+    battle_write_fields_return_at_0bcd98 \
+    battle_write_fields_return_at_0bcdac \
+    battle_write_fields_return_at_0bcdc0 \
+    battle_write_fields_return_at_0bcdd4 \
+    battle_write_fields_return_at_0bcde8 \
+    battle_write_fields_return_at_0bcdfc \
+    battle_write_fields_return_at_0bce10 \
+    battle_write_fields_return_at_0bce24 \
+    battle_write_fields_return_at_0bce38 \
+    battle_write_fields_return_at_0bce4c \
+    battle_write_fields_return_at_0bce60 \
+    battle_write_fields_return_at_0bce74 \
+    battle_write_fields_return_at_0bce88 \
+    battle_write_fields_return_at_0bce9c \
+    battle_write_fields_return_at_0bceb0 \
+    battle_write_fields_return_at_0bcec4 \
+    battle_write_fields_return_at_0bced8 \
+    battle_write_fields_return_at_0bceec \
+    battle_write_fields_return_at_0bcf00 \
+    battle_write_fields_return_at_0bcf14 \
+    battle_write_fields_return_at_0bcf28 \
+    battle_write_fields_return_at_0bcf3c \
+    battle_write_fields_return_at_0bcf50 \
+    battle_write_fields_return_at_0bcf64 \
+    battle_write_fields_return_at_0bcf78 \
+    battle_write_fields_return_at_0bcf8c \
+    battle_write_fields_return_at_0bcfa0 \
+    battle_write_fields_return_at_0bcfb4 \
+    battle_write_fields_return_at_0bcfc8 \
+    battle_write_fields_return_at_0bcfdc \
+    battle_write_fields_return_at_0bcff0 \
+    battle_write_fields_return_at_0bd004 \
+    battle_write_fields_return_at_0bd018 \
+    battle_write_fields_return_at_0bd02c \
+    battle_write_fields_return_at_0bd040 \
+    battle_write_fields_return_at_0bd054 \
+    battle_write_fields_return_at_0bd068 \
+    battle_write_fields_return_at_0bd07c \
+    battle_write_fields_return_at_0bd090 \
+    battle_write_fields_return_at_0bd0a4 \
+    battle_write_fields_return_at_0bd0b8 \
+    battle_write_fields_return_at_0bd0cc \
+    battle_write_fields_return_at_0bd0e0 \
+    battle_write_fields_return_at_0bd0f4 \
+    battle_write_fields_return_at_0bd108 \
+    battle_write_fields_return_at_0bd11c \
+    battle_write_fields_return_at_0bd130 \
+    battle_write_fields_return_at_0bd144 \
+    battle_write_fields_return_at_0bd158 \
+    battle_write_fields_return_at_0bd16c \
+    battle_write_fields_return_at_0bd180 \
+    battle_write_fields_return_at_0bd194 \
+    battle_write_fields_return_at_0bd1a8 \
+    battle_write_fields_return_at_0bd1bc \
+    battle_write_fields_return_at_0bd1d0 \
+    battle_write_fields_return_at_0bd1e4 \
+    battle_write_fields_return_at_0bd1f8 \
+    battle_write_fields_return_at_0bd20c \
+    battle_write_fields_return_at_0bd220 \
+    battle_write_fields_return_at_0bd234 \
+    battle_write_fields_return_at_0bd248 \
+    battle_write_fields_return_at_0bd25c \
+    battle_write_fields_return_at_0bd270 \
+    battle_write_fields_return_at_0bd284 \
+    battle_write_fields_return_at_0bd298 \
+    battle_write_fields_return_at_0bd2ac \
+    battle_write_fields_return_at_0bd2c0 \
+    battle_write_fields_return_at_0bd2d4 \
+    battle_write_fields_return_at_0bd2e8 \
+    battle_write_fields_return_at_0bd2fc \
+    battle_write_fields_return_at_0bd310 \
+    battle_write_fields_return_at_0bd324 \
+    battle_write_fields_return_at_0bd338 \
+    battle_write_fields_return_at_0bd34c \
+    battle_write_fields_return_at_0bd360 \
+    battle_write_fields_return_at_0bd374 \
+    battle_write_fields_return_at_0bd388 \
+    battle_write_fields_return_at_0bd39c \
+    battle_write_fields_return_at_0bd3b0 \
+    battle_write_fields_return_at_0bd3c4 \
+    battle_write_fields_return_at_0bd474 \
+    battle_write_fields_return_at_0bd488 \
+    battle_write_fields_return_at_0bd49c \
+    battle_write_fields_return_at_0bd4b0 \
+    battle_write_fields_return_at_0bd4c4 \
+    battle_write_fields_return_at_0bd4d8 \
+    battle_write_fields_return_at_0bd4ec \
+    battle_write_fields_return_at_0bd500 \
+    battle_write_fields_return_at_0bd514 \
+    battle_write_fields_return_at_0bd528 \
+    battle_write_fields_return_at_0bd53c \
+    battle_write_fields_return_at_0bd550 \
+    battle_write_fields_return_at_0bd564 \
+    battle_write_fields_return_at_0bd578 \
+    battle_write_fields_return_at_0bd58c \
+    battle_write_fields_return_at_0bd5a0 \
+    battle_write_fields_return_at_0bd5b4 \
+    battle_write_fields_return_at_0bd5c8 \
+    battle_write_fields_return_at_0bd5dc \
+    battle_write_fields_return_at_0bd5f0 \
+    battle_write_fields_return_at_0bd604 \
+    battle_write_fields_return_at_0bd618 \
+    battle_write_fields_return_at_0bd62c \
+    battle_write_fields_return_at_0bd640 \
+    battle_write_fields_return_at_0bd654 \
+    battle_write_fields_return_at_0bd668 \
+    battle_write_fields_return_at_0bd67c \
+    battle_write_fields_return_at_0bd690 \
+    battle_write_fields_return_at_0bd6a4 \
+    battle_write_fields_return_at_0bd6b8 \
+    battle_write_fields_return_at_0bd6cc \
+    battle_write_fields_return_at_0bd6e0 \
+    battle_write_fields_return_at_0bd6f4 \
+    battle_write_fields_return_at_0bd708 \
+    battle_write_fields_return_at_0bd71c \
+    battle_write_fields_return_at_0bd730 \
+    battle_write_fields_return_at_0bd744 \
+    battle_write_fields_return_at_0bd758 \
+    battle_write_fields_return_at_0bd76c \
+    battle_write_fields_return_at_0bd780 \
+    battle_write_fields_return_at_0bd794 \
+    battle_write_fields_return_at_0bd7a8 \
+    battle_write_fields_return_at_0bd7bc \
+    battle_write_fields_return_at_0bd7d0 \
+    battle_write_fields_return_at_0bd7e4 \
+    battle_write_fields_return_at_0bd7f8 \
+    battle_write_fields_return_at_0bd80c \
+    battle_write_fields_return_at_0bd820 \
+    battle_write_fields_return_at_0bd834 \
+    battle_write_fields_return_at_0bd848 \
+    battle_write_fields_return_at_0bd85c \
+    battle_write_fields_return_at_0bd870 \
+    battle_write_fields_return_at_0bd884 \
+    battle_write_fields_return_at_0bd898 \
+    battle_write_fields_return_at_0bd8ac \
+    battle_write_fields_return_at_0bd8c0 \
+    battle_write_fields_return_at_0bd8d4 \
+    battle_write_fields_return_at_0bd8e8 \
+    battle_write_fields_return_at_0be110 \
+    battle_write_fields_return_at_0be124 \
+    battle_write_fields_return_at_0be138 \
+    battle_write_fields_return_at_0be14c \
+    battle_write_fields_return_at_0be160 \
+    battle_write_fields_return_at_0be174 \
+    battle_write_fields_return_at_0be188 \
+    battle_write_fields_return_at_0be19c \
+    battle_write_fields_return_at_0be1b0 \
+    battle_write_fields_return_at_0be1c4 \
+    battle_write_fields_return_at_0be1d8 \
+    battle_write_fields_return_at_0be1ec \
+    battle_write_fields_return_at_0be200 \
+    battle_write_fields_return_at_0be214 \
+    battle_write_fields_return_at_0be228 \
+    battle_write_fields_return_at_0be23c \
+    battle_write_fields_return_at_0be250 \
+    battle_write_fields_return_at_0be264 \
+    battle_write_fields_return_at_0be278 \
+    battle_write_fields_return_at_0be28c \
+    battle_write_fields_return_at_0be2a0 \
+    battle_write_fields_return_at_0be2b4 \
+    battle_write_fields_return_at_0be2c8 \
+    battle_write_fields_return_at_0be2dc \
+    battle_write_fields_return_at_0be2f0 \
+    battle_write_fields_return_at_0be304 \
+    battle_write_fields_return_at_0be318 \
+    battle_write_fields_return_at_0be32c \
+    battle_write_fields_return_at_0be340 \
+    battle_write_fields_return_at_0be354 \
+    battle_write_fields_return_at_0be368 \
+    battle_write_fields_return_at_0be37c \
+    battle_write_fields_return_at_0be390 \
+    battle_write_fields_return_at_0be3a4 \
+    battle_write_fields_return_at_0be3b8 \
+    battle_write_fields_return_at_0be3cc \
+    battle_write_fields_return_at_0be3e0 \
+    battle_write_fields_return_at_0be3f4 \
+    battle_write_fields_return_at_0be408 \
+    battle_write_fields_return_at_0be41c \
+    battle_write_fields_return_at_0be430 \
+    battle_write_fields_return_at_0be444 \
+    battle_write_fields_return_at_0be458 \
+    battle_write_fields_return_at_0be46c \
+    battle_write_fields_return_at_0be480 \
+    battle_write_fields_return_at_0be494 \
+    battle_write_fields_return_at_0be4a8 \
+    battle_write_fields_return_at_0be4bc \
+    battle_write_fields_return_at_0be4d0 \
+    battle_write_fields_return_at_0bf548 \
+    battle_write_fields_return_at_0bf55c \
+    battle_write_fields_return_at_0bf570 \
+    battle_write_fields_return_at_0bf584 \
+    battle_write_fields_return_at_0bf598 \
+    battle_write_fields_return_at_0bf5ac \
+    battle_write_fields_return_at_0bf5c0 \
+    battle_write_fields_return_at_0bf5d4 \
+    battle_write_fields_return_at_0bf5e8 \
+    battle_write_fields_return_at_0bf5fc \
+    battle_write_fields_return_at_0bf610 \
+    battle_write_fields_return_at_0bf624 \
+    battle_write_fields_return_at_0bf638 \
+    battle_write_fields_return_at_0bf64c \
+    battle_write_fields_return_at_0bf660 \
+    battle_write_fields_return_at_0bf674 \
+    battle_write_fields_return_at_0bf688 \
+    battle_write_fields_return_at_0bf69c \
+    battle_write_fields_return_at_0bf6b0 \
+    battle_write_fields_return_at_0bf6c4 \
+    battle_write_fields_return_at_0bf6d8 \
+    battle_write_fields_return_at_0bf6ec \
+    battle_write_fields_return_at_0bf700 \
+    battle_write_fields_return_at_0bf714 \
+    battle_write_fields_return_at_0bf728 \
+    battle_write_fields_return_at_0bf73c \
+    battle_write_fields_return_at_0c02c8 \
+    battle_write_fields_return_at_0c02dc \
+    battle_write_fields_return_at_0c02f0 \
+    battle_write_fields_return_at_0c0304 \
+    battle_write_fields_return_at_0c0318 \
+    battle_write_fields_return_at_0c032c \
+    battle_write_fields_return_at_0c0340 \
+    battle_write_fields_return_at_0c0354 \
+    battle_write_fields_return_at_0c0368 \
+    battle_write_fields_return_at_0c037c \
+    battle_write_fields_return_at_0c0390 \
+    battle_write_fields_return_at_0c03a4 \
+    battle_write_fields_return_at_0c03b8 \
+    battle_write_fields_return_at_0c03cc \
+    battle_write_fields_return_at_0c03e0 \
+    battle_write_fields_return_at_0c03f4 \
+    battle_write_fields_return_at_0c0408 \
+    battle_write_fields_return_at_0c041c \
+    battle_write_fields_return_at_0c17c4 \
+    battle_write_fields_return_at_0c17d8 \
+    battle_write_fields_return_at_0c17ec \
+    battle_write_fields_return_at_0c1800 \
+    battle_write_fields_return_at_0c1814 \
+    battle_write_fields_return_at_0c1828 \
+    battle_write_fields_return_at_0c183c \
+    battle_write_fields_return_at_0c1850 \
+    battle_write_fields_return_at_0c1864 \
+    battle_write_fields_return_at_0c1878 \
+    battle_write_fields_return_at_0c188c \
+    battle_write_fields_return_at_0c18a0 \
+    battle_write_fields_return_at_0c3c20 \
+    battle_write_fields_return_at_0c3c34 \
+    battle_write_fields_return_at_0c3c48 \
+    battle_write_fields_return_at_0c3c5c \
+    battle_write_fields_return_at_0c55d8 \
+    battle_write_fields_return_at_0c55ec \
+    battle_write_fields_return_at_0c5600 \
+    battle_write_fields_return_at_0c63cc \
+    battle_write_fields_return_at_0cec10 \
+    battle_write_fields_return_at_0cec24 \
+    battle_write_fields_return_at_0cec38 \
+    battle_write_fields_return_at_0cec4c \
+    battle_write_fields_return_at_0cec60 \
+    battle_write_fields_return_at_0cec74 \
+    battle_write_fields_return_at_0cec88 \
+    battle_write_fields_return_at_0cec9c \
+    battle_write_fields_return_at_0cecb0 \
+    battle_write_fields_return_at_0cecc4 \
+    battle_write_fields_return_at_0cecd8 \
+    battle_write_fields_return_at_0cecec \
+    battle_write_fields_return_at_0ced00 \
+    battle_write_fields_return_at_0ced14 \
+    battle_write_fields_return_at_0ced28 \
+    battle_write_fields_return_at_0ced3c \
+    battle_write_fields_return_at_0ced50 \
+    battle_write_fields_return_at_0ced64 \
+    battle_write_fields_return_at_0cede0 \
+    battle_write_fields_return_at_0cee44 \
+    battle_write_fields_return_at_0cee58 \
+    battle_write_fields_return_at_0cee6c \
+    battle_write_fields_return_at_0cee80 \
+    battle_write_fields_return_at_0cee94 \
+    battle_write_fields_return_at_0ceeac \
+    battle_write_fields_return_at_0cf04c \
+    battle_write_fields_return_at_0d1f08 \
+    battle_write_fields_return_at_0d2b2c \
+    battle_write_fields_return_at_0d2b40 \
+    battle_write_fields_return_at_0d2b54 \
+    battle_write_fields_return_at_0d2b68 \
+    battle_write_fields_return_at_0d2b7c \
+    battle_write_fields_return_at_0d2b90 \
+    battle_write_fields_return_at_0d2ba4 \
+    battle_write_fields_return_at_0d2bb8 \
+    battle_write_fields_return_at_0d2bcc \
+    battle_write_fields_return_at_0d3518 \
+    battle_write_fields_return_at_0d352c \
+    battle_write_fields_return_at_0d3540 \
+    battle_write_fields_return_at_0d3554 \
+    battle_write_fields_return_at_0d3568 \
+    battle_write_fields_return_at_0d357c \
+    battle_write_fields_return_at_0d3590 \
+    battle_write_fields_return_at_0d35a4 \
+    battle_write_fields_return_at_0d35b8 \
+    battle_write_fields_return_at_0d35cc \
+    battle_write_fields_return_at_0d35e0 \
+    battle_write_fields_return_at_0d35f4 \
+    battle_write_fields_return_at_0d3608 \
+    battle_write_fields_return_at_0d361c \
+    battle_write_fields_return_at_0d3630 \
+    battle_write_fields_return_at_0d3644 \
+    battle_write_fields_return_at_0d3658 \
+    battle_write_fields_return_at_0d366c \
+    battle_write_fields_return_at_0d3680 \
+    battle_write_fields_return_at_0d3694 \
+    battle_write_fields_return_at_0d36a8 \
+    battle_write_fields_return_at_0d36bc \
+    battle_write_fields_return_at_0d36d0 \
+    battle_write_fields_return_at_0d36e4 \
+    battle_write_fields_return_at_0d36f8 \
+    battle_write_fields_return_at_0d370c \
+    battle_write_fields_return_at_0d3720 \
+    battle_write_fields_return_at_0d3fe4 \
+    battle_write_fields_return_at_0d3ff8 \
+    battle_write_fields_return_at_0d400c \
+    battle_write_fields_return_at_0d4020 \
+    battle_write_fields_return_at_0d4038 \
+    battle_write_fields_return_at_0d404c \
+    battle_write_fields_return_at_0d4060 \
+    battle_write_fields_return_at_0d4078 \
+    battle_write_fields_return_at_0d408c \
+    battle_write_fields_return_at_0d40a0 \
+    battle_write_fields_return_at_0d40b4 \
+    battle_write_fields_return_at_0d40c8 \
+    battle_write_fields_return_at_0d40dc \
+    battle_write_fields_return_at_0d40f0 \
+    battle_write_fields_return_at_0d4104 \
+    battle_write_fields_return_at_0d4118 \
+    battle_write_fields_return_at_0d412c \
+    battle_write_fields_return_at_0d4140 \
+    battle_write_fields_return_at_0d4154 \
+    battle_write_fields_return_at_0d4168 \
+    battle_write_fields_return_at_0d417c \
+    battle_write_fields_return_at_0d4190 \
+    battle_write_fields_return_at_0d41a4 \
+    battle_write_fields_return_at_0d41b8 \
+    battle_write_fields_return_at_0d41cc \
+    battle_write_fields_return_at_0d41e0 \
+    battle_write_fields_return_at_0d41f4 \
+    battle_write_fields_return_at_0d47ec \
+    battle_write_fields_return_at_0d4800 \
+    battle_write_fields_return_at_0d4814 \
+    battle_write_fields_return_at_0d4828 \
+    battle_write_fields_return_at_0d483c \
+    battle_write_fields_return_at_0d4850 \
+    battle_write_fields_return_at_0d4864 \
+    battle_write_fields_return_at_0d4878 \
+    battle_write_fields_return_at_0d488c \
+    battle_write_fields_return_at_0d48a0 \
+    battle_write_fields_return_at_0d48b4 \
+    battle_write_fields_return_at_0d48c8 \
+    battle_write_fields_return_at_0d48dc \
+    battle_write_fields_return_at_0d48f0 \
+    battle_write_fields_return_at_0d4904 \
+    battle_write_fields_return_at_0d4918 \
+    battle_write_fields_return_at_0d492c \
+    battle_write_fields_return_at_0d4940 \
+    battle_write_fields_return_at_0d4954 \
+    battle_write_fields_return_at_0d4968 \
+    battle_write_fields_return_at_0d497c \
+    battle_write_fields_return_at_0d4990 \
+    battle_write_fields_return_at_0d49a4 \
+    battle_write_fields_return_at_0d49b8 \
+    battle_write_fields_return_at_0d49cc \
+    battle_write_fields_return_at_0d49e0 \
+    battle_write_fields_return_at_0d49f4 \
+    battle_write_fields_return_at_0d4a08 \
+    battle_write_fields_return_at_0d4a1c \
+    battle_write_fields_return_at_0d4a30 \
+    battle_write_fields_return_at_0d4a44 \
+    battle_write_fields_return_at_0d4a58 \
+    battle_write_fields_return_at_0d4a6c \
+    battle_write_fields_return_at_0d4a80 \
+    battle_write_fields_return_at_0d520c \
+    battle_write_fields_return_at_0d5220 \
+    battle_write_fields_return_at_0d5234 \
+    battle_write_fields_return_at_0d5248 \
+    battle_write_fields_return_at_0d525c \
+    battle_write_fields_return_at_0d5270 \
+    battle_write_fields_return_at_0d5284 \
+    battle_write_fields_return_at_0d5298 \
+    battle_write_fields_return_at_0d52ac \
+    battle_write_fields_return_at_0d52c0 \
+    battle_write_fields_return_at_0d52d4 \
+    battle_write_fields_return_at_0d52e8 \
+    battle_write_fields_return_at_0d52fc \
+    battle_write_fields_return_at_0d5310 \
+    battle_write_fields_return_at_0d5324 \
+    battle_write_fields_return_at_0d5338 \
+    battle_write_fields_return_at_0d534c \
+    battle_write_fields_return_at_0d5360 \
+    battle_write_fields_return_at_0d5374 \
+    battle_write_fields_return_at_0d5388 \
+    battle_write_fields_return_at_0d539c \
+    battle_write_fields_return_at_0d53b0 \
+    battle_write_fields_return_at_0d53c4 \
+    battle_write_fields_return_at_0d53d8 \
+    battle_write_fields_return_at_0d53ec \
+    battle_write_fields_return_at_0d5400 \
+    battle_write_fields_return_at_0d5414 \
+    battle_write_fields_return_at_0d5428 \
+    battle_write_fields_return_at_0d543c \
+    battle_write_fields_return_at_0d5450 \
+    battle_write_fields_return_at_0d5464 \
+    battle_write_fields_return_at_0d5478 \
+    battle_write_fields_return_at_0d548c \
+    battle_write_fields_return_at_0d5bb0 \
+    battle_write_fields_return_at_0d5bc4 \
+    battle_write_fields_return_at_0d5bd8 \
+    battle_write_fields_return_at_0d5bec \
+    battle_write_fields_return_at_0d5c00 \
+    battle_write_fields_return_at_0d5c14 \
+    battle_write_fields_return_at_0d5c28 \
+    battle_write_fields_return_at_0d5c3c \
+    battle_write_fields_return_at_0d5c50 \
+    battle_write_fields_return_at_0d5c64 \
+    battle_write_fields_return_at_0d5c78 \
+    battle_write_fields_return_at_0d5c8c \
+    battle_write_fields_return_at_0d5ca0 \
+    battle_write_fields_return_at_0d5cb4 \
+    battle_write_fields_return_at_0d5cc8 \
+    battle_write_fields_return_at_0d5cdc \
+    battle_write_fields_return_at_0d5cf0 \
+    battle_write_fields_return_at_0d5d04 \
+    battle_write_fields_return_at_0d5d18 \
+    battle_write_fields_return_at_0d5d2c \
+    battle_write_fields_return_at_0d5d40 \
+    battle_write_fields_return_at_0d5d54 \
+    battle_write_fields_return_at_0d5d68 \
+    battle_write_fields_return_at_0d5d7c \
+    battle_write_fields_return_at_0d5d90 \
+    battle_write_fields_return_at_0d5da4 \
+    battle_write_fields_return_at_0d5db8 \
+    battle_write_fields_return_at_0d5dcc \
+    battle_write_fields_return_at_0d5de0 \
+    battle_write_fields_return_at_0d5df4 \
+    battle_write_fields_return_at_0d5e08 \
+    battle_write_fields_return_at_0d5e1c \
+    battle_write_fields_return_at_0d5e30 \
+    battle_write_fields_return_at_0d6734 \
+    battle_write_fields_return_at_0d6748 \
+    battle_write_fields_return_at_0d675c \
+    battle_write_fields_return_at_0d6770 \
+    battle_write_fields_return_at_0d6784 \
+    battle_write_fields_return_at_0d6798 \
+    battle_write_fields_return_at_0d67ac \
+    battle_write_fields_return_at_0d67c0 \
+    battle_write_fields_return_at_0d67d4 \
+    battle_write_fields_return_at_0d67e8 \
+    battle_write_fields_return_at_0d67fc \
+    battle_write_fields_return_at_0d6810 \
+    battle_write_fields_return_at_0d6824 \
+    battle_write_fields_return_at_0d6838 \
+    battle_write_fields_return_at_0d684c \
+    battle_write_fields_return_at_0d6860 \
+    battle_write_fields_return_at_0d6874 \
+    battle_write_fields_return_at_0d6888 \
+    battle_write_fields_return_at_0d689c \
+    battle_write_fields_return_at_0d68b0 \
+    battle_write_fields_return_at_0d70a8 \
+    battle_write_fields_return_at_0d70bc \
+    battle_write_fields_return_at_0d70d0 \
+    battle_write_fields_return_at_0d70e4 \
+    battle_write_fields_return_at_0d70f8 \
+    battle_write_fields_return_at_0d710c \
+    battle_write_fields_return_at_0d7120 \
+    battle_write_fields_return_at_0d7134 \
+    battle_write_fields_return_at_0d7148 \
+    battle_write_fields_return_at_0d715c \
+    battle_write_fields_return_at_0d7170 \
+    battle_write_fields_return_at_0d7184 \
+    battle_write_fields_return_at_0d7198 \
+    battle_write_fields_return_at_0d7b50 \
+    battle_write_fields_return_at_0d7b64 \
+    battle_write_fields_return_at_0d7b78 \
+    battle_write_fields_return_at_0d7b8c \
+    battle_write_fields_return_at_0d7ba0 \
+    battle_write_fields_return_at_0d7bb4 \
+    battle_write_fields_return_at_0d7bc8 \
+    battle_write_fields_return_at_0d7bdc \
+    battle_write_fields_return_at_0d8804 \
+    battle_write_fields_return_at_0d8818 \
+    battle_write_fields_return_at_0d8ccc \
+    battle_write_fields_return_at_0daa74))
+
+$(eval $(call register_cpp_literal,Battle,battle_literals_gcc,gcc, \
+    battle_initialize_and_forward_write_at_07d208))
+
+$(eval $(call register_cpp_literal,BattleRoyalResult,battle_royal_result_literals_armcc,armcc, \
+    battle_royal_result_write_fields_return_at_000538 \
+    battle_royal_result_initialize_and_forward_write_at_000c0c \
+    battle_royal_result_write_fields_return_at_000c2c \
+    battle_royal_result_write_fields_return_at_002028 \
+    battle_royal_result_write_fields_return_at_0024c0))
+
+$(eval $(call register_cpp_literal,BattleRoyalResult,battle_royal_result_literals_gcc,gcc, \
+    battle_royal_result_write_fields_return_at_001c8c))
+
+$(eval $(call register_cpp_literal,BattleSpot,battle_spot_literals_armcc,armcc, \
+    battle_spot_write_fields_return_at_001600))
+
+$(eval $(call register_cpp_literal,BattleTree,battle_tree_literals_armcc,armcc, \
+    battle_tree_write_fields_return_at_000658 \
+    battle_tree_write_fields_return_at_002780 \
+    battle_tree_write_fields_return_at_003084))
+
+$(eval $(call register_cpp_literal,BattleTree,battle_tree_literals_gcc,gcc, \
+    battle_tree_write_fields_return_at_002aa4))
+
+$(eval $(call register_cpp_literal,BattleVideoPlayer,battle_video_player_literals_armcc,armcc, \
+    battle_video_player_write_fields_return_at_002d24 \
+    battle_video_player_write_fields_return_at_005c2c \
+    battle_video_player_write_fields_return_at_009520 \
+    battle_video_player_write_fields_return_at_00aecc))
+
+$(eval $(call register_cpp_literal,Box,box_literals_armcc,armcc, \
+    box_write_fields_return_at_0196c8 \
+    box_write_fields_return_at_025d54 \
+    box_write_fields_return_at_027230))
+
+$(eval $(call register_cpp_literal,CaptureTutorial,capture_tutorial_literals_armcc,armcc, \
+    capture_tutorial_initialize_and_forward_write_at_000570 \
+    capture_tutorial_write_fields_return_at_000ac0 \
+    capture_tutorial_write_fields_return_at_00297c))
+
+$(eval $(call register_cpp_literal,Connection,connection_literals_armcc,armcc, \
+    connection_initialize_and_forward_write_at_0014b0 \
+    connection_initialize_and_forward_write_at_0014cc \
+    connection_initialize_and_forward_write_at_001754 \
+    connection_initialize_and_forward_write_at_001770 \
+    connection_write_fields_return_at_0027a4 \
+    connection_write_fields_return_at_002a7c))
+
+$(eval $(call register_cpp_literal,EggHatching,egg_hatching_literals_armcc,armcc, \
+    egg_hatching_write_fields_return_at_000c20))
+
+$(eval $(call register_cpp_literal,EndRoll,end_roll_literals_armcc,armcc, \
+    end_roll_write_fields_return_at_0004b0 \
+    end_roll_write_fields_return_at_000fa8))
+
+$(eval $(call register_cpp_literal,EndRoll,end_roll_literals_gcc,gcc, \
+    end_roll_write_fields_return_at_000cc4))
+
+$(eval $(call register_cpp_literal,Evolution,evolution_literals_armcc,armcc, \
+    evolution_write_fields_return_at_00079c))
+
+$(eval $(call register_cpp_literal,FieldGimmickBattleInst,field_gimmick_battle_inst_literals_armcc,armcc, \
+    field_gimmick_battle_inst_initialize_and_forward_write_at_000c6c \
+    field_gimmick_battle_inst_write_fields_return_at_000c7c \
+    field_gimmick_battle_inst_initialize_and_forward_write_at_001038 \
+    field_gimmick_battle_inst_write_fields_return_at_001048))
+
+$(eval $(call register_cpp_literal,FieldGimmickJoinFesta,field_gimmick_join_festa_literals_armcc,armcc, \
+    field_gimmick_join_festa_initialize_and_forward_write_at_000314 \
+    field_gimmick_join_festa_write_fields_return_at_000324))
+
+$(eval $(call register_cpp_literal,FieldGimmickJoinFestaRoom,field_gimmick_join_festa_room_literals_armcc,armcc, \
+    field_gimmick_join_festa_room_initialize_and_forward_write_at_0002e4 \
+    field_gimmick_join_festa_room_write_fields_return_at_0002f4))
+
+$(eval $(call register_cpp_literal,FieldGimmickLift,field_gimmick_lift_literals_armcc,armcc, \
+    field_gimmick_lift_initialize_and_forward_write_at_000264 \
+    field_gimmick_lift_write_fields_return_at_000274 \
+    field_gimmick_lift_initialize_and_forward_write_at_0009e8 \
+    field_gimmick_lift_write_fields_return_at_0009f8))
+
+$(eval $(call register_cpp_literal,FieldGimmickPokecen,field_gimmick_pokecen_literals_armcc,armcc, \
+    field_gimmick_pokecen_initialize_and_forward_write_at_000424 \
+    field_gimmick_pokecen_write_fields_return_at_000434))
+
+$(eval $(call register_cpp_literal,FieldMenu,field_menu_literals_armcc,armcc, \
+    field_menu_initialize_and_forward_write_at_00f71c \
+    field_menu_write_fields_return_at_00f73c))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_literals_armcc,armcc, \
+    field_ro_initialize_and_forward_write_at_00234c \
+    field_ro_initialize_floats_return_at_002364 \
+    field_ro_write_fields_return_at_002398 \
+    field_ro_write_fields_return_at_0023dc \
+    field_ro_write_fields_return_at_002ddc \
+    field_ro_write_fields_return_at_002e4c \
+    field_ro_initialize_and_forward_write_at_005c44 \
+    field_ro_write_fields_return_at_005c64 \
+    field_ro_write_fields_return_at_013cec \
+    field_ro_read_value_return_at_0155d0 \
+    field_ro_read_value_return_at_015a9c \
+    field_ro_read_value_return_at_01688c \
+    field_ro_write_fields_return_at_019584 \
+    field_ro_write_fields_return_at_01c94c \
+    field_ro_write_fields_return_at_01cf64 \
+    field_ro_initialize_and_forward_write_at_01d7a4 \
+    field_ro_write_fields_return_at_01d7b4 \
+    field_ro_initialize_and_forward_write_at_01e078 \
+    field_ro_initialize_floats_return_at_01ede4 \
+    field_ro_initialize_and_forward_write_at_021afc \
+    field_ro_initialize_and_forward_write_at_021b18 \
+    field_ro_initialize_and_forward_write_at_02403c \
+    field_ro_initialize_and_forward_write_at_024058 \
+    field_ro_write_fields_return_at_024628 \
+    field_ro_write_fields_return_at_025f8c \
+    field_ro_write_fields_return_at_029ee4 \
+    field_ro_write_fields_return_at_02b394 \
+    field_ro_write_fields_return_at_02b630 \
+    field_ro_initialize_and_forward_write_at_02cd44 \
+    field_ro_write_fields_return_at_02cd54 \
+    field_ro_write_fields_return_at_02ce18 \
+    field_ro_initialize_and_forward_write_at_02d9d8 \
+    field_ro_write_fields_return_at_02d9e8 \
+    field_ro_initialize_and_forward_write_at_02dd30 \
+    field_ro_initialize_and_forward_write_at_02dd4c \
+    field_ro_initialize_and_forward_write_at_02fb04 \
+    field_ro_initialize_and_forward_write_at_02fb20 \
+    field_ro_initialize_and_forward_write_at_03013c \
+    field_ro_initialize_and_forward_write_at_030158 \
+    field_ro_initialize_and_forward_write_at_0302b8 \
+    field_ro_initialize_and_forward_write_at_0302d4 \
+    field_ro_write_fields_return_at_0311b8 \
+    field_ro_initialize_and_forward_write_at_031b58 \
+    field_ro_initialize_and_forward_write_at_031b74 \
+    field_ro_initialize_and_forward_write_at_031d5c \
+    field_ro_initialize_and_forward_write_at_031d78 \
+    field_ro_initialize_and_forward_write_at_032654 \
+    field_ro_initialize_and_forward_write_at_032670 \
+    field_ro_initialize_and_forward_write_at_032a90 \
+    field_ro_initialize_and_forward_write_at_032aac \
+    field_ro_initialize_and_forward_write_at_032b50 \
+    field_ro_initialize_and_forward_write_at_032b6c \
+    field_ro_initialize_and_forward_write_at_032b84 \
+    field_ro_initialize_and_forward_write_at_032ba0 \
+    field_ro_initialize_and_forward_write_at_032c44 \
+    field_ro_initialize_and_forward_write_at_032c60 \
+    field_ro_initialize_and_forward_write_at_032c7c \
+    field_ro_initialize_and_forward_write_at_032c98 \
+    field_ro_initialize_and_forward_write_at_032d3c \
+    field_ro_initialize_and_forward_write_at_032d58 \
+    field_ro_initialize_and_forward_write_at_032d70 \
+    field_ro_initialize_and_forward_write_at_032d8c \
+    field_ro_initialize_and_forward_write_at_0341a8 \
+    field_ro_write_fields_return_at_0341b8 \
+    field_ro_initialize_and_forward_write_at_034584 \
+    field_ro_write_fields_return_at_0345a4 \
+    field_ro_write_fields_return_at_035584 \
+    field_ro_initialize_and_forward_write_at_035ce4 \
+    field_ro_initialize_and_forward_write_at_036808 \
+    field_ro_write_fields_return_at_036830 \
+    field_ro_write_fields_return_at_0369a4 \
+    field_ro_initialize_and_forward_write_at_037e68 \
+    field_ro_write_fields_return_at_037e78 \
+    field_ro_initialize_and_forward_write_at_038b1c \
+    field_ro_write_fields_return_at_038b2c \
+    field_ro_write_fields_return_at_03b120 \
+    field_ro_initialize_and_forward_write_at_040474 \
+    field_ro_write_fields_return_at_040778 \
+    field_ro_write_fields_return_at_041f78 \
+    field_ro_write_fields_return_at_0437d0 \
+    field_ro_write_fields_return_at_045418 \
+    field_ro_write_fields_return_at_047884 \
+    field_ro_write_fields_return_at_0478c4 \
+    field_ro_initialize_and_forward_write_at_0485c0 \
+    field_ro_write_fields_return_at_0488d8 \
+    field_ro_write_fields_return_at_0489ec \
+    field_ro_write_fields_return_at_048d84 \
+    field_ro_initialize_and_forward_write_at_049c80 \
+    field_ro_initialize_and_forward_write_at_04a880 \
+    field_ro_initialize_and_forward_write_at_04b480 \
+    field_ro_write_fields_return_at_04b930 \
+    field_ro_initialize_and_forward_write_at_04bebc \
+    field_ro_write_fields_return_at_050ebc \
+    field_ro_write_fields_return_at_0588e8 \
+    field_ro_write_fields_return_at_05a048 \
+    field_ro_write_fields_return_at_05c3c4 \
+    field_ro_write_fields_return_at_05c8ec \
+    field_ro_write_fields_return_at_062170 \
+    field_ro_initialize_and_forward_write_at_062700 \
+    field_ro_initialize_and_forward_write_at_063d5c \
+    field_ro_write_fields_return_at_066b74 \
+    field_ro_initialize_floats_return_at_066da8 \
+    field_ro_write_fields_return_at_068b0c \
+    field_ro_write_fields_return_at_070bd0 \
+    field_ro_write_fields_return_at_070c14 \
+    field_ro_write_fields_return_at_070fe8 \
+    field_ro_write_fields_write_at_071014 \
+    field_ro_write_fields_return_at_0730b0 \
+    field_ro_write_fields_return_at_074904 \
+    field_ro_write_fields_return_at_075c38 \
+    field_ro_write_fields_return_at_075fcc \
+    field_ro_write_fields_return_at_0766a4 \
+    field_ro_write_fields_return_at_078d9c \
+    field_ro_write_fields_return_at_078ea8 \
+    field_ro_initialize_floats_return_at_084190 \
+    field_ro_initialize_floats_write_at_0841d8 \
+    field_ro_read_value_return_at_08ee38 \
+    field_ro_read_value_return_at_08ee44 \
+    field_ro_read_value_return_at_08ee50 \
+    field_ro_read_value_return_at_08ee5c \
+    field_ro_read_value_return_at_08ee68 \
+    field_ro_read_value_return_at_08ee74 \
+    field_ro_read_value_return_at_0ca1f4 \
+    field_ro_read_value_return_at_0ca200 \
+    field_ro_read_value_return_at_0ca20c \
+    field_ro_read_value_return_at_0ca218 \
+    field_ro_read_value_return_at_0ca224 \
+    field_ro_read_value_return_at_0ca230))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_literals_gcc,gcc, \
+    field_ro_write_fields_return_at_019440 \
+    field_ro_write_fields_return_at_0199e0 \
+    field_ro_write_fields_write_at_01a318 \
+    field_ro_write_fields_return_at_01b0f0 \
+    field_ro_write_fields_return_at_058b1c \
+    field_ro_write_fields_return_at_06155c \
+    field_ro_write_fields_return_at_062760))
+
+$(eval $(call register_cpp_literal,Finder,finder_literals_armcc,armcc, \
+    finder_initialize_and_forward_write_at_008c80 \
+    finder_write_fields_return_at_008ca0))
+
+$(eval $(call register_cpp_literal,GTS,gts_literals_armcc,armcc, \
+    gts_write_fields_return_at_000e0c \
+    gts_write_fields_return_at_000e84 \
+    gts_initialize_and_forward_write_at_000edc \
+    gts_write_fields_return_at_000eec \
+    gts_write_fields_return_at_000f24 \
+    gts_initialize_and_forward_write_at_000f88 \
+    gts_write_fields_return_at_000f98 \
+    gts_initialize_and_forward_write_at_000fa8 \
+    gts_write_fields_return_at_000fb8 \
+    gts_initialize_and_forward_write_at_001024 \
+    gts_write_fields_return_at_001034 \
+    gts_initialize_and_forward_write_at_001300 \
+    gts_write_fields_return_at_001310 \
+    gts_initialize_and_forward_write_at_00136c \
+    gts_write_fields_return_at_00137c \
+    gts_initialize_and_forward_write_at_00144c \
+    gts_write_fields_return_at_00145c \
+    gts_write_fields_return_at_001494 \
+    gts_initialize_and_forward_write_at_001578 \
+    gts_write_fields_return_at_001588 \
+    gts_initialize_and_forward_write_at_001634 \
+    gts_write_fields_return_at_001644 \
+    gts_initialize_and_forward_write_at_001704 \
+    gts_write_fields_return_at_001714 \
+    gts_initialize_and_forward_write_at_001788 \
+    gts_write_fields_return_at_001798 \
+    gts_initialize_and_forward_write_at_0017a8 \
+    gts_write_fields_return_at_0017b8 \
+    gts_read_value_return_at_001b9c \
+    gts_read_value_return_at_013760 \
+    gts_write_fields_return_at_017ff4 \
+    gts_write_fields_return_at_018abc \
+    gts_initialize_and_forward_write_at_018d80 \
+    gts_initialize_and_forward_write_at_018d9c))
+
+$(eval $(call register_cpp_literal,GameClearSave,game_clear_save_literals_armcc,armcc, \
+    game_clear_save_initialize_and_forward_write_at_0014b8 \
+    game_clear_save_write_fields_return_at_0014d8))
+
+$(eval $(call register_cpp_literal,GameOver,game_over_literals_armcc,armcc, \
+    game_over_write_fields_return_at_0014c4))
+
+$(eval $(call register_cpp_literal,GameSync,game_sync_literals_armcc,armcc, \
+    game_sync_write_fields_return_at_0025dc \
+    game_sync_write_fields_return_at_002bac \
+    game_sync_write_fields_return_at_002f18))
+
+$(eval $(call register_cpp_literal,JoinFesta,join_festa_literals_armcc,armcc, \
+    join_festa_read_value_return_at_00739c \
+    join_festa_write_fields_return_at_009bdc \
+    join_festa_initialize_and_forward_write_at_00cf80 \
+    join_festa_write_fields_return_at_00cfa0 \
+    join_festa_write_fields_return_at_00d154 \
+    join_festa_initialize_and_forward_write_at_00d54c \
+    join_festa_initialize_and_forward_write_at_00dc7c \
+    join_festa_write_fields_return_at_00dc9c))
+
+$(eval $(call register_cpp_literal,JoinFestaAttractionListSelect,join_festa_attraction_list_select_literals_armcc,armcc, \
+    join_festa_attraction_list_select_write_fields_return_at_001f8c \
+    join_festa_attraction_list_select_write_fields_return_at_00256c))
+
+$(eval $(call register_cpp_literal,JoinFestaAttractionResult,join_festa_attraction_result_literals_armcc,armcc, \
+    join_festa_attraction_result_write_fields_return_at_001e90 \
+    join_festa_attraction_result_write_fields_return_at_0023c8))
+
+$(eval $(call register_cpp_literal,JoinFestaBeacon,join_festa_beacon_literals_armcc,armcc, \
+    join_festa_beacon_write_fields_return_at_0007d8 \
+    join_festa_beacon_write_fields_return_at_00373c))
+
+$(eval $(call register_cpp_literal,JoinFestaBeacon,join_festa_beacon_literals_gcc,gcc, \
+    join_festa_beacon_write_fields_return_at_0033f4))
+
+$(eval $(call register_cpp_literal,JoinFestaGlobalAttraction,join_festa_global_attraction_literals_armcc,armcc, \
+    join_festa_global_attraction_write_fields_return_at_003f5c \
+    join_festa_global_attraction_write_fields_return_at_004230))
+
+$(eval $(call register_cpp_literal,JoinFestaOpenList,join_festa_open_list_literals_armcc,armcc, \
+    join_festa_open_list_write_fields_return_at_0017d0 \
+    join_festa_open_list_write_fields_return_at_001b90))
+
+$(eval $(call register_cpp_literal,JoinFestaPlayerDetail,join_festa_player_detail_literals_armcc,armcc, \
+    join_festa_player_detail_initialize_and_forward_write_at_000cf4 \
+    join_festa_player_detail_initialize_and_forward_write_at_000d10 \
+    join_festa_player_detail_write_fields_return_at_001374 \
+    join_festa_player_detail_write_fields_return_at_00169c))
+
+$(eval $(call register_cpp_literal,JoinFestaPlayerListSelect,join_festa_player_list_select_literals_armcc,armcc, \
+    join_festa_player_list_select_write_fields_return_at_001298 \
+    join_festa_player_list_select_write_fields_return_at_00154c))
+
+$(eval $(call register_cpp_literal,JoinFestaPlayerListSelectForScript,join_festa_player_list_select_for_script_literals_armcc,armcc, \
+    join_festa_player_list_select_for_script_initialize_and_forward_write_at_000a74 \
+    join_festa_player_list_select_for_script_initialize_and_forward_write_at_000a90 \
+    join_festa_player_list_select_for_script_initialize_and_forward_write_at_001014 \
+    join_festa_player_list_select_for_script_initialize_and_forward_write_at_001030 \
+    join_festa_player_list_select_for_script_write_fields_return_at_001770 \
+    join_festa_player_list_select_for_script_write_fields_return_at_001b38))
+
+$(eval $(call register_cpp_literal,JoinFestaPlayerListSelectMulti,join_festa_player_list_select_multi_literals_armcc,armcc, \
+    join_festa_player_list_select_multi_write_fields_return_at_001aa4 \
+    join_festa_player_list_select_multi_write_fields_return_at_00223c))
+
+$(eval $(call register_cpp_literal,JoinFestaPlayerListShow,join_festa_player_list_show_literals_armcc,armcc, \
+    join_festa_player_list_show_initialize_and_forward_write_at_000af4 \
+    join_festa_player_list_show_initialize_and_forward_write_at_000b10 \
+    join_festa_player_list_show_write_fields_return_at_001e4c \
+    join_festa_player_list_show_write_fields_return_at_0026b8))
+
+$(eval $(call register_cpp_literal,JoinFestaProfile,join_festa_profile_literals_armcc,armcc, \
+    join_festa_profile_initialize_and_forward_write_at_002a90 \
+    join_festa_profile_initialize_and_forward_write_at_002aac \
+    join_festa_profile_write_fields_return_at_002f34 \
+    join_festa_profile_write_fields_return_at_003508))
+
+$(eval $(call register_cpp_literal,JoinFestaSelectWord,join_festa_select_word_literals_armcc,armcc, \
+    join_festa_select_word_initialize_and_forward_write_at_001b80 \
+    join_festa_select_word_initialize_and_forward_write_at_001b9c \
+    join_festa_select_word_write_fields_return_at_002310 \
+    join_festa_select_word_write_fields_return_at_0026b0))
+
+$(eval $(call register_cpp_literal,Kawaigari,kawaigari_literals_armcc,armcc, \
+    kawaigari_write_fields_return_at_016630 \
+    kawaigari_write_fields_return_at_017560 \
+    kawaigari_write_fields_return_at_017a00 \
+    kawaigari_write_fields_return_at_017d3c \
+    kawaigari_write_fields_return_at_018610 \
+    kawaigari_write_fields_return_at_01f044))
+
+$(eval $(call register_cpp_literal,Kisekae,kisekae_literals_armcc,armcc, \
+    kisekae_write_fields_return_at_0009d0 \
+    kisekae_write_fields_return_at_0075f4))
+
+$(eval $(call register_cpp_literal,Live,live_literals_armcc,armcc, \
+    live_initialize_and_forward_write_at_000790 \
+    live_write_fields_return_at_007f3c))
+
+$(eval $(call register_cpp_literal,MiracleTrade,miracle_trade_literals_gcc,gcc, \
+    miracle_trade_initialize_and_forward_write_at_004414 \
+    miracle_trade_write_fields_return_at_00443c))
+
+$(eval $(call register_cpp_literal,MiracleTrade,miracle_trade_literals_armcc,armcc, \
+    miracle_trade_write_fields_return_at_0020b0))
+
+$(eval $(call register_cpp_literal,MovieLib,movie_lib_literals_armcc,armcc, \
+    movie_lib_read_value_return_at_0055e4 \
+    movie_lib_read_value_return_at_0057fc \
+    movie_lib_write_fields_return_at_005858 \
+    movie_lib_write_fields_return_at_0058ec \
+    movie_lib_write_fields_return_at_005960 \
+    movie_lib_initialize_and_forward_write_at_007854 \
+    movie_lib_initialize_and_forward_write_at_008d20 \
+    movie_lib_initialize_and_forward_write_at_008d70))
+
+$(eval $(call register_cpp_literal,MysteryGift,mystery_gift_literals_armcc,armcc, \
+    mystery_gift_write_fields_return_at_006b5c \
+    mystery_gift_write_fields_return_at_00b308 \
+    mystery_gift_write_fields_return_at_00ebac))
+
+$(eval $(call register_cpp_literal,NBR,nbr_literals_armcc,armcc, \
+    nbr_write_fields_return_at_000e50 \
+    nbr_write_fields_return_at_009888))
+
+$(eval $(call register_cpp_literal,NumberInput,number_input_literals_armcc,armcc, \
+    number_input_initialize_and_forward_write_at_0018f8 \
+    number_input_write_fields_return_at_001918))
+
+$(eval $(call register_cpp_literal,P2PTrade,p2_p_trade_literals_armcc,armcc, \
+    p2_p_trade_write_fields_return_at_001a20 \
+    p2_p_trade_write_fields_return_at_001d70))
+
+$(eval $(call register_cpp_literal,QRReader,qr_reader_literals_armcc,armcc, \
+    qr_reader_write_fields_return_at_002118 \
+    qr_reader_write_fields_return_at_008bec \
+    qr_reader_initialize_and_forward_write_at_008f74 \
+    qr_reader_write_fields_return_at_008f94))
+
+$(eval $(call register_cpp_literal,QuickMatch,quick_match_literals_armcc,armcc, \
+    quick_match_write_fields_return_at_000700 \
+    quick_match_write_fields_return_at_003344))
+
+$(eval $(call register_cpp_literal,QuickMatch,quick_match_literals_gcc,gcc, \
+    quick_match_write_fields_return_at_003180))
+
+$(eval $(call register_cpp_literal,RegulationSelect,regulation_select_literals_armcc,armcc, \
+    regulation_select_write_fields_return_at_001550 \
+    regulation_select_write_fields_return_at_001b40 \
+    regulation_select_write_fields_return_at_001f14 \
+    regulation_select_initialize_and_forward_write_at_003550 \
+    regulation_select_initialize_and_forward_write_at_00356c \
+    regulation_select_initialize_and_forward_write_at_004d2c \
+    regulation_select_initialize_and_forward_write_at_004d48 \
+    regulation_select_initialize_and_forward_write_at_0052a0 \
+    regulation_select_initialize_and_forward_write_at_0052bc \
+    regulation_select_initialize_and_forward_write_at_00543c \
+    regulation_select_initialize_and_forward_write_at_005458))
+
+$(eval $(call register_cpp_literal,Resort,resort_literals_armcc,armcc, \
+    resort_write_fields_return_at_00a298 \
+    resort_initialize_and_forward_write_at_01c748 \
+    resort_write_fields_return_at_01c76c \
+    resort_write_fields_return_at_01da00 \
+    resort_write_fields_return_at_01de50 \
+    resort_write_fields_return_at_01e9a8 \
+    resort_initialize_and_forward_write_at_021ebc \
+    resort_write_fields_return_at_021edc))
+
+$(eval $(call register_cpp_literal,SequencePlayer,sequence_player_literals_armcc,armcc, \
+    sequence_player_write_fields_return_at_009b94))
+
+$(eval $(call register_cpp_literal,Staffroll,staffroll_literals_armcc,armcc, \
+    staffroll_write_fields_return_at_0005a0 \
+    staffroll_write_fields_return_at_0033c8))
+
+$(eval $(call register_cpp_literal,Staffroll,staffroll_literals_gcc,gcc, \
+    staffroll_write_fields_return_at_003054))
+
+$(eval $(call register_cpp_literal,StrInput,str_input_literals_armcc,armcc, \
+    str_input_initialize_and_forward_write_at_0050cc \
+    str_input_write_fields_return_at_0050ec))
+
+$(eval $(call register_cpp_literal,SuperTraining,super_training_literals_armcc,armcc, \
+    super_training_write_fields_return_at_000620 \
+    super_training_write_fields_return_at_00219c \
+    super_training_write_fields_return_at_003028))
+
+$(eval $(call register_cpp_literal,SuperTraining,super_training_literals_gcc,gcc, \
+    super_training_write_fields_return_at_002cb8))
+
+$(eval $(call register_cpp_literal,TrainerPhoto,trainer_photo_literals_armcc,armcc, \
+    trainer_photo_write_fields_return_at_003b88))
+
+$(eval $(call register_cpp_literal,Zukan,zukan_literals_armcc,armcc, \
+    zukan_write_fields_return_at_00ab8c \
+    zukan_write_fields_return_at_00dd64 \
+    zukan_initialize_and_forward_write_at_010800 \
+    zukan_write_fields_return_at_010820 \
+    zukan_initialize_and_forward_write_at_01099c \
+    zukan_write_fields_return_at_0109bc \
+    zukan_initialize_and_forward_write_at_0133f8 \
+    zukan_write_fields_return_at_013418 \
+    zukan_write_fields_return_at_0212d8 \
+    zukan_write_fields_return_at_0233a8))
+
+$(eval $(call register_cpp_literal,Zukan,zukan_literals_gcc,gcc, \
+    zukan_write_fields_return_at_02171c))
+

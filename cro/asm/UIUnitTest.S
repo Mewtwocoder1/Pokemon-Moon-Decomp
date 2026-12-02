@@ -1,0 +1,14 @@
+#include "layout.inc"
+
+@ Original CRO digests for header, code, metadata, and initialized data.
+    .word 0x4644f16e, 0x03c29921, 0x947b3ad6, 0x07a42d05
+    .word 0xe1c0a47f, 0xceaa541e, 0x352b6f3b, 0x76d40a92
+    .word 0x7fd0fd70, 0xe5cf8b47, 0xce0fa62f, 0x730efa6b
+    .word 0x49b21102, 0x2fed7b23, 0xd15eafdd, 0x2a0c3561
+    .word 0xa6ea04a5, 0xcc8294dd, 0xef433262, 0xa6b23a1a
+    .word 0x15dd8577, 0x94536311, 0xd6521399, 0x29518458
+    .word 0x98613fdf, 0xdb2fa904, 0x2d195740, 0x48d73dc4
+    .word 0xdc8a77ea, 0x8c49bc52, 0xc02405e8, 0x1911b814
+
+#define MODULE_NAME "UIUnitTest"
+#include "control_only.inc"

@@ -1,6 +1,6 @@
 # Build and verification
 
-These instructions explain how to set up the local toolchains and build targets required to compile, link, and verify **code.bin** from the workspace root using GNU Make and Python 3.
+These instructions explain how to set up the local toolchains and build targets required to compile, link, and verify **dump/content0.game/exefs/.code** from the workspace root using GNU Make and Python 3.
 
 Some supplementary details are placed inside expandable notes so the main build steps stay concise. In general, you only need to open them if you hit a setup issue or want additional context.
 
@@ -8,7 +8,7 @@ Some supplementary details are placed inside expandable notes so the main build 
 
 Run all commands from the workspace root. Make expects the following local toolchains by default, or uses overrides when set in your environment:
 
-* **ARM GCC 5.4.1 and GNU ARM binutils**: Defaults to `.tools/gcc-arm-none-eabi-5_4-2016q3/bin`. Set `ARM_TOOLS` to the directory containing `arm-none-eabi-gcc`, `arm-none-eabi-ld`, and `arm-none-eabi-objcopy` if using a different installation.
+* **ARM GCC 5.4.1 and GNU ARM binutils**: Defaults to `.tools/gcc-arm-none-eabi-5_4-2016q3/bin`. Set `ARM_TOOLS` to the directory containing `arm-none-eabi-gcc`, `arm-none-eabi-g++`, `arm-none-eabi-ld`, and `arm-none-eabi-objcopy` if using a different installation.
 * **ARMCC 4.1 build 1049**: Defaults to `.tools/armcc/4.1/b1049`. Download the [compiler archive](https://github.com/decompme/compilers/releases/tag/compilers) and extract the `4.1/b1049` directory into `.tools/armcc`, or set `ARMCC_ROOT` to a directory containing `bin/armcc.exe` and `include/`.
 * **Wibo (Linux ARMCC runner)**: On Linux, Make runs ARMCC through Wibo at `.tools/wibo`. Download from [Wibo releases](https://github.com/decompals/wibo/releases), or set `ARMCC_RUNNER` to a compatible local runner when using a different installation.
 
@@ -16,7 +16,7 @@ Run all commands from the workspace root. Make expects the following local toolc
 
 ## Reference image setup
 
-Place the matching uncompressed ExeFS `.code` from your local Pokémon Moon image at `code.bin` in the workspace root.
+Place the extracted partitions in `dump/`. The target image is `dump/content0.game/exefs/.code`, the uncompressed ExeFS `.code` for the base game partition. Legacy `code.bin` and `decrypted.cci` copies may remain local as read-only references.
 
 Use the SHA-256 checksums below to verify your reference and comparison outputs:
 
@@ -34,19 +34,19 @@ make -j4 verify verify-assembly non-matching
 
 | Target | Output | Check |
 | --- | --- | --- |
-| `verify` | `build/rebuilt.bin` | Full-image comparison against `code.bin` using the matching C and ASM providers |
+| `verify` | `build/rebuilt.bin` | Full-image comparison against `dump/content0.game/exefs/.code` using the matching C, C++, and ASM providers |
 | `verify-assembly` | `build/assembly.bin` | Full-image comparison using assembly providers |
-| `non-matching` | `build/non-matching.bin` | Links the comparison drafts and builds standalone drafts |
+| `non-matching` | `build/non-matching.bin` | Links the comparison drafts, builds standalone drafts, and checks the comparison SHA-256 |
 
-> Make automatically recreates build objects and linker fragments when needed. The image comparison targets rely on `code.bin` in the workspace root.
+> Make automatically recreates build objects and linker fragments when needed. The image comparison targets rely on `dump/content0.game/exefs/.code` in the workspace dump.
 
 ## Linker layout
 
 `image.ld` places the image at `0x00100000`, and Make expands the two slice manifests through `config/app_slices.ld.S`. See the [memory map](PROGRESS.md#memory-map) for additional layout details.
 
 * **Section alignment and manifests**: Each provider declares a symbol and section at its original byte offset. The linker uses those offsets as the section alignment authority, including for Thumb entries aligned on a halfword. Linker assertions verify symbol addresses and section extents across the manifests, which cover the complete file while reference sections contribute zero bytes.
-* **Compiler profiles and types**: GCC uses `-march=armv6k -marm -mabi=aapcs -mtune=mpcore -mfpu=vfp -mfloat-abi=hard`. The Makefile records the fixed ARMCC MPCore profile and selects the compiler by provider group. GNU ld reports the different `wchar_t` widths carried by the objects, so recovered interfaces use explicit-width types.
-* **ARMCC relocation processing**: For ARMCC sources in the relocation-processing groups, the build resolves unconditional ARM calls to Thumb entries into direct `BLX` immediates and lowers an unconditional ARM tail branch to the immediately following ARM entry into fallthrough. This pass uses compiler relocations and manifest addresses to preserve linked bytes without requiring linker-generated veneers (see [ARM linker behavior](https://github.com/ShiromiyaG/matching-decomp-tools/blob/master/README.md)).
+* **Compiler profiles and types**: GCC uses `-march=armv6k -marm -mabi=aapcs -mtune=mpcore -mfpu=vfp -mfloat-abi=hard`. The Makefile records the fixed ARMCC MPCore profile and selects the compiler by provider group. C++ providers keep C linkage for their original symbols. The VFP provider groups enable floating-point registers for data movement to reproduce the original aggregate copies. GNU ld reports the different `wchar_t` widths carried by the objects, so recovered interfaces use explicit-width types.
+* **ARMCC relocation processing**: For ARMCC sources in the relocation-processing groups, the build resolves unconditional ARM and Thumb calls across instruction sets into direct `BLX` immediates and lowers an unconditional ARM tail branch to the immediately following ARM entry into fallthrough. This pass uses compiler relocations and manifest addresses to preserve linked bytes without requiring linker-generated veneers (see [ARM linker behavior](https://github.com/ShiromiyaG/matching-decomp-tools/blob/master/README.md)).
 
 ## Local analysis
 
@@ -58,4 +58,4 @@ python3 tools/count_text_functions.py
 
 ```
 
-These tools read `decrypted.cci` to inspect the RomFS `static.crs` export list alongside your local workspace files.
+These tools read `dump/content0.game/romfs/static.crs` to inspect the base-game RomFS export list alongside your local workspace files.

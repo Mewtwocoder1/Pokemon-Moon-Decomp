@@ -1,0 +1,14 @@
+#include "layout.inc"
+
+@ Original CRO digests for header, code, metadata, and initialized data.
+    .word 0x7e1a9ff9, 0xfef5fbb7, 0x5afb6e2c, 0x729d435b
+    .word 0x4ddafd4f, 0xb738ddcf, 0x4e35447f, 0x78132f47
+    .word 0x7fd0fd70, 0xe5cf8b47, 0xce0fa62f, 0x730efa6b
+    .word 0x49b21102, 0x2fed7b23, 0xd15eafdd, 0x2a0c3561
+    .word 0x37a29cc3, 0x5a7b7131, 0xdfe2278a, 0x24ae6ba4
+    .word 0x3849aedf, 0x70dd602f, 0xdeed4677, 0xd08b4253
+    .word 0x98613fdf, 0xdb2fa904, 0x2d195740, 0x48d73dc4
+    .word 0xdc8a77ea, 0x8c49bc52, 0xc02405e8, 0x1911b814
+
+#define MODULE_NAME "RoTest"
+#include "control_only.inc"

@@ -1,0 +1,14 @@
+#include "layout.inc"
+
+@ Original CRO digests for header, code, metadata, and initialized data.
+    .word 0x9d91e350, 0x61cd9dd9, 0x63a0068e, 0xae128685
+    .word 0x1300609e, 0x3df8d5b9, 0x7edbf6a8, 0xbef4fc61
+    .word 0x7fd0fd70, 0xe5cf8b47, 0xce0fa62f, 0x730efa6b
+    .word 0x49b21102, 0x2fed7b23, 0xd15eafdd, 0x2a0c3561
+    .word 0xd00614ed, 0xba47c1af, 0x080cda6a, 0x9dad8b54
+    .word 0x451488ac, 0x7e0964af, 0xfc7167a1, 0x7ddf9f1b
+    .word 0x98613fdf, 0xdb2fa904, 0x2d195740, 0x48d73dc4
+    .word 0xdc8a77ea, 0x8c49bc52, 0xc02405e8, 0x1911b814
+
+#define MODULE_NAME "DebugNumInput"
+#include "control_only.inc"

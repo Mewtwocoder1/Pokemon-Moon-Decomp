@@ -8,7 +8,7 @@ struct gfx_collision_resource_tag {
     uint32_t words[2];
 };
 
-/* VA 0x00330920, code.bin offset 0x230920. */
+/* VA 0x00330920, dump/content0.game/exefs/.code offset 0x230920. */
 void gfx_init_collision_resource_tag(struct gfx_collision_resource_tag *tag);
 
 #endif

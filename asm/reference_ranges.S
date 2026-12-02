@@ -6,7 +6,7 @@
         .error "overlapping reconstructed slices"
     .endif
     .if \start > app_previous_end
-        .incbin "code.bin", app_previous_end, \start - app_previous_end
+        .incbin "dump/content0.game/exefs/.code", app_previous_end, \start - app_previous_end
     .endif
     .set app_previous_end, \start + \length
 .endm
@@ -19,7 +19,7 @@
 #undef APP_BLOCK
 #undef APP_SLICE
 .section .reference.tail, "ax", %progbits
-.incbin "code.bin", app_previous_end, 0x573000 - app_previous_end
+.incbin "dump/content0.game/exefs/.code", app_previous_end, 0x573000 - app_previous_end
 
 #include "initialized_data.S"
 #include "stack_dispatch_data.S"

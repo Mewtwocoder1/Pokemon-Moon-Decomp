@@ -33,7 +33,7 @@ _Static_assert(offsetof(struct unicode_property_name_record, code_unit_count) ==
 _Static_assert(sizeof(struct unicode_property_name_record) == 8, "property name record size");
 #endif
 
-/* VA 0x001045b4, code.bin offset 0x45b4. */
+/* VA 0x001045b4, dump/content0.game/exefs/.code offset 0x45b4. */
 void runtime_init_locale_tables(void);
 
 #endif

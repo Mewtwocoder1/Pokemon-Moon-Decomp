@@ -151,6 +151,9 @@ uint8_t box_save_get_wallpaper(const struct box_save *state, unsigned int tray)
 /* 4415bc */
 void misc_save_set_str_input_param(struct misc_save *state, unsigned int value)
 {
+#ifdef NON_MATCHING
+    state->flags = (state->flags & ~2u) | ((value & 1) << 1);
+#else
     register uint32_t flags __asm__("r2") = state->flags;
     register uint32_t input __asm__("r1") = value;
     register uint32_t mask __asm__("r3") = 2;
@@ -160,17 +163,22 @@ void misc_save_set_str_input_param(struct misc_save *state, unsigned int value)
     flags &= ~2u;
     __asm__ ("orr %0, %0, %1" : "+r"(input) : "r"(flags));
     state->flags = input;
+#endif
 }
 
 /* 4415d8 */
 void misc_save_set_event_first_check(struct misc_save *state, unsigned int index)
 {
+#ifdef NON_MATCHING
+    state->event_first_checks[index] = 1;
+#else
     register uintptr_t base __asm__("r1") = index;
     __asm__ ("" : "+r"(base));
     __asm__ ("add %0, %0, %1" : "+r"(base) : "r"(state));
     register uint32_t value __asm__("r0") = 1;
     __asm__ ("" : "+r"(value));
     *(uint8_t *)(base + offsetof(struct misc_save, event_first_checks)) = value;
+#endif
 }
 
 #ifdef NON_MATCHING
@@ -183,16 +191,12 @@ void misc_save_set_trainer_pass_stamp(struct misc_save *state, unsigned int stam
 #endif
 
 /* 4417a4 */
+#ifdef NON_MATCHING
 void misc_save_set_gakusyuusouti_flag(struct misc_save *state, bool enabled)
 {
-    register uint32_t flags __asm__("r2") = state->flags;
-    __asm__ ("" : "+r"(flags));
-    flags &= ~1u;
-    register uint32_t updated __asm__("r1") = enabled;
-    __asm__ ("" : "+r"(updated));
-    updated |= flags;
-    state->flags = updated;
+    state->flags = (state->flags & ~1u) | enabled;
 }
+#endif
 
 /* 4417b8 */
 void misc_save_set_kawaigari_tutorial(struct misc_save *state)

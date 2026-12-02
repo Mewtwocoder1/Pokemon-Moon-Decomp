@@ -1,0 +1,14 @@
+#include "layout.inc"
+
+@ Original CRO digests for header, code, metadata, and initialized data.
+    .word 0xa3a162cb, 0xe2c6ce78, 0x7f1581c4, 0xc1b6eedf
+    .word 0x8794b2aa, 0x94bbf104, 0x016c6b33, 0x16b22d60
+    .word 0x7fd0fd70, 0xe5cf8b47, 0xce0fa62f, 0x730efa6b
+    .word 0x49b21102, 0x2fed7b23, 0xd15eafdd, 0x2a0c3561
+    .word 0xfecff297, 0x605d2a0b, 0x198793b8, 0x8bbafba0
+    .word 0xd848579e, 0x223cc863, 0x94dd81cf, 0x9fb0a3bb
+    .word 0x98613fdf, 0xdb2fa904, 0x2d195740, 0x48d73dc4
+    .word 0xdc8a77ea, 0x8c49bc52, 0xc02405e8, 0x1911b814
+
+#define MODULE_NAME "DrawUtilTextTest"
+#include "control_only.inc"

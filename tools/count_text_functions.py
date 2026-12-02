@@ -59,12 +59,12 @@ def estimate_entries(text, exports=()):
 
 
 if __name__ == "__main__":
-    image = Path(__file__).resolve().parents[1] / "code.bin"
+    image = Path(__file__).resolve().parents[1] / "dump" / "content0.game" / "exefs" / ".code"
     with image.open("rb") as stream:
         text = stream.read(TEXT_SIZE)
     if len(text) != TEXT_SIZE:
-        raise SystemExit("code.bin is shorter than the declared text segment")
-    manifest = image.parent / "config" / "app_slices.def"
+        raise SystemExit("dump/content0.game/exefs/.code is shorter than the declared text segment")
+    manifest = image.parents[3] / "config" / "app_slices.def"
     confirmed = [
         (IMAGE_BASE + int(offset, 16), symbol)
         for offset, symbol in re.findall(
@@ -73,5 +73,5 @@ if __name__ == "__main__":
             re.MULTILINE,
         )
     ]
-    exports = list(text_exports(image.with_name("decrypted.cci")))
+    exports = list(text_exports(image.parents[1] / "romfs" / "static.crs"))
     print(estimate_entries(text, exports + confirmed))

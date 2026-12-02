@@ -1,4 +1,5 @@
 # Game dumps, executable images, and extracted content
+/dump/
 code.bin
 decrypted.cci
 *.[bB][iI][nN]

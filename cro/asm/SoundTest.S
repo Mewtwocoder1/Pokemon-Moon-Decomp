@@ -1,0 +1,14 @@
+#include "layout.inc"
+
+@ Original CRO digests for header, code, metadata, and initialized data.
+    .word 0x6a0a4659, 0x74ae6965, 0x33409cb7, 0x339c04bc
+    .word 0x91e3e551, 0xcd5e377c, 0x9f1e7e69, 0xc98d67e6
+    .word 0x7fd0fd70, 0xe5cf8b47, 0xce0fa62f, 0x730efa6b
+    .word 0x49b21102, 0x2fed7b23, 0xd15eafdd, 0x2a0c3561
+    .word 0x4c9ba729, 0xc38a8237, 0x1c00cf25, 0x3bb239cb
+    .word 0x17e0d8c0, 0x5286218d, 0x5f6cd6cf, 0xfd0939c5
+    .word 0x98613fdf, 0xdb2fa904, 0x2d195740, 0x48d73dc4
+    .word 0xdc8a77ea, 0x8c49bc52, 0xc02405e8, 0x1911b814
+
+#define MODULE_NAME "SoundTest"
+#include "control_only.inc"

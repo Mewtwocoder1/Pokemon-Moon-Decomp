@@ -1,9 +1,11 @@
 .DEFAULT_GOAL := all
+GAME_CODE := dump/content0.game/exefs/.code
 ARM_TOOLS ?= .tools/gcc-arm-none-eabi-5_4-2016q3/bin
 ARM_PREFIX := $(ARM_TOOLS)/arm-none-eabi-
 ARCH_FLAGS := -march=armv6k -marm -mabi=aapcs -mtune=mpcore -mfpu=vfp -mfloat-abi=hard
 C_FLAGS := -std=c99 -O2 $(ARCH_FLAGS) -ffreestanding -fno-unwind-tables \
            -fno-asynchronous-unwind-tables -ffunction-sections -Iinclude
+CXX_FLAGS := $(filter-out -std=c99 -marm,$(C_FLAGS)) -std=gnu++98 -fno-exceptions -fno-rtti
 ARMCC_ROOT ?= .tools/armcc/4.1/b1049
 ARMCC_RUNNER ?= .tools/wibo
 ARMCC_FLAGS := --gnu --c99 --cpu=MPCore --arm --fpmode=fast --apcs=/interwork \
@@ -1313,10 +1315,24 @@ MATCHING_METHOD_GROUPS := app/call_wrappers \
     nex/methods \
     pml/parameter_methods \
     runtime/allocation_wrappers \
-    runtime/library_methods \
-    app/field_queries \
-    app/field_updates \
-    app/forwarding_methods \
+    runtime/library_methods
+MATCHING_METHOD_OBJECTS := $(MATCHING_METHOD_GROUPS:%=build/recovered/%.o)
+APP_C_OBJECTS += $(MATCHING_METHOD_OBJECTS)
+APP_DRAFTS += $(MATCHING_METHOD_OBJECTS)
+
+APP_C_OBJECTS += build/recovered/app/recovered_methods_armcc.o
+APP_DRAFTS += build/recovered/app/recovered_methods_armcc.o
+
+build/recovered/app/recovered_methods_armcc.o: src/app/recovered_methods_armcc.c include/runtime/original_text.h \
+        Makefile config/app_slices.def tools/relax_adjacent_tail_calls.py
+	@mkdir -p $(@D)
+	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(ARMCC_FLAGS) \
+	    -Iinclude -I"$(ARMCC_ROOT)/include" -c $< -o $@.unrelaxed
+	python3 tools/relax_adjacent_tail_calls.py config/app_slices.def $@.unrelaxed $@
+
+GCC_CPP_GROUPS := app/field_queries \
+    app/field_updates_cpp \
+    app/forwarding_methods_cpp \
     app/network_access \
     festival/recovered_methods \
     gfx/recovered_methods \
@@ -1324,54 +1340,93 @@ MATCHING_METHOD_GROUPS := app/call_wrappers \
     pml/recovered_methods \
     runtime/object_release_methods \
     runtime/recovered_methods \
-    runtime/thumb_entry_methods \
     savedata/record_methods
-MATCHING_METHOD_OBJECTS := $(MATCHING_METHOD_GROUPS:%=build/recovered/%.o) build/recovered/runtime/thumb_library.o
-APP_C_OBJECTS += $(MATCHING_METHOD_OBJECTS)
-APP_DRAFTS += $(MATCHING_METHOD_OBJECTS)
+GCC_CPP_OBJECTS := $(GCC_CPP_GROUPS:%=build/recovered/%.cpp.o)
+THUMB_CPP_GROUPS := runtime/thumb_entry_methods \
+    runtime/thumb_library
+THUMB_CPP_OBJECTS := $(THUMB_CPP_GROUPS:%=build/recovered/%.cpp.o)
+GCC_MATCHING_CPP_OBJECTS := build/recovered/app/recovered_state_gcc.cpp.o \
+    build/recovered/app/matching_draft_methods.cpp.o \
+    build/recovered/pml/recovered_state_gcc.cpp.o \
+    build/recovered/savedata/matching_draft_methods.cpp.o
+GCC_MATCHING_THUMB_CPP_OBJECTS := build/recovered/runtime/thumb_wrappers_gcc.cpp.o
+GCC_THUMB_CPP_OBJECTS := $(THUMB_CPP_OBJECTS) $(GCC_MATCHING_THUMB_CPP_OBJECTS)
+GCC_ALL_CPP_OBJECTS := $(GCC_CPP_OBJECTS) $(GCC_MATCHING_CPP_OBJECTS) $(GCC_THUMB_CPP_OBJECTS)
 
-ARMCC_ADJACENT_GROUPS := app/adjacent_calls \
-    app/recovered_methods_armcc \
+ARMCC_CPP_GROUPS := app/field_queries_armcc \
+    app/field_updates_armcc_cpp \
+    app/forwarding_methods_armcc_cpp \
+    app/network_access_armcc \
+    festival/recovered_methods_armcc \
+    gfx/recovered_methods_armcc \
+    nex/recovered_methods_armcc \
+    pml/recovered_methods_armcc \
+    runtime/list_release \
+    runtime/object_release_methods_armcc \
+    runtime/recovered_methods_armcc \
+    savedata/record_methods_armcc_cpp
+ARMCC_CPP_OBJECTS := $(ARMCC_CPP_GROUPS:%=build/recovered/%.cpp.o)
+ARMCC_ADJACENT_CPP_GROUPS := app/adjacent_calls \
+    app/recovered_methods_armcc_cpp \
     festival/adjacent_calls \
     gfx/adjacent_calls \
     pml/adjacent_calls \
     runtime/adjacent_calls \
     savedata/adjacent_calls
-ARMCC_ADJACENT_OBJECTS := $(ARMCC_ADJACENT_GROUPS:%=build/recovered/%.o)
-ARMCC_METHOD_GROUPS := app/adjacent_calls \
-    app/recovered_methods_armcc \
-    app/field_queries_armcc \
-    app/field_updates_armcc \
-    app/forwarding_methods_armcc \
-    app/network_access_armcc \
-    festival/adjacent_calls \
-    festival/recovered_methods_armcc \
-    gfx/adjacent_calls \
-    gfx/recovered_methods_armcc \
-    nex/recovered_methods_armcc \
-    pml/adjacent_calls \
-    pml/recovered_methods_armcc \
-    runtime/adjacent_calls \
-    runtime/list_release \
-    runtime/object_release_methods_armcc \
-    runtime/recovered_methods_armcc \
-    savedata/adjacent_calls \
-    savedata/record_methods_armcc
-ARMCC_METHOD_OBJECTS := $(ARMCC_METHOD_GROUPS:%=build/recovered/%.o)
-APP_C_OBJECTS += $(ARMCC_METHOD_OBJECTS)
-APP_DRAFTS += $(ARMCC_METHOD_OBJECTS)
+ARMCC_ADJACENT_CPP_OBJECTS := $(ARMCC_ADJACENT_CPP_GROUPS:%=build/recovered/%.cpp.o)
 
-$(filter-out $(ARMCC_ADJACENT_OBJECTS),$(ARMCC_METHOD_OBJECTS)): build/recovered/%.o: src/%.c include/runtime/original_text.h Makefile
+ARMCC_MATCHING_CPP_GROUPS := app/recovered_network \
+    app/recovered_state \
+    gfx/recovered_state \
+    pml/recovered_state \
+    savedata/recovered_state
+ARMCC_MATCHING_CPP_OBJECTS := $(ARMCC_MATCHING_CPP_GROUPS:%=build/recovered/%.cpp.o)
+
+ARMCC_VFP_CPP_GROUPS := app/recovered_state_vfp \
+    gfx/recovered_copies_vfp \
+    pml/recovered_state_vfp \
+    savedata/recovered_state_vfp
+ARMCC_VFP_CPP_OBJECTS := $(ARMCC_VFP_CPP_GROUPS:%=build/recovered/%.cpp.o)
+
+CPP_OBJECTS := $(GCC_CPP_OBJECTS) $(THUMB_CPP_OBJECTS) $(ARMCC_CPP_OBJECTS) $(ARMCC_ADJACENT_CPP_OBJECTS)
+APP_C_OBJECTS += $(CPP_OBJECTS) $(ARMCC_MATCHING_CPP_OBJECTS) $(ARMCC_VFP_CPP_OBJECTS)
+APP_C_OBJECTS += $(GCC_MATCHING_CPP_OBJECTS) $(GCC_MATCHING_THUMB_CPP_OBJECTS)
+APP_DRAFTS += $(CPP_OBJECTS)
+
+ARMCC_CPP_FLAGS := $(filter-out --c99,$(ARMCC_FLAGS)) --cpp --no_rtti --no_rtti_data --no_exceptions
+$(ARMCC_VFP_CPP_OBJECTS): private ARMCC_CPP_FLAGS := $(filter-out --no_allow_fpreg_for_nonfpdata,$(ARMCC_CPP_FLAGS)) --allow_fpreg_for_nonfpdata
+
+$(GCC_ALL_CPP_OBJECTS): build/recovered/%.cpp.o: src/%.cpp Makefile
 	@mkdir -p $(@D)
-	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(ARMCC_FLAGS) \
+	$(ARM_PREFIX)g++ $(CXX_FLAGS) $(if $(filter $@,$(GCC_THUMB_CPP_OBJECTS)),-mthumb,-marm) -MMD -MP -c $< -o $@
+
+$(ARMCC_CPP_OBJECTS): build/recovered/%.cpp.o: src/%.cpp include/runtime/original_text.h Makefile
+	@mkdir -p $(@D)
+	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(ARMCC_CPP_FLAGS) \
 	    -Iinclude -I"$(ARMCC_ROOT)/include" -c $< -o $@
 
-$(ARMCC_ADJACENT_OBJECTS): build/recovered/%.o: src/%.c include/runtime/original_text.h \
+$(ARMCC_ADJACENT_CPP_OBJECTS) $(ARMCC_MATCHING_CPP_OBJECTS) $(ARMCC_VFP_CPP_OBJECTS): build/recovered/%.cpp.o: src/%.cpp include/runtime/original_text.h \
         Makefile config/app_slices.def tools/relax_adjacent_tail_calls.py
 	@mkdir -p $(@D)
-	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(ARMCC_FLAGS) \
+	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(ARMCC_CPP_FLAGS) \
 	    -Iinclude -I"$(ARMCC_ROOT)/include" -c $< -o $@.unrelaxed
 	python3 tools/relax_adjacent_tail_calls.py config/app_slices.def $@.unrelaxed $@
+
+build/recovered/app/recovered_state.cpp.o: include/app/g2d_util.h include/app/text_recovery.h include/savedata/player_state.h
+build/recovered/app/recovered_state_vfp.cpp.o: include/app/g2d_util.h include/app/text_recovery.h
+build/recovered/app/recovered_network.cpp.o: include/app/text_recovery.h include/festival/attraction.h
+build/recovered/savedata/recovered_state.cpp.o: include/app/strbuf.h include/app/text_recovery.h include/savedata/battle_records.h
+
+APP_C_OBJECTS += build/recovered/runtime/thumb_state.cpp.o
+
+build/recovered/runtime/thumb_state.cpp.o: src/runtime/thumb_state.cpp include/runtime/original_text.h \
+        Makefile config/app_slices.def tools/relax_adjacent_tail_calls.py
+	@mkdir -p $(@D)
+	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(filter-out --arm,$(ARMCC_CPP_FLAGS)) --thumb \
+	    -Iinclude -I"$(ARMCC_ROOT)/include" -c $< -o $@.unrelaxed
+	python3 tools/relax_adjacent_tail_calls.py config/app_slices.def $@.unrelaxed $@
+
+-include $(GCC_ALL_CPP_OBJECTS:.o=.d)
 
 STANDALONE_DRAFTS += build/draft/runtime/thumb_library.o
 
@@ -1379,13 +1434,15 @@ build/draft/runtime/thumb_library.o: src/runtime/thumb_library.c Makefile
 	@mkdir -p $(@D)
 	$(ARM_PREFIX)gcc $(filter-out -marm,$(C_FLAGS)) -mthumb -DNON_MATCHING -MMD -MP -c $< -o $@
 
+# Keep the baseline Thumb providers in their original language.
+APP_C_OBJECTS += build/recovered/runtime/thumb_library.o
+APP_DRAFTS += build/recovered/runtime/thumb_library.o
+
 build/recovered/runtime/thumb_library.o: src/runtime/thumb_library.c Makefile
 	@mkdir -p $(@D)
 	$(ARM_PREFIX)gcc $(filter-out -marm,$(C_FLAGS)) -mthumb -MMD -MP -c $< -o $@
 
-build/recovered/runtime/thumb_entry_methods.o: src/runtime/thumb_entry_methods.c Makefile
-	@mkdir -p $(@D)
-	$(ARM_PREFIX)gcc $(filter-out -marm,$(C_FLAGS)) -mthumb -MMD -MP -c $< -o $@
+-include build/recovered/runtime/thumb_library.d
 
 -include $(MATCHING_METHOD_OBJECTS:.o=.d)
 
@@ -1413,12 +1470,13 @@ build/assembly/app/text_recovery.o build/fallback/app/text_recovery.o: $(TEXT_GA
 all: verify
 
 verify: build/rebuilt.bin
-	cmp code.bin $<
+	cmp $(GAME_CODE) $<
 
 verify-assembly: build/assembly.bin
-	cmp code.bin $<
+	cmp $(GAME_CODE) $<
 
 non-matching: build/non-matching.bin $(STANDALONE_DRAFTS)
+	printf '%s  %s\n' fdad69fd5192df95e2d3f224e3b99f9c251a9c5ce876654d8b515ccfbe046b6b $< | sha256sum -c -
 
 build:
 	mkdir -p $@
@@ -1428,7 +1486,7 @@ build/%-fallback.o: asm/%.S Makefile | build
 
 build/battle_transition-fallback.o build/capture_cluster-fallback.o: asm/texture_archive_search.inc
 
-build/reference_ranges.o: asm/reference_ranges.S code.bin Makefile | build
+build/reference_ranges.o: asm/reference_ranges.S $(GAME_CODE) Makefile | build
 	$(ARM_PREFIX)gcc $(ARCH_FLAGS) -c $< -o $@
 
 build/image-texture.o: src/gfx/texture_resource.c include/gfx/texture_resource.h Makefile | build

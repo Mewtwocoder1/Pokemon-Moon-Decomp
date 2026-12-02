@@ -1,0 +1,14 @@
+#include "layout.inc"
+
+@ Original CRO digests for header, code, metadata, and initialized data.
+    .word 0x2b60eab1, 0x0a995bd5, 0x69865c97, 0x68a84fe2
+    .word 0x0b2c43ee, 0x67545534, 0xe15e5df4, 0x5aa82086
+    .word 0x7fd0fd70, 0xe5cf8b47, 0xce0fa62f, 0x730efa6b
+    .word 0x49b21102, 0x2fed7b23, 0xd15eafdd, 0x2a0c3561
+    .word 0x43a5c08e, 0x034e4bb8, 0xc7da5834, 0x2ac4dc02
+    .word 0x769f362f, 0xd7739371, 0x568f4aed, 0x0ecde009
+    .word 0x98613fdf, 0xdb2fa904, 0x2d195740, 0x48d73dc4
+    .word 0xdc8a77ea, 0x8c49bc52, 0xc02405e8, 0x1911b814
+
+#define MODULE_NAME "DebugBattle"
+#include "control_only.inc"

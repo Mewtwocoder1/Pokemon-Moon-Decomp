@@ -539,12 +539,14 @@ text_fill_103d7e:
 /* VA 0x00103d98, file offset 0x003d98. dispatch slot at 0x0061f764. */
 .section .text.thumb_virtual_noop_103d98, "ax", %progbits
 .thumb
+#if defined(VERIFY_APP_ASSEMBLY) || defined(OMIT_FITTING_SLICES)
 .global thumb_virtual_noop_103d98
 .type thumb_virtual_noop_103d98, %function
 .thumb_func
 thumb_virtual_noop_103d98:
     .inst.n 0x4770 @ bx	lr
 .size thumb_virtual_noop_103d98, . - thumb_virtual_noop_103d98
+#endif
 
 /* VA 0x00103e0e, file offset 0x003e0e. bounded Thumb shared-frame continuation ending by from 0x00103e44. */
 .section .text.text_thumb_103e0e, "ax", %progbits
