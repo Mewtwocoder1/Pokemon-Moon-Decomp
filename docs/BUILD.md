@@ -8,7 +8,7 @@ Some supplementary details are placed inside expandable notes so the main build 
 
 Run all commands from the workspace root. Make expects the following local toolchains by default, or uses overrides when set in your environment:
 
-* **ARM GCC 5.4.1 and GNU ARM binutils**: Defaults to `../Recomp/.tools/gcc-arm-none-eabi-5_4-2016q3/bin`. Set `ARM_TOOLS` to the directory containing `arm-none-eabi-gcc`, `arm-none-eabi-ld`, and `arm-none-eabi-objcopy` if using a different installation.
+* **ARM GCC 5.4.1 and GNU ARM binutils**: Defaults to `.tools/gcc-arm-none-eabi-5_4-2016q3/bin`. Set `ARM_TOOLS` to the directory containing `arm-none-eabi-gcc`, `arm-none-eabi-ld`, and `arm-none-eabi-objcopy` if using a different installation.
 * **ARMCC 4.1 build 1049**: Defaults to `.tools/armcc/4.1/b1049`. Download the [compiler archive](https://github.com/decompme/compilers/releases/tag/compilers) and extract the `4.1/b1049` directory into `.tools/armcc`, or set `ARMCC_ROOT` to a directory containing `bin/armcc.exe` and `include/`.
 * **Wibo (Linux ARMCC runner)**: On Linux, Make runs ARMCC through Wibo at `.tools/wibo`. Download from [Wibo releases](https://github.com/decompals/wibo/releases), or set `ARMCC_RUNNER` to a compatible local runner when using a different installation.
 

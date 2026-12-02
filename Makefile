@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := all
-ARM_TOOLS ?= ../Recomp/.tools/gcc-arm-none-eabi-5_4-2016q3/bin
+ARM_TOOLS ?= .tools/gcc-arm-none-eabi-5_4-2016q3/bin
 ARM_PREFIX := $(ARM_TOOLS)/arm-none-eabi-
 ARCH_FLAGS := -march=armv6k -marm -mabi=aapcs -mtune=mpcore -mfpu=vfp -mfloat-abi=hard
 C_FLAGS := -std=c99 -O2 $(ARCH_FLAGS) -ffreestanding -fno-unwind-tables \
