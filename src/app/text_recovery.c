@@ -21,6 +21,21 @@
 #include "savedata/save_accessors.h"
 #include <stddef.h>
 
+#ifndef NON_MATCHING
+/* VA 0x004a7b14, file offset 0x3a7b14. */
+extern uint32_t text_call_4a7b14_108a0c(uintptr_t, uintptr_t) __asm__("text_address_108a0c");
+
+void text_sub_4a7b14(int arg_1, uint32_t arg_2)
+{
+    /* Preserve the original wrapper's register order before the tail call. */
+    register uintptr_t second __asm__("r2") = (uintptr_t)(arg_1 + 0x118);
+    __asm__ volatile ("" : "+r" (second));
+    register uintptr_t first __asm__("r0") = arg_2;
+    __asm__ volatile ("" : "+r" (first));
+    text_call_4a7b14_108a0c(first, second);
+}
+#endif
+
 #ifdef NON_MATCHING
 struct qr_date {
     uint32_t words[2];
@@ -181,10 +196,9 @@ int64_t text_savedata_box_is_me_lock_4a7a78(int arg_1,int arg_2,int arg_3)
 /* VA 0x004a7b14, file offset 0x3a7b14. */
 extern uint32_t text_call_4a7b14_108a0c(uintptr_t, uintptr_t) __asm__("text_address_108a0c");
 
-void text_sub_4a7b14(int arg_1,uint32_t arg_2)
+void text_sub_4a7b14(int arg_1, uint32_t arg_2)
 {
-    text_call_4a7b14_108a0c((uintptr_t)(arg_2), (uintptr_t)(arg_1 + 0x118));
-    return;
+    text_call_4a7b14_108a0c((uintptr_t)arg_2, (uintptr_t)(arg_1 + 0x118));
 }
 #endif
 
@@ -1090,13 +1104,13 @@ uint32_t text_net_app_lib_ui_net_app_menu_cursor_can_destroy_4aa58c(int arg_1)
 }
 #endif
 
-#ifdef NON_MATCHING
 /* VA 0x004aa5a8, file offset 0x3aa5a8. */
 uint8_t text_net_app_lib_util_net_app_pokemon_validation_utility_get_verify_result_4aa5a8(int arg_1,int arg_2)
 {
-    return *(uint8_t *)(arg_1 + arg_2 + 0xc);
+    register uintptr_t address __asm__("r0") = (uintptr_t)(arg_1 + arg_2);
+    __asm__ volatile ("" : "+r"(address));
+    return *(uint8_t *)(address + 0xc);
 }
-#endif
 
 #ifdef NON_MATCHING
 /* VA 0x004aa61c, file offset 0x3aa61c. */
@@ -6990,16 +7004,14 @@ block_0052b8d4:
 }
 #endif
 
-#ifdef NON_MATCHING
 /* VA 0x0052b90c, file offset 0x42b90c. */
 extern uint32_t text_call_52b90c_2fdfc0(uintptr_t) __asm__("text_address_2fdfc0");
 
 void text_sub_52b90c(uint32_t arg_1,int arg_2,int arg_3)
 {
-    text_call_52b90c_2fdfc0((uintptr_t)(arg_2 * arg_3));
+    text_call_52b90c_2fdfc0((uintptr_t)(arg_3 * arg_2));
     return;
 }
-#endif
 
 #ifdef NON_MATCHING
 /* VA 0x0052b914, file offset 0x42b914. */
@@ -14612,14 +14624,14 @@ uint32_t text_sub_53e030(int *arg_1,uint32_t arg_2)
 }
 #endif
 
-#ifdef NON_MATCHING
 /* VA 0x0053e2a0, file offset 0x43e2a0. */
 void text_sub_53e2a0(int arg_1)
 {
-    *(uint32_t *)(arg_1 + 0x1c) = 0xffffffff;
+    register uint32_t value __asm__("r1") = UINT32_MAX;
+    __asm__ volatile ("" : "+r"(value));
+    *(uint32_t *)(arg_1 + 0x1c) = value;
     return;
 }
-#endif
 
 /* VA 0x0053e2dc, file offset 0x43e2dc. */
 void text_sub_53e2dc(int arg_1)
@@ -111070,4 +111082,3 @@ uint32_t text_return_constant_2ff0b4(void)
 {
     return 0x0u;
 }
-

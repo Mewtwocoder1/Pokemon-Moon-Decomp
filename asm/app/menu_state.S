@@ -222,6 +222,7 @@ field_menu_get_end_continue_rotom_message:
 .size field_menu_get_end_continue_rotom_message, . - field_menu_get_end_continue_rotom_message
 #endif
 
+#ifdef VERIFY_APP_ASSEMBLY
 .section .text.field_menu_reset_rotom_message_update, "ax", %progbits
 .global field_menu_reset_rotom_message_update
 .type field_menu_reset_rotom_message_update, %function
@@ -232,6 +233,7 @@ field_menu_reset_rotom_message_update:
     str r1, [r0, #8]
     bx lr
 .size field_menu_reset_rotom_message_update, . - field_menu_reset_rotom_message_update
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 .section .text.field_menu_enable_end_continue_rotom_message, "ax", %progbits

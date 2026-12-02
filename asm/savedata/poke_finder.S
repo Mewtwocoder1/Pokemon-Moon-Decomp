@@ -1,6 +1,7 @@
 .syntax unified
 .arm
 
+#ifndef VERIFY_APP_ASSEMBLY
 .section .text.poke_finder_save_get_gyro_flag, "ax", %progbits
 .global poke_finder_save_get_gyro_flag
 .type poke_finder_save_get_gyro_flag, %function
@@ -10,9 +11,27 @@ poke_finder_save_get_gyro_flag:
     movne r0, #0
     bx lr
 .size poke_finder_save_get_gyro_flag, . - poke_finder_save_get_gyro_flag
+#endif
+
+#ifdef VERIFY_APP_ASSEMBLY
+
+.section .text.poke_finder_save_get_gyro_flag, "ax", %progbits
+.global poke_finder_save_get_gyro_flag
+.type poke_finder_save_get_gyro_flag, %function
+poke_finder_save_get_gyro_flag:
+    ldrh r0, [r0, #6]
+    cmp r0, #1
+    movne r0, #0
+    bx lr
+.size poke_finder_save_get_gyro_flag, . - poke_finder_save_get_gyro_flag
+#endif
 
 #ifndef LINK_OVERSIZED_ONLY
 
+
+#endif
+
+#ifndef LINK_OVERSIZED_ONLY
 .section .text.poke_finder_save_set_gyro_flag, "ax", %progbits
 .global poke_finder_save_set_gyro_flag
 .type poke_finder_save_set_gyro_flag, %function
@@ -22,7 +41,6 @@ poke_finder_save_set_gyro_flag:
     strh r1, [r0, #6]
     bx lr
 .size poke_finder_save_set_gyro_flag, . - poke_finder_save_set_gyro_flag
-
 .section .text.poke_finder_save_add_snap_count, "ax", %progbits
 .global poke_finder_save_add_snap_count
 .type poke_finder_save_add_snap_count, %function
@@ -124,7 +142,6 @@ poke_finder_save_get_tutorial_flags:
 #endif
 
 #ifndef LINK_OVERSIZED_ONLY
-
 .section .text.poke_finder_save_set_camera_version, "ax", %progbits
 .global poke_finder_save_set_camera_version
 .type poke_finder_save_set_camera_version, %function
@@ -134,6 +151,10 @@ poke_finder_save_set_camera_version:
     strh r1, [r0, #4]
     bx lr
 .size poke_finder_save_set_camera_version, . - poke_finder_save_set_camera_version
+#endif
+
+#ifndef LINK_OVERSIZED_ONLY
+
 
 .section .text.poke_finder_save_set_tutorial_flags, "ax", %progbits
 .global poke_finder_save_set_tutorial_flags
@@ -147,6 +168,7 @@ poke_finder_save_set_tutorial_flags:
     bx lr
 .size poke_finder_save_set_tutorial_flags, . - poke_finder_save_set_tutorial_flags
 #endif
+
 
 #ifdef VERIFY_APP_ASSEMBLY
 

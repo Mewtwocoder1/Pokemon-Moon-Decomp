@@ -1,6 +1,6 @@
 # Decompilation handoff
 
-The linker manifests cover all 5,713,920 bytes. The census records 852 C matches and 24,556 assembly matches. Current counts and attribution work are in [progress](docs/PROGRESS.md) and the [data field audit](docs/DATA_FIELDS.md).
+The linker manifests cover all 5,713,920 bytes. The census records 6,570 C matches and 18,838 assembly matches. Current counts and attribution work are in [progress](docs/PROGRESS.md) and the [data field audit](docs/DATA_FIELDS.md).
 
 ## Working rules
 

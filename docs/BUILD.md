@@ -1,6 +1,10 @@
 # Build and verification
 
-Run from the workspace root with GNU Make, Python 3 for the analysis tools, and the ARM GCC 5.4.1 toolchain. Make defaults to `../Recomp/.tools/gcc-arm-none-eabi-5_4-2016q3/bin`. Set `ARM_TOOLS` to the directory containing `arm-none-eabi-gcc`, `arm-none-eabi-ld`, and `arm-none-eabi-objcopy` when using a different installation.
+Run from the workspace root with GNU Make and Python 3. Make uses the following local toolchains.
+
+- ARM GCC 5.4.1 and GNU ARM binutils default to `../Recomp/.tools/gcc-arm-none-eabi-5_4-2016q3/bin`. Set `ARM_TOOLS` to the directory containing `arm-none-eabi-gcc`, `arm-none-eabi-ld`, and `arm-none-eabi-objcopy` when using a different installation.
+- ARMCC 4.1 build 1049 defaults to `.tools/armcc/4.1/b1049`. Extract the `4.1/b1049` directory from the compiler archive into `.tools/armcc`, or set `ARMCC_ROOT` to a directory containing `bin/armcc.exe` and `include/`. [Compiler archive](https://github.com/decompme/compilers/releases/tag/compilers)
+- On Linux, Make runs ARMCC through Wibo at `.tools/wibo`. Set `ARMCC_RUNNER` to a compatible local runner when using a different installation. [Wibo releases](https://github.com/decompals/wibo/releases)
 
 Place the matching uncompressed ExeFS `.code` from your local Pokémon Moon image at `code.bin` in the workspace root. Use the SHA-256 below to verify the reference.
 
@@ -18,9 +22,11 @@ The verified images and reference have SHA-256 `fbe0ce6da21542542f49645fff78ba1b
 
 ## Linker layout
 
-`image.ld` places the image at `0x00100000`. Make expands the two slice manifests through `config/app_slices.ld.S`. Each provider declares a symbol and section at the original byte offset. Linker assertions check symbol addresses and section extents. The manifests now cover the complete file, and the reference sections contribute zero bytes. [Memory map](PROGRESS.md#memory-map)
+`image.ld` places the image at `0x00100000`. Make expands the two slice manifests through `config/app_slices.ld.S`. Each provider declares a symbol and section at the original byte offset. The linker uses those offsets as the section alignment authority, including for Thumb entries aligned on a halfword. Linker assertions check symbol addresses and section extents. The manifests cover the complete file, and the reference sections contribute zero bytes. [Memory map](PROGRESS.md#memory-map)
 
-The current architecture flags are `-march=armv6k -marm -mabi=aapcs -mtune=mpcore -mfpu=vfp -mfloat-abi=hard`. The Makefile specifies the C flags and draft selection. The original compiler and its flags remain open.
+The GCC architecture flags are `-march=armv6k -marm -mabi=aapcs -mtune=mpcore -mfpu=vfp -mfloat-abi=hard`. The Makefile records the fixed ARMCC MPCore profile and selects the compiler by provider group. GNU ld reports the different `wchar_t` widths carried by the objects. The recovered interfaces use explicit-width types.
+
+For ARMCC sources in the relocation-processing groups, the build resolves unconditional ARM calls to Thumb entries into direct `BLX` immediates and lowers an unconditional ARM tail branch to the immediately following ARM entry into fallthrough. The pass uses compiler relocations and manifest addresses to preserve linked bytes without requiring linker-generated veneers. [ARM linker behavior](https://github.com/ShiromiyaG/matching-decomp-tools/blob/master/README.md)
 
 ## Local analysis
 

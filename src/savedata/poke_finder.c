@@ -8,7 +8,9 @@ bool poke_finder_save_get_gyro_flag(const struct poke_finder_save *state)
 {
     return state->data.gyro_flag == 1;
 }
+#endif
 
+#ifdef NON_MATCHING
 // UNMATCHED (needs heavy pass)
 void poke_finder_save_set_gyro_flag(struct poke_finder_save *state, bool enabled)
 {
@@ -86,7 +88,9 @@ void poke_finder_save_set_camera_version(struct poke_finder_save *state, uint16_
 {
     state->data.camera_version = version > 4 ? 4 : version;
 }
+#endif
 
+#ifdef NON_MATCHING
 // UNMATCHED (needs heavy pass)
 void poke_finder_save_set_tutorial_flags(struct poke_finder_save *state,
     uint16_t mask,

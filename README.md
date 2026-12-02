@@ -8,16 +8,16 @@ The current build reproduces all **5,713,920 bytes** of `code.bin` from assembly
 
 | Function status | Count | Share of estimated functions |
 | --- | ---: | ---: |
-| Matching C/C++ | 852 | 2.79% |
-| Matching ARM/Thumb assembly | 24,556 | 80.33% |
-| Other estimated entries | 5,160 | 16.88% |
+| Matching C/C++ | 6,740 | 22.05% |
+| Matching ARM/Thumb assembly | 18,676 | 61.10% |
+| Other estimated entries | 5,152 | 16.85% |
 | **Estimated total** | **30,568** | **100%** |
 
-**Approximately 97.21% remains to translate** by estimated function count. That includes the 24,556 matching assembly functions and the 5,160 estimated entries outside the standalone matching census. The estimator uses call targets, prologues, confirmed entries, and named exports. The 5,160 estimate includes candidates that still need to be confirmed as distinct functions. The 852 high-level matches are currently all in C. [Progress and image layout](docs/PROGRESS.md)
+**Approximately 77.95% remains to translate** by estimated function count. That includes the 18,676 matching assembly functions and the 5,152 estimated entries outside the standalone matching census. The estimator uses call targets, prologues, confirmed entries, and named exports. The 5,152 estimate includes candidates that still need to be confirmed as distinct functions. The 6,740 high-level matches are currently all in C. [Progress and image layout](docs/PROGRESS.md)
 
 ## Build and verify
 
-Use GNU Make and the ARM GCC 5.4.1 toolchain. Place a locally obtained copy of the matching uncompressed ExeFS `.code` image at `code.bin` in the project root. See the build guide for the toolchain path and the reference image checksum. [Build and verification](docs/BUILD.md)
+Use GNU Make, Python 3, ARM GCC 5.4.1, and ARMCC 4.1 build 1049. Place a locally obtained copy of the matching uncompressed ExeFS `.code` image at `code.bin` in the project root. [Toolchain setup and reference checksum](docs/BUILD.md)
 
 ```sh
 make -j4 verify verify-assembly non-matching
@@ -43,3 +43,7 @@ make -j4 verify verify-assembly non-matching
 ## Local reference files
 
 Keep game dumps, extracted game files, raw reference disassemblies, and build outputs local. The repository ignore rules cover these files, including `code.bin` and `decrypted.cci`. Pokémon Moon is an original Nintendo 3DS game. This is an unofficial reverse-engineering project.
+
+## AI use disclosure
+
+To be open and honest about how this project was made, it heavily relied on OpenAI's Codex for the reverse engineering. Everything was directed and led by me, and I reviewed everything before pushing any code. This was originally intended to be a personal project, but I figured I'd share the wasted water with everyone else.

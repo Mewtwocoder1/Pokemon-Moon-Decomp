@@ -4,6 +4,11 @@ ARM_PREFIX := $(ARM_TOOLS)/arm-none-eabi-
 ARCH_FLAGS := -march=armv6k -marm -mabi=aapcs -mtune=mpcore -mfpu=vfp -mfloat-abi=hard
 C_FLAGS := -std=c99 -O2 $(ARCH_FLAGS) -ffreestanding -fno-unwind-tables \
            -fno-asynchronous-unwind-tables -ffunction-sections -Iinclude
+ARMCC_ROOT ?= .tools/armcc/4.1/b1049
+ARMCC_RUNNER ?= .tools/wibo
+ARMCC_FLAGS := --gnu --c99 --cpu=MPCore --arm --fpmode=fast --apcs=/interwork \
+               -O3 -Otime --split_sections --data_reorder --signed_chars --wchar16 \
+               --multibyte_chars --no_allow_fpreg_for_nonfpdata
 BASE_OBJECTS := build/reference_ranges.o build/image-texture.o build/image-battle-flag.o
 COMMON_OBJECTS := $(BASE_OBJECTS) build/image-battle-callbacks.o build/image-resource-manager.o
 SHARED_FALLBACKS := build/skybox-fallback.o build/battle_transition-fallback.o
@@ -1296,6 +1301,93 @@ build/draft-fit/poke_finder.o: build/draft/savedata/poke_finder.o
 build/draft-fit/poke_finder_fallback.o: asm/savedata/poke_finder.S Makefile
 	@mkdir -p $(@D)
 	$(ARM_PREFIX)gcc $(ARCH_FLAGS) -DLINK_OVERSIZED_ONLY -c $< -o $@
+
+MATCHING_METHOD_GROUPS := app/call_wrappers \
+    app/constant_accessors \
+    app/field_methods \
+    app/identity_methods \
+    app/network_methods \
+    app/virtual_dispatch \
+    festival/methods \
+    gfx/render_methods \
+    nex/methods \
+    pml/parameter_methods \
+    runtime/allocation_wrappers \
+    runtime/library_methods \
+    app/field_queries \
+    app/field_updates \
+    app/forwarding_methods \
+    app/network_access \
+    festival/recovered_methods \
+    gfx/recovered_methods \
+    nex/recovered_methods \
+    pml/recovered_methods \
+    runtime/object_release_methods \
+    runtime/recovered_methods \
+    runtime/thumb_entry_methods \
+    savedata/record_methods
+MATCHING_METHOD_OBJECTS := $(MATCHING_METHOD_GROUPS:%=build/recovered/%.o) build/recovered/runtime/thumb_library.o
+APP_C_OBJECTS += $(MATCHING_METHOD_OBJECTS)
+APP_DRAFTS += $(MATCHING_METHOD_OBJECTS)
+
+ARMCC_ADJACENT_GROUPS := app/adjacent_calls \
+    app/recovered_methods_armcc \
+    festival/adjacent_calls \
+    gfx/adjacent_calls \
+    pml/adjacent_calls \
+    runtime/adjacent_calls \
+    savedata/adjacent_calls
+ARMCC_ADJACENT_OBJECTS := $(ARMCC_ADJACENT_GROUPS:%=build/recovered/%.o)
+ARMCC_METHOD_GROUPS := app/adjacent_calls \
+    app/recovered_methods_armcc \
+    app/field_queries_armcc \
+    app/field_updates_armcc \
+    app/forwarding_methods_armcc \
+    app/network_access_armcc \
+    festival/adjacent_calls \
+    festival/recovered_methods_armcc \
+    gfx/adjacent_calls \
+    gfx/recovered_methods_armcc \
+    nex/recovered_methods_armcc \
+    pml/adjacent_calls \
+    pml/recovered_methods_armcc \
+    runtime/adjacent_calls \
+    runtime/list_release \
+    runtime/object_release_methods_armcc \
+    runtime/recovered_methods_armcc \
+    savedata/adjacent_calls \
+    savedata/record_methods_armcc
+ARMCC_METHOD_OBJECTS := $(ARMCC_METHOD_GROUPS:%=build/recovered/%.o)
+APP_C_OBJECTS += $(ARMCC_METHOD_OBJECTS)
+APP_DRAFTS += $(ARMCC_METHOD_OBJECTS)
+
+$(filter-out $(ARMCC_ADJACENT_OBJECTS),$(ARMCC_METHOD_OBJECTS)): build/recovered/%.o: src/%.c include/runtime/original_text.h Makefile
+	@mkdir -p $(@D)
+	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(ARMCC_FLAGS) \
+	    -Iinclude -I"$(ARMCC_ROOT)/include" -c $< -o $@
+
+$(ARMCC_ADJACENT_OBJECTS): build/recovered/%.o: src/%.c include/runtime/original_text.h \
+        Makefile config/app_slices.def tools/relax_adjacent_tail_calls.py
+	@mkdir -p $(@D)
+	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(ARMCC_FLAGS) \
+	    -Iinclude -I"$(ARMCC_ROOT)/include" -c $< -o $@.unrelaxed
+	python3 tools/relax_adjacent_tail_calls.py config/app_slices.def $@.unrelaxed $@
+
+STANDALONE_DRAFTS += build/draft/runtime/thumb_library.o
+
+build/draft/runtime/thumb_library.o: src/runtime/thumb_library.c Makefile
+	@mkdir -p $(@D)
+	$(ARM_PREFIX)gcc $(filter-out -marm,$(C_FLAGS)) -mthumb -DNON_MATCHING -MMD -MP -c $< -o $@
+
+build/recovered/runtime/thumb_library.o: src/runtime/thumb_library.c Makefile
+	@mkdir -p $(@D)
+	$(ARM_PREFIX)gcc $(filter-out -marm,$(C_FLAGS)) -mthumb -MMD -MP -c $< -o $@
+
+build/recovered/runtime/thumb_entry_methods.o: src/runtime/thumb_entry_methods.c Makefile
+	@mkdir -p $(@D)
+	$(ARM_PREFIX)gcc $(filter-out -marm,$(C_FLAGS)) -mthumb -MMD -MP -c $< -o $@
+
+-include $(MATCHING_METHOD_OBJECTS:.o=.d)
 
 build/recovered/%.o: src/%.c Makefile
 	@mkdir -p $(@D)

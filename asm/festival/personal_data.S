@@ -90,6 +90,8 @@ festa_personal_data_get_relation:
 .size festa_personal_data_get_relation, . - festa_personal_data_get_relation
 #endif
 
+#ifndef LINK_OVERSIZED_ONLY
+
 .section .text.festa_personal_data_is_relation_me, "ax", %progbits
 .global festa_personal_data_is_relation_me
 .type festa_personal_data_is_relation_me, %function
@@ -100,6 +102,7 @@ festa_personal_data_is_relation_me:
     movne r0, #0
     bx lr
 .size festa_personal_data_is_relation_me, . - festa_personal_data_is_relation_me
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 
@@ -112,6 +115,8 @@ festa_personal_data_get_comm_route:
 .size festa_personal_data_get_comm_route, . - festa_personal_data_get_comm_route
 #endif
 
+#ifndef LINK_OVERSIZED_ONLY
+
 .section .text.festa_personal_data_is_relation_vip, "ax", %progbits
 .global festa_personal_data_is_relation_vip
 .type festa_personal_data_is_relation_vip, %function
@@ -122,6 +127,7 @@ festa_personal_data_is_relation_vip:
     movne r0, #0
     bx lr
 .size festa_personal_data_is_relation_vip, . - festa_personal_data_is_relation_vip
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 
@@ -231,6 +237,8 @@ festa_personal_data_get_packet_trade_invite:
 .size festa_personal_data_get_packet_trade_invite, . - festa_personal_data_get_packet_trade_invite
 #endif
 
+#ifndef LINK_OVERSIZED_ONLY
+
 .section .text.festa_personal_data_is_attraction_add_point, "ax", %progbits
 .global festa_personal_data_is_attraction_add_point
 .type festa_personal_data_is_attraction_add_point, %function
@@ -240,6 +248,7 @@ festa_personal_data_is_attraction_add_point:
     movne r0, #1
     bx lr
 .size festa_personal_data_is_attraction_add_point, . - festa_personal_data_is_attraction_add_point
+#endif
 
 #ifdef VERIFY_APP_ASSEMBLY
 

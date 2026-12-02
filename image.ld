@@ -74,7 +74,8 @@ festival_default_blacklist_entry = 0x004491cc;
 
 SECTIONS
 {
-    .image image_entry :
+    /* The slice manifest fixes every address, including halfword-aligned Thumb entries. */
+    .image image_entry : SUBALIGN(1)
     {
         INCLUDE build/app_slices.ld
         KEEP(*(.reference.tail))

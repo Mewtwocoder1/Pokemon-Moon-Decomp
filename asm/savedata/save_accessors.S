@@ -255,7 +255,7 @@ box_save_get_wallpaper:
 .size box_save_get_wallpaper, . - box_save_get_wallpaper
 #endif
 
-#ifndef OMIT_FITTING_SLICES
+#ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x004415bc, file offset 0x3415bc. */
 .section .text.misc_save_set_str_input_param, "ax", %progbits
 .global misc_save_set_str_input_param
@@ -271,7 +271,7 @@ misc_save_set_str_input_param:
 .size misc_save_set_str_input_param, . - misc_save_set_str_input_param
 #endif
 
-#ifndef OMIT_FITTING_SLICES
+#ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x004415d8, file offset 0x3415d8. */
 .section .text.misc_save_set_event_first_check, "ax", %progbits
 .global misc_save_set_event_first_check
@@ -301,7 +301,7 @@ misc_save_set_trainer_pass_stamp:
 .size misc_save_set_trainer_pass_stamp, . - misc_save_set_trainer_pass_stamp
 #endif
 
-#ifndef OMIT_FITTING_SLICES
+#ifdef VERIFY_APP_ASSEMBLY
 /* VA 0x004417a4, file offset 0x3417a4. */
 .section .text.misc_save_set_gakusyuusouti_flag, "ax", %progbits
 .global misc_save_set_gakusyuusouti_flag

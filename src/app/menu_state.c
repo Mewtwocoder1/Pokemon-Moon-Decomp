@@ -145,13 +145,17 @@ int8_t field_menu_get_end_continue_rotom_message(const struct field_menu *state)
     return state->end_continue_rotom_message;
 }
 
-#ifdef NON_MATCHING
-// UNMATCHED (needs heavy pass)
 void field_menu_reset_rotom_message_update(struct field_menu *state, uint32_t index)
 {
-    state->messages[index].text_and_update &= ROTOM_TEXT_MASK;
+    register uint8_t *base __asm__("r0") =
+        (uint8_t *)state + index * sizeof(struct rotom_message_slot);
+    __asm__ ("" : "+r"(base));
+    register uint32_t text_and_update __asm__("r1") =
+        *(uint32_t *)(base + offsetof(struct field_menu, messages));
+    __asm__ ("" : "+r"(text_and_update));
+    text_and_update &= ROTOM_TEXT_MASK;
+    *(uint32_t *)(base + offsetof(struct field_menu, messages)) = text_and_update;
 }
-#endif
 
 void field_menu_enable_end_continue_rotom_message(struct field_menu *state)
 {
