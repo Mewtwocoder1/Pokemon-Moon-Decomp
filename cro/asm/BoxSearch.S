@@ -2564,10 +2564,14 @@ sub_00191c:
 @ File offset 0x1940.
 .type sub_001940, %function
 sub_001940:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_field_access_at_001940_uint32, 0x10
+#else
     ldr r0, [r0, #76]
     cmp r0, #0
     strbne r1, [r0, #10]
     bx lr
+#endif
 
 @ File offset 0x1950.
 .type sub_001950, %function
@@ -3162,10 +3166,14 @@ sub_001f30:
 @ File offset 0x1f6c.
 .type sub_001f6c, %function
 sub_001f6c:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_field_access_at_001f6c_uint32, 0x10
+#else
     ldr r0, [r0, #76]
     cmp r0, #0
     strbne r1, [r0, #22]
     bx lr
+#endif
 
 @ File offset 0x1f7c.
 .type sub_001f7c, %function
@@ -3441,10 +3449,14 @@ sub_0020c8:
 @ File offset 0x2240.
 .type sub_002240, %function
 sub_002240:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_field_access_at_002240_uint32, 0x10
+#else
     ldr r0, [r0, #76]
     cmp r0, #0
     strbne r1, [r0, #11]
     bx lr
+#endif
 
 @ File offset 0x2250.
 .type sub_002250, %function
@@ -4107,9 +4119,13 @@ sub_002830:
 @ File offset 0x2844.
 .type sub_002844, %function
 sub_002844:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_field_access_at_002844_uint32, 0xc
+#else
     str r1, [r0, #128]
     strd r2, [r0, #36]
     bx lr
+#endif
 
 @ File offset 0x2850.
 .type sub_002850, %function
@@ -5239,6 +5255,9 @@ sub_0033dc:
 @ File offset 0x3510.
 .type sub_003510, %function
 sub_003510:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_call_and_return_at_003510_uint32, 0x1c
+#else
     push {r4, lr}
     ldr r0, [r0, #136]
     ldr r0, [r0, #8]
@@ -5246,6 +5265,7 @@ sub_003510:
     bl import_veneer_0003c8
     pop {r4, lr}
     b import_veneer_0003d0
+#endif
 
 @ File offset 0x352c.
 .type sub_00352c, %function
@@ -5954,6 +5974,10 @@ sub_003d84:
 @ File offset 0x3d88.
 .type sub_003d88, %function
 sub_003d88:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_call_and_return_at_003d88_uint32, 0x40
+    .set .Lloc_003dc4, sub_003d88 + 0x3c
+#else
     push {r4, r5, r6, lr}
     mov r5, r2
     ldr r2, [r1, #20]
@@ -5973,6 +5997,7 @@ sub_003d88:
 @ File offset 0x3dc4.
 .Lloc_003dc4:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x3dc8.
 .type sub_003dc8, %function
@@ -6482,6 +6507,10 @@ sub_004218:
 @ File offset 0x4330.
 .type sub_004330, %function
 sub_004330:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_call_and_return_at_004330_uint32, 0x2c
+    .set .Lloc_004358, sub_004330 + 0x28
+#else
     push {r4, r5, r6, lr}
     mov r5, r2
     ldr r2, [r1, #20]
@@ -6496,6 +6525,7 @@ sub_004330:
 @ File offset 0x4358.
 .Lloc_004358:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x435c.
 .type sub_00435c, %function
@@ -6664,10 +6694,14 @@ sub_004444:
 @ File offset 0x4450.
 .type sub_004450, %function
 sub_004450:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_field_access_at_004450_uint32, 0x10
+#else
     ldr r0, [r0, #28]
     add r0, r0, r1, lsl #1
     ldrh r0, [r0]
     bx lr
+#endif
 
 @ File offset 0x4460.
 .type sub_004460, %function
@@ -6705,9 +6739,13 @@ sub_00449c:
 @ File offset 0x44a8.
 .type sub_0044a8, %function
 sub_0044a8:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_field_access_at_0044a8_uint32, 0xc
+#else
     ldr r0, [r0, #16]
     ldrb r0, [r0, r1]
     bx lr
+#endif
 
 @ File offset 0x44b4.
 .type sub_0044b4, %function
@@ -7320,6 +7358,10 @@ sub_004aa8:
 @ File offset 0x4b4c.
 .type sub_004b4c, %function
 sub_004b4c:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_call_and_return_at_004b4c_uint32, 0x40
+    .set .Lloc_004b74, sub_004b4c + 0x28
+#else
     push {r4, r5, r6, lr}
     movs r4, r1
     mov r5, r2
@@ -7339,6 +7381,7 @@ sub_004b4c:
     mov r1, r3
     mov r0, r3
     b import_veneer_0001a0
+#endif
 
 @ File offset 0x4b8c.
 .type sub_004b8c, %function
@@ -7429,6 +7472,9 @@ sub_004c68:
 @ File offset 0x4c74.
 .type sub_004c74, %function
 sub_004c74:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_call_sequence_at_004c74_uint32, 0x30
+#else
     push {r4, r5, r6, lr}
     mov r4, r0
     ldr r0, [r0, #40]
@@ -7441,6 +7487,7 @@ sub_004c74:
     mov r1, r5
     pop {r4, r5, r6, lr}
     b import_veneer_000480
+#endif
 
 @ File offset 0x4ca4.
 .type sub_004ca4, %function
@@ -8789,6 +8836,10 @@ sub_005c98:
 @ File offset 0x5ce4.
 .type sub_005ce4, %function
 sub_005ce4:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_float_fields_at_005ce4_uint32, 0x20
+    .set .Lliteral_005d00, sub_005ce4 + 0x1c
+#else
     mov r1, #0
     str r1, [r0]
     vldr s0, .Lliteral_005d00
@@ -8800,6 +8851,7 @@ sub_005ce4:
 @ File offset 0x5d00.
 .Lliteral_005d00:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x5d04.
 .type sub_005d04, %function
@@ -9936,9 +9988,13 @@ sub_006584:
 @ File offset 0x6a60.
 .type sub_006a60, %function
 sub_006a60:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_field_access_at_006a60_void, 0xc
+#else
     mov r3, #0
     stm r0, {r1, r2, r3}
     bx lr
+#endif
 
 @ File offset 0x6a6c.
 .type sub_006a6c, %function
@@ -10361,9 +10417,13 @@ sub_006d60:
 @ File offset 0x6d6c.
 .type sub_006d6c, %function
 sub_006d6c:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_field_access_at_006d6c_void, 0xc
+#else
     mov r1, #1
     str r1, [r0, #-20]
     bx lr
+#endif
 
 @ File offset 0x6d78.
 .type sub_006d78, %function
@@ -10656,6 +10716,36 @@ sub_006fdc:
 @ File offset 0x6ff4.
 .type sub_006ff4, %function
 sub_006ff4:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_initialize_scenegraph_at_006ff4, 0x2c0
+    .set .Lloc_007058, sub_006ff4 + 0x64
+    .set .Lloc_007088, sub_006ff4 + 0x94
+    .set .Lloc_0070b0, sub_006ff4 + 0xbc
+    .set .Lloc_007104, sub_006ff4 + 0x110
+    .set .Lloc_007134, sub_006ff4 + 0x140
+    .set .Lloc_00715c, sub_006ff4 + 0x168
+    .set .Lloc_0071b0, sub_006ff4 + 0x1bc
+    .set .Lloc_0071e0, sub_006ff4 + 0x1ec
+    .set .Lloc_007210, sub_006ff4 + 0x21c
+    .set .Lliteral_007218, sub_006ff4 + 0x224
+    .set .Lliteral_00721c, sub_006ff4 + 0x228
+    .set .Lloc_007220, sub_006ff4 + 0x22c
+    .set .Lloc_007224, sub_006ff4 + 0x230
+    .set .Lloc_007228, sub_006ff4 + 0x234
+    .set .Lloc_00722c, sub_006ff4 + 0x238
+    .set .Ldata_007230, sub_006ff4 + 0x23c
+    .set .Lloc_007240, sub_006ff4 + 0x24c
+    .set .Lloc_007244, sub_006ff4 + 0x250
+    .set .Lloc_007248, sub_006ff4 + 0x254
+    .set .Lloc_00724c, sub_006ff4 + 0x258
+    .set .Ldata_007250, sub_006ff4 + 0x25c
+    .set .Lloc_00726c, sub_006ff4 + 0x278
+    .set .Lloc_007270, sub_006ff4 + 0x27c
+    .set .Lloc_007274, sub_006ff4 + 0x280
+    .set .Lloc_007278, sub_006ff4 + 0x284
+    .set .Ldata_00727c, sub_006ff4 + 0x288
+    .set .Lloc_0072b0, sub_006ff4 + 0x2bc
+#else
     ldr r0, .Lloc_007220
     vldr s0, .Lliteral_007218
     push {r4, lr}
@@ -10907,9 +10997,41 @@ sub_006ff4:
 .Lloc_0072b0:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x72b4.
 .type sub_0072b4, %function
 sub_0072b4:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_initialize_scenegraph_at_0072b4, 0x2c0
+    .set .Lloc_007318, sub_0072b4 + 0x64
+    .set .Lloc_007348, sub_0072b4 + 0x94
+    .set .Lloc_007370, sub_0072b4 + 0xbc
+    .set .Lloc_0073c4, sub_0072b4 + 0x110
+    .set .Lloc_0073f4, sub_0072b4 + 0x140
+    .set .Lloc_00741c, sub_0072b4 + 0x168
+    .set .Lloc_007470, sub_0072b4 + 0x1bc
+    .set .Lloc_0074a0, sub_0072b4 + 0x1ec
+    .set .Lloc_0074d0, sub_0072b4 + 0x21c
+    .set .Lliteral_0074d8, sub_0072b4 + 0x224
+    .set .Lliteral_0074dc, sub_0072b4 + 0x228
+    .set .Lloc_0074e0, sub_0072b4 + 0x22c
+    .set .Lloc_0074e4, sub_0072b4 + 0x230
+    .set .Lloc_0074e8, sub_0072b4 + 0x234
+    .set .Lloc_0074ec, sub_0072b4 + 0x238
+    .set .Ldata_0074f0, sub_0072b4 + 0x23c
+    .set .Lloc_007500, sub_0072b4 + 0x24c
+    .set .Lloc_007504, sub_0072b4 + 0x250
+    .set .Lloc_007508, sub_0072b4 + 0x254
+    .set .Lloc_00750c, sub_0072b4 + 0x258
+    .set .Ldata_007510, sub_0072b4 + 0x25c
+    .set .Lloc_00752c, sub_0072b4 + 0x278
+    .set .Lloc_007530, sub_0072b4 + 0x27c
+    .set .Lloc_007534, sub_0072b4 + 0x280
+    .set .Lloc_007538, sub_0072b4 + 0x284
+    .set .Ldata_00753c, sub_0072b4 + 0x288
+    .set .Lloc_007570, sub_0072b4 + 0x2bc
+#else
     ldr r0, .Lloc_0074e0
     vldr s0, .Lliteral_0074d8
     push {r4, lr}
@@ -11161,9 +11283,41 @@ sub_0072b4:
 .Lloc_007570:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x7574.
 .type sub_007574, %function
 sub_007574:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_initialize_scenegraph_at_007574, 0x2c0
+    .set .Lloc_0075d8, sub_007574 + 0x64
+    .set .Lloc_007608, sub_007574 + 0x94
+    .set .Lloc_007630, sub_007574 + 0xbc
+    .set .Lloc_007684, sub_007574 + 0x110
+    .set .Lloc_0076b4, sub_007574 + 0x140
+    .set .Lloc_0076dc, sub_007574 + 0x168
+    .set .Lloc_007730, sub_007574 + 0x1bc
+    .set .Lloc_007760, sub_007574 + 0x1ec
+    .set .Lloc_007790, sub_007574 + 0x21c
+    .set .Lliteral_007798, sub_007574 + 0x224
+    .set .Lliteral_00779c, sub_007574 + 0x228
+    .set .Lloc_0077a0, sub_007574 + 0x22c
+    .set .Lloc_0077a4, sub_007574 + 0x230
+    .set .Lloc_0077a8, sub_007574 + 0x234
+    .set .Lloc_0077ac, sub_007574 + 0x238
+    .set .Ldata_0077b0, sub_007574 + 0x23c
+    .set .Lloc_0077c0, sub_007574 + 0x24c
+    .set .Lloc_0077c4, sub_007574 + 0x250
+    .set .Lloc_0077c8, sub_007574 + 0x254
+    .set .Lloc_0077cc, sub_007574 + 0x258
+    .set .Ldata_0077d0, sub_007574 + 0x25c
+    .set .Lloc_0077ec, sub_007574 + 0x278
+    .set .Lloc_0077f0, sub_007574 + 0x27c
+    .set .Lloc_0077f4, sub_007574 + 0x280
+    .set .Lloc_0077f8, sub_007574 + 0x284
+    .set .Ldata_0077fc, sub_007574 + 0x288
+    .set .Lloc_007830, sub_007574 + 0x2bc
+#else
     ldr r0, .Lloc_0077a0
     vldr s0, .Lliteral_007798
     push {r4, lr}
@@ -11415,9 +11569,41 @@ sub_007574:
 .Lloc_007830:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x7834.
 .type sub_007834, %function
 sub_007834:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_initialize_scenegraph_at_007834, 0x2c0
+    .set .Lloc_007898, sub_007834 + 0x64
+    .set .Lloc_0078c8, sub_007834 + 0x94
+    .set .Lloc_0078f0, sub_007834 + 0xbc
+    .set .Lloc_007944, sub_007834 + 0x110
+    .set .Lloc_007974, sub_007834 + 0x140
+    .set .Lloc_00799c, sub_007834 + 0x168
+    .set .Lloc_0079f0, sub_007834 + 0x1bc
+    .set .Lloc_007a20, sub_007834 + 0x1ec
+    .set .Lloc_007a50, sub_007834 + 0x21c
+    .set .Lliteral_007a58, sub_007834 + 0x224
+    .set .Lliteral_007a5c, sub_007834 + 0x228
+    .set .Lloc_007a60, sub_007834 + 0x22c
+    .set .Lloc_007a64, sub_007834 + 0x230
+    .set .Lloc_007a68, sub_007834 + 0x234
+    .set .Lloc_007a6c, sub_007834 + 0x238
+    .set .Ldata_007a70, sub_007834 + 0x23c
+    .set .Lloc_007a80, sub_007834 + 0x24c
+    .set .Lloc_007a84, sub_007834 + 0x250
+    .set .Lloc_007a88, sub_007834 + 0x254
+    .set .Lloc_007a8c, sub_007834 + 0x258
+    .set .Ldata_007a90, sub_007834 + 0x25c
+    .set .Lloc_007aac, sub_007834 + 0x278
+    .set .Lloc_007ab0, sub_007834 + 0x27c
+    .set .Lloc_007ab4, sub_007834 + 0x280
+    .set .Lloc_007ab8, sub_007834 + 0x284
+    .set .Ldata_007abc, sub_007834 + 0x288
+    .set .Lloc_007af0, sub_007834 + 0x2bc
+#else
     ldr r0, .Lloc_007a60
     vldr s0, .Lliteral_007a58
     push {r4, lr}
@@ -11669,6 +11855,8 @@ sub_007834:
 .Lloc_007af0:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x7af4.
 .type sub_007af4, %function
 sub_007af4:
@@ -11688,6 +11876,36 @@ sub_007af4:
 @ File offset 0x7b0c.
 .type sub_007b0c, %function
 sub_007b0c:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_initialize_scenegraph_at_007b0c, 0x2c0
+    .set .Lloc_007b70, sub_007b0c + 0x64
+    .set .Lloc_007ba0, sub_007b0c + 0x94
+    .set .Lloc_007bc8, sub_007b0c + 0xbc
+    .set .Lloc_007c1c, sub_007b0c + 0x110
+    .set .Lloc_007c4c, sub_007b0c + 0x140
+    .set .Lloc_007c74, sub_007b0c + 0x168
+    .set .Lloc_007cc8, sub_007b0c + 0x1bc
+    .set .Lloc_007cf8, sub_007b0c + 0x1ec
+    .set .Lloc_007d28, sub_007b0c + 0x21c
+    .set .Lliteral_007d30, sub_007b0c + 0x224
+    .set .Lliteral_007d34, sub_007b0c + 0x228
+    .set .Lloc_007d38, sub_007b0c + 0x22c
+    .set .Lloc_007d3c, sub_007b0c + 0x230
+    .set .Lloc_007d40, sub_007b0c + 0x234
+    .set .Lloc_007d44, sub_007b0c + 0x238
+    .set .Ldata_007d48, sub_007b0c + 0x23c
+    .set .Lloc_007d58, sub_007b0c + 0x24c
+    .set .Lloc_007d5c, sub_007b0c + 0x250
+    .set .Lloc_007d60, sub_007b0c + 0x254
+    .set .Lloc_007d64, sub_007b0c + 0x258
+    .set .Ldata_007d68, sub_007b0c + 0x25c
+    .set .Lloc_007d84, sub_007b0c + 0x278
+    .set .Lloc_007d88, sub_007b0c + 0x27c
+    .set .Lloc_007d8c, sub_007b0c + 0x280
+    .set .Lloc_007d90, sub_007b0c + 0x284
+    .set .Ldata_007d94, sub_007b0c + 0x288
+    .set .Lloc_007dc8, sub_007b0c + 0x2bc
+#else
     ldr r0, .Lloc_007d38
     vldr s0, .Lliteral_007d30
     push {r4, lr}
@@ -11939,9 +12157,41 @@ sub_007b0c:
 .Lloc_007dc8:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x7dcc.
 .type sub_007dcc, %function
 sub_007dcc:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_initialize_scenegraph_at_007dcc, 0x2c0
+    .set .Lloc_007e30, sub_007dcc + 0x64
+    .set .Lloc_007e60, sub_007dcc + 0x94
+    .set .Lloc_007e88, sub_007dcc + 0xbc
+    .set .Lloc_007edc, sub_007dcc + 0x110
+    .set .Lloc_007f0c, sub_007dcc + 0x140
+    .set .Lloc_007f34, sub_007dcc + 0x168
+    .set .Lloc_007f88, sub_007dcc + 0x1bc
+    .set .Lloc_007fb8, sub_007dcc + 0x1ec
+    .set .Lloc_007fe8, sub_007dcc + 0x21c
+    .set .Lliteral_007ff0, sub_007dcc + 0x224
+    .set .Lliteral_007ff4, sub_007dcc + 0x228
+    .set .Lloc_007ff8, sub_007dcc + 0x22c
+    .set .Lloc_007ffc, sub_007dcc + 0x230
+    .set .Lloc_008000, sub_007dcc + 0x234
+    .set .Lloc_008004, sub_007dcc + 0x238
+    .set .Ldata_008008, sub_007dcc + 0x23c
+    .set .Lloc_008018, sub_007dcc + 0x24c
+    .set .Lloc_00801c, sub_007dcc + 0x250
+    .set .Lloc_008020, sub_007dcc + 0x254
+    .set .Lloc_008024, sub_007dcc + 0x258
+    .set .Ldata_008028, sub_007dcc + 0x25c
+    .set .Lloc_008044, sub_007dcc + 0x278
+    .set .Lloc_008048, sub_007dcc + 0x27c
+    .set .Lloc_00804c, sub_007dcc + 0x280
+    .set .Lloc_008050, sub_007dcc + 0x284
+    .set .Ldata_008054, sub_007dcc + 0x288
+    .set .Lloc_008088, sub_007dcc + 0x2bc
+#else
     ldr r0, .Lloc_007ff8
     vldr s0, .Lliteral_007ff0
     push {r4, lr}
@@ -12193,9 +12443,41 @@ sub_007dcc:
 .Lloc_008088:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x808c.
 .type sub_00808c, %function
 sub_00808c:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_initialize_scenegraph_at_00808c, 0x2c0
+    .set .Lloc_0080f0, sub_00808c + 0x64
+    .set .Lloc_008120, sub_00808c + 0x94
+    .set .Lloc_008148, sub_00808c + 0xbc
+    .set .Lloc_00819c, sub_00808c + 0x110
+    .set .Lloc_0081cc, sub_00808c + 0x140
+    .set .Lloc_0081f4, sub_00808c + 0x168
+    .set .Lloc_008248, sub_00808c + 0x1bc
+    .set .Lloc_008278, sub_00808c + 0x1ec
+    .set .Lloc_0082a8, sub_00808c + 0x21c
+    .set .Lliteral_0082b0, sub_00808c + 0x224
+    .set .Lliteral_0082b4, sub_00808c + 0x228
+    .set .Lloc_0082b8, sub_00808c + 0x22c
+    .set .Lloc_0082bc, sub_00808c + 0x230
+    .set .Lloc_0082c0, sub_00808c + 0x234
+    .set .Lloc_0082c4, sub_00808c + 0x238
+    .set .Ldata_0082c8, sub_00808c + 0x23c
+    .set .Lloc_0082d8, sub_00808c + 0x24c
+    .set .Lloc_0082dc, sub_00808c + 0x250
+    .set .Lloc_0082e0, sub_00808c + 0x254
+    .set .Lloc_0082e4, sub_00808c + 0x258
+    .set .Ldata_0082e8, sub_00808c + 0x25c
+    .set .Lloc_008304, sub_00808c + 0x278
+    .set .Lloc_008308, sub_00808c + 0x27c
+    .set .Lloc_00830c, sub_00808c + 0x280
+    .set .Lloc_008310, sub_00808c + 0x284
+    .set .Ldata_008314, sub_00808c + 0x288
+    .set .Lloc_008348, sub_00808c + 0x2bc
+#else
     ldr r0, .Lloc_0082b8
     vldr s0, .Lliteral_0082b0
     push {r4, lr}
@@ -12447,9 +12729,41 @@ sub_00808c:
 .Lloc_008348:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x834c.
 .type sub_00834c, %function
 sub_00834c:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_initialize_scenegraph_at_00834c, 0x2c0
+    .set .Lloc_0083b0, sub_00834c + 0x64
+    .set .Lloc_0083e0, sub_00834c + 0x94
+    .set .Lloc_008408, sub_00834c + 0xbc
+    .set .Lloc_00845c, sub_00834c + 0x110
+    .set .Lloc_00848c, sub_00834c + 0x140
+    .set .Lloc_0084b4, sub_00834c + 0x168
+    .set .Lloc_008508, sub_00834c + 0x1bc
+    .set .Lloc_008538, sub_00834c + 0x1ec
+    .set .Lloc_008568, sub_00834c + 0x21c
+    .set .Lliteral_008570, sub_00834c + 0x224
+    .set .Lliteral_008574, sub_00834c + 0x228
+    .set .Lloc_008578, sub_00834c + 0x22c
+    .set .Lloc_00857c, sub_00834c + 0x230
+    .set .Lloc_008580, sub_00834c + 0x234
+    .set .Lloc_008584, sub_00834c + 0x238
+    .set .Ldata_008588, sub_00834c + 0x23c
+    .set .Lloc_008598, sub_00834c + 0x24c
+    .set .Lloc_00859c, sub_00834c + 0x250
+    .set .Lloc_0085a0, sub_00834c + 0x254
+    .set .Lloc_0085a4, sub_00834c + 0x258
+    .set .Ldata_0085a8, sub_00834c + 0x25c
+    .set .Lloc_0085c4, sub_00834c + 0x278
+    .set .Lloc_0085c8, sub_00834c + 0x27c
+    .set .Lloc_0085cc, sub_00834c + 0x280
+    .set .Lloc_0085d0, sub_00834c + 0x284
+    .set .Ldata_0085d4, sub_00834c + 0x288
+    .set .Lloc_008608, sub_00834c + 0x2bc
+#else
     ldr r0, .Lloc_008578
     vldr s0, .Lliteral_008570
     push {r4, lr}
@@ -12701,9 +13015,41 @@ sub_00834c:
 .Lloc_008608:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x860c.
 .type sub_00860c, %function
 sub_00860c:
+#ifdef CRO_USE_CPP
+    cpp_body box_search_initialize_scenegraph_at_00860c, 0x2c0
+    .set .Lloc_008670, sub_00860c + 0x64
+    .set .Lloc_0086a0, sub_00860c + 0x94
+    .set .Lloc_0086c8, sub_00860c + 0xbc
+    .set .Lloc_00871c, sub_00860c + 0x110
+    .set .Lloc_00874c, sub_00860c + 0x140
+    .set .Lloc_008774, sub_00860c + 0x168
+    .set .Lloc_0087c8, sub_00860c + 0x1bc
+    .set .Lloc_0087f8, sub_00860c + 0x1ec
+    .set .Lloc_008828, sub_00860c + 0x21c
+    .set .Lliteral_008830, sub_00860c + 0x224
+    .set .Lliteral_008834, sub_00860c + 0x228
+    .set .Lloc_008838, sub_00860c + 0x22c
+    .set .Lloc_00883c, sub_00860c + 0x230
+    .set .Lloc_008840, sub_00860c + 0x234
+    .set .Lloc_008844, sub_00860c + 0x238
+    .set .Ldata_008848, sub_00860c + 0x23c
+    .set .Lloc_008858, sub_00860c + 0x24c
+    .set .Lloc_00885c, sub_00860c + 0x250
+    .set .Lloc_008860, sub_00860c + 0x254
+    .set .Lloc_008864, sub_00860c + 0x258
+    .set .Ldata_008868, sub_00860c + 0x25c
+    .set .Lloc_008884, sub_00860c + 0x278
+    .set .Lloc_008888, sub_00860c + 0x27c
+    .set .Lloc_00888c, sub_00860c + 0x280
+    .set .Lloc_008890, sub_00860c + 0x284
+    .set .Ldata_008894, sub_00860c + 0x288
+    .set .Lloc_0088c8, sub_00860c + 0x2bc
+#else
     ldr r0, .Lloc_008838
     vldr s0, .Lliteral_008830
     push {r4, lr}
@@ -12954,6 +13300,8 @@ sub_00860c:
 @ File offset 0x88c8.
 .Lloc_0088c8:
     .fill 0x4, 1, 0x00
+
+#endif
 
 @ File offset 0x88cc.
 #include "control_object.inc"

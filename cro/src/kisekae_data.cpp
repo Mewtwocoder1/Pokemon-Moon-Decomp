@@ -54,3 +54,57 @@ extern "C" uint32_t kisekae_data_lookup(unsigned index)
     kisekae_assert(0, 0, 0, 0);
     return 0;
 }
+
+struct KisekaeItem {
+    uint32_t words[7];
+};
+
+struct KisekaeGroup {
+    uint8_t id;
+    const KisekaeItem *items;
+    uint32_t count;
+};
+
+extern "C" const KisekaeGroup kisekae_category_table[];
+
+static __forceinline const KisekaeGroup * lookup_group(unsigned group)
+{
+    for (unsigned i = 0; i != 8; i += 2) {
+        if (kisekae_category_table[i].id == group) {
+            return &kisekae_category_table[i];
+        }
+        if (kisekae_category_table[i + 1].id == group) {
+            return &kisekae_category_table[i + 1];
+        }
+    }
+    return 0;
+}
+
+// CRO file offset 0x0454.
+extern "C" uint32_t kisekae_category_count(unsigned group)
+{
+    if (group >= 8) {
+        kisekae_assert(0, 0, 0, 0);
+        return 0;
+    }
+    return lookup_group(group)->count;
+}
+
+// CRO file offset 0x03b8.
+extern "C" const KisekaeItem *kisekae_category_entry(unsigned group, unsigned index)
+{
+    const KisekaeGroup *selected;
+    if (group >= 8) {
+        goto invalid;
+    }
+    selected = lookup_group(group);
+    if (selected->count > index) {
+        goto found;
+    }
+invalid:
+    kisekae_assert(0, 0, 0, 0);
+    return 0;
+
+found:
+    return &selected->items[index];
+}

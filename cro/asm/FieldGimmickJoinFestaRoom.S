@@ -386,6 +386,9 @@ sub_000304:
 @ File offset 0x308.
 .type sub_000308, %function
 sub_000308:
+#ifdef CRO_USE_CPP
+    cpp_body field_gimmick_join_festa_room_call_and_return_at_000308_uint32, 0x1c
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, [r0, #16]
@@ -393,6 +396,7 @@ sub_000308:
     ldr r0, [r4, #20]
     pop {r4, lr}
     b import_veneer_000190
+#endif
 
 @ File offset 0x324.
 .type sub_000324, %function

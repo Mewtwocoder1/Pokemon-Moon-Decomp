@@ -16,11 +16,12 @@ CRO_ARMCC_CXX_FLAGS := --gnu --cpu=MPCore --arm --fpmode=fast --apcs=/interwork 
                        --multibyte_chars --no_allow_fpreg_for_nonfpdata \
                        --cpp --no_rtti --no_rtti_data --no_exceptions
 
-CPP_ONLY_MODULES := AnaiTest ArakiTest CharaViewer DebugBattle DebugItemMake DebugKeyboard \
+CONTROL_ONLY_MODULES := AnaiTest ArakiTest CharaViewer DebugBattle DebugItemMake DebugKeyboard \
                     DebugNumInput DebugPokeMake DebugWordSet DrawUtilTextTest FontViewer \
                     FukushimaTest IshiguroTest IslandTest KawadaTest LayoutArcTest MenuFrameTest \
                     MutoTest NakahiroTest ObataTest PeteTest PokeIconView PokeViewer RoTest \
                     SimpleAppTest SoundTest TakedaTest UIUnitTest
+CPP_ONLY_MODULES := $(CONTROL_ONLY_MODULES) AriizumiTest
 ASSEMBLY_MODULES := $(basename $(notdir $(wildcard asm/*.S)))
 MODULES := $(sort $(ASSEMBLY_MODULES) $(CPP_ONLY_MODULES))
 IMAGES := $(MODULES:%=$(BUILD_DIR)/%.cro)
@@ -28,9 +29,13 @@ VERIFY_MODULES := $(MODULES:%=verify-%)
 
 CPP_BODIES :=
 CPP_BRANCH_BODIES :=
+CPP_FALLTHROUGH_BODIES :=
 CPP_LITERAL_BODIES :=
+CPP_SHARED_LITERAL_BODIES :=
+CPP_SCENEGRAPH_BODIES :=
 CPP_LOADER_BODIES := field_debug_init_value kisekae_data_lookup kisekae_short_entry_count \
-                     kisekae_group_entry kisekae_group_entry_count
+                     kisekae_group_entry kisekae_group_entry_count \
+                     kisekae_category_entry kisekae_category_count
 
 # $(1) is the overlay, $(2) the source basename, $(3) the compiler, and $(4) the functions.
 define register_cpp
@@ -46,29 +51,45 @@ CPP_BRANCH_BODIES += $(strip $(4))
 $(call register_cpp,$(1),$(2),$(3),$(4))
 endef
 
+define register_cpp_fallthrough
+CPP_FALLTHROUGH_BODIES += $(strip $(4))
+$(call register_cpp_branch,$(1),$(2),$(3),$(4))
+endef
+
 define register_cpp_literal
 CPP_LITERAL_BODIES += $(strip $(4))
+$(call register_cpp,$(1),$(2),$(3),$(4))
+endef
+
+define register_cpp_shared_literals
+CPP_SHARED_LITERAL_BODIES += $(strip $(4))
+$(call register_cpp,$(1),$(2),$(3),$(4))
+endef
+
+define register_cpp_scenegraph
+CPP_SCENEGRAPH_BODIES += $(strip $(4))
 $(call register_cpp,$(1),$(2),$(3),$(4))
 endef
 
 include cpp_providers.mk
 include cpp_branch_providers.mk
 include cpp_literal_providers.mk
+include cpp_shared_literal_providers.mk
+include cpp_scenegraph_providers.mk
 
-CPP_MANIFESTS := cpp_providers.mk cpp_branch_providers.mk cpp_literal_providers.mk
-CPP_LEAF_BODIES := $(filter-out $(CPP_LOADER_BODIES) $(CPP_BRANCH_BODIES) $(CPP_LITERAL_BODIES),$(CPP_BODIES))
+CPP_MANIFESTS := cpp_providers.mk cpp_branch_providers.mk cpp_literal_providers.mk cpp_shared_literal_providers.mk cpp_scenegraph_providers.mk
+CPP_LEAF_BODIES := $(filter-out $(CPP_LOADER_BODIES) $(CPP_BRANCH_BODIES) $(CPP_LITERAL_BODIES) $(CPP_SHARED_LITERAL_BODIES) $(CPP_SCENEGRAPH_BODIES),$(CPP_BODIES))
 VERIFY_ASSEMBLY_MODULES := $(ASSEMBLY_MODULES:%=verify-assembly-%)
 
-.PHONY: all verify verify-cpp-only verify-no-asm verify-assembly inventory inspect $(VERIFY_MODULES) $(VERIFY_ASSEMBLY_MODULES)
+.PHONY: all verify verify-cpp-only verify-no-asm verify-assembly inventory inspect routine-census $(VERIFY_MODULES) $(VERIFY_ASSEMBLY_MODULES)
 all: $(IMAGES)
 
 verify: $(VERIFY_MODULES)
 
-verify-cpp-only: $(CPP_ONLY_MODULES:%=verify-%)
-
-verify-no-asm:
+verify-cpp-only verify-no-asm:
 	@$(PYTHON) verify_no_asm.py --romfs "$(ROMFS)" --make "$(MAKE)" --arm-prefix "$(ARM_PREFIX)" \
-	    --armcc-root "$(ARMCC_ROOT)" --armcc-runner "$(ARMCC_RUNNER)" $(CPP_ONLY_MODULES)
+	    --armcc-root "$(ARMCC_ROOT)" --armcc-runner "$(ARMCC_RUNNER)" \
+	    $(if $(filter verify-cpp-only,$@),--registered-only) $(CPP_ONLY_MODULES)
 
 verify-assembly: $(VERIFY_ASSEMBLY_MODULES)
 
@@ -83,11 +104,18 @@ $(VERIFY_ASSEMBLY_MODULES): verify-assembly-%: $(BUILD_DIR)/assembly/%.cro
 inventory:
 	@$(PYTHON) cro_metadata.py --romfs "$(ROMFS)" inventory
 
+routine-census:
+	@$(PYTHON) routine_census.py asm $(CPP_ONLY_MODULES)
+
 inspect:
 	@$(PYTHON) cro_metadata.py --romfs "$(ROMFS)" inspect "$(MODULE)"
 
-$(CPP_ONLY_MODULES:%=$(BUILD_DIR)/%.cro): $(BUILD_DIR)/%.cro: $(BUILD_DIR)/cpp/cro_control_dispatch.bin control_only.py cro_metadata.py Makefile
+$(CONTROL_ONLY_MODULES:%=$(BUILD_DIR)/%.cro): $(BUILD_DIR)/%.cro: $(BUILD_DIR)/cpp/cro_control_dispatch.bin control_only.py cro_metadata.py Makefile
 	$(PYTHON) control_only.py "$*" "$<" "$@"
+
+$(BUILD_DIR)/cpp/ariizumi_test.o: private CRO_CPP_COMPILER := armcc
+$(BUILD_DIR)/AriizumiTest.cro: $(BUILD_DIR)/cpp/ariizumi_test.o $(BUILD_DIR)/cpp/cro_control_dispatch.bin $(BUILD_DIR)/cpp/cro_import_veneer.bin ariizumi_test.py scenegraph_initializer.py control_only.py cpp_loader.py cro_metadata.py Makefile
+	$(PYTHON) ariizumi_test.py "$(ARM_PREFIX)" $(foreach file,$(filter %.o %.bin,$^),"$(file)") "$@"
 
 $(BUILD_DIR)/%.cro: $(BUILD_DIR)/%.elf
 	"$(ARM_PREFIX)objcopy" -O binary --only-section=.cro "$<" "$@"
@@ -129,12 +157,23 @@ $(CPP_LOADER_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: cpp_loade
 	$(PYTHON) cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@"
 
 $(CPP_BRANCH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: cpp_loader.py cpp_branch_sites.tsv
-	$(PYTHON) cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@" \
-	    --branch-sites cpp_branch_sites.tsv --section-prefix "$(CRO_CPP_SECTION_PREFIX)"
+	$(PYTHON) cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter-out $(CRO_LEGACY_NOOP),$(filter %.o,$^))" "$@" \
+	    --branch-sites cpp_branch_sites.tsv --section-prefix "$(CRO_CPP_SECTION_PREFIX)" \
+	    $(if $(CRO_LEGACY_NOOP),--legacy-noop "$(CRO_LEGACY_NOOP)")
+
+$(CPP_FALLTHROUGH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): private CRO_LEGACY_NOOP := $(BUILD_DIR)/cpp/control_legacy_noop.o
+$(CPP_FALLTHROUGH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/control_legacy_noop.o
 
 $(CPP_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: cpp_loader.py cpp_literal_sites.tsv
 	$(PYTHON) cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@" \
 	    --loader-sites cpp_literal_sites.tsv --section-prefix "$(CRO_CPP_SECTION_PREFIX)"
+
+$(CPP_SHARED_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: cpp_shared_literals.py cpp_loader.py cpp_shared_literal_sites.tsv
+	$(PYTHON) cpp_shared_literals.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@" \
+	    --sites cpp_shared_literal_sites.tsv --section-prefix "$(CRO_CPP_SECTION_PREFIX)"
+
+$(CPP_SCENEGRAPH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: scenegraph_initializer.py cpp_loader.py cpp_scenegraph_sites.tsv
+	$(PYTHON) scenegraph_initializer.py "$(ARM_PREFIX)" "$*" "$(filter %.o,$^)" cpp_scenegraph_sites.tsv "$@"
 
 $(BUILD_DIR)/cpp/%.o: src/%.cpp $(wildcard src/*.hpp) Makefile $(CPP_MANIFESTS) | $(BUILD_DIR)/cpp
 	$(if $(filter armcc,$(CRO_CPP_COMPILER)),\

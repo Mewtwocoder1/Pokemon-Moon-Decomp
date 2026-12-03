@@ -32,6 +32,8 @@ CONTROL_CASES = {
     0x24: 0x54,
 }
 KISEKAE_LOOKUPS = {
+    "kisekae_category_entry": (0x3b8, 0x7c, 0x98, "kisekae_category_table"),
+    "kisekae_category_count": (0x454, 0x24, 0x84, "kisekae_category_table"),
     "kisekae_data_lookup": (0x59c, 0x24, 0x30, "kisekae_data_table"),
     "kisekae_short_entry_count": (0x4dc, 0x1c, 0x38, "kisekae_short_table"),
     "kisekae_group_entry": (0x518, 0x38, 0x44, "kisekae_group_table"),
@@ -161,7 +163,20 @@ def read_branch_site(path, function):
         raise ValueError(f"expected one branch placement for {function}")
     row = matches[0]
     slots = tuple(int(slot, 0) for slot in row.get("loader_slots", "").split(",") if slot)
-    return row["module"], int(row["file_offset"], 0), int(row["size"], 0), slots
+    return (
+        (row["module"], int(row["file_offset"], 0), int(row["size"], 0), slots),
+        row.get("fallthrough") == "1",
+    )
+
+
+def relax_tail_branch(image, relocations, noop, noop_relocations):
+    offset = len(image) - 4
+    if (relocations.get(offset, (None,))[0] != "R_ARM_JUMP24"
+            or struct.unpack_from("<I", image, offset)[0] != 0xeaffffff):
+        raise ValueError("expected an unconditional tail branch to the following instruction")
+    if len(noop) != 8 or noop_relocations:
+        raise ValueError("invalid compiled legacy no-op section")
+    image[offset:] = noop[:4]
 
 
 def pack_import_veneer(prefix, linked_path):
@@ -200,7 +215,13 @@ def main():
         parser.error(f"unknown function {args.function}")
     section = extract(args.prefix, args.object, args.section_prefix + args.function)
     if args.sites is not None:
-        image = pack_relative_branches(*section, *read_branch_site(args.sites, args.function))
+        site, fallthrough = read_branch_site(args.sites, args.function)
+        image = pack_relative_branches(*section, *site)
+        if fallthrough:
+            if args.legacy_noop is None:
+                parser.error("tail-branch relaxation requires --legacy-noop")
+            noop = extract(args.prefix, args.legacy_noop, "i.control_legacy_noop")
+            relax_tail_branch(image, section[1], *noop)
     elif args.function == "cro_control_dispatch":
         if args.legacy_noop is None:
             parser.error("cro_control_dispatch requires --legacy-noop")

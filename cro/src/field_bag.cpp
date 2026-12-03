@@ -21,14 +21,6 @@ static_assert(offsetof(FieldBagState, byte_9d) == 0x9d, "FieldBag byte_9d offset
 
 } // namespace
 
-#ifdef NON_MATCHING
-// CRO file offset 0x0ba0. GCC emits CLZ/LSR where the original uses CMP/MOVcc.
-extern "C" bool field_bag_is_byte_9d_clear(const FieldBagState *state)
-{
-    return state->byte_9d == 0;
-}
-#endif
-
 // CRO file offset 0x1e84.
 extern "C" uint32_t field_bag_get_word_98(const FieldBagState *state)
 {

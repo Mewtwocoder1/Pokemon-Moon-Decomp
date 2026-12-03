@@ -2561,6 +2561,9 @@ sub_001b30:
 @ File offset 0x1b34.
 .type sub_001b34, %function
 sub_001b34:
+#ifdef CRO_USE_CPP
+    cpp_body field_gimmick_pokecen_call_sequence_at_001b34_uint32, 0x30
+#else
     push {r4, lr}
     mov r4, r0
     ldr r1, [r0, #20]!
@@ -2573,6 +2576,7 @@ sub_001b34:
     add r0, r4, #24
     pop {r4, lr}
     b import_veneer_0002cc
+#endif
 
 @ File offset 0x1b64.
 .type sub_001b64, %function

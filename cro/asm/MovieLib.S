@@ -1595,6 +1595,11 @@ sub_000d40:
 @ File offset 0xdac.
 .type sub_000dac, %function
 sub_000dac:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_bound_reference_at_000dac_uint32, 0x20
+    .set .Lloc_000dc4, sub_000dac + 0x18
+    .set .Lloc_000dc8, sub_000dac + 0x1c
+#else
     ldr r0, .Lloc_000dc4
     ldrb r0, [r0, #2]
     cmp r0, #0
@@ -1609,6 +1614,7 @@ sub_000dac:
 @ File offset 0xdc8.
 .Lloc_000dc8:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0xdcc.
 .type sub_000dcc, %function
@@ -5892,6 +5898,10 @@ sub_003ec4:
 @ File offset 0x3efc.
 .type sub_003efc, %function
 sub_003efc:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_bound_reference_at_003efc_uint32, 0x10
+    .set .Lliteral_003f08, sub_003efc + 0xc
+#else
     ldr r0, .Lliteral_003f08
     mov r1, #0
     b import_veneer_0001f8
@@ -5899,6 +5909,7 @@ sub_003efc:
 @ File offset 0x3f08.
 .Lliteral_003f08:
     .word 0x0007a120
+#endif
 
 @ File offset 0x3f0c.
 .type sub_003f0c, %function
@@ -6468,10 +6479,14 @@ sub_0044a4:
 @ File offset 0x4564.
 .type sub_004564, %function
 sub_004564:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_field_access_at_004564_uint32, 0x10
+#else
     ldr r1, [r0, #88]
     ldr r0, [r0, #92]
     sub r0, r1, r0
     bx lr
+#endif
 
 @ File offset 0x4574.
 .type sub_004574, %function
@@ -7888,6 +7903,10 @@ sub_0055f0:
 @ File offset 0x55fc.
 .type sub_0055fc, %function
 sub_0055fc:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_float_fields_at_0055fc_uint32, 0x34
+    .set .Lliteral_00562c, sub_0055fc + 0x30
+#else
     mov r1, #0
     str r1, [r0]
     str r1, [r0, #4]
@@ -7904,6 +7923,7 @@ sub_0055fc:
 @ File offset 0x562c.
 .Lliteral_00562c:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x5630.
 .type sub_005630, %function
@@ -8758,6 +8778,10 @@ sub_005c3c:
 @ File offset 0x5c6c.
 .type sub_005c6c, %function
 sub_005c6c:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_call_sequence_at_005c6c_uint32, 0x2c
+    .set .Lloc_005c94, sub_005c6c + 0x28
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, .Lloc_005c94
@@ -8772,6 +8796,7 @@ sub_005c6c:
 @ File offset 0x5c94.
 .Lloc_005c94:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x5c98.
 .type sub_005c98, %function
@@ -9147,6 +9172,9 @@ sub_006020:
 @ File offset 0x6028.
 .type sub_006028, %function
 sub_006028:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_call_and_return_at_006028_uint32, 0x1c
+#else
     push {r4, lr}
     mov r4, r0
     add r0, r0, #416
@@ -9154,6 +9182,7 @@ sub_006028:
     add r0, r4, #608
     pop {r4, lr}
     b sub_003d14
+#endif
 
 @ File offset 0x6044.
 .type sub_006044, %function
@@ -10499,6 +10528,10 @@ sub_006ff4:
 @ File offset 0x704c.
 .type sub_00704c, %function
 sub_00704c:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_call_sequence_at_00704c_uint32, 0x2c
+    .set .Lloc_007074, sub_00704c + 0x28
+#else
     ldr r1, .Lloc_007074
     push {r4, lr}
     str r1, [r0], #2184
@@ -10513,10 +10546,15 @@ sub_00704c:
 @ File offset 0x7074.
 .Lloc_007074:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x7078.
 .type sub_007078, %function
 sub_007078:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_call_sequence_at_007078_uint32, 0x28
+    .set .Lloc_00709c, sub_007078 + 0x24
+#else
     ldr r1, .Lloc_00709c
     push {r4, lr}
     str r1, [r0], #2184
@@ -10530,6 +10568,7 @@ sub_007078:
 @ File offset 0x709c.
 .Lloc_00709c:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x70a0.
 .type sub_0070a0, %function
@@ -12348,6 +12387,11 @@ sub_008564:
 @ File offset 0x859c.
 .type sub_00859c, %function
 sub_00859c:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_call_and_return_at_00859c_uint32, 0x38
+    .set .Lloc_0085cc, sub_00859c + 0x30
+    .set .Lloc_0085d0, sub_00859c + 0x34
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, .Lloc_0085cc
@@ -12368,6 +12412,7 @@ sub_00859c:
 @ File offset 0x85d0.
 .Lloc_0085d0:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x85d4.
 .type sub_0085d4, %function
@@ -12595,6 +12640,36 @@ sub_008798:
 @ File offset 0x87a0.
 .type sub_0087a0, %function
 sub_0087a0:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_initialize_scenegraph_at_0087a0, 0x2c0
+    .set .Lloc_008804, sub_0087a0 + 0x64
+    .set .Lloc_008834, sub_0087a0 + 0x94
+    .set .Lloc_00885c, sub_0087a0 + 0xbc
+    .set .Lloc_0088b0, sub_0087a0 + 0x110
+    .set .Lloc_0088e0, sub_0087a0 + 0x140
+    .set .Lloc_008908, sub_0087a0 + 0x168
+    .set .Lloc_00895c, sub_0087a0 + 0x1bc
+    .set .Lloc_00898c, sub_0087a0 + 0x1ec
+    .set .Lloc_0089bc, sub_0087a0 + 0x21c
+    .set .Lliteral_0089c4, sub_0087a0 + 0x224
+    .set .Lliteral_0089c8, sub_0087a0 + 0x228
+    .set .Lloc_0089cc, sub_0087a0 + 0x22c
+    .set .Lloc_0089d0, sub_0087a0 + 0x230
+    .set .Lloc_0089d4, sub_0087a0 + 0x234
+    .set .Lloc_0089d8, sub_0087a0 + 0x238
+    .set .Ldata_0089dc, sub_0087a0 + 0x23c
+    .set .Lloc_0089ec, sub_0087a0 + 0x24c
+    .set .Lloc_0089f0, sub_0087a0 + 0x250
+    .set .Lloc_0089f4, sub_0087a0 + 0x254
+    .set .Lloc_0089f8, sub_0087a0 + 0x258
+    .set .Ldata_0089fc, sub_0087a0 + 0x25c
+    .set .Lloc_008a18, sub_0087a0 + 0x278
+    .set .Lloc_008a1c, sub_0087a0 + 0x27c
+    .set .Lloc_008a20, sub_0087a0 + 0x280
+    .set .Lloc_008a24, sub_0087a0 + 0x284
+    .set .Ldata_008a28, sub_0087a0 + 0x288
+    .set .Lloc_008a5c, sub_0087a0 + 0x2bc
+#else
     ldr r0, .Lloc_0089cc
     vldr s0, .Lliteral_0089c4
     push {r4, lr}
@@ -12846,9 +12921,41 @@ sub_0087a0:
 .Lloc_008a5c:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x8a60.
 .type sub_008a60, %function
 sub_008a60:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_initialize_scenegraph_at_008a60, 0x2c0
+    .set .Lloc_008ac4, sub_008a60 + 0x64
+    .set .Lloc_008af4, sub_008a60 + 0x94
+    .set .Lloc_008b1c, sub_008a60 + 0xbc
+    .set .Lloc_008b70, sub_008a60 + 0x110
+    .set .Lloc_008ba0, sub_008a60 + 0x140
+    .set .Lloc_008bc8, sub_008a60 + 0x168
+    .set .Lloc_008c1c, sub_008a60 + 0x1bc
+    .set .Lloc_008c4c, sub_008a60 + 0x1ec
+    .set .Lloc_008c7c, sub_008a60 + 0x21c
+    .set .Lliteral_008c84, sub_008a60 + 0x224
+    .set .Lliteral_008c88, sub_008a60 + 0x228
+    .set .Lloc_008c8c, sub_008a60 + 0x22c
+    .set .Lloc_008c90, sub_008a60 + 0x230
+    .set .Lloc_008c94, sub_008a60 + 0x234
+    .set .Lloc_008c98, sub_008a60 + 0x238
+    .set .Ldata_008c9c, sub_008a60 + 0x23c
+    .set .Lloc_008cac, sub_008a60 + 0x24c
+    .set .Lloc_008cb0, sub_008a60 + 0x250
+    .set .Lloc_008cb4, sub_008a60 + 0x254
+    .set .Lloc_008cb8, sub_008a60 + 0x258
+    .set .Ldata_008cbc, sub_008a60 + 0x25c
+    .set .Lloc_008cd8, sub_008a60 + 0x278
+    .set .Lloc_008cdc, sub_008a60 + 0x27c
+    .set .Lloc_008ce0, sub_008a60 + 0x280
+    .set .Lloc_008ce4, sub_008a60 + 0x284
+    .set .Ldata_008ce8, sub_008a60 + 0x288
+    .set .Lloc_008d1c, sub_008a60 + 0x2bc
+#else
     ldr r0, .Lloc_008c8c
     vldr s0, .Lliteral_008c84
     push {r4, lr}
@@ -13099,6 +13206,8 @@ sub_008a60:
 @ File offset 0x8d1c.
 .Lloc_008d1c:
     .fill 0x4, 1, 0x00
+
+#endif
 
 @ File offset 0x8d20.
 .type sub_008d20, %function
@@ -13508,34 +13617,50 @@ sub_008e3c:
 @ File offset 0x9194.
 .type sub_009194, %function
 sub_009194:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_field_access_at_009194_uint32, 0x10
+#else
     cmp r1, #0
     ldrne r0, [r0]
     strne r0, [r1]
     bx lr
+#endif
 
 @ File offset 0x91a4.
 .type sub_0091a4, %function
 sub_0091a4:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_field_access_at_0091a4_uint32, 0x10
+#else
     cmp r1, #0
     ldrne r0, [r0]
     strne r0, [r1]
     bx lr
+#endif
 
 @ File offset 0x91b4.
 .type sub_0091b4, %function
 sub_0091b4:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_field_access_at_0091b4_uint32, 0x10
+#else
     cmp r1, #0
     ldrne r0, [r0]
     strne r0, [r1]
     bx lr
+#endif
 
 @ File offset 0x91c4.
 .type sub_0091c4, %function
 sub_0091c4:
+#ifdef CRO_USE_CPP
+    cpp_body movie_lib_field_access_at_0091c4_uint32, 0x10
+#else
     cmp r1, #0
     ldrne r0, [r0]
     strne r0, [r1]
     bx lr
+#endif
 
 @ File offset 0x91d4.
 .type sub_0091d4, %function

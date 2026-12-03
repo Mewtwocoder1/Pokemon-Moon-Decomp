@@ -416,6 +416,10 @@ sub_000334:
 @ File offset 0x338.
 .type sub_000338, %function
 sub_000338:
+#ifdef CRO_USE_CPP
+    cpp_body field_gimmick_join_festa_call_sequence_at_000338_uint32, 0x30
+    .set .Lloc_00035c, sub_000338 + 0x24
+#else
     push {r4, lr}
     mov r4, r0
     bl sub_000780
@@ -431,6 +435,7 @@ sub_000338:
     ldr r0, [r4, #28]
     pop {r4, lr}
     b import_veneer_000198
+#endif
 
 @ File offset 0x368.
 .type sub_000368, %function
@@ -543,6 +548,10 @@ sub_000430:
 @ File offset 0x434.
 .type sub_000434, %function
 sub_000434:
+#ifdef CRO_USE_CPP
+    cpp_body field_gimmick_join_festa_call_and_return_at_000434_uint32, 0x24
+    .set .Lloc_000454, sub_000434 + 0x20
+#else
     push {r4, lr}
     mov r4, r0
     bl sub_000780
@@ -555,6 +564,7 @@ sub_000434:
 @ File offset 0x454.
 .Lloc_000454:
     pop {r4, pc}
+#endif
 
 @ File offset 0x458.
 .type sub_000458, %function

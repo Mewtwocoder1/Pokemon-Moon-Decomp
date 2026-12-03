@@ -129,6 +129,10 @@ import_veneer_000200:
 @ File offset 0x208.
 .type sub_000208, %function
 sub_000208:
+#ifdef CRO_USE_CPP
+    cpp_body field_gimmick_lift_float_fields_at_000208_uint32, 0x18
+    .set .Lliteral_00021c, sub_000208 + 0x14
+#else
     vldr s0, .Lliteral_00021c
     vstr s0, [r0]
     vstr s0, [r0, #4]
@@ -138,6 +142,7 @@ sub_000208:
 @ File offset 0x21c.
 .Lliteral_00021c:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x220.
 .type sub_000220, %function
@@ -886,6 +891,10 @@ sub_000954:
 @ File offset 0x964.
 .type sub_000964, %function
 sub_000964:
+#ifdef CRO_USE_CPP
+    cpp_body field_gimmick_lift_advance_ready_state, 0x2c
+    .set .Lloc_00098c, sub_000964 + 0x28
+#else
     ldrb r1, [r0, #24]
     cmp r1, #1
     moveq r1, #2
@@ -900,6 +909,8 @@ sub_000964:
 @ File offset 0x98c.
 .Lloc_00098c:
     bx lr
+
+#endif
 
 @ File offset 0x990.
 .type sub_000990, %function

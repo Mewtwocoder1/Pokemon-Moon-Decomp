@@ -1,0 +1,102 @@
+"""Bind compiled loads to literal pools retained at their CRO addresses."""
+
+import argparse
+import csv
+from pathlib import Path
+import struct
+
+from cpp_loader import extract, pack_relative_branches
+
+
+def literal_encoding(word):
+    if (word & 0x0f7f0000) == 0x051f0000:
+        return 0xfff, 1
+    if (word & 0x0f3f0f00) == 0x0d1f0a00:
+        return 0xff, 4
+    return None
+
+
+def pack_shared_literals(image, relocations, module, start, size, references):
+    if not 0 < size < len(image) or start % 4 or size % 4 or len(image) % 4:
+        raise ValueError("invalid compiled code or literal-pool extent")
+    for offset, (target, _) in references.items():
+        if offset % 4 or not 0 <= offset < size or target % 4 or start <= target < start + size:
+            raise ValueError(f"invalid separate literal placement at {start + offset:#x}")
+    if any(offset % 4 or not 0 <= offset < len(image) for offset in relocations):
+        raise ValueError("unrecognized relocation extent in compiler section")
+
+    used_pool = set()
+    for offset in range(0, size, 4):
+        word, = struct.unpack_from("<I", image, offset)
+        encoding = literal_encoding(word)
+        if encoding is None:
+            if offset in references:
+                raise ValueError(f"expected a PC-relative load at {start + offset:#x}")
+            continue
+        if offset not in references:
+            raise ValueError(f"unexpected PC-relative load at {start + offset:#x}")
+        target, expected_value = references[offset]
+        mask, scale = encoding
+        sign = 1 if word & (1 << 23) else -1
+        source = offset + 8 + sign * (word & mask) * scale
+        if source < size or source % 4 or source + 4 > len(image):
+            raise ValueError(f"load at {start + offset:#x} does not address the compiled pool")
+        actual_value, = struct.unpack_from("<I", image, source)
+        expected_symbol = f"cro_address_{module}_{target:06x}"
+        relocation = relocations.get(source)
+        if expected_value is None:
+            if actual_value != 0 or relocation != ("R_ARM_ABS32", expected_symbol):
+                raise ValueError(f"unexpected compiler literal for CRO slot {target:#x}")
+        elif actual_value != expected_value or relocation is not None:
+            raise ValueError(f"compiler literal differs at {start + offset:#x}")
+        used_pool.add(source)
+
+        displacement = target - (start + offset + 8)
+        if displacement % scale or abs(displacement) // scale > mask:
+            raise ValueError(f"CRO literal {target:#x} is out of load range")
+        word &= ~(mask | (1 << 23))
+        word |= (int(displacement >= 0) << 23) | (abs(displacement) // scale)
+        struct.pack_into("<I", image, offset, word)
+
+    if used_pool != set(range(size, len(image), 4)):
+        raise ValueError("compiled literal pool contains unbound words")
+    code = image[:size]
+    branches = {offset: relocation for offset, relocation in relocations.items() if offset < size}
+    if branches:
+        return pack_relative_branches(code, branches, module, start, size)
+    return code
+
+
+def read_site(path, name):
+    with path.open(newline="") as stream:
+        sites = [row for row in csv.DictReader(stream, delimiter="\t") if row["function"] == name]
+    if len(sites) != 1:
+        raise ValueError(f"expected one separate literal-pool placement for {name}")
+    site, = sites
+    references = {}
+    for entry in site["literals"].split(","):
+        offset, target, value = entry.split(":")
+        offset = int(offset, 0)
+        if offset in references:
+            raise ValueError(f"duplicate literal load at {offset:#x} for {name}")
+        references[offset] = (int(target, 0), None if value == "loader" else int(value, 0))
+    return site["module"], int(site["file_offset"], 0), int(site["size"], 0), references
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("function")
+    parser.add_argument("prefix")
+    parser.add_argument("object", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--sites", type=Path, required=True)
+    parser.add_argument("--section-prefix", required=True)
+    args = parser.parse_args()
+
+    section = extract(args.prefix, args.object, args.section_prefix + args.function)
+    code = pack_shared_literals(*section, *read_site(args.sites, args.function))
+    args.output.write_bytes(code)
+
+
+if __name__ == "__main__":
+    main()

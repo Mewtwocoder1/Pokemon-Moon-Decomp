@@ -2695,3 +2695,1798 @@ $(eval $(call register_cpp_branch,Zukan,zukan_calls_armcc,armcc, \
     zukan_call_and_return_value_at_02f920 \
     zukan_call_and_return_value_at_02fa94))
 
+
+# Field operations, call sequences, and adjacent literal pools.
+
+$(eval $(call register_cpp_branch,Bag,bag_routines_armcc,armcc, \
+    bag_call_and_return_at_001c78_uint32 \
+    bag_call_and_return_at_002a74_uint32 \
+    bag_call_sequence_at_002c30_uint32 \
+    bag_call_and_return_at_003acc_uint32 \
+    bag_call_and_return_at_0054ac_uint32 \
+    bag_bound_reference_at_007214_uint32 \
+    bag_bound_reference_at_007688_uint32 \
+    bag_bound_reference_at_009f9c_uint32 \
+    bag_bound_reference_at_009fb4_uint32 \
+    bag_call_and_return_at_014508_uint32))
+
+$(eval $(call register_cpp_branch,Battle,battle_routines_armcc,armcc, \
+    battle_call_sequence_at_004a68_uint32 \
+    battle_call_sequence_at_005324_uint32 \
+    battle_call_sequence_at_006598_uint32 \
+    battle_call_sequence_at_008288_uint32 \
+    battle_call_sequence_at_0087b4_uint32 \
+    battle_call_sequence_at_00a0d4_uint32 \
+    battle_call_and_return_at_017014_uint32 \
+    battle_call_sequence_at_01eca0_uint32 \
+    battle_call_sequence_at_02a888_uint32 \
+    battle_call_and_return_at_02deac_uint32 \
+    battle_call_and_return_at_02e5ec_uint32 \
+    battle_call_sequence_at_02e67c_uint32 \
+    battle_call_and_return_at_02e814_uint32 \
+    battle_call_and_return_at_02ee40_uint32 \
+    battle_call_and_return_at_02f010_uint32 \
+    battle_bound_reference_at_02f204_uint32 \
+    battle_call_and_return_at_02f4e0_uint32 \
+    battle_call_and_return_at_02f508_uint32 \
+    battle_call_and_return_at_036c78_uint32 \
+    battle_call_and_return_at_0386b0_uint32 \
+    battle_call_and_return_at_03f560_uint32 \
+    battle_call_and_return_at_03f81c_uint32 \
+    battle_call_sequence_at_043168_uint32 \
+    battle_call_and_return_at_049a4c_uint32 \
+    battle_call_and_return_at_058124_uint32 \
+    battle_call_and_return_at_05ed0c_uint32 \
+    battle_call_and_return_at_05f270_uint32 \
+    battle_call_sequence_at_060044_uint32 \
+    battle_call_sequence_at_061f0c_uint32 \
+    battle_call_sequence_at_067fbc_uint32 \
+    battle_call_and_return_at_06a6e4_uint32 \
+    battle_call_and_return_at_06cd58_uint32 \
+    battle_bound_reference_at_079bdc_uint32 \
+    battle_call_and_return_at_07bee8_uint32 \
+    battle_call_and_return_at_07d3a8_uint32 \
+    battle_call_and_return_at_080a10_uint32 \
+    battle_call_and_return_at_08b070_uint32 \
+    battle_call_and_return_at_08bff8_uint32 \
+    battle_bound_reference_at_08e46c_uint32 \
+    battle_call_and_return_at_08f910_uint32 \
+    battle_call_sequence_at_09a9f0_uint32 \
+    battle_call_sequence_at_0a13f0_uint32 \
+    battle_call_and_return_at_0a5304_uint32 \
+    battle_call_and_return_at_0a5d44_uint32 \
+    battle_call_sequence_at_0a7300_uint32 \
+    battle_call_sequence_at_0a7d44_uint32 \
+    battle_call_sequence_at_0a9024_uint32 \
+    battle_call_and_return_at_0aca24_uint32 \
+    battle_call_and_return_at_0afc98_uint32 \
+    battle_call_sequence_at_0b9604_uint32 \
+    battle_call_sequence_at_0b9650_uint32 \
+    battle_call_sequence_at_0bb5e0_uint32 \
+    battle_call_sequence_at_0bb638_uint32 \
+    battle_call_sequence_at_0bb6d0_uint32 \
+    battle_call_and_return_at_0bc1e8_uint32 \
+    battle_call_and_return_at_0c5edc_uint32 \
+    battle_call_sequence_at_0c6590_uint32 \
+    battle_call_sequence_at_0c8cb4_uint32 \
+    battle_call_sequence_at_0c9688_uint32 \
+    battle_call_and_return_at_0cf1e8_uint32 \
+    battle_bound_reference_at_0cf734_uint32 \
+    battle_call_and_return_at_0d2968_uint32 \
+    battle_call_and_return_at_0d3360_uint32 \
+    battle_call_and_return_at_0d4ba8_uint32 \
+    battle_call_sequence_at_0d4d8c_uint32 \
+    battle_bound_reference_at_0dbccc_uint32 \
+    battle_bound_reference_at_0dc26c_uint32 \
+    battle_call_and_return_at_0de8b4_uint32 \
+    battle_call_and_return_at_0debf0_uint32 \
+    battle_call_and_return_at_0deca0_uint32 \
+    battle_call_and_return_at_0df554_uint32 \
+    battle_call_and_return_at_0df9a8_uint32 \
+    battle_call_and_return_at_0e06a0_uint32 \
+    battle_call_and_return_at_0e0c94_uint32 \
+    battle_call_and_return_at_0e11b0_uint32))
+
+$(eval $(call register_cpp_branch,Battle,battle_routines_gcc,gcc, \
+    battle_bound_reference_at_076d5c_uint32 \
+    battle_call_and_return_at_0916ac_uint32))
+
+$(eval $(call register_cpp_branch,BattleRoyalResult,battle_royal_result_routines_armcc,armcc, \
+    battle_royal_result_call_sequence_at_00063c_uint32 \
+    battle_royal_result_call_and_return_at_001eb0_uint32))
+
+$(eval $(call register_cpp_branch,BattleSpot,battle_spot_routines_armcc,armcc, \
+    battle_spot_call_sequence_at_0013a8_uint32 \
+    battle_spot_call_and_return_at_001d44_uint32 \
+    battle_spot_call_sequence_at_004bb0_uint32 \
+    battle_spot_call_sequence_at_0050b4_uint32 \
+    battle_spot_call_and_return_at_0050d0_uint32 \
+    battle_spot_call_and_return_at_00e4f0_uint32 \
+    battle_spot_call_sequence_at_012250_uint32 \
+    battle_spot_call_and_return_at_0144a0_uint32 \
+    battle_spot_call_and_return_at_014798_uint32 \
+    battle_spot_call_and_return_at_014a0c_uint32 \
+    battle_spot_call_sequence_at_014a20_uint32 \
+    battle_spot_call_and_return_at_014a38_uint32 \
+    battle_spot_call_and_return_at_014a4c_uint32 \
+    battle_spot_call_and_return_at_014b20_uint32 \
+    battle_spot_call_and_return_at_014b48_uint32 \
+    battle_spot_call_and_return_at_014b64_uint32 \
+    battle_spot_call_and_return_at_014b80_uint32 \
+    battle_spot_call_and_return_at_014b9c_uint32 \
+    battle_spot_call_and_return_at_014c50_uint32 \
+    battle_spot_call_and_return_at_014c6c_uint32 \
+    battle_spot_call_and_return_at_014d50_uint32 \
+    battle_spot_call_and_return_at_014e04_uint32 \
+    battle_spot_call_and_return_at_014ffc_uint32 \
+    battle_spot_call_and_return_at_01517c_uint32 \
+    battle_spot_call_and_return_at_015440_uint32 \
+    battle_spot_call_and_return_at_015580_uint32 \
+    battle_spot_call_and_return_at_015594_uint32 \
+    battle_spot_call_and_return_at_0157ac_uint32 \
+    battle_spot_call_and_return_at_0160f8_uint32 \
+    battle_spot_call_and_return_at_01610c_uint32 \
+    battle_spot_call_and_return_at_016160_uint32 \
+    battle_spot_call_and_return_at_016390_uint32 \
+    battle_spot_call_and_return_at_016618_uint32 \
+    battle_spot_call_and_return_at_0168ac_uint32 \
+    battle_spot_call_and_return_at_016a18_uint32 \
+    battle_spot_call_and_return_at_016a6c_uint32 \
+    battle_spot_call_and_return_at_016ac0_uint32 \
+    battle_spot_call_and_return_at_016bd8_uint32 \
+    battle_spot_call_and_return_at_016c24_uint32 \
+    battle_spot_call_and_return_at_016c70_uint32))
+
+$(eval $(call register_cpp_branch,BattleTree,battle_tree_routines_armcc,armcc, \
+    battle_tree_call_sequence_at_0025a0_uint32))
+
+$(eval $(call register_cpp_branch,BattleVideoPlayer,battle_video_player_routines_armcc,armcc, \
+    battle_video_player_call_and_return_at_001a38_uint32 \
+    battle_video_player_call_sequence_at_001af4_uint32 \
+    battle_video_player_call_sequence_at_006d10_uint32 \
+    battle_video_player_bound_reference_at_00b108_uint32))
+
+$(eval $(call register_cpp_branch,Box,box_routines_armcc,armcc, \
+    box_call_and_return_at_0040cc_uint32 \
+    box_call_and_return_at_004fd4_uint32 \
+    box_call_sequence_at_006354_uint32 \
+    box_call_sequence_at_0065c0_uint32 \
+    box_bound_reference_at_00ba44_uint32 \
+    box_call_and_return_at_00fdd8_uint32 \
+    box_call_and_return_at_00fdf8_uint32 \
+    box_call_and_return_at_011064_uint32 \
+    box_call_and_return_at_013a90_uint32 \
+    box_call_sequence_at_013e40_uint32 \
+    box_call_and_return_at_014dd4_uint32 \
+    box_call_and_return_at_014f10_uint32 \
+    box_call_and_return_at_014f28_uint32 \
+    box_call_sequence_at_0156b4_uint32 \
+    box_call_and_return_at_01837c_uint32 \
+    box_call_sequence_at_018748_uint32 \
+    box_call_and_return_at_019370_uint32 \
+    box_call_and_return_at_01b3a4_uint32 \
+    box_call_sequence_at_01d588_uint32 \
+    box_bound_reference_at_01e144_uint32 \
+    box_call_sequence_at_025e60_uint32 \
+    box_call_sequence_at_026b38_uint32 \
+    box_bound_reference_at_0278b0_uint32 \
+    box_call_and_return_at_0278c0_uint32 \
+    box_bound_reference_at_027998_uint32 \
+    box_call_and_return_at_0279ec_uint32 \
+    box_bound_reference_at_027a78_uint32 \
+    box_call_and_return_at_027ac4_uint32 \
+    box_call_and_return_at_027bd4_uint32 \
+    box_bound_reference_at_027c78_uint32 \
+    box_call_and_return_at_027cf0_uint32 \
+    box_bound_reference_at_027da4_uint32 \
+    box_call_and_return_at_027e0c_uint32 \
+    box_bound_reference_at_027ec0_uint32 \
+    box_call_and_return_at_027f28_uint32 \
+    box_call_and_return_at_028098_uint32 \
+    box_bound_reference_at_028100_uint32 \
+    box_call_and_return_at_028110_uint32 \
+    box_bound_reference_at_0281b0_uint32 \
+    box_call_and_return_at_0281fc_uint32 \
+    box_bound_reference_at_0282d4_uint32 \
+    box_call_and_return_at_02832c_uint32 \
+    box_bound_reference_at_0283ac_uint32 \
+    box_call_and_return_at_0283bc_uint32))
+
+$(eval $(call register_cpp_branch,Box,box_routines_gcc,gcc, \
+    box_call_and_return_at_0276c0_uint32))
+
+$(eval $(call register_cpp_branch,BoxSearch,box_search_routines_armcc,armcc, \
+    box_search_call_and_return_at_003510_uint32 \
+    box_search_call_sequence_at_004c74_uint32))
+
+$(eval $(call register_cpp_branch,CaptureTutorial,capture_tutorial_routines_armcc,armcc, \
+    capture_tutorial_call_sequence_at_000f88_uint32 \
+    capture_tutorial_call_and_return_at_001338_uint32 \
+    capture_tutorial_call_and_return_at_0040f0_uint32))
+
+$(eval $(call register_cpp_branch,Connection,connection_routines_armcc,armcc, \
+    connection_call_and_return_at_000ea8_uint32 \
+    connection_call_sequence_at_00318c_uint32 \
+    connection_call_sequence_at_003214_uint32 \
+    connection_call_sequence_at_00326c_uint32 \
+    connection_call_sequence_at_003320_uint32 \
+    connection_call_and_return_at_003414_uint32 \
+    connection_call_sequence_at_003518_uint32 \
+    connection_bound_reference_at_003590_uint32 \
+    connection_bound_reference_at_003660_uint32))
+
+$(eval $(call register_cpp_branch,DendouDemo,dendou_demo_routines_armcc,armcc, \
+    dendou_demo_call_and_return_at_001860_uint32 \
+    dendou_demo_call_sequence_at_003040_uint32))
+
+$(eval $(call register_cpp_branch,EggHatching,egg_hatching_routines_gcc,gcc, \
+    egg_hatching_call_and_return_at_0008a0_uint32))
+
+$(eval $(call register_cpp_branch,EggHatching,egg_hatching_routines_armcc,armcc, \
+    egg_hatching_call_and_return_at_000dd8_uint32))
+
+$(eval $(call register_cpp_branch,Evolution,evolution_routines_armcc,armcc, \
+    evolution_call_and_return_at_000d50_uint32 \
+    evolution_call_and_return_at_00162c_uint32 \
+    evolution_call_and_return_at_00276c_uint32 \
+    evolution_call_and_return_at_0027f0_uint32 \
+    evolution_call_and_return_at_00293c_uint32 \
+    evolution_call_and_return_at_002b44_uint32 \
+    evolution_call_and_return_at_002c48_uint32 \
+    evolution_call_and_return_at_002d90_uint32))
+
+$(eval $(call register_cpp_branch,FieldBag,field_bag_routines_armcc,armcc, \
+    field_bag_call_and_return_at_002208_uint32))
+
+$(eval $(call register_cpp_branch,FieldGimmickJoinFestaRoom,field_gimmick_join_festa_room_routines_armcc,armcc, \
+    field_gimmick_join_festa_room_call_and_return_at_000308_uint32))
+
+$(eval $(call register_cpp_branch,FieldGimmickPokecen,field_gimmick_pokecen_routines_armcc,armcc, \
+    field_gimmick_pokecen_call_sequence_at_001b34_uint32))
+
+$(eval $(call register_cpp_branch,FieldMenu,field_menu_routines_armcc,armcc, \
+    field_menu_call_and_return_at_005704_uint32 \
+    field_menu_call_and_return_at_005d8c_uint32 \
+    field_menu_bound_reference_at_005da0_uint32 \
+    field_menu_call_and_return_at_005db8_uint32 \
+    field_menu_call_sequence_at_005dd4_uint32 \
+    field_menu_call_and_return_at_0062d4_uint32 \
+    field_menu_call_and_return_at_008640_uint32 \
+    field_menu_call_and_return_at_008658_uint32 \
+    field_menu_call_and_return_at_008808_uint32 \
+    field_menu_call_and_return_at_009f2c_uint32 \
+    field_menu_call_sequence_at_009f48_uint32 \
+    field_menu_call_and_return_at_009f98_uint32 \
+    field_menu_call_and_return_at_00adfc_uint32 \
+    field_menu_call_and_return_at_00bd3c_uint32 \
+    field_menu_call_and_return_at_00bdd0_uint32))
+
+$(eval $(call register_cpp_branch,FieldRo,field_ro_routines_armcc,armcc, \
+    field_ro_call_and_return_at_0069dc_uint32 \
+    field_ro_bound_reference_at_00aa88_uint32 \
+    field_ro_bound_reference_at_00aca8_uint32 \
+    field_ro_indirect_dispatch_at_00b51c_uint32 \
+    field_ro_bound_reference_at_00cbb4_uint32 \
+    field_ro_bound_reference_at_010570_uint32 \
+    field_ro_call_and_return_at_010f44_uint32 \
+    field_ro_bound_reference_at_011aa4_uint32 \
+    field_ro_bound_reference_at_01398c_uint32 \
+    field_ro_call_and_return_at_013b34_uint32 \
+    field_ro_bound_reference_at_013d44_uint32 \
+    field_ro_bound_reference_at_0140c0_uint32 \
+    field_ro_bound_reference_at_01492c_uint32 \
+    field_ro_bound_reference_at_015950_uint32 \
+    field_ro_bound_reference_at_01599c_uint32 \
+    field_ro_bound_reference_at_015e30_uint32 \
+    field_ro_bound_reference_at_015e48_uint32 \
+    field_ro_bound_reference_at_015fac_uint32 \
+    field_ro_bound_reference_at_016030_uint32 \
+    field_ro_bound_reference_at_01605c_uint32 \
+    field_ro_bound_reference_at_016078_uint32 \
+    field_ro_call_and_return_at_016094_uint32 \
+    field_ro_bound_reference_at_01633c_uint32 \
+    field_ro_call_and_return_at_0165d0_uint32 \
+    field_ro_call_and_return_at_01663c_uint32 \
+    field_ro_bound_reference_at_016668_uint32 \
+    field_ro_call_and_return_at_0166a0_uint32 \
+    field_ro_bound_reference_at_0166d4_uint32 \
+    field_ro_call_and_return_at_01da4c_uint32 \
+    field_ro_call_sequence_at_01f410_uint32 \
+    field_ro_call_sequence_at_01f4b4_uint32 \
+    field_ro_call_and_return_at_01f4d4_uint32 \
+    field_ro_call_sequence_at_0239ec_uint32 \
+    field_ro_call_sequence_at_0241f0_uint32 \
+    field_ro_call_sequence_at_024238_uint32 \
+    field_ro_call_sequence_at_024258_uint32 \
+    field_ro_indirect_dispatch_at_02b5bc_uint32 \
+    field_ro_call_sequence_at_02b67c_uint32 \
+    field_ro_indirect_dispatch_at_02f9a4_uint32 \
+    field_ro_indirect_dispatch_at_031a60_uint32 \
+    field_ro_indirect_dispatch_at_03d178_uint32 \
+    field_ro_call_and_return_at_03df80_uint32 \
+    field_ro_call_and_return_at_04232c_uint32 \
+    field_ro_call_and_return_at_0457ec_uint32 \
+    field_ro_call_and_return_at_046478_uint32 \
+    field_ro_call_sequence_at_04bdb4_uint32 \
+    field_ro_call_sequence_at_04c9d8_void \
+    field_ro_call_sequence_at_04ca18_void \
+    field_ro_call_sequence_at_04ca88_void \
+    field_ro_call_sequence_at_04d3a0_void \
+    field_ro_call_sequence_at_04ed1c_uint32 \
+    field_ro_call_and_return_at_058118_uint32 \
+    field_ro_call_and_return_at_058140_uint32 \
+    field_ro_call_sequence_at_059658_uint32 \
+    field_ro_call_sequence_at_061100_uint32 \
+    field_ro_bound_reference_at_0641ac_uint32 \
+    field_ro_call_and_return_at_06501c_uint32 \
+    field_ro_call_sequence_at_07f3a4_uint32 \
+    field_ro_call_sequence_at_080e3c_uint32 \
+    field_ro_call_and_return_at_084410_uint32 \
+    field_ro_call_and_return_at_084448_uint32 \
+    field_ro_call_sequence_at_0898f4_uint32))
+
+$(eval $(call register_cpp_branch,FieldRo,field_ro_routines_gcc,gcc, \
+    field_ro_call_and_return_at_059420_uint32))
+
+$(eval $(call register_cpp_branch,Finder,finder_routines_armcc,armcc, \
+    finder_call_and_return_at_00089c_uint32 \
+    finder_call_sequence_at_0009e0_uint32 \
+    finder_call_and_return_at_005e64_uint32 \
+    finder_call_and_return_at_005efc_uint32 \
+    finder_call_and_return_at_00900c_uint32))
+
+$(eval $(call register_cpp_branch,FinderMenu,finder_menu_routines_armcc,armcc, \
+    finder_menu_call_and_return_at_0006f8_uint32 \
+    finder_menu_call_and_return_at_004bbc_uint32 \
+    finder_menu_call_sequence_at_006390_uint32 \
+    finder_menu_call_and_return_at_006744_uint32))
+
+$(eval $(call register_cpp_branch,GTS,gts_routines_armcc,armcc, \
+    gts_call_and_return_at_000d7c_uint32 \
+    gts_call_and_return_at_000e28_uint32 \
+    gts_call_and_return_at_000e38_uint32 \
+    gts_call_and_return_at_000eb0_uint32 \
+    gts_call_and_return_at_000f48_uint32 \
+    gts_call_and_return_at_000f60_uint32 \
+    gts_call_and_return_at_000f70_uint32 \
+    gts_call_sequence_at_002768_uint32 \
+    gts_call_and_return_at_003b0c_uint32 \
+    gts_call_and_return_at_003b3c_uint32 \
+    gts_call_sequence_at_003b8c_uint32 \
+    gts_call_and_return_at_003e9c_uint32 \
+    gts_call_sequence_at_003ecc_uint32 \
+    gts_call_and_return_at_007080_uint32 \
+    gts_call_and_return_at_00e12c_uint32 \
+    gts_call_sequence_at_00e308_uint32 \
+    gts_call_and_return_at_00e968_uint32 \
+    gts_bound_reference_at_00ed2c_uint32 \
+    gts_call_and_return_at_00f034_uint32 \
+    gts_call_and_return_at_014f7c_uint32 \
+    gts_call_and_return_at_0181a0_uint32 \
+    gts_bound_reference_at_018428_uint32 \
+    gts_call_sequence_at_0184e0_uint32 \
+    gts_call_and_return_at_01855c_uint32 \
+    gts_bound_reference_at_018b84_uint32 \
+    gts_call_sequence_at_018cc4_uint32 \
+    gts_call_and_return_at_01a5f0_uint32))
+
+$(eval $(call register_cpp_branch,GameClearSave,game_clear_save_routines_armcc,armcc, \
+    game_clear_save_call_and_return_at_001548_uint32))
+
+$(eval $(call register_cpp_branch,GameSync,game_sync_routines_armcc,armcc, \
+    game_sync_call_sequence_at_0032b0_uint32 \
+    game_sync_call_and_return_at_0039dc_uint32 \
+    game_sync_call_sequence_at_003ac4_uint32 \
+    game_sync_bound_reference_at_003f30_uint32))
+
+$(eval $(call register_cpp_branch,HeroSelect,hero_select_routines_armcc,armcc, \
+    hero_select_call_sequence_at_00276c_uint32))
+
+$(eval $(call register_cpp_branch,JoinFesta,join_festa_routines_armcc,armcc, \
+    join_festa_bound_reference_at_000cf8_uint32 \
+    join_festa_bound_reference_at_000d14_uint32 \
+    join_festa_call_and_return_at_000d30_uint32 \
+    join_festa_bound_reference_at_000dd0_uint32 \
+    join_festa_bound_reference_at_002364_uint32 \
+    join_festa_bound_reference_at_002f04_uint32 \
+    join_festa_bound_reference_at_003580_uint32 \
+    join_festa_bound_reference_at_004b4c_uint32 \
+    join_festa_call_and_return_at_005d98_uint32 \
+    join_festa_bound_reference_at_006bc8_uint32 \
+    join_festa_call_and_return_at_00e03c_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaAttractionListSelect,join_festa_attraction_list_select_routines_armcc,armcc, \
+    join_festa_attraction_list_select_call_and_return_at_001040_uint32 \
+    join_festa_attraction_list_select_call_and_return_at_001600_uint32 \
+    join_festa_attraction_list_select_call_and_return_at_001624_uint32 \
+    join_festa_attraction_list_select_call_and_return_at_001648_uint32 \
+    join_festa_attraction_list_select_call_and_return_at_001c24_uint32 \
+    join_festa_attraction_list_select_call_and_return_at_0021f4_uint32 \
+    join_festa_attraction_list_select_call_and_return_at_0024b0_uint32 \
+    join_festa_attraction_list_select_call_sequence_at_002518_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaAttractionResult,join_festa_attraction_result_routines_armcc,armcc, \
+    join_festa_attraction_result_call_sequence_at_000e08_uint32 \
+    join_festa_attraction_result_call_sequence_at_000e50_uint32 \
+    join_festa_attraction_result_call_sequence_at_00209c_uint32 \
+    join_festa_attraction_result_call_and_return_at_0020e4_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaBeacon,join_festa_beacon_routines_armcc,armcc, \
+    join_festa_beacon_call_sequence_at_00360c_uint32 \
+    join_festa_beacon_bound_reference_at_0036f4_uint32 \
+    join_festa_beacon_call_sequence_at_003700_uint32 \
+    join_festa_beacon_call_and_return_at_003a1c_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaGlobalAttraction,join_festa_global_attraction_routines_armcc,armcc, \
+    join_festa_global_attraction_call_and_return_at_001bbc_uint32 \
+    join_festa_global_attraction_call_and_return_at_003570_uint32 \
+    join_festa_global_attraction_call_sequence_at_003674_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaOpenList,join_festa_open_list_routines_armcc,armcc, \
+    join_festa_open_list_call_and_return_at_00072c_uint32 \
+    join_festa_open_list_call_and_return_at_0008fc_uint32 \
+    join_festa_open_list_call_and_return_at_000bd0_uint32 \
+    join_festa_open_list_call_and_return_at_000bf4_uint32 \
+    join_festa_open_list_call_and_return_at_001414_uint32 \
+    join_festa_open_list_call_and_return_at_0019e0_uint32 \
+    join_festa_open_list_call_and_return_at_001ea4_uint32 \
+    join_festa_open_list_call_sequence_at_001f0c_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaPlayerDetail,join_festa_player_detail_routines_armcc,armcc, \
+    join_festa_player_detail_call_sequence_at_001c74_uint32 \
+    join_festa_player_detail_call_and_return_at_001cc8_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaPlayerListSelect,join_festa_player_list_select_routines_armcc,armcc, \
+    join_festa_player_list_select_call_and_return_at_0006bc_uint32 \
+    join_festa_player_list_select_call_and_return_at_000a98_uint32 \
+    join_festa_player_list_select_call_and_return_at_000abc_uint32 \
+    join_festa_player_list_select_call_and_return_at_000ae0_uint32 \
+    join_festa_player_list_select_call_sequence_at_001aa0_uint32 \
+    join_festa_player_list_select_call_sequence_at_001b28_uint32 \
+    join_festa_player_list_select_call_and_return_at_001cc4_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaPlayerListSelectForScript,join_festa_player_list_select_for_script_routines_armcc,armcc, \
+    join_festa_player_list_select_for_script_call_and_return_at_001ea0_uint32 \
+    join_festa_player_list_select_for_script_call_sequence_at_001f08_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaPlayerListSelectMulti,join_festa_player_list_select_multi_routines_armcc,armcc, \
+    join_festa_player_list_select_multi_call_and_return_at_000ad0_uint32 \
+    join_festa_player_list_select_multi_call_and_return_at_000fc8_uint32 \
+    join_festa_player_list_select_multi_call_and_return_at_000fec_uint32 \
+    join_festa_player_list_select_multi_call_and_return_at_001010_uint32 \
+    join_festa_player_list_select_multi_call_sequence_at_001cd8_uint32 \
+    join_festa_player_list_select_multi_call_sequence_at_001d60_uint32 \
+    join_festa_player_list_select_multi_call_and_return_at_002194_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaPlayerListShow,join_festa_player_list_show_routines_armcc,armcc, \
+    join_festa_player_list_show_call_and_return_at_000b68_uint32 \
+    join_festa_player_list_show_call_and_return_at_001264_uint32 \
+    join_festa_player_list_show_call_and_return_at_001294_uint32 \
+    join_festa_player_list_show_call_and_return_at_002564_uint32 \
+    join_festa_player_list_show_call_sequence_at_0025cc_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaProfile,join_festa_profile_routines_armcc,armcc, \
+    join_festa_profile_call_and_return_at_001310_uint32 \
+    join_festa_profile_call_and_return_at_002bd8_uint32 \
+    join_festa_profile_call_sequence_at_0032a8_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaSelectWord,join_festa_select_word_routines_armcc,armcc, \
+    join_festa_select_word_call_and_return_at_000e14_uint32 \
+    join_festa_select_word_call_sequence_at_001dfc_uint32 \
+    join_festa_select_word_call_and_return_at_001fb4_uint32 \
+    join_festa_select_word_call_sequence_at_002cd4_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaSubScreen,join_festa_sub_screen_routines_armcc,armcc, \
+    join_festa_sub_screen_call_sequence_at_004bf0_uint32 \
+    join_festa_sub_screen_call_sequence_at_0051c0_uint32 \
+    join_festa_sub_screen_call_sequence_at_005878_uint32 \
+    join_festa_sub_screen_indirect_dispatch_at_006404_uint32))
+
+$(eval $(call register_cpp_branch,Kawaigari,kawaigari_routines_armcc,armcc, \
+    kawaigari_call_sequence_at_004f64_uint32 \
+    kawaigari_call_sequence_at_00d6f4_uint32 \
+    kawaigari_call_sequence_at_00d9f0_uint32 \
+    kawaigari_call_and_return_at_00dfe8_uint32 \
+    kawaigari_call_sequence_at_00ff88_uint32 \
+    kawaigari_call_and_return_at_01069c_void \
+    kawaigari_call_and_return_at_011a2c_uint32 \
+    kawaigari_call_and_return_at_0168c4_uint32 \
+    kawaigari_call_sequence_at_01e27c_uint32))
+
+$(eval $(call register_cpp_branch,Kisekae,kisekae_routines_armcc,armcc, \
+    kisekae_call_sequence_at_001acc_uint32 \
+    kisekae_call_and_return_at_005834_uint32 \
+    kisekae_call_sequence_at_005e9c_uint32 \
+    kisekae_call_and_return_at_005f68_uint32 \
+    kisekae_call_and_return_at_006554_uint32 \
+    kisekae_call_and_return_at_007340_uint32 \
+    kisekae_call_and_return_at_007af4_uint32 \
+    kisekae_call_and_return_at_007b70_uint32 \
+    kisekae_call_and_return_at_009294_uint32 \
+    kisekae_call_and_return_at_0092b8_uint32 \
+    kisekae_call_and_return_at_00a038_uint32 \
+    kisekae_call_and_return_at_00a05c_uint32 \
+    kisekae_call_and_return_at_00a080_uint32))
+
+$(eval $(call register_cpp_branch,LangSelect,lang_select_routines_armcc,armcc, \
+    lang_select_call_and_return_at_0005e0_uint32 \
+    lang_select_call_and_return_at_00227c_uint32 \
+    lang_select_call_and_return_at_002554_uint32 \
+    lang_select_call_sequence_at_003974_uint32))
+
+$(eval $(call register_cpp_branch,Live,live_routines_armcc,armcc, \
+    live_call_and_return_at_001de4_uint32 \
+    live_bound_reference_at_0029d4_uint32 \
+    live_call_and_return_at_002c44_uint32 \
+    live_call_and_return_at_004604_uint32 \
+    live_call_sequence_at_00715c_uint32 \
+    live_call_and_return_at_008434_uint32 \
+    live_call_and_return_at_008684_uint32 \
+    live_call_and_return_at_008698_uint32 \
+    live_call_and_return_at_0086b4_uint32 \
+    live_call_and_return_at_0086d8_uint32 \
+    live_call_and_return_at_0087b4_uint32 \
+    live_call_and_return_at_0088b4_uint32 \
+    live_call_and_return_at_0089fc_uint32 \
+    live_call_and_return_at_008b20_uint32 \
+    live_call_and_return_at_008bb0_uint32 \
+    live_call_and_return_at_008c10_uint32))
+
+$(eval $(call register_cpp_branch,Live,live_routines_gcc,gcc, \
+    live_bound_reference_at_00278c_uint32 \
+    live_bound_reference_at_002df8_uint32 \
+    live_bound_reference_at_0039d4_uint32))
+
+$(eval $(call register_cpp_branch,MiracleTrade,miracle_trade_routines_armcc,armcc, \
+    miracle_trade_call_sequence_at_000878_uint32 \
+    miracle_trade_call_and_return_at_000a84_uint32 \
+    miracle_trade_call_sequence_at_001ff4_uint32 \
+    miracle_trade_call_and_return_at_002460_uint32 \
+    miracle_trade_call_and_return_at_002610_uint32 \
+    miracle_trade_call_and_return_at_002b14_uint32 \
+    miracle_trade_call_sequence_at_002f00_uint32 \
+    miracle_trade_call_and_return_at_0033d4_uint32 \
+    miracle_trade_call_sequence_at_003cbc_uint32 \
+    miracle_trade_call_and_return_at_003f08_uint32 \
+    miracle_trade_call_and_return_at_004324_uint32))
+
+$(eval $(call register_cpp_branch,MovieLib,movie_lib_routines_armcc,armcc, \
+    movie_lib_bound_reference_at_003efc_uint32 \
+    movie_lib_call_and_return_at_006028_uint32))
+
+$(eval $(call register_cpp_branch,MysteryGift,mystery_gift_routines_armcc,armcc, \
+    mystery_gift_call_and_return_at_001368_uint32 \
+    mystery_gift_call_and_return_at_002050_uint32 \
+    mystery_gift_call_sequence_at_006100_uint32 \
+    mystery_gift_call_and_return_at_00a7dc_uint32 \
+    mystery_gift_call_and_return_at_00a7fc_uint32 \
+    mystery_gift_call_sequence_at_00c66c_uint32 \
+    mystery_gift_call_and_return_at_00cc34_uint32 \
+    mystery_gift_call_and_return_at_00cff4_uint32 \
+    mystery_gift_call_and_return_at_00e29c_uint32 \
+    mystery_gift_call_and_return_at_00e2c0_uint32 \
+    mystery_gift_call_and_return_at_00ee30_uint32 \
+    mystery_gift_call_and_return_at_00f140_uint32 \
+    mystery_gift_call_and_return_at_00f488_uint32 \
+    mystery_gift_call_and_return_at_00f4f8_uint32 \
+    mystery_gift_call_and_return_at_00f50c_uint32 \
+    mystery_gift_call_and_return_at_00f520_uint32 \
+    mystery_gift_call_and_return_at_00f720_uint32 \
+    mystery_gift_call_and_return_at_00f7ac_uint32 \
+    mystery_gift_call_and_return_at_00f7d8_uint32 \
+    mystery_gift_call_and_return_at_00f7f4_uint32 \
+    mystery_gift_call_and_return_at_00f818_uint32 \
+    mystery_gift_call_and_return_at_00fae8_uint32 \
+    mystery_gift_call_and_return_at_00fc78_uint32 \
+    mystery_gift_call_and_return_at_00fec8_uint32 \
+    mystery_gift_call_and_return_at_00ff04_uint32 \
+    mystery_gift_call_and_return_at_00ff40_uint32 \
+    mystery_gift_call_and_return_at_00ff88_uint32 \
+    mystery_gift_call_and_return_at_00ffe8_uint32 \
+    mystery_gift_call_and_return_at_010034_uint32 \
+    mystery_gift_call_and_return_at_010180_uint32 \
+    mystery_gift_call_and_return_at_01034c_uint32 \
+    mystery_gift_call_and_return_at_01050c_uint32 \
+    mystery_gift_call_and_return_at_010524_uint32 \
+    mystery_gift_call_and_return_at_010848_uint32 \
+    mystery_gift_call_and_return_at_0108a0_uint32 \
+    mystery_gift_call_and_return_at_0108bc_uint32 \
+    mystery_gift_call_and_return_at_0108e8_uint32))
+
+$(eval $(call register_cpp_branch,NBR,nbr_routines_armcc,armcc, \
+    nbr_call_sequence_at_003c5c_void \
+    nbr_call_sequence_at_0040f4_void \
+    nbr_call_sequence_at_004c08_uint32 \
+    nbr_call_and_return_at_004c94_uint32 \
+    nbr_call_and_return_at_004cb8_uint32 \
+    nbr_call_sequence_at_005044_uint32 \
+    nbr_call_sequence_at_005110_void \
+    nbr_call_sequence_at_005588_uint32 \
+    nbr_call_sequence_at_005884_void \
+    nbr_call_and_return_at_005b2c_uint32 \
+    nbr_call_sequence_at_005eb8_void \
+    nbr_call_sequence_at_0060f8_uint32 \
+    nbr_call_sequence_at_0061bc_void \
+    nbr_call_sequence_at_006c94_uint32 \
+    nbr_call_sequence_at_006e94_uint32 \
+    nbr_call_and_return_at_006f7c_uint32 \
+    nbr_call_sequence_at_007bc0_uint32 \
+    nbr_call_sequence_at_008dd0_void \
+    nbr_call_sequence_at_0093bc_uint32 \
+    nbr_call_sequence_at_0095a4_uint32 \
+    nbr_bound_reference_at_00a6d0_uint32 \
+    nbr_call_and_return_at_00aa38_uint32))
+
+$(eval $(call register_cpp_branch,Object,object_routines_armcc,armcc, \
+    object_indirect_dispatch_at_00116c_uint32 \
+    object_indirect_dispatch_at_001718_uint32))
+
+$(eval $(call register_cpp_branch,P2PTrade,p2_p_trade_routines_armcc,armcc, \
+    p2_p_trade_call_sequence_at_0029e8_uint32))
+
+$(eval $(call register_cpp_branch,ParurePokeList,parure_poke_list_routines_armcc,armcc, \
+    parure_poke_list_call_and_return_at_001928_uint32))
+
+$(eval $(call register_cpp_branch,QRReader,qr_reader_routines_armcc,armcc, \
+    qr_reader_call_sequence_at_0061f8_uint32 \
+    qr_reader_call_and_return_at_009118_uint32 \
+    qr_reader_call_and_return_at_009304_uint32 \
+    qr_reader_call_and_return_at_00936c_uint32 \
+    qr_reader_call_and_return_at_0093b0_uint32 \
+    qr_reader_call_and_return_at_009490_uint32 \
+    qr_reader_call_and_return_at_009518_uint32 \
+    qr_reader_call_and_return_at_009544_uint32 \
+    qr_reader_call_and_return_at_0095c4_uint32 \
+    qr_reader_call_and_return_at_0095f0_uint32 \
+    qr_reader_call_and_return_at_00960c_uint32 \
+    qr_reader_call_and_return_at_00973c_uint32 \
+    qr_reader_call_and_return_at_009758_uint32 \
+    qr_reader_call_and_return_at_0097c4_uint32 \
+    qr_reader_call_and_return_at_009830_uint32 \
+    qr_reader_call_and_return_at_00989c_uint32 \
+    qr_reader_call_and_return_at_009908_uint32 \
+    qr_reader_call_and_return_at_009974_uint32))
+
+$(eval $(call register_cpp_branch,QuickMatch,quick_match_routines_armcc,armcc, \
+    quick_match_call_and_return_at_000e50_uint32 \
+    quick_match_bound_reference_at_002408_uint32 \
+    quick_match_call_and_return_at_00325c_uint32 \
+    quick_match_bound_reference_at_003314_uint32 \
+    quick_match_call_and_return_at_003320_uint32 \
+    quick_match_call_and_return_at_0035a0_uint32 \
+    quick_match_bound_reference_at_0035d4_uint32))
+
+$(eval $(call register_cpp_branch,RegulationSelect,regulation_select_routines_armcc,armcc, \
+    regulation_select_call_and_return_at_00174c_uint32 \
+    regulation_select_call_and_return_at_001b1c_uint32 \
+    regulation_select_call_and_return_at_0029b0_uint32 \
+    regulation_select_call_and_return_at_003444_uint32 \
+    regulation_select_call_sequence_at_003494_uint32 \
+    regulation_select_indirect_dispatch_at_004318_uint32 \
+    regulation_select_bound_reference_at_00491c_uint32 \
+    regulation_select_bound_reference_at_004d88_uint32 \
+    regulation_select_call_and_return_at_005334_uint32 \
+    regulation_select_call_sequence_at_005384_uint32 \
+    regulation_select_call_sequence_at_005ff8_uint32 \
+    regulation_select_call_sequence_at_0062e8_uint32 \
+    regulation_select_bound_reference_at_0064b4_uint32 \
+    regulation_select_call_and_return_at_007d08_uint32))
+
+$(eval $(call register_cpp_branch,Resort,resort_routines_armcc,armcc, \
+    resort_call_and_return_at_001b6c_uint32 \
+    resort_call_and_return_at_002458_uint32 \
+    resort_call_and_return_at_0024c0_uint32 \
+    resort_call_and_return_at_003bf4_uint32 \
+    resort_call_and_return_at_003c24_uint32 \
+    resort_call_and_return_at_004568_uint32 \
+    resort_call_and_return_at_005060_uint32 \
+    resort_call_and_return_at_00541c_uint32 \
+    resort_call_sequence_at_00a4bc_uint32 \
+    resort_call_sequence_at_00b0b4_uint32 \
+    resort_call_sequence_at_00c374_uint32 \
+    resort_call_and_return_at_00f98c_uint32 \
+    resort_indirect_dispatch_at_0144c0_uint32 \
+    resort_indirect_dispatch_at_014540_uint32 \
+    resort_indirect_dispatch_at_01ac54_uint32 \
+    resort_indirect_dispatch_at_01b0a8_uint32 \
+    resort_indirect_dispatch_at_01e7f4_uint32 \
+    resort_call_and_return_at_01f370_uint32 \
+    resort_call_sequence_at_01fa44_uint32))
+
+$(eval $(call register_cpp_branch,SequencePlayer,sequence_player_routines_armcc,armcc, \
+    sequence_player_call_and_return_at_00d7a0_uint32 \
+    sequence_player_call_and_return_at_01939c_uint32))
+
+$(eval $(call register_cpp_branch,Shop,shop_routines_armcc,armcc, \
+    shop_call_sequence_at_000b50_uint32 \
+    shop_call_sequence_at_000d3c_uint32 \
+    shop_call_and_return_at_001f90_uint32))
+
+$(eval $(call register_cpp_branch,Staffroll,staffroll_routines_armcc,armcc, \
+    staffroll_call_and_return_at_000cc0_uint32 \
+    staffroll_call_and_return_at_0030c8_uint32))
+
+$(eval $(call register_cpp_branch,Status,status_routines_armcc,armcc, \
+    status_call_and_return_at_004ee4_uint32 \
+    status_call_and_return_at_0050f4_uint32 \
+    status_call_sequence_at_0054d8_uint32 \
+    status_call_and_return_at_005b74_uint32 \
+    status_bound_reference_at_005e60_uint32 \
+    status_call_and_return_at_0060e0_uint32 \
+    status_call_and_return_at_0066b8_uint32 \
+    status_call_sequence_at_008118_uint32 \
+    status_call_sequence_at_008a74_uint32 \
+    status_call_and_return_at_008cec_uint32 \
+    status_call_and_return_at_008d0c_uint32 \
+    status_call_sequence_at_008f74_uint32 \
+    status_call_and_return_at_00ac18_uint32 \
+    status_call_and_return_at_00af3c_uint32 \
+    status_call_and_return_at_00afb4_uint32))
+
+$(eval $(call register_cpp_branch,StrInput,str_input_routines_armcc,armcc, \
+    str_input_bound_reference_at_006888_uint32 \
+    str_input_call_sequence_at_0070b8_uint32))
+
+$(eval $(call register_cpp_branch,SuperTraining,super_training_routines_armcc,armcc, \
+    super_training_call_and_return_at_000d00_uint32 \
+    super_training_call_and_return_at_000d5c_uint32 \
+    super_training_call_and_return_at_001f40_uint32 \
+    super_training_call_and_return_at_003188_uint32 \
+    super_training_call_and_return_at_00366c_uint32))
+
+$(eval $(call register_cpp_branch,Title,title_routines_armcc,armcc, \
+    title_call_and_return_at_000fa4_uint32 \
+    title_call_and_return_at_001a50_uint32 \
+    title_call_and_return_at_001d30_uint32))
+
+$(eval $(call register_cpp_branch,TitleMenu,title_menu_routines_armcc,armcc, \
+    title_menu_call_sequence_at_003108_uint32))
+
+$(eval $(call register_cpp_branch,TownMap,town_map_routines_armcc,armcc, \
+    town_map_call_and_return_at_000ec0_uint32 \
+    town_map_call_and_return_at_00129c_uint32))
+
+$(eval $(call register_cpp_branch,TrainerPass,trainer_pass_routines_armcc,armcc, \
+    trainer_pass_indirect_dispatch_at_000520_uint32 \
+    trainer_pass_call_and_return_at_001528_uint32))
+
+$(eval $(call register_cpp_branch,WazaOmoidasi,waza_omoidasi_routines_armcc,armcc, \
+    waza_omoidasi_call_and_return_at_002af8_uint32 \
+    waza_omoidasi_bound_reference_at_004388_uint32))
+
+$(eval $(call register_cpp_branch,WazaOshie,waza_oshie_routines_armcc,armcc, \
+    waza_oshie_call_and_return_at_003a00_uint32 \
+    waza_oshie_call_sequence_at_0044e8_uint32 \
+    waza_oshie_call_and_return_at_0048bc_uint32))
+
+$(eval $(call register_cpp_branch,Zukan,zukan_routines_armcc,armcc, \
+    zukan_bound_reference_at_0123c8_uint32 \
+    zukan_call_and_return_at_019dbc_uint32))
+
+$(eval $(call register_cpp_branch,Zukan,zukan_routines_gcc,gcc, \
+    zukan_bound_reference_at_0123b8_uint32))
+
+
+# Conditional paths and shared returns.
+
+$(eval $(call register_cpp_branch,Background,background_control_flow_armcc,armcc, \
+    background_bound_reference_at_000420_uint32))
+
+$(eval $(call register_cpp_branch,Bag,bag_control_flow_armcc,armcc, \
+    bag_bound_reference_at_0012a8_void \
+    bag_call_sequence_at_001a40_uint32 \
+    bag_bound_reference_at_0025ac_uint32 \
+    bag_call_and_return_at_0036cc_uint32 \
+    bag_call_sequence_at_004b00_uint32))
+
+$(eval $(call register_cpp_branch,Battle,battle_control_flow_armcc,armcc, \
+    battle_bound_reference_at_005c04_uint32 \
+    battle_bound_reference_at_007640_uint32 \
+    battle_bound_reference_at_008484_uint32 \
+    battle_call_sequence_at_0086e4_uint32 \
+    battle_call_sequence_at_00b7b4_uint32 \
+    battle_call_and_return_at_012820_uint32 \
+    battle_bound_reference_at_02bc6c_uint32 \
+    battle_call_and_return_at_02e6a0_uint32 \
+    battle_call_and_return_at_02e82c_uint32 \
+    battle_call_and_return_at_02f210_uint32 \
+    battle_call_sequence_at_02fa1c_uint32 \
+    battle_call_sequence_at_02fdd8_uint32 \
+    battle_bound_reference_at_035720_uint32 \
+    battle_indirect_dispatch_at_0397c0_uint32 \
+    battle_bound_reference_at_047428_uint32 \
+    battle_call_sequence_at_04d04c_uint32 \
+    battle_call_sequence_at_04d8b4_uint32 \
+    battle_call_sequence_at_04dbd0_uint32 \
+    battle_call_and_return_at_0532b8_uint32 \
+    battle_call_sequence_at_0532d4_uint32 \
+    battle_call_sequence_at_05b060_uint32 \
+    battle_bound_reference_at_05d3c0_uint32 \
+    battle_bound_reference_at_05d3e8_uint32 \
+    battle_call_sequence_at_05eb70_uint32 \
+    battle_call_sequence_at_05f4f8_uint32 \
+    battle_bound_reference_at_061ed4_uint32 \
+    battle_call_and_return_at_062da0_uint32 \
+    battle_bound_reference_at_069db4_uint32 \
+    battle_call_sequence_at_06a708_uint32 \
+    battle_call_and_return_at_06b8e4_uint32 \
+    battle_call_and_return_at_06bdd8_uint32 \
+    battle_call_and_return_at_06c50c_uint32 \
+    battle_indirect_dispatch_at_074580_uint32 \
+    battle_bound_reference_at_075544_uint32 \
+    battle_bound_reference_at_076c0c_uint32 \
+    battle_bound_reference_at_07a980_uint32 \
+    battle_bound_reference_at_0803fc_uint32 \
+    battle_bound_reference_at_087ca0_uint32 \
+    battle_bound_reference_at_089e20_uint32 \
+    battle_bound_reference_at_08e54c_uint32 \
+    battle_call_sequence_at_0905e4_uint32 \
+    battle_bound_reference_at_0909b0_uint32 \
+    battle_call_sequence_at_091458_uint32 \
+    battle_call_sequence_at_093308_uint32 \
+    battle_indirect_dispatch_at_09a500_uint32 \
+    battle_call_and_return_at_09a558_uint32 \
+    battle_bound_reference_at_09b350_uint32 \
+    battle_call_and_return_at_09b554_uint32 \
+    battle_indirect_dispatch_at_0a180c_uint32 \
+    battle_indirect_dispatch_at_0a3810_uint32 \
+    battle_call_sequence_at_0a5390_uint32 \
+    battle_bound_reference_at_0a54bc_uint32 \
+    battle_indirect_dispatch_at_0a8748_uint32 \
+    battle_indirect_dispatch_at_0a9070_uint32 \
+    battle_bound_reference_at_0af8bc_uint32 \
+    battle_bound_reference_at_0b22c4_uint32 \
+    battle_call_and_return_at_0b4e90_uint32 \
+    battle_call_sequence_at_0b4ebc_uint32 \
+    battle_call_sequence_at_0b4f04_uint32 \
+    battle_call_sequence_at_0b5130_uint32 \
+    battle_call_sequence_at_0b51f0_uint32 \
+    battle_call_sequence_at_0b5320_uint32 \
+    battle_call_sequence_at_0b5368_uint32 \
+    battle_call_sequence_at_0b53dc_uint32 \
+    battle_call_sequence_at_0b5478_uint32 \
+    battle_call_sequence_at_0b5588_uint32 \
+    battle_call_sequence_at_0b568c_uint32 \
+    battle_call_sequence_at_0b5714_uint32 \
+    battle_call_sequence_at_0b5a50_uint32 \
+    battle_call_sequence_at_0b5a98_uint32 \
+    battle_call_sequence_at_0b5c44_uint32 \
+    battle_call_sequence_at_0b5ce0_uint32 \
+    battle_call_sequence_at_0b5e04_uint32 \
+    battle_call_sequence_at_0b5ec4_uint32 \
+    battle_call_sequence_at_0b5fe4_uint32 \
+    battle_call_sequence_at_0b61a8_uint32 \
+    battle_call_sequence_at_0b62b4_uint32 \
+    battle_call_sequence_at_0b637c_uint32 \
+    battle_call_sequence_at_0b63c4_uint32 \
+    battle_call_sequence_at_0b6458_uint32 \
+    battle_call_sequence_at_0b68d4_uint32 \
+    battle_call_sequence_at_0b6930_uint32 \
+    battle_call_sequence_at_0b6a68_uint32 \
+    battle_call_and_return_at_0b6b78_uint32 \
+    battle_call_sequence_at_0b6c98_uint32 \
+    battle_call_sequence_at_0b6d24_uint32 \
+    battle_call_and_return_at_0b71c4_uint32 \
+    battle_call_sequence_at_0b71f0_uint32 \
+    battle_call_and_return_at_0b7244_uint32 \
+    battle_call_sequence_at_0b7270_uint32 \
+    battle_call_sequence_at_0b7388_uint32 \
+    battle_call_sequence_at_0b7468_uint32 \
+    battle_call_sequence_at_0b74d0_uint32 \
+    battle_call_sequence_at_0b7bb0_uint32 \
+    battle_call_sequence_at_0b7d20_uint32 \
+    battle_call_sequence_at_0b7eec_uint32 \
+    battle_call_sequence_at_0b8338_uint32 \
+    battle_call_sequence_at_0b8690_uint32 \
+    battle_call_sequence_at_0b86d8_uint32 \
+    battle_call_sequence_at_0b8ca4_uint32 \
+    battle_call_sequence_at_0b8eb8_uint32 \
+    battle_call_sequence_at_0b91e8_uint32 \
+    battle_call_sequence_at_0b9578_uint32 \
+    battle_call_sequence_at_0b98d4_uint32 \
+    battle_call_sequence_at_0b99cc_uint32 \
+    battle_call_and_return_at_0b9ac0_uint32 \
+    battle_call_sequence_at_0b9b60_uint32 \
+    battle_call_sequence_at_0b9c04_uint32 \
+    battle_call_sequence_at_0b9f68_uint32 \
+    battle_call_sequence_at_0b9ff4_uint32 \
+    battle_call_sequence_at_0ba1bc_uint32 \
+    battle_call_sequence_at_0ba20c_uint32 \
+    battle_call_sequence_at_0ba2d8_uint32 \
+    battle_call_sequence_at_0ba3c0_uint32 \
+    battle_call_and_return_at_0ba5e8_uint32 \
+    battle_call_and_return_at_0ba614_uint32 \
+    battle_call_sequence_at_0ba87c_uint32 \
+    battle_call_and_return_at_0ba8b8_uint32 \
+    battle_call_sequence_at_0baa50_uint32 \
+    battle_call_sequence_at_0baad0_uint32 \
+    battle_call_sequence_at_0bab2c_uint32 \
+    battle_call_sequence_at_0badfc_uint32 \
+    battle_call_sequence_at_0be644_uint32 \
+    battle_call_sequence_at_0be744_uint32 \
+    battle_call_sequence_at_0be798_uint32 \
+    battle_call_sequence_at_0be8b0_uint32 \
+    battle_call_sequence_at_0bf884_uint32 \
+    battle_call_sequence_at_0bf8c8_uint32 \
+    battle_call_and_return_at_0bf918_uint32 \
+    battle_call_sequence_at_0bfaf8_uint32 \
+    battle_call_sequence_at_0bfd58_uint32 \
+    battle_call_sequence_at_0c0094_uint32 \
+    battle_call_sequence_at_0c0274_uint32 \
+    battle_call_sequence_at_0c0594_uint32 \
+    battle_call_sequence_at_0c06e0_uint32 \
+    battle_call_sequence_at_0c0ee8_uint32 \
+    battle_call_sequence_at_0c1064_uint32 \
+    battle_call_sequence_at_0c1340_uint32 \
+    battle_call_sequence_at_0c138c_uint32 \
+    battle_call_sequence_at_0c143c_uint32 \
+    battle_call_sequence_at_0c14a0_uint32 \
+    battle_call_sequence_at_0c14f0_uint32 \
+    battle_call_sequence_at_0c170c_uint32 \
+    battle_call_sequence_at_0c18b4_uint32 \
+    battle_call_sequence_at_0c20a4_uint32 \
+    battle_call_sequence_at_0c27d8_uint32 \
+    battle_call_sequence_at_0c2fe4_uint32 \
+    battle_call_sequence_at_0c33c8_uint32 \
+    battle_call_sequence_at_0c34ac_uint32 \
+    battle_call_sequence_at_0c3bc4_uint32 \
+    battle_call_sequence_at_0c3e54_uint32 \
+    battle_call_sequence_at_0c3ea8_uint32 \
+    battle_call_sequence_at_0c3f7c_uint32 \
+    battle_call_sequence_at_0c4238_uint32 \
+    battle_call_and_return_at_0c43f8_uint32 \
+    battle_call_sequence_at_0c4510_uint32 \
+    battle_call_sequence_at_0c46d0_uint32 \
+    battle_call_sequence_at_0c4c78_uint32 \
+    battle_call_sequence_at_0c4ed8_uint32 \
+    battle_call_sequence_at_0c4f28_uint32 \
+    battle_call_sequence_at_0c4f78_uint32 \
+    battle_call_sequence_at_0c53a0_uint32 \
+    battle_call_sequence_at_0c5614_uint32 \
+    battle_call_and_return_at_0c579c_uint32 \
+    battle_call_sequence_at_0c5dc8_uint32 \
+    battle_call_sequence_at_0c6134_uint32 \
+    battle_call_sequence_at_0c62bc_uint32 \
+    battle_call_sequence_at_0c6368_uint32 \
+    battle_call_sequence_at_0c69f0_uint32 \
+    battle_call_sequence_at_0c6f84_uint32 \
+    battle_call_sequence_at_0c729c_uint32 \
+    battle_call_and_return_at_0c75dc_uint32 \
+    battle_call_sequence_at_0c7724_uint32 \
+    battle_call_sequence_at_0c77bc_uint32 \
+    battle_call_sequence_at_0c7ce0_uint32 \
+    battle_call_sequence_at_0c7d6c_uint32 \
+    battle_call_sequence_at_0c85b8_uint32 \
+    battle_call_and_return_at_0c87a8_uint32 \
+    battle_call_sequence_at_0c8c60_uint32 \
+    battle_call_sequence_at_0c8cec_uint32 \
+    battle_call_sequence_at_0c93f8_uint32 \
+    battle_call_sequence_at_0c9438_uint32 \
+    battle_call_sequence_at_0c9630_uint32 \
+    battle_call_sequence_at_0c96c0_void \
+    battle_call_sequence_at_0c98c8_uint32 \
+    battle_call_and_return_at_0c990c_uint32 \
+    battle_call_sequence_at_0c99e4_uint32 \
+    battle_call_and_return_at_0c9d94_uint32 \
+    battle_call_sequence_at_0c9dc4_uint32 \
+    battle_call_and_return_at_0ca114_uint32 \
+    battle_call_sequence_at_0ca1a0_uint32 \
+    battle_call_sequence_at_0ca204_uint32 \
+    battle_call_sequence_at_0ca250_uint32 \
+    battle_call_sequence_at_0ca290_uint32 \
+    battle_call_sequence_at_0ca308_uint32 \
+    battle_call_and_return_at_0ca39c_uint32 \
+    battle_call_sequence_at_0ca490_uint32 \
+    battle_call_sequence_at_0ca4f8_uint32 \
+    battle_call_sequence_at_0cad34_uint32 \
+    battle_call_sequence_at_0cae4c_uint32 \
+    battle_call_sequence_at_0cb118_uint32 \
+    battle_call_sequence_at_0cb1d0_uint32 \
+    battle_call_sequence_at_0cb21c_uint32 \
+    battle_call_and_return_at_0cb258_uint32 \
+    battle_call_sequence_at_0cb284_uint32 \
+    battle_call_sequence_at_0cb38c_uint32 \
+    battle_call_and_return_at_0cb3d0_uint32 \
+    battle_call_sequence_at_0cb3fc_uint32 \
+    battle_call_sequence_at_0cb448_uint32 \
+    battle_call_and_return_at_0cb484_uint32 \
+    battle_call_and_return_at_0cb4b0_uint32 \
+    battle_call_and_return_at_0cb4dc_uint32 \
+    battle_call_and_return_at_0cb57c_uint32 \
+    battle_call_sequence_at_0cb5a8_uint32 \
+    battle_call_and_return_at_0cb678_uint32 \
+    battle_call_sequence_at_0cb730_uint32 \
+    battle_call_and_return_at_0cb7e8_uint32 \
+    battle_call_sequence_at_0cb9b0_uint32 \
+    battle_call_sequence_at_0cbad0_uint32 \
+    battle_call_sequence_at_0cbb68_uint32 \
+    battle_call_and_return_at_0cbbbc_uint32 \
+    battle_call_sequence_at_0cbbfc_uint32 \
+    battle_call_sequence_at_0cbd2c_uint32 \
+    battle_call_and_return_at_0cbdac_uint32 \
+    battle_bound_reference_at_0cc028_uint32 \
+    battle_call_sequence_at_0cc044_uint32 \
+    battle_call_and_return_at_0cc150_uint32 \
+    battle_call_and_return_at_0cc17c_uint32 \
+    battle_call_sequence_at_0cc43c_uint32 \
+    battle_call_sequence_at_0cc4a0_uint32 \
+    battle_call_sequence_at_0cc504_uint32 \
+    battle_call_sequence_at_0cc544_uint32 \
+    battle_call_sequence_at_0cc764_uint32 \
+    battle_call_sequence_at_0cccf0_uint32 \
+    battle_call_and_return_at_0cce78_uint32 \
+    battle_call_sequence_at_0ccf34_uint32 \
+    battle_call_sequence_at_0cd0a4_uint32 \
+    battle_call_and_return_at_0cd184_uint32 \
+    battle_call_sequence_at_0cd1b8_uint32 \
+    battle_call_and_return_at_0cd288_uint32 \
+    battle_call_and_return_at_0cd568_uint32 \
+    battle_call_sequence_at_0cda80_uint32 \
+    battle_call_sequence_at_0cdb40_uint32 \
+    battle_call_sequence_at_0cdcd0_uint32 \
+    battle_call_and_return_at_0ce068_uint32 \
+    battle_call_sequence_at_0ce094_uint32 \
+    battle_call_and_return_at_0ce4c8_uint32 \
+    battle_call_sequence_at_0cea6c_uint32 \
+    battle_call_and_return_at_0cf0c0_uint32 \
+    battle_call_and_return_at_0cf0ec_uint32 \
+    battle_call_and_return_at_0cf124_uint32 \
+    battle_call_sequence_at_0cf2ac_uint32 \
+    battle_call_sequence_at_0cf500_uint32 \
+    battle_call_sequence_at_0cf558_uint32 \
+    battle_call_and_return_at_0cf668_uint32 \
+    battle_call_sequence_at_0cf690_uint32 \
+    battle_call_sequence_at_0cf7c4_uint32 \
+    battle_call_sequence_at_0cfb2c_uint32 \
+    battle_call_sequence_at_0cfe18_uint32 \
+    battle_call_sequence_at_0d0180_uint32 \
+    battle_call_sequence_at_0d01e4_uint32 \
+    battle_call_sequence_at_0d0268_uint32 \
+    battle_call_sequence_at_0d02c8_uint32 \
+    battle_call_sequence_at_0d0304_uint32 \
+    battle_call_sequence_at_0d04b0_uint32 \
+    battle_call_sequence_at_0d069c_uint32 \
+    battle_call_sequence_at_0d06fc_uint32 \
+    battle_call_sequence_at_0d0738_uint32 \
+    battle_call_and_return_at_0d088c_uint32 \
+    battle_call_sequence_at_0d08bc_uint32 \
+    battle_call_sequence_at_0d08f8_uint32 \
+    battle_call_sequence_at_0d0968_uint32 \
+    battle_call_sequence_at_0d1380_uint32 \
+    battle_call_sequence_at_0d13c4_uint32 \
+    battle_call_and_return_at_0d1558_uint32 \
+    battle_call_sequence_at_0d1b68_uint32 \
+    battle_call_sequence_at_0d1bd8_uint32 \
+    battle_call_sequence_at_0d21d8_uint32 \
+    battle_call_sequence_at_0d23a4_uint32 \
+    battle_call_sequence_at_0d23e8_uint32 \
+    battle_call_sequence_at_0d25b0_uint32 \
+    battle_call_and_return_at_0d293c_uint32 \
+    battle_call_sequence_at_0d2994_uint32 \
+    battle_call_sequence_at_0d2d54_uint32 \
+    battle_call_and_return_at_0d2eb0_uint32 \
+    battle_call_and_return_at_0d2f60_uint32 \
+    battle_call_and_return_at_0d2f8c_uint32 \
+    battle_call_sequence_at_0d2fb8_uint32 \
+    battle_call_sequence_at_0d3044_uint32 \
+    battle_call_sequence_at_0d318c_uint32 \
+    battle_call_sequence_at_0d31d0_uint32 \
+    battle_call_sequence_at_0d320c_uint32 \
+    battle_call_sequence_at_0d331c_uint32 \
+    battle_call_sequence_at_0d338c_uint32 \
+    battle_call_and_return_at_0d3950_uint32 \
+    battle_call_sequence_at_0d3a58_uint32 \
+    battle_call_sequence_at_0d3b98_uint32 \
+    battle_call_sequence_at_0d3bd4_uint32 \
+    battle_call_and_return_at_0d3cd8_uint32 \
+    battle_call_sequence_at_0d3e68_uint32 \
+    battle_call_sequence_at_0d3ea4_uint32 \
+    battle_call_sequence_at_0d4388_uint32 \
+    battle_call_sequence_at_0d44a8_uint32 \
+    battle_call_and_return_at_0d4650_uint32 \
+    battle_call_and_return_at_0d4738_uint32 \
+    battle_call_sequence_at_0d4764_uint32 \
+    battle_call_sequence_at_0d4cb0_uint32 \
+    battle_call_sequence_at_0d4d30_uint32 \
+    battle_call_and_return_at_0d5128_uint32 \
+    battle_call_and_return_at_0d51d4_uint32 \
+    battle_call_and_return_at_0d5638_uint32 \
+    battle_call_and_return_at_0d5af8_uint32 \
+    battle_call_and_return_at_0d5b24_uint32 \
+    battle_call_sequence_at_0d5fec_uint32 \
+    battle_call_sequence_at_0d6080_uint32 \
+    battle_call_sequence_at_0d61d8_uint32 \
+    battle_call_sequence_at_0d6238_uint32 \
+    battle_bound_reference_at_0d6300_uint32 \
+    battle_call_and_return_at_0d66c0_uint32 \
+    battle_call_and_return_at_0d6a98_uint32 \
+    battle_call_sequence_at_0d6f08_uint32 \
+    battle_call_sequence_at_0d7014_uint32 \
+    battle_call_sequence_at_0d706c_uint32 \
+    battle_call_sequence_at_0d72e4_uint32 \
+    battle_call_and_return_at_0d7340_uint32 \
+    battle_call_sequence_at_0d76e4_uint32 \
+    battle_call_sequence_at_0d7730_uint32 \
+    battle_call_and_return_at_0d7948_uint32 \
+    battle_call_sequence_at_0d7984_uint32 \
+    battle_call_and_return_at_0d79d8_uint32 \
+    battle_call_sequence_at_0d7b0c_uint32 \
+    battle_call_and_return_at_0d7e00_uint32 \
+    battle_call_sequence_at_0d7fb0_uint32 \
+    battle_call_sequence_at_0d840c_uint32 \
+    battle_call_sequence_at_0d84e8_uint32 \
+    battle_call_sequence_at_0d85c4_uint32 \
+    battle_call_and_return_at_0d86dc_uint32 \
+    battle_call_sequence_at_0d8708_uint32 \
+    battle_call_sequence_at_0d8750_uint32 \
+    battle_call_sequence_at_0d8b14_uint32 \
+    battle_call_sequence_at_0d91c4_uint32 \
+    battle_call_sequence_at_0d9338_uint32 \
+    battle_call_sequence_at_0d93ac_uint32 \
+    battle_call_sequence_at_0d93f0_uint32 \
+    battle_call_sequence_at_0d9438_uint32 \
+    battle_call_sequence_at_0d9838_uint32 \
+    battle_call_sequence_at_0d9990_uint32 \
+    battle_call_and_return_at_0d9a14_uint32 \
+    battle_call_and_return_at_0d9a40_uint32 \
+    battle_call_sequence_at_0d9e48_uint32 \
+    battle_call_sequence_at_0da2d8_uint32 \
+    battle_call_sequence_at_0da544_uint32 \
+    battle_call_and_return_at_0dba14_uint32 \
+    battle_bound_reference_at_0dcb04_uint32 \
+    battle_bound_reference_at_0dd5d0_uint32 \
+    battle_call_sequence_at_0ddbfc_uint32 \
+    battle_bound_reference_at_0dddd8_uint32 \
+    battle_bound_reference_at_0dddf4_uint32 \
+    battle_indirect_dispatch_at_0deb00_uint32 \
+    battle_bound_reference_at_0deb80_uint32 \
+    battle_call_and_return_at_0debac_uint32 \
+    battle_call_and_return_at_0dec18_uint32 \
+    battle_call_and_return_at_0dec4c_uint32 \
+    battle_call_sequence_at_0deda4_uint32 \
+    battle_call_sequence_at_0dee8c_uint32 \
+    battle_call_sequence_at_0def7c_uint32 \
+    battle_call_sequence_at_0df248_uint32))
+
+$(eval $(call register_cpp_branch,BattleSpot,battle_spot_control_flow_armcc,armcc, \
+    battle_spot_call_sequence_at_00b4b0_uint32 \
+    battle_spot_indirect_dispatch_at_01469c_uint32 \
+    battle_spot_indirect_dispatch_at_0146e4_uint32))
+
+$(eval $(call register_cpp_branch,BattleVideoPlayer,battle_video_player_control_flow_armcc,armcc, \
+    battle_video_player_bound_reference_at_0027d4_uint32 \
+    battle_video_player_call_sequence_at_007c6c_uint32))
+
+$(eval $(call register_cpp_branch,Box,box_control_flow_armcc,armcc, \
+    box_call_and_return_at_00ad00_uint32 \
+    box_call_sequence_at_00ba68_uint32 \
+    box_bound_reference_at_0110e8_uint32 \
+    box_indirect_dispatch_at_014ec4_uint32 \
+    box_call_and_return_at_018e98_uint32 \
+    box_bound_reference_at_01c354_uint32 \
+    box_call_and_return_at_0238c0_uint32))
+
+$(eval $(call register_cpp_branch,Box,box_control_flow_gcc,gcc, \
+    box_bound_reference_at_01c404_uint32))
+
+$(eval $(call register_cpp_branch,BoxSearch,box_search_control_flow_armcc,armcc, \
+    box_search_call_and_return_at_004b4c_uint32))
+
+$(eval $(call register_cpp_branch,CaptureTutorial,capture_tutorial_control_flow_armcc,armcc, \
+    capture_tutorial_call_sequence_at_00138c_uint32))
+
+$(eval $(call register_cpp_branch,Config,config_control_flow_armcc,armcc, \
+    config_call_sequence_at_003550_uint32))
+
+$(eval $(call register_cpp_branch,DendouDemo,dendou_demo_control_flow_armcc,armcc, \
+    dendou_demo_call_sequence_at_002cf8_uint32))
+
+$(eval $(call register_cpp_branch,EggHatching,egg_hatching_control_flow_armcc,armcc, \
+    egg_hatching_call_and_return_at_000590_uint32))
+
+$(eval $(call register_cpp_branch,FieldDemo,field_demo_control_flow_armcc,armcc, \
+    field_demo_bound_reference_at_000408_uint32 \
+    field_demo_bound_reference_at_0005c4_uint32))
+
+$(eval $(call register_cpp_branch,FieldGimmickBattleInst,field_gimmick_battle_inst_control_flow_armcc,armcc, \
+    field_gimmick_battle_inst_call_and_return_at_00084c_uint32))
+
+$(eval $(call register_cpp_branch,FieldGimmickJoinFesta,field_gimmick_join_festa_control_flow_armcc,armcc, \
+    field_gimmick_join_festa_call_and_return_at_000434_uint32))
+
+$(eval $(call register_cpp_branch,FieldGimmickJoinFesta,field_gimmick_join_festa_control_flow_gcc,gcc, \
+    field_gimmick_join_festa_call_sequence_at_000338_uint32))
+
+$(eval $(call register_cpp_branch,FieldMenu,field_menu_control_flow_armcc,armcc, \
+    field_menu_call_and_return_at_006234_uint32 \
+    field_menu_call_sequence_at_008288_uint32 \
+    field_menu_call_sequence_at_008828_uint32 \
+    field_menu_call_sequence_at_00d188_uint32 \
+    field_menu_call_and_return_at_00d1bc_uint32 \
+    field_menu_call_and_return_at_00d1f4_uint32 \
+    field_menu_bound_reference_at_00e770_uint32))
+
+$(eval $(call register_cpp_branch,FieldRo,field_ro_control_flow_armcc,armcc, \
+    field_ro_call_and_return_at_002500_uint32 \
+    field_ro_bound_reference_at_0052f0_uint32 \
+    field_ro_call_sequence_at_00ad40_uint32 \
+    field_ro_call_sequence_at_00b3f8_uint32 \
+    field_ro_call_sequence_at_00cea8_uint32 \
+    field_ro_call_sequence_at_00d788_uint32 \
+    field_ro_call_sequence_at_00e588_uint32 \
+    field_ro_call_and_return_at_00e750_uint32 \
+    field_ro_call_sequence_at_014a80_uint32 \
+    field_ro_call_and_return_at_016114_uint32 \
+    field_ro_indirect_dispatch_at_0180f8_uint32 \
+    field_ro_call_and_return_at_01dd70_uint32 \
+    field_ro_call_and_return_at_021aac_uint32 \
+    field_ro_call_and_return_at_021dd4_uint32 \
+    field_ro_call_and_return_at_023fec_uint32 \
+    field_ro_call_sequence_at_025d50_uint32 \
+    field_ro_call_sequence_at_025d8c_uint32 \
+    field_ro_call_sequence_at_02afbc_uint32 \
+    field_ro_call_sequence_at_02b484_uint32 \
+    field_ro_call_sequence_at_02b4b0_uint32 \
+    field_ro_call_and_return_at_033158_uint32 \
+    field_ro_call_and_return_at_03a5f8_uint32 \
+    field_ro_call_sequence_at_03ab48_uint32 \
+    field_ro_call_sequence_at_03ae68_uint32 \
+    field_ro_bound_reference_at_03b430_uint32 \
+    field_ro_bound_reference_at_03b794_uint32 \
+    field_ro_call_and_return_at_03bb68_uint32 \
+    field_ro_call_and_return_at_03c224_uint32 \
+    field_ro_call_sequence_at_03eaac_uint32 \
+    field_ro_indirect_dispatch_at_03fd50_uint32 \
+    field_ro_call_sequence_at_0404f4_uint32 \
+    field_ro_call_sequence_at_041cf4_uint32 \
+    field_ro_indirect_dispatch_at_044db0_uint32 \
+    field_ro_call_sequence_at_04570c_uint32 \
+    field_ro_indirect_dispatch_at_0461a8_uint32 \
+    field_ro_call_sequence_at_0461e4_uint32 \
+    field_ro_call_sequence_at_046f9c_uint32 \
+    field_ro_bound_reference_at_047548_uint32 \
+    field_ro_bound_reference_at_047564_uint32 \
+    field_ro_indirect_dispatch_at_047f34_uint32 \
+    field_ro_call_sequence_at_048654_uint32 \
+    field_ro_call_and_return_at_048a78_uint32 \
+    field_ro_call_sequence_at_048b90_uint32 \
+    field_ro_call_sequence_at_048cec_uint32 \
+    field_ro_indirect_dispatch_at_0495f4_uint32 \
+    field_ro_indirect_dispatch_at_04a1f4_uint32 \
+    field_ro_indirect_dispatch_at_04adf4_uint32 \
+    field_ro_call_sequence_at_04b4e4_uint32 \
+    field_ro_call_and_return_at_04c560_uint32 \
+    field_ro_indirect_dispatch_at_04c598_uint32 \
+    field_ro_call_sequence_at_0541fc_uint32 \
+    field_ro_call_and_return_at_054234_void \
+    field_ro_call_sequence_at_054404_uint32 \
+    field_ro_call_sequence_at_054734_uint32 \
+    field_ro_indirect_dispatch_at_05d230_uint32 \
+    field_ro_call_and_return_at_065a94_uint32 \
+    field_ro_bound_reference_at_066d74_uint32 \
+    field_ro_bound_reference_at_06fbf4_uint32 \
+    field_ro_bound_reference_at_06fe9c_uint32 \
+    field_ro_call_sequence_at_076eb4_uint32 \
+    field_ro_bound_reference_at_0776a8_uint32 \
+    field_ro_bound_reference_at_078160_uint32 \
+    field_ro_bound_reference_at_078b70_uint32 \
+    field_ro_bound_reference_at_078b98_uint32 \
+    field_ro_bound_reference_at_078c90_uint32 \
+    field_ro_call_and_return_at_07bac8_uint32 \
+    field_ro_indirect_dispatch_at_08e718_uint32))
+
+$(eval $(call register_cpp_branch,Finder,finder_control_flow_armcc,armcc, \
+    finder_indirect_dispatch_at_0023a8_uint32 \
+    finder_indirect_dispatch_at_0033f0_uint32 \
+    finder_call_and_return_at_005ebc_uint32 \
+    finder_call_sequence_at_008cbc_uint32 \
+    finder_call_and_return_at_008d58_uint32))
+
+$(eval $(call register_cpp_branch,FinderMenu,finder_menu_control_flow_armcc,armcc, \
+    finder_menu_bound_reference_at_003e50_uint32 \
+    finder_menu_bound_reference_at_004344_uint32 \
+    finder_menu_call_and_return_at_0049dc_uint32 \
+    finder_menu_call_and_return_at_006768_uint32))
+
+$(eval $(call register_cpp_branch,GTS,gts_control_flow_armcc,armcc, \
+    gts_call_sequence_at_00d984_uint32 \
+    gts_call_sequence_at_0125b0_uint32 \
+    gts_call_sequence_at_0125d8_uint32 \
+    gts_bound_reference_at_014cec_uint32))
+
+$(eval $(call register_cpp_branch,GameClearSave,game_clear_save_control_flow_armcc,armcc, \
+    game_clear_save_call_and_return_at_000a64_uint32))
+
+$(eval $(call register_cpp_branch,GameSync,game_sync_control_flow_armcc,armcc, \
+    game_sync_call_sequence_at_0032d4_uint32))
+
+$(eval $(call register_cpp_branch,HeroSelect,hero_select_control_flow_armcc,armcc, \
+    hero_select_bound_reference_at_001f08_uint32 \
+    hero_select_call_and_return_at_001f30_uint32))
+
+$(eval $(call register_cpp_branch,JoinFesta,join_festa_control_flow_armcc,armcc, \
+    join_festa_call_sequence_at_00231c_uint32 \
+    join_festa_call_sequence_at_002ebc_uint32 \
+    join_festa_call_sequence_at_006464_uint32 \
+    join_festa_call_sequence_at_0067fc_void \
+    join_festa_call_sequence_at_006870_uint32 \
+    join_festa_call_sequence_at_0069bc_uint32 \
+    join_festa_call_and_return_at_009e94_uint32 \
+    join_festa_indirect_dispatch_at_00a168_uint32 \
+    join_festa_call_sequence_at_00aa6c_uint32 \
+    join_festa_call_sequence_at_00b79c_uint32 \
+    join_festa_call_and_return_at_00d1dc_uint32 \
+    join_festa_call_and_return_at_00d27c_uint32 \
+    join_festa_call_and_return_at_00d2b8_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaAttractionListSelect,join_festa_attraction_list_select_control_flow_armcc,armcc, \
+    join_festa_attraction_list_select_call_sequence_at_0024d8_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaAttractionResult,join_festa_attraction_result_control_flow_armcc,armcc, \
+    join_festa_attraction_result_call_sequence_at_001b24_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaOpenList,join_festa_open_list_control_flow_armcc,armcc, \
+    join_festa_open_list_call_sequence_at_001ecc_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaPlayerDetail,join_festa_player_detail_control_flow_armcc,armcc, \
+    join_festa_player_detail_call_sequence_at_001cf0_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaPlayerListSelect,join_festa_player_list_select_control_flow_armcc,armcc, \
+    join_festa_player_list_select_call_sequence_at_001b70_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaPlayerListSelectForScript,join_festa_player_list_select_for_script_control_flow_armcc,armcc, \
+    join_festa_player_list_select_for_script_call_sequence_at_001ec8_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaPlayerListSelectMulti,join_festa_player_list_select_multi_control_flow_armcc,armcc, \
+    join_festa_player_list_select_multi_call_sequence_at_001da8_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaPlayerListShow,join_festa_player_list_show_control_flow_armcc,armcc, \
+    join_festa_player_list_show_call_sequence_at_00258c_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaProfile,join_festa_profile_control_flow_armcc,armcc, \
+    join_festa_profile_call_and_return_at_0011f8_uint32 \
+    join_festa_profile_call_sequence_at_002bb0_uint32))
+
+$(eval $(call register_cpp_branch,JoinFestaSubScreen,join_festa_sub_screen_control_flow_armcc,armcc, \
+    join_festa_sub_screen_call_and_return_at_000b38_uint32 \
+    join_festa_sub_screen_call_sequence_at_001d64_uint32 \
+    join_festa_sub_screen_call_sequence_at_001db4_uint32 \
+    join_festa_sub_screen_call_sequence_at_001de8_uint32 \
+    join_festa_sub_screen_call_sequence_at_002b7c_uint32 \
+    join_festa_sub_screen_indirect_dispatch_at_002bd4_uint32 \
+    join_festa_sub_screen_call_sequence_at_002c08_uint32 \
+    join_festa_sub_screen_call_sequence_at_00313c_uint32 \
+    join_festa_sub_screen_call_sequence_at_0032fc_uint32 \
+    join_festa_sub_screen_call_sequence_at_003818_uint32 \
+    join_festa_sub_screen_call_sequence_at_0038ec_uint32 \
+    join_festa_sub_screen_indirect_dispatch_at_00403c_uint32 \
+    join_festa_sub_screen_indirect_dispatch_at_0040c8_uint32 \
+    join_festa_sub_screen_indirect_dispatch_at_00431c_uint32 \
+    join_festa_sub_screen_indirect_dispatch_at_004944_uint32 \
+    join_festa_sub_screen_indirect_dispatch_at_004c60_uint32 \
+    join_festa_sub_screen_indirect_dispatch_at_004d28_uint32))
+
+$(eval $(call register_cpp_branch,Kawaigari,kawaigari_control_flow_armcc,armcc, \
+    kawaigari_bound_reference_at_001cf0_uint32 \
+    kawaigari_bound_reference_at_0021f0_uint32 \
+    kawaigari_call_sequence_at_00e960_uint32 \
+    kawaigari_bound_reference_at_00fee8_uint32 \
+    kawaigari_call_sequence_at_011c8c_uint32 \
+    kawaigari_call_sequence_at_011ebc_uint32 \
+    kawaigari_bound_reference_at_02198c_uint32))
+
+$(eval $(call register_cpp_branch,Kisekae,kisekae_control_flow_armcc,armcc, \
+    kisekae_bound_reference_at_006df0_uint32))
+
+$(eval $(call register_cpp_branch,LangSelect,lang_select_control_flow_armcc,armcc, \
+    lang_select_bound_reference_at_00252c_uint32 \
+    lang_select_call_and_return_at_00263c_uint32))
+
+$(eval $(call register_cpp_branch,MiracleTrade,miracle_trade_control_flow_armcc,armcc, \
+    miracle_trade_bound_reference_at_003074_uint32 \
+    miracle_trade_call_sequence_at_003b14_uint32))
+
+$(eval $(call register_cpp_branch,MysteryGift,mystery_gift_control_flow_armcc,armcc, \
+    mystery_gift_bound_reference_at_002484_void \
+    mystery_gift_bound_reference_at_00268c_uint32 \
+    mystery_gift_indirect_dispatch_at_002cc0_uint32 \
+    mystery_gift_bound_reference_at_00796c_uint32 \
+    mystery_gift_bound_reference_at_00d544_uint32))
+
+$(eval $(call register_cpp_branch,NBR,nbr_control_flow_armcc,armcc, \
+    nbr_call_and_return_at_003fc0_uint32 \
+    nbr_indirect_dispatch_at_00460c_uint32 \
+    nbr_indirect_dispatch_at_005f3c_uint32 \
+    nbr_bound_reference_at_006afc_uint32 \
+    nbr_call_and_return_at_006b58_uint32 \
+    nbr_indirect_dispatch_at_008d04_void \
+    nbr_call_sequence_at_008f7c_uint32))
+
+$(eval $(call register_cpp_branch,NumberInput,number_input_control_flow_armcc,armcc, \
+    number_input_call_sequence_at_0003f0_uint32 \
+    number_input_bound_reference_at_000538_uint32 \
+    number_input_bound_reference_at_0010fc_uint32))
+
+$(eval $(call register_cpp_branch,Object,object_control_flow_armcc,armcc, \
+    object_indirect_dispatch_at_001378_uint32 \
+    object_indirect_dispatch_at_001b98_uint32 \
+    object_bound_reference_at_004ed0_uint32 \
+    object_call_and_return_at_005134_uint32))
+
+$(eval $(call register_cpp_branch,P2PTrade,p2_p_trade_control_flow_armcc,armcc, \
+    p2_p_trade_indirect_dispatch_at_001010_uint32))
+
+$(eval $(call register_cpp_branch,QuickMatch,quick_match_control_flow_armcc,armcc, \
+    quick_match_call_sequence_at_0027e0_uint32))
+
+$(eval $(call register_cpp_branch,RegulationSelect,regulation_select_control_flow_armcc,armcc, \
+    regulation_select_call_sequence_at_0030c0_uint32 \
+    regulation_select_call_sequence_at_005cb8_uint32))
+
+$(eval $(call register_cpp_branch,Resort,resort_control_flow_armcc,armcc, \
+    resort_bound_reference_at_007ae4_uint32 \
+    resort_bound_reference_at_009244_uint32 \
+    resort_bound_reference_at_00fcd0_uint32 \
+    resort_indirect_dispatch_at_00fdd0_uint32 \
+    resort_call_and_return_at_0152a4_uint32 \
+    resort_call_and_return_at_01709c_uint32 \
+    resort_call_sequence_at_01a58c_uint32 \
+    resort_call_and_return_at_01b4fc_uint32 \
+    resort_bound_reference_at_01cef0_uint32 \
+    resort_call_sequence_at_01eb20_uint32 \
+    resort_bound_reference_at_01f5e4_uint32 \
+    resort_bound_reference_at_0224d4_uint32 \
+    resort_bound_reference_at_0225ec_uint32))
+
+$(eval $(call register_cpp_branch,SequencePlayer,sequence_player_control_flow_armcc,armcc, \
+    sequence_player_bound_reference_at_000fa8_uint32 \
+    sequence_player_bound_reference_at_003be0_uint32 \
+    sequence_player_bound_reference_at_00d3e8_uint32 \
+    sequence_player_call_and_return_at_011f18_uint32 \
+    sequence_player_bound_reference_at_012628_uint32))
+
+$(eval $(call register_cpp_branch,Status,status_control_flow_armcc,armcc, \
+    status_call_and_return_at_000dd4_uint32 \
+    status_call_and_return_at_0011c8_uint32 \
+    status_bound_reference_at_001a54_uint32 \
+    status_call_and_return_at_001dc4_uint32 \
+    status_call_and_return_at_001f2c_uint32 \
+    status_call_and_return_at_004f00_uint32 \
+    status_bound_reference_at_0064e0_uint32 \
+    status_call_and_return_at_006f9c_uint32 \
+    status_bound_reference_at_006fe0_uint32 \
+    status_call_and_return_at_007034_uint32 \
+    status_bound_reference_at_0070a0_uint32 \
+    status_call_and_return_at_007a08_uint32 \
+    status_bound_reference_at_007b28_uint32 \
+    status_call_sequence_at_00abdc_uint32 \
+    status_call_and_return_at_00b068_uint32))
+
+$(eval $(call register_cpp_branch,StatusUpper,status_upper_control_flow_armcc,armcc, \
+    status_upper_call_and_return_at_000474_uint32))
+
+$(eval $(call register_cpp_branch,StrInput,str_input_control_flow_armcc,armcc, \
+    str_input_call_sequence_at_000958_uint32 \
+    str_input_call_and_return_at_0069b4_uint32))
+
+$(eval $(call register_cpp_branch,SuperTraining,super_training_control_flow_armcc,armcc, \
+    super_training_call_sequence_at_000ad4_uint32 \
+    super_training_call_sequence_at_000b1c_uint32))
+
+$(eval $(call register_cpp_branch,TeamSelect,team_select_control_flow_armcc,armcc, \
+    team_select_call_sequence_at_002634_uint32 \
+    team_select_call_sequence_at_0026bc_uint32 \
+    team_select_call_sequence_at_0031e8_uint32 \
+    team_select_bound_reference_at_003f5c_uint32 \
+    team_select_call_and_return_at_005e7c_uint32))
+
+$(eval $(call register_cpp_branch,TitleMenu,title_menu_control_flow_armcc,armcc, \
+    title_menu_bound_reference_at_0006f4_uint32 \
+    title_menu_bound_reference_at_000b54_uint32 \
+    title_menu_call_and_return_at_0025b8_uint32))
+
+$(eval $(call register_cpp_branch,TrainerPass,trainer_pass_control_flow_armcc,armcc, \
+    trainer_pass_call_sequence_at_001864_uint32))
+
+$(eval $(call register_cpp_branch,TrainerPhoto,trainer_photo_control_flow_armcc,armcc, \
+    trainer_photo_call_sequence_at_0016dc_uint32 \
+    trainer_photo_call_and_return_at_003320_uint32))
+
+$(eval $(call register_cpp_branch,WazaOshie,waza_oshie_control_flow_armcc,armcc, \
+    waza_oshie_bound_reference_at_002e44_uint32 \
+    waza_oshie_call_and_return_at_003430_uint32 \
+    waza_oshie_call_sequence_at_003818_uint32 \
+    waza_oshie_call_and_return_at_003ecc_uint32))
+
+$(eval $(call register_cpp_branch,Zukan,zukan_control_flow_armcc,armcc, \
+    zukan_call_and_return_at_00ca5c_uint32 \
+    zukan_indirect_dispatch_at_018390_uint32 \
+    zukan_bound_reference_at_0189e8_uint32 \
+    zukan_indirect_dispatch_at_018f5c_uint32 \
+    zukan_bound_reference_at_01fdb8_uint32 \
+    zukan_bound_reference_at_0218b8_uint32 \
+    zukan_bound_reference_at_0218fc_uint32 \
+    zukan_bound_reference_at_02194c_uint32 \
+    zukan_bound_reference_at_0238c0_uint32 \
+    zukan_bound_reference_at_023ac4_uint32))
+
+$(eval $(call register_cpp_branch,Zukan,zukan_control_flow_gcc,gcc, \
+    zukan_call_sequence_at_021880_uint32))
+
+$(eval $(call register_cpp_branch,FieldGimmickLift,field_gimmick_lift_routines_armcc,armcc, field_gimmick_lift_advance_ready_state))
+
+# Battle compound conditions, field transfers, and conversions.
+
+$(eval $(call register_cpp_branch,Battle,battle_compound_armcc,armcc, \
+    battle_call_sequence_at_007278_uint32 \
+    battle_call_sequence_at_00881c_uint32 \
+    battle_call_sequence_at_00a02c_uint32 \
+    battle_call_sequence_at_00a0a0_uint32 \
+    battle_call_sequence_at_00b20c_uint32 \
+    battle_call_sequence_at_00c17c_uint32 \
+    battle_indirect_dispatch_at_069674_uint32 \
+    battle_bound_reference_at_08a2bc_void \
+    battle_call_sequence_at_09bb20_uint32 \
+    battle_call_sequence_at_0b058c_uint32 \
+    battle_call_and_return_at_0b7908_void \
+    battle_call_sequence_at_0c2ccc_uint32 \
+    battle_call_sequence_at_0d573c_uint32 \
+    battle_call_sequence_at_0d62c4_uint32 \
+    battle_call_sequence_at_0d6d8c_uint32 \
+    battle_call_and_return_at_0d9c08_void \
+    battle_call_sequence_at_0ddb90_uint32 \
+    battle_call_and_return_at_0ddd80_uint32))
+
+
+# Battle tail transfers that the original linker relaxed.
+
+$(eval $(call register_cpp_fallthrough,Battle,battle_fallthrough_armcc,armcc, \
+    battle_bound_reference_at_009954_uint32 \
+    battle_bound_reference_at_018edc_uint32 \
+    battle_bound_reference_at_0487cc_uint32 \
+    battle_bound_reference_at_049ff4_uint32 \
+    battle_bound_reference_at_04d8f8_uint32 \
+    battle_bound_reference_at_04dc14_uint32 \
+    battle_bound_reference_at_04f9bc_uint32 \
+    battle_bound_reference_at_0523f0_uint32 \
+    battle_bound_reference_at_05a684_uint32 \
+    battle_bound_reference_at_05d590_uint32 \
+    battle_bound_reference_at_05e2b0_uint32 \
+    battle_bound_reference_at_05e5dc_uint32 \
+    battle_bound_reference_at_05e644_uint32 \
+    battle_bound_reference_at_05f3ec_uint32 \
+    battle_bound_reference_at_0600d0_uint32 \
+    battle_bound_reference_at_065464_uint32 \
+    battle_bound_reference_at_065820_uint32 \
+    battle_bound_reference_at_06630c_uint32 \
+    battle_bound_reference_at_0663c8_uint32 \
+    battle_bound_reference_at_067468_uint32 \
+    battle_bound_reference_at_0678d4_uint32 \
+    battle_bound_reference_at_067c2c_uint32 \
+    battle_bound_reference_at_067d58_uint32 \
+    battle_bound_reference_at_0700dc_uint32 \
+    battle_bound_reference_at_070ae8_uint32 \
+    battle_call_sequence_at_0745bc_uint32 \
+    battle_bound_reference_at_074fb4_uint32 \
+    battle_bound_reference_at_07543c_uint32 \
+    battle_bound_reference_at_076018_uint32 \
+    battle_call_and_return_at_07717c_uint32 \
+    battle_bound_reference_at_0792b4_uint32 \
+    battle_bound_reference_at_079348_uint32 \
+    battle_bound_reference_at_079744_uint32 \
+    battle_call_and_return_at_0797bc_uint32 \
+    battle_call_and_return_at_079820_uint32 \
+    battle_bound_reference_at_079bd4_uint32 \
+    battle_bound_reference_at_07a8b4_uint32 \
+    battle_bound_reference_at_07acb4_uint32 \
+    battle_bound_reference_at_07af28_uint32 \
+    battle_call_and_return_at_07b474_uint32 \
+    battle_bound_reference_at_07c378_uint32 \
+    battle_bound_reference_at_07e760_uint32 \
+    battle_bound_reference_at_07e7a8_uint32 \
+    battle_bound_reference_at_07fe38_uint32 \
+    battle_call_and_return_at_07ffc8_uint32 \
+    battle_bound_reference_at_0800c0_uint32 \
+    battle_bound_reference_at_081b34_uint32 \
+    battle_bound_reference_at_081ffc_uint32 \
+    battle_bound_reference_at_082014_uint32 \
+    battle_indirect_dispatch_at_082024_uint32 \
+    battle_bound_reference_at_082278_uint32 \
+    battle_call_and_return_at_082d88_uint32 \
+    battle_call_and_return_at_082e7c_uint32 \
+    battle_call_and_return_at_083070_uint32 \
+    battle_bound_reference_at_0855a8_uint32 \
+    battle_call_and_return_at_086048_uint32 \
+    battle_bound_reference_at_08725c_uint32 \
+    battle_bound_reference_at_087bec_uint32 \
+    battle_bound_reference_at_088404_uint32 \
+    battle_bound_reference_at_0885e4_uint32 \
+    battle_bound_reference_at_088880_uint32 \
+    battle_bound_reference_at_088b9c_uint32 \
+    battle_bound_reference_at_08926c_uint32 \
+    battle_bound_reference_at_0892e4_uint32 \
+    battle_bound_reference_at_089668_uint32 \
+    battle_bound_reference_at_089728_uint32 \
+    battle_call_and_return_at_089ad8_uint32 \
+    battle_bound_reference_at_089e18_uint32 \
+    battle_call_and_return_at_08bbd8_uint32 \
+    battle_indirect_dispatch_at_08cbe8_uint32 \
+    battle_call_and_return_at_08cda0_uint32 \
+    battle_call_and_return_at_08d1c4_uint32 \
+    battle_bound_reference_at_08da4c_uint32 \
+    battle_call_and_return_at_08dac4_uint32 \
+    battle_bound_reference_at_08dae4_uint32 \
+    battle_call_and_return_at_08db88_uint32 \
+    battle_bound_reference_at_08e180_uint32 \
+    battle_bound_reference_at_08e778_uint32 \
+    battle_bound_reference_at_08e7c4_uint32 \
+    battle_bound_reference_at_08ec10_uint32 \
+    battle_indirect_dispatch_at_08fb2c_uint32 \
+    battle_bound_reference_at_08ff70_uint32 \
+    battle_bound_reference_at_090034_uint32 \
+    battle_call_and_return_at_0903ac_uint32 \
+    battle_bound_reference_at_09062c_uint32 \
+    battle_call_and_return_at_0907dc_uint32 \
+    battle_call_and_return_at_0915d0_uint32 \
+    battle_call_and_return_at_09164c_uint32 \
+    battle_bound_reference_at_09167c_uint32 \
+    battle_bound_reference_at_0916a4_uint32 \
+    battle_call_and_return_at_0916cc_uint32 \
+    battle_bound_reference_at_09b838_uint32 \
+    battle_bound_reference_at_0a0e34_uint32 \
+    battle_bound_reference_at_0a40c8_uint32 \
+    battle_bound_reference_at_0abb3c_uint32))
+
+$(eval $(call register_cpp_fallthrough,Battle,battle_fallthrough_gcc,gcc, \
+    battle_bound_reference_at_05d79c_uint32 \
+    battle_bound_reference_at_0894d0_uint32))
+
+
+# Battle tail transfers to adjacent local entry points.
+
+$(eval $(call register_cpp_fallthrough,Battle,battle_local_fallthrough_armcc,armcc, \
+    battle_bound_reference_at_050160_uint32 \
+    battle_bound_reference_at_055e00_uint32 \
+    battle_bound_reference_at_055ea4_uint32 \
+    battle_bound_reference_at_05d6f0_uint32 \
+    battle_bound_reference_at_05dd94_uint32 \
+    battle_bound_reference_at_05e96c_uint32 \
+    battle_bound_reference_at_05ea3c_uint32 \
+    battle_bound_reference_at_05f8f8_uint32 \
+    battle_bound_reference_at_05feb0_uint32 \
+    battle_bound_reference_at_0702d0_uint32 \
+    battle_bound_reference_at_0707f4_uint32 \
+    battle_bound_reference_at_07645c_uint32 \
+    battle_bound_reference_at_07ff24_uint32 \
+    battle_call_sequence_at_087c00_uint32 \
+    battle_bound_reference_at_08a168_uint32 \
+    battle_bound_reference_at_08a2e8_uint32 \
+    battle_bound_reference_at_08a8bc_uint32 \
+    battle_bound_reference_at_08b0a4_uint32 \
+    battle_bound_reference_at_0959f8_uint32 \
+    battle_bound_reference_at_09779c_uint32 \
+    battle_bound_reference_at_0c9e6c_uint32))
+
+$(eval $(call register_cpp_fallthrough,Battle,battle_local_fallthrough_gcc,gcc, \
+    battle_call_sequence_at_05d978_uint32))
+
+
+# Battle calls with VFP arguments and return values.
+
+$(eval $(call register_cpp_branch,Battle,battle_vfp_calls_armcc,armcc, \
+    battle_vfp_call_and_return_at_03e46c_uint32 \
+    battle_vfp_indirect_dispatch_at_069e18_uint32))
+
+
+# Battle routines with recovered call arguments.
+
+$(eval $(call register_cpp_branch,Battle,battle_callbacks_armcc,armcc, \
+    battle_call_sequence_at_012228_uint32 \
+    battle_call_and_return_at_03072c_uint32 \
+    battle_call_sequence_at_070c7c_uint32 \
+    battle_call_and_return_at_07ab40_uint32 \
+    battle_call_sequence_at_07ad60_uint32 \
+    battle_call_and_return_at_07f938_uint32 \
+    battle_call_and_return_at_081e2c_uint32 \
+    battle_call_and_return_at_0843e8_uint32 \
+    battle_call_and_return_at_088504_uint32 \
+    battle_call_sequence_at_08da54_uint32 \
+    battle_call_and_return_at_090a24_uint32 \
+    battle_call_sequence_at_0b5630_uint32 \
+    battle_call_sequence_at_0b6cc8_uint32 \
+    battle_call_sequence_at_0b72c0_uint32 \
+    battle_call_sequence_at_0ca34c_uint32 \
+    battle_call_sequence_at_0d2068_uint32 \
+    battle_indirect_dispatch_at_0dafa4_uint32 \
+    battle_call_and_return_at_0de234_uint32 \
+    battle_bound_reference_at_0de7d0_uint32 \
+    battle_call_and_return_at_0df874_uint32 \
+    battle_call_and_return_at_0dfdb8_uint32))
+
+
+# Battle routines with recovered call arguments.
+
+$(eval $(call register_cpp_branch,Battle,battle_call_inputs_armcc,armcc, \
+    battle_call_sequence_at_01cb70_uint32 \
+    battle_call_sequence_at_026fb4_uint32 \
+    battle_indirect_dispatch_at_03ab54_uint32 \
+    battle_indirect_dispatch_at_08b960_uint32))
+
+
+# Battle routines with recovered call arguments.
+
+$(eval $(call register_cpp_branch,Battle,battle_predicates_armcc,armcc, \
+    battle_call_and_return_at_00d740_uint32 \
+    battle_call_and_return_at_00da08_uint32 \
+    battle_call_sequence_at_00dc30_uint32 \
+    battle_call_and_return_at_00e920_uint32 \
+    battle_call_and_return_at_02e438_uint32 \
+    battle_call_and_return_at_02e548_uint32 \
+    battle_call_sequence_at_02e5a8_uint32 \
+    battle_call_sequence_at_02e65c_uint32 \
+    battle_call_and_return_at_02e7c4_uint32 \
+    battle_call_and_return_at_02e7ec_uint32 \
+    battle_call_and_return_at_02e8fc_uint32 \
+    battle_call_and_return_at_02f4a0_uint32 \
+    battle_call_and_return_at_02f520_uint32 \
+    battle_call_and_return_at_02f53c_uint32 \
+    battle_call_sequence_at_02f558_uint32 \
+    battle_call_and_return_at_02f710_uint32 \
+    battle_call_sequence_at_02f944_uint32 \
+    battle_call_sequence_at_02f97c_uint32 \
+    battle_call_sequence_at_038f64_uint32 \
+    battle_call_and_return_at_05da34_uint32 \
+    battle_call_and_return_at_06a2e8_uint32 \
+    battle_call_and_return_at_091660_uint32 \
+    battle_call_and_return_at_0b03a4_uint32 \
+    battle_call_and_return_at_0b06d0_uint32 \
+    battle_call_and_return_at_0db9dc_uint32 \
+    battle_bound_reference_at_0dec80_uint32))
+
+
+# Battle routines with recovered call arguments.
+
+$(eval $(call register_cpp_branch,Battle,battle_local_arrays_armcc,armcc, \
+    battle_call_sequence_at_008754_uint32 \
+    battle_call_and_return_at_010d38_uint32 \
+    battle_call_sequence_at_02f430_uint32 \
+    battle_call_sequence_at_02fd8c_uint32 \
+    battle_call_sequence_at_05a2f4_uint32 \
+    battle_call_sequence_at_05c3f8_uint32 \
+    battle_call_and_return_at_08ed2c_uint32 \
+    battle_call_sequence_at_096384_uint32 \
+    battle_call_sequence_at_0ac65c_void \
+    battle_call_sequence_at_0ce810_uint32 \
+    battle_call_sequence_at_0cead0_uint32 \
+    battle_call_sequence_at_0dea40_uint32))
+
+
+# Battle routines with recovered call arguments.
+
+$(eval $(call register_cpp_branch,Battle,battle_local_entries_armcc,armcc, \
+    battle_call_and_return_at_0127e4_uint32 \
+    battle_call_and_return_at_02548c_uint32 \
+    battle_call_and_return_at_043be4_uint32 \
+    battle_call_and_return_at_043c5c_uint32 \
+    battle_call_sequence_at_0440cc_uint32 \
+    battle_call_and_return_at_0472d8_uint32 \
+    battle_call_sequence_at_055e04_uint32 \
+    battle_call_sequence_at_095a00_uint32))
+
+
+# Battle routines with recovered call arguments.
+
+$(eval $(call register_cpp_branch,Battle,battle_import_calls_armcc,armcc, \
+    battle_bound_reference_at_030858_uint32 \
+    battle_bound_reference_at_044758_uint32 \
+    battle_bound_reference_at_049400_uint32 \
+    battle_bound_reference_at_04b220_uint32 \
+    battle_bound_reference_at_04fc7c_uint32 \
+    battle_bound_reference_at_051aa8_uint32 \
+    battle_bound_reference_at_0527e0_uint32 \
+    battle_bound_reference_at_052dd8_uint32 \
+    battle_bound_reference_at_0559f8_uint32 \
+    battle_bound_reference_at_05a908_uint32 \
+    battle_call_sequence_at_09b284_uint32 \
+    battle_call_and_return_at_09f648_uint32))
+

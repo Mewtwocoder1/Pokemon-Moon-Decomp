@@ -47,7 +47,7 @@ def verify(args):
     if extra:
         raise ValueError(f"assembly-free providers outside the inventory: {', '.join(sorted(extra))}")
     remaining = inventory - cpp_modules
-    if remaining:
+    if remaining and not args.registered_only:
         raise ValueError(f"{len(remaining)} of {len(inventory)} overlays still need assembly-free providers")
 
     with tempfile.TemporaryDirectory(prefix="cro-no-asm-") as directory:
@@ -68,15 +68,15 @@ def verify(args):
         subprocess.run(command, env=environment, check=True)
 
         actual = {path.name: path for path in images.glob("*.cro")}
-        if inventory != actual.keys():
-            raise ValueError("assembly-free build did not produce the exact inventory")
+        if cpp_modules != actual.keys():
+            raise ValueError("assembly-free build did not produce the registered overlays")
         total = 0
-        for name in sorted(inventory):
+        for name in sorted(cpp_modules):
             expected = references[name].read_bytes()
             if actual[name].read_bytes() != expected:
                 raise ValueError(f"{name} differs from the RomFS original")
             total += len(expected)
-    print(f"{len(inventory)} assembly-free overlays match across {total:,} bytes.")
+    print(f"{len(cpp_modules)} assembly-free overlays match across {total:,} bytes.")
 
 
 def main():
@@ -86,6 +86,7 @@ def main():
     parser.add_argument("--arm-prefix", required=True)
     parser.add_argument("--armcc-root", type=Path, required=True)
     parser.add_argument("--armcc-runner", type=Path, required=True)
+    parser.add_argument("--registered-only", action="store_true")
     parser.add_argument("cpp_modules", nargs="*")
     try:
         verify(parser.parse_args())

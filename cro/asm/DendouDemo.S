@@ -2477,6 +2477,9 @@ sub_00181c:
 @ File offset 0x1860.
 .type sub_001860, %function
 sub_001860:
+#ifdef CRO_USE_CPP
+    cpp_body dendou_demo_call_and_return_at_001860_uint32, 0x24
+#else
     push {r4, lr}
     mov r4, r0
     mov r1, #65536
@@ -2486,6 +2489,7 @@ sub_001860:
     pop {r4, lr}
     mov r2, #0
     b import_veneer_0005d8
+#endif
 
 @ File offset 0x1884.
 .type sub_001884, %function
@@ -4175,6 +4179,11 @@ sub_002cd8:
 @ File offset 0x2cf8.
 .type sub_002cf8, %function
 sub_002cf8:
+#ifdef CRO_USE_CPP
+    cpp_body dendou_demo_call_sequence_at_002cf8_uint32, 0x44
+    .set .Lloc_002d34, sub_002cf8 + 0x3c
+    .set .Lloc_002d38, sub_002cf8 + 0x40
+#else
     push {r4, r5, r6, lr}
     mov r4, r1
     mov r5, r0
@@ -4198,6 +4207,7 @@ sub_002cf8:
 @ File offset 0x2d38.
 .Lloc_002d38:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x2d3c.
 .type sub_002d3c, %function
@@ -4288,10 +4298,14 @@ sub_002d84:
 @ File offset 0x2e18.
 .type sub_002e18, %function
 sub_002e18:
+#ifdef CRO_USE_CPP
+    cpp_body dendou_demo_field_access_at_002e18_uint32, 0x10
+#else
     add r1, r1, r1, lsl #4
     add r0, r0, r1, lsl #2
     ldrsb r0, [r0, #37]
     bx lr
+#endif
 
 @ File offset 0x2e28.
 .type sub_002e28, %function
@@ -4510,6 +4524,9 @@ sub_002fd0:
 @ File offset 0x3040.
 .type sub_003040, %function
 sub_003040:
+#ifdef CRO_USE_CPP
+    cpp_body dendou_demo_call_sequence_at_003040_uint32, 0x24
+#else
     push {r4, lr}
     mov r4, r0
     bl import_veneer_000768
@@ -4519,6 +4536,7 @@ sub_003040:
     ldrne r0, [r4, #48]
     moveq r0, #2
     pop {r4, pc}
+#endif
 
 @ File offset 0x3064.
 .type sub_003064, %function
@@ -5090,6 +5108,10 @@ sub_0036b0:
 @ File offset 0x36b8.
 .type sub_0036b8, %function
 sub_0036b8:
+#ifdef CRO_USE_CPP
+    cpp_body dendou_demo_bound_reference_at_0036b8_uint32, 0x4c
+    .set .Lloc_003700, sub_0036b8 + 0x48
+#else
     mov r1, #0
     ldr r2, .Lloc_003700
     str r1, [r0, #4]
@@ -5112,6 +5134,7 @@ sub_0036b8:
 @ File offset 0x3700.
 .Lloc_003700:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x3704.
 .type sub_003704, %function
@@ -5294,6 +5317,10 @@ sub_00386c:
 @ File offset 0x38f0.
 .type sub_0038f0, %function
 sub_0038f0:
+#ifdef CRO_USE_CPP
+    cpp_body dendou_demo_float_fields_at_0038f0_uint32, 0x40
+    .set .Lliteral_00392c, sub_0038f0 + 0x3c
+#else
     mov r1, #0
     strh r1, [r0]
     strb r1, [r0, #2]
@@ -5313,6 +5340,7 @@ sub_0038f0:
 @ File offset 0x392c.
 .Lliteral_00392c:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x3930.
 .type sub_003930, %function
@@ -6497,6 +6525,36 @@ sub_004514:
 @ File offset 0x452c.
 .type sub_00452c, %function
 sub_00452c:
+#ifdef CRO_USE_CPP
+    cpp_body dendou_demo_initialize_scenegraph_at_00452c, 0x2c0
+    .set .Lloc_004590, sub_00452c + 0x64
+    .set .Lloc_0045c0, sub_00452c + 0x94
+    .set .Lloc_0045e8, sub_00452c + 0xbc
+    .set .Lloc_00463c, sub_00452c + 0x110
+    .set .Lloc_00466c, sub_00452c + 0x140
+    .set .Lloc_004694, sub_00452c + 0x168
+    .set .Lloc_0046e8, sub_00452c + 0x1bc
+    .set .Lloc_004718, sub_00452c + 0x1ec
+    .set .Lloc_004748, sub_00452c + 0x21c
+    .set .Lliteral_004750, sub_00452c + 0x224
+    .set .Lliteral_004754, sub_00452c + 0x228
+    .set .Lloc_004758, sub_00452c + 0x22c
+    .set .Lloc_00475c, sub_00452c + 0x230
+    .set .Lloc_004760, sub_00452c + 0x234
+    .set .Lloc_004764, sub_00452c + 0x238
+    .set .Ldata_004768, sub_00452c + 0x23c
+    .set .Lloc_004778, sub_00452c + 0x24c
+    .set .Lloc_00477c, sub_00452c + 0x250
+    .set .Lloc_004780, sub_00452c + 0x254
+    .set .Lloc_004784, sub_00452c + 0x258
+    .set .Ldata_004788, sub_00452c + 0x25c
+    .set .Lloc_0047a4, sub_00452c + 0x278
+    .set .Lloc_0047a8, sub_00452c + 0x27c
+    .set .Lloc_0047ac, sub_00452c + 0x280
+    .set .Lloc_0047b0, sub_00452c + 0x284
+    .set .Ldata_0047b4, sub_00452c + 0x288
+    .set .Lloc_0047e8, sub_00452c + 0x2bc
+#else
     ldr r0, .Lloc_004758
     vldr s0, .Lliteral_004750
     push {r4, lr}
@@ -6747,6 +6805,8 @@ sub_00452c:
 @ File offset 0x47e8.
 .Lloc_0047e8:
     .fill 0x4, 1, 0x00
+
+#endif
 
 @ File offset 0x47ec.
 .type sub_0047ec, %function

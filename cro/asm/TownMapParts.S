@@ -6111,6 +6111,36 @@ sub_00454c:
 @ File offset 0x4560.
 .type sub_004560, %function
 sub_004560:
+#ifdef CRO_USE_CPP
+    cpp_body town_map_parts_initialize_scenegraph_at_004560, 0x2c0
+    .set .Lloc_0045c4, sub_004560 + 0x64
+    .set .Lloc_0045f4, sub_004560 + 0x94
+    .set .Lloc_00461c, sub_004560 + 0xbc
+    .set .Lloc_004670, sub_004560 + 0x110
+    .set .Lloc_0046a0, sub_004560 + 0x140
+    .set .Lloc_0046c8, sub_004560 + 0x168
+    .set .Lloc_00471c, sub_004560 + 0x1bc
+    .set .Lloc_00474c, sub_004560 + 0x1ec
+    .set .Lloc_00477c, sub_004560 + 0x21c
+    .set .Lliteral_004784, sub_004560 + 0x224
+    .set .Lliteral_004788, sub_004560 + 0x228
+    .set .Lloc_00478c, sub_004560 + 0x22c
+    .set .Lloc_004790, sub_004560 + 0x230
+    .set .Lloc_004794, sub_004560 + 0x234
+    .set .Lloc_004798, sub_004560 + 0x238
+    .set .Ldata_00479c, sub_004560 + 0x23c
+    .set .Lloc_0047ac, sub_004560 + 0x24c
+    .set .Lloc_0047b0, sub_004560 + 0x250
+    .set .Lloc_0047b4, sub_004560 + 0x254
+    .set .Lloc_0047b8, sub_004560 + 0x258
+    .set .Ldata_0047bc, sub_004560 + 0x25c
+    .set .Lloc_0047d8, sub_004560 + 0x278
+    .set .Lloc_0047dc, sub_004560 + 0x27c
+    .set .Lloc_0047e0, sub_004560 + 0x280
+    .set .Lloc_0047e4, sub_004560 + 0x284
+    .set .Ldata_0047e8, sub_004560 + 0x288
+    .set .Lloc_00481c, sub_004560 + 0x2bc
+#else
     ldr r0, .Lloc_00478c
     vldr s0, .Lliteral_004784
     push {r4, lr}
@@ -6361,6 +6391,8 @@ sub_004560:
 @ File offset 0x481c.
 .Lloc_00481c:
     .fill 0x4, 1, 0x00
+
+#endif
 
 @ File offset 0x4820.
 #include "control_object.inc"

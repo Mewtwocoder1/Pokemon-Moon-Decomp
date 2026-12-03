@@ -702,6 +702,11 @@ sub_0007f4:
 @ File offset 0x84c.
 .type sub_00084c, %function
 sub_00084c:
+#ifdef CRO_USE_CPP
+    cpp_body field_gimmick_battle_inst_call_and_return_at_00084c_uint32, 0x3c
+    .set .Lloc_000880, sub_00084c + 0x34
+    .set .Lloc_000884, sub_00084c + 0x38
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, [r0, #32]
@@ -723,6 +728,7 @@ sub_00084c:
 @ File offset 0x884.
 .Lloc_000884:
     pop {r4, pc}
+#endif
 
 @ File offset 0x888.
 .type sub_000888, %function
@@ -3705,6 +3711,36 @@ sub_002160:
 @ File offset 0x277c.
 .type sub_00277c, %function
 sub_00277c:
+#ifdef CRO_USE_CPP
+    cpp_body field_gimmick_battle_inst_initialize_scenegraph_at_00277c, 0x2c0
+    .set .Lloc_0027e0, sub_00277c + 0x64
+    .set .Lloc_002810, sub_00277c + 0x94
+    .set .Lloc_002838, sub_00277c + 0xbc
+    .set .Lloc_00288c, sub_00277c + 0x110
+    .set .Lloc_0028bc, sub_00277c + 0x140
+    .set .Lloc_0028e4, sub_00277c + 0x168
+    .set .Lloc_002938, sub_00277c + 0x1bc
+    .set .Lloc_002968, sub_00277c + 0x1ec
+    .set .Lloc_002998, sub_00277c + 0x21c
+    .set .Lliteral_0029a0, sub_00277c + 0x224
+    .set .Lliteral_0029a4, sub_00277c + 0x228
+    .set .Lloc_0029a8, sub_00277c + 0x22c
+    .set .Lloc_0029ac, sub_00277c + 0x230
+    .set .Lloc_0029b0, sub_00277c + 0x234
+    .set .Lloc_0029b4, sub_00277c + 0x238
+    .set .Ldata_0029b8, sub_00277c + 0x23c
+    .set .Lloc_0029c8, sub_00277c + 0x24c
+    .set .Lloc_0029cc, sub_00277c + 0x250
+    .set .Lloc_0029d0, sub_00277c + 0x254
+    .set .Lloc_0029d4, sub_00277c + 0x258
+    .set .Ldata_0029d8, sub_00277c + 0x25c
+    .set .Lloc_0029f4, sub_00277c + 0x278
+    .set .Lloc_0029f8, sub_00277c + 0x27c
+    .set .Lloc_0029fc, sub_00277c + 0x280
+    .set .Lloc_002a00, sub_00277c + 0x284
+    .set .Ldata_002a04, sub_00277c + 0x288
+    .set .Lloc_002a38, sub_00277c + 0x2bc
+#else
     ldr r0, .Lloc_0029a8
     vldr s0, .Lliteral_0029a0
     push {r4, lr}
@@ -3955,6 +3991,8 @@ sub_00277c:
 @ File offset 0x2a38.
 .Lloc_002a38:
     .fill 0x4, 1, 0x00
+
+#endif
 
 @ File offset 0x2a3c.
 #include "control_object.inc"

@@ -1019,10 +1019,14 @@ sub_000b1c:
 @ File offset 0xb20.
 .type sub_000b20, %function
 sub_000b20:
+#ifdef CRO_USE_CPP
+    cpp_body field_battle_inst_event_field_access_at_000b20_uint32, 0x10
+#else
     ldr r1, [r1, #64]
     ldr r1, [r1]
     str r1, [r0, #24]
     bx lr
+#endif
 
 @ File offset 0xb30.
 .type sub_000b30, %function

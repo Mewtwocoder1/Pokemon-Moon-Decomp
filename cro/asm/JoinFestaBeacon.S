@@ -1989,6 +1989,10 @@ sub_001320:
 @ File offset 0x1350.
 .type sub_001350, %function
 sub_001350:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_call_sequence_at_001350_uint32, 0x2c
+    .set .Lloc_001378, sub_001350 + 0x28
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, .Lloc_001378
@@ -2003,6 +2007,7 @@ sub_001350:
 @ File offset 0x1378.
 .Lloc_001378:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x137c.
 .type sub_00137c, %function
@@ -2814,6 +2819,10 @@ sub_001cc8:
 @ File offset 0x1cf8.
 .type sub_001cf8, %function
 sub_001cf8:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_call_sequence_at_001cf8_uint32, 0x2c
+    .set .Lloc_001d20, sub_001cf8 + 0x28
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, .Lloc_001d20
@@ -2828,6 +2837,7 @@ sub_001cf8:
 @ File offset 0x1d20.
 .Lloc_001d20:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x1d24.
 .type sub_001d24, %function
@@ -4099,6 +4109,10 @@ sub_00296c:
 @ File offset 0x298c.
 .type sub_00298c, %function
 sub_00298c:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_call_and_return_at_00298c_uint32, 0x24
+    .set .Lloc_0029ac, sub_00298c + 0x20
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, .Lloc_0029ac
@@ -4111,6 +4125,7 @@ sub_00298c:
 @ File offset 0x29ac.
 .Lloc_0029ac:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x29b0.
 .type sub_0029b0, %function
@@ -4865,6 +4880,10 @@ sub_0031a8:
 @ File offset 0x31f4.
 .type sub_0031f4, %function
 sub_0031f4:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_call_and_return_at_0031f4_uint32, 0x38
+    .set .Lloc_003228, sub_0031f4 + 0x34
+#else
     push {r4, lr}
     mov r4, r1
     mov r2, #10485760
@@ -4882,6 +4901,7 @@ sub_0031f4:
 @ File offset 0x3228.
 .Lloc_003228:
     .fill 0x4, 1, 0x00
+#endif
 
 @ File offset 0x322c.
 .type sub_00322c, %function
@@ -5346,6 +5366,9 @@ sub_003578:
 @ File offset 0x360c.
 .type sub_00360c, %function
 sub_00360c:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_call_sequence_at_00360c_uint32, 0x2c
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, [r0, #92]
@@ -5357,6 +5380,7 @@ sub_00360c:
     ldr r0, [r4, #88]
     pop {r4, lr}
     b import_veneer_000538
+#endif
 
 @ File offset 0x3638.
 .type sub_003638, %function
@@ -5416,13 +5440,20 @@ sub_003670:
 @ File offset 0x36f4.
 .type sub_0036f4, %function
 sub_0036f4:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_bound_reference_at_0036f4_uint32, 0xc
+#else
     str r1, [r0, #80]
     mov r1, r2
     b import_veneer_000558
+#endif
 
 @ File offset 0x3700.
 .type sub_003700, %function
 sub_003700:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_call_sequence_at_003700_uint32, 0x3c
+#else
     push {r4, r5, r6, lr}
     mov r4, r0
     ldr r0, [r0, #92]
@@ -5438,6 +5469,7 @@ sub_003700:
     mov r1, r5
     pop {r4, r5, r6, lr}
     b import_veneer_000560
+#endif
 
 @ File offset 0x373c.
 .type sub_00373c, %function
@@ -5932,11 +5964,15 @@ sub_003a10:
 @ File offset 0x3a1c.
 .type sub_003a1c, %function
 sub_003a1c:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_call_and_return_at_003a1c_uint32, 0x14
+#else
     sub r0, r0, #132
     push {r4, lr}
     bl sub_002f20
     pop {r4, lr}
     b import_veneer_000188
+#endif
 
 @ File offset 0x3a30.
 .type sub_003a30, %function
@@ -6067,6 +6103,36 @@ sub_003abc:
 @ File offset 0x3ac8.
 .type sub_003ac8, %function
 sub_003ac8:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_003ac8, 0x2c0
+    .set .Lloc_003b2c, sub_003ac8 + 0x64
+    .set .Lloc_003b5c, sub_003ac8 + 0x94
+    .set .Lloc_003b84, sub_003ac8 + 0xbc
+    .set .Lloc_003bd8, sub_003ac8 + 0x110
+    .set .Lloc_003c08, sub_003ac8 + 0x140
+    .set .Lloc_003c30, sub_003ac8 + 0x168
+    .set .Lloc_003c84, sub_003ac8 + 0x1bc
+    .set .Lloc_003cb4, sub_003ac8 + 0x1ec
+    .set .Lloc_003ce4, sub_003ac8 + 0x21c
+    .set .Lliteral_003cec, sub_003ac8 + 0x224
+    .set .Lliteral_003cf0, sub_003ac8 + 0x228
+    .set .Lloc_003cf4, sub_003ac8 + 0x22c
+    .set .Lloc_003cf8, sub_003ac8 + 0x230
+    .set .Lloc_003cfc, sub_003ac8 + 0x234
+    .set .Lloc_003d00, sub_003ac8 + 0x238
+    .set .Ldata_003d04, sub_003ac8 + 0x23c
+    .set .Lloc_003d14, sub_003ac8 + 0x24c
+    .set .Lloc_003d18, sub_003ac8 + 0x250
+    .set .Lloc_003d1c, sub_003ac8 + 0x254
+    .set .Lloc_003d20, sub_003ac8 + 0x258
+    .set .Ldata_003d24, sub_003ac8 + 0x25c
+    .set .Lloc_003d40, sub_003ac8 + 0x278
+    .set .Lloc_003d44, sub_003ac8 + 0x27c
+    .set .Lloc_003d48, sub_003ac8 + 0x280
+    .set .Lloc_003d4c, sub_003ac8 + 0x284
+    .set .Ldata_003d50, sub_003ac8 + 0x288
+    .set .Lloc_003d84, sub_003ac8 + 0x2bc
+#else
     ldr r0, .Lloc_003cf4
     vldr s0, .Lliteral_003cec
     push {r4, lr}
@@ -6318,9 +6384,41 @@ sub_003ac8:
 .Lloc_003d84:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x3d88.
 .type sub_003d88, %function
 sub_003d88:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_003d88, 0x2c0
+    .set .Lloc_003dec, sub_003d88 + 0x64
+    .set .Lloc_003e1c, sub_003d88 + 0x94
+    .set .Lloc_003e44, sub_003d88 + 0xbc
+    .set .Lloc_003e98, sub_003d88 + 0x110
+    .set .Lloc_003ec8, sub_003d88 + 0x140
+    .set .Lloc_003ef0, sub_003d88 + 0x168
+    .set .Lloc_003f44, sub_003d88 + 0x1bc
+    .set .Lloc_003f74, sub_003d88 + 0x1ec
+    .set .Lloc_003fa4, sub_003d88 + 0x21c
+    .set .Lliteral_003fac, sub_003d88 + 0x224
+    .set .Lliteral_003fb0, sub_003d88 + 0x228
+    .set .Lloc_003fb4, sub_003d88 + 0x22c
+    .set .Lloc_003fb8, sub_003d88 + 0x230
+    .set .Lloc_003fbc, sub_003d88 + 0x234
+    .set .Lloc_003fc0, sub_003d88 + 0x238
+    .set .Ldata_003fc4, sub_003d88 + 0x23c
+    .set .Lloc_003fd4, sub_003d88 + 0x24c
+    .set .Lloc_003fd8, sub_003d88 + 0x250
+    .set .Lloc_003fdc, sub_003d88 + 0x254
+    .set .Lloc_003fe0, sub_003d88 + 0x258
+    .set .Ldata_003fe4, sub_003d88 + 0x25c
+    .set .Lloc_004000, sub_003d88 + 0x278
+    .set .Lloc_004004, sub_003d88 + 0x27c
+    .set .Lloc_004008, sub_003d88 + 0x280
+    .set .Lloc_00400c, sub_003d88 + 0x284
+    .set .Ldata_004010, sub_003d88 + 0x288
+    .set .Lloc_004044, sub_003d88 + 0x2bc
+#else
     ldr r0, .Lloc_003fb4
     vldr s0, .Lliteral_003fac
     push {r4, lr}
@@ -6572,9 +6670,41 @@ sub_003d88:
 .Lloc_004044:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x4048.
 .type sub_004048, %function
 sub_004048:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_004048, 0x2c0
+    .set .Lloc_0040ac, sub_004048 + 0x64
+    .set .Lloc_0040dc, sub_004048 + 0x94
+    .set .Lloc_004104, sub_004048 + 0xbc
+    .set .Lloc_004158, sub_004048 + 0x110
+    .set .Lloc_004188, sub_004048 + 0x140
+    .set .Lloc_0041b0, sub_004048 + 0x168
+    .set .Lloc_004204, sub_004048 + 0x1bc
+    .set .Lloc_004234, sub_004048 + 0x1ec
+    .set .Lloc_004264, sub_004048 + 0x21c
+    .set .Lliteral_00426c, sub_004048 + 0x224
+    .set .Lliteral_004270, sub_004048 + 0x228
+    .set .Lloc_004274, sub_004048 + 0x22c
+    .set .Lloc_004278, sub_004048 + 0x230
+    .set .Lloc_00427c, sub_004048 + 0x234
+    .set .Lloc_004280, sub_004048 + 0x238
+    .set .Ldata_004284, sub_004048 + 0x23c
+    .set .Lloc_004294, sub_004048 + 0x24c
+    .set .Lloc_004298, sub_004048 + 0x250
+    .set .Lloc_00429c, sub_004048 + 0x254
+    .set .Lloc_0042a0, sub_004048 + 0x258
+    .set .Ldata_0042a4, sub_004048 + 0x25c
+    .set .Lloc_0042c0, sub_004048 + 0x278
+    .set .Lloc_0042c4, sub_004048 + 0x27c
+    .set .Lloc_0042c8, sub_004048 + 0x280
+    .set .Lloc_0042cc, sub_004048 + 0x284
+    .set .Ldata_0042d0, sub_004048 + 0x288
+    .set .Lloc_004304, sub_004048 + 0x2bc
+#else
     ldr r0, .Lloc_004274
     vldr s0, .Lliteral_00426c
     push {r4, lr}
@@ -6826,9 +6956,41 @@ sub_004048:
 .Lloc_004304:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x4308.
 .type sub_004308, %function
 sub_004308:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_004308, 0x2c0
+    .set .Lloc_00436c, sub_004308 + 0x64
+    .set .Lloc_00439c, sub_004308 + 0x94
+    .set .Lloc_0043c4, sub_004308 + 0xbc
+    .set .Lloc_004418, sub_004308 + 0x110
+    .set .Lloc_004448, sub_004308 + 0x140
+    .set .Lloc_004470, sub_004308 + 0x168
+    .set .Lloc_0044c4, sub_004308 + 0x1bc
+    .set .Lloc_0044f4, sub_004308 + 0x1ec
+    .set .Lloc_004524, sub_004308 + 0x21c
+    .set .Lliteral_00452c, sub_004308 + 0x224
+    .set .Lliteral_004530, sub_004308 + 0x228
+    .set .Lloc_004534, sub_004308 + 0x22c
+    .set .Lloc_004538, sub_004308 + 0x230
+    .set .Lloc_00453c, sub_004308 + 0x234
+    .set .Lloc_004540, sub_004308 + 0x238
+    .set .Ldata_004544, sub_004308 + 0x23c
+    .set .Lloc_004554, sub_004308 + 0x24c
+    .set .Lloc_004558, sub_004308 + 0x250
+    .set .Lloc_00455c, sub_004308 + 0x254
+    .set .Lloc_004560, sub_004308 + 0x258
+    .set .Ldata_004564, sub_004308 + 0x25c
+    .set .Lloc_004580, sub_004308 + 0x278
+    .set .Lloc_004584, sub_004308 + 0x27c
+    .set .Lloc_004588, sub_004308 + 0x280
+    .set .Lloc_00458c, sub_004308 + 0x284
+    .set .Ldata_004590, sub_004308 + 0x288
+    .set .Lloc_0045c4, sub_004308 + 0x2bc
+#else
     ldr r0, .Lloc_004534
     vldr s0, .Lliteral_00452c
     push {r4, lr}
@@ -7080,9 +7242,41 @@ sub_004308:
 .Lloc_0045c4:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x45c8.
 .type sub_0045c8, %function
 sub_0045c8:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_0045c8, 0x2c0
+    .set .Lloc_00462c, sub_0045c8 + 0x64
+    .set .Lloc_00465c, sub_0045c8 + 0x94
+    .set .Lloc_004684, sub_0045c8 + 0xbc
+    .set .Lloc_0046d8, sub_0045c8 + 0x110
+    .set .Lloc_004708, sub_0045c8 + 0x140
+    .set .Lloc_004730, sub_0045c8 + 0x168
+    .set .Lloc_004784, sub_0045c8 + 0x1bc
+    .set .Lloc_0047b4, sub_0045c8 + 0x1ec
+    .set .Lloc_0047e4, sub_0045c8 + 0x21c
+    .set .Lliteral_0047ec, sub_0045c8 + 0x224
+    .set .Lliteral_0047f0, sub_0045c8 + 0x228
+    .set .Lloc_0047f4, sub_0045c8 + 0x22c
+    .set .Lloc_0047f8, sub_0045c8 + 0x230
+    .set .Lloc_0047fc, sub_0045c8 + 0x234
+    .set .Lloc_004800, sub_0045c8 + 0x238
+    .set .Ldata_004804, sub_0045c8 + 0x23c
+    .set .Lloc_004814, sub_0045c8 + 0x24c
+    .set .Lloc_004818, sub_0045c8 + 0x250
+    .set .Lloc_00481c, sub_0045c8 + 0x254
+    .set .Lloc_004820, sub_0045c8 + 0x258
+    .set .Ldata_004824, sub_0045c8 + 0x25c
+    .set .Lloc_004840, sub_0045c8 + 0x278
+    .set .Lloc_004844, sub_0045c8 + 0x27c
+    .set .Lloc_004848, sub_0045c8 + 0x280
+    .set .Lloc_00484c, sub_0045c8 + 0x284
+    .set .Ldata_004850, sub_0045c8 + 0x288
+    .set .Lloc_004884, sub_0045c8 + 0x2bc
+#else
     ldr r0, .Lloc_0047f4
     vldr s0, .Lliteral_0047ec
     push {r4, lr}
@@ -7334,9 +7528,41 @@ sub_0045c8:
 .Lloc_004884:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x4888.
 .type sub_004888, %function
 sub_004888:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_004888, 0x2c0
+    .set .Lloc_0048ec, sub_004888 + 0x64
+    .set .Lloc_00491c, sub_004888 + 0x94
+    .set .Lloc_004944, sub_004888 + 0xbc
+    .set .Lloc_004998, sub_004888 + 0x110
+    .set .Lloc_0049c8, sub_004888 + 0x140
+    .set .Lloc_0049f0, sub_004888 + 0x168
+    .set .Lloc_004a44, sub_004888 + 0x1bc
+    .set .Lloc_004a74, sub_004888 + 0x1ec
+    .set .Lloc_004aa4, sub_004888 + 0x21c
+    .set .Lliteral_004aac, sub_004888 + 0x224
+    .set .Lliteral_004ab0, sub_004888 + 0x228
+    .set .Lloc_004ab4, sub_004888 + 0x22c
+    .set .Lloc_004ab8, sub_004888 + 0x230
+    .set .Lloc_004abc, sub_004888 + 0x234
+    .set .Lloc_004ac0, sub_004888 + 0x238
+    .set .Ldata_004ac4, sub_004888 + 0x23c
+    .set .Lloc_004ad4, sub_004888 + 0x24c
+    .set .Lloc_004ad8, sub_004888 + 0x250
+    .set .Lloc_004adc, sub_004888 + 0x254
+    .set .Lloc_004ae0, sub_004888 + 0x258
+    .set .Ldata_004ae4, sub_004888 + 0x25c
+    .set .Lloc_004b00, sub_004888 + 0x278
+    .set .Lloc_004b04, sub_004888 + 0x27c
+    .set .Lloc_004b08, sub_004888 + 0x280
+    .set .Lloc_004b0c, sub_004888 + 0x284
+    .set .Ldata_004b10, sub_004888 + 0x288
+    .set .Lloc_004b44, sub_004888 + 0x2bc
+#else
     ldr r0, .Lloc_004ab4
     vldr s0, .Lliteral_004aac
     push {r4, lr}
@@ -7588,9 +7814,41 @@ sub_004888:
 .Lloc_004b44:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x4b48.
 .type sub_004b48, %function
 sub_004b48:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_004b48, 0x2c0
+    .set .Lloc_004bac, sub_004b48 + 0x64
+    .set .Lloc_004bdc, sub_004b48 + 0x94
+    .set .Lloc_004c04, sub_004b48 + 0xbc
+    .set .Lloc_004c58, sub_004b48 + 0x110
+    .set .Lloc_004c88, sub_004b48 + 0x140
+    .set .Lloc_004cb0, sub_004b48 + 0x168
+    .set .Lloc_004d04, sub_004b48 + 0x1bc
+    .set .Lloc_004d34, sub_004b48 + 0x1ec
+    .set .Lloc_004d64, sub_004b48 + 0x21c
+    .set .Lliteral_004d6c, sub_004b48 + 0x224
+    .set .Lliteral_004d70, sub_004b48 + 0x228
+    .set .Lloc_004d74, sub_004b48 + 0x22c
+    .set .Lloc_004d78, sub_004b48 + 0x230
+    .set .Lloc_004d7c, sub_004b48 + 0x234
+    .set .Lloc_004d80, sub_004b48 + 0x238
+    .set .Ldata_004d84, sub_004b48 + 0x23c
+    .set .Lloc_004d94, sub_004b48 + 0x24c
+    .set .Lloc_004d98, sub_004b48 + 0x250
+    .set .Lloc_004d9c, sub_004b48 + 0x254
+    .set .Lloc_004da0, sub_004b48 + 0x258
+    .set .Ldata_004da4, sub_004b48 + 0x25c
+    .set .Lloc_004dc0, sub_004b48 + 0x278
+    .set .Lloc_004dc4, sub_004b48 + 0x27c
+    .set .Lloc_004dc8, sub_004b48 + 0x280
+    .set .Lloc_004dcc, sub_004b48 + 0x284
+    .set .Ldata_004dd0, sub_004b48 + 0x288
+    .set .Lloc_004e04, sub_004b48 + 0x2bc
+#else
     ldr r0, .Lloc_004d74
     vldr s0, .Lliteral_004d6c
     push {r4, lr}
@@ -7842,9 +8100,41 @@ sub_004b48:
 .Lloc_004e04:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x4e08.
 .type sub_004e08, %function
 sub_004e08:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_004e08, 0x2c0
+    .set .Lloc_004e6c, sub_004e08 + 0x64
+    .set .Lloc_004e9c, sub_004e08 + 0x94
+    .set .Lloc_004ec4, sub_004e08 + 0xbc
+    .set .Lloc_004f18, sub_004e08 + 0x110
+    .set .Lloc_004f48, sub_004e08 + 0x140
+    .set .Lloc_004f70, sub_004e08 + 0x168
+    .set .Lloc_004fc4, sub_004e08 + 0x1bc
+    .set .Lloc_004ff4, sub_004e08 + 0x1ec
+    .set .Lloc_005024, sub_004e08 + 0x21c
+    .set .Lliteral_00502c, sub_004e08 + 0x224
+    .set .Lliteral_005030, sub_004e08 + 0x228
+    .set .Lloc_005034, sub_004e08 + 0x22c
+    .set .Lloc_005038, sub_004e08 + 0x230
+    .set .Lloc_00503c, sub_004e08 + 0x234
+    .set .Lloc_005040, sub_004e08 + 0x238
+    .set .Ldata_005044, sub_004e08 + 0x23c
+    .set .Lloc_005054, sub_004e08 + 0x24c
+    .set .Lloc_005058, sub_004e08 + 0x250
+    .set .Lloc_00505c, sub_004e08 + 0x254
+    .set .Lloc_005060, sub_004e08 + 0x258
+    .set .Ldata_005064, sub_004e08 + 0x25c
+    .set .Lloc_005080, sub_004e08 + 0x278
+    .set .Lloc_005084, sub_004e08 + 0x27c
+    .set .Lloc_005088, sub_004e08 + 0x280
+    .set .Lloc_00508c, sub_004e08 + 0x284
+    .set .Ldata_005090, sub_004e08 + 0x288
+    .set .Lloc_0050c4, sub_004e08 + 0x2bc
+#else
     ldr r0, .Lloc_005034
     vldr s0, .Lliteral_00502c
     push {r4, lr}
@@ -8096,9 +8386,41 @@ sub_004e08:
 .Lloc_0050c4:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x50c8.
 .type sub_0050c8, %function
 sub_0050c8:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_0050c8, 0x2c0
+    .set .Lloc_00512c, sub_0050c8 + 0x64
+    .set .Lloc_00515c, sub_0050c8 + 0x94
+    .set .Lloc_005184, sub_0050c8 + 0xbc
+    .set .Lloc_0051d8, sub_0050c8 + 0x110
+    .set .Lloc_005208, sub_0050c8 + 0x140
+    .set .Lloc_005230, sub_0050c8 + 0x168
+    .set .Lloc_005284, sub_0050c8 + 0x1bc
+    .set .Lloc_0052b4, sub_0050c8 + 0x1ec
+    .set .Lloc_0052e4, sub_0050c8 + 0x21c
+    .set .Lliteral_0052ec, sub_0050c8 + 0x224
+    .set .Lliteral_0052f0, sub_0050c8 + 0x228
+    .set .Lloc_0052f4, sub_0050c8 + 0x22c
+    .set .Lloc_0052f8, sub_0050c8 + 0x230
+    .set .Lloc_0052fc, sub_0050c8 + 0x234
+    .set .Lloc_005300, sub_0050c8 + 0x238
+    .set .Ldata_005304, sub_0050c8 + 0x23c
+    .set .Lloc_005314, sub_0050c8 + 0x24c
+    .set .Lloc_005318, sub_0050c8 + 0x250
+    .set .Lloc_00531c, sub_0050c8 + 0x254
+    .set .Lloc_005320, sub_0050c8 + 0x258
+    .set .Ldata_005324, sub_0050c8 + 0x25c
+    .set .Lloc_005340, sub_0050c8 + 0x278
+    .set .Lloc_005344, sub_0050c8 + 0x27c
+    .set .Lloc_005348, sub_0050c8 + 0x280
+    .set .Lloc_00534c, sub_0050c8 + 0x284
+    .set .Ldata_005350, sub_0050c8 + 0x288
+    .set .Lloc_005384, sub_0050c8 + 0x2bc
+#else
     ldr r0, .Lloc_0052f4
     vldr s0, .Lliteral_0052ec
     push {r4, lr}
@@ -8350,9 +8672,41 @@ sub_0050c8:
 .Lloc_005384:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x5388.
 .type sub_005388, %function
 sub_005388:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_005388, 0x2c0
+    .set .Lloc_0053ec, sub_005388 + 0x64
+    .set .Lloc_00541c, sub_005388 + 0x94
+    .set .Lloc_005444, sub_005388 + 0xbc
+    .set .Lloc_005498, sub_005388 + 0x110
+    .set .Lloc_0054c8, sub_005388 + 0x140
+    .set .Lloc_0054f0, sub_005388 + 0x168
+    .set .Lloc_005544, sub_005388 + 0x1bc
+    .set .Lloc_005574, sub_005388 + 0x1ec
+    .set .Lloc_0055a4, sub_005388 + 0x21c
+    .set .Lliteral_0055ac, sub_005388 + 0x224
+    .set .Lliteral_0055b0, sub_005388 + 0x228
+    .set .Lloc_0055b4, sub_005388 + 0x22c
+    .set .Lloc_0055b8, sub_005388 + 0x230
+    .set .Lloc_0055bc, sub_005388 + 0x234
+    .set .Lloc_0055c0, sub_005388 + 0x238
+    .set .Ldata_0055c4, sub_005388 + 0x23c
+    .set .Lloc_0055d4, sub_005388 + 0x24c
+    .set .Lloc_0055d8, sub_005388 + 0x250
+    .set .Lloc_0055dc, sub_005388 + 0x254
+    .set .Lloc_0055e0, sub_005388 + 0x258
+    .set .Ldata_0055e4, sub_005388 + 0x25c
+    .set .Lloc_005600, sub_005388 + 0x278
+    .set .Lloc_005604, sub_005388 + 0x27c
+    .set .Lloc_005608, sub_005388 + 0x280
+    .set .Lloc_00560c, sub_005388 + 0x284
+    .set .Ldata_005610, sub_005388 + 0x288
+    .set .Lloc_005644, sub_005388 + 0x2bc
+#else
     ldr r0, .Lloc_0055b4
     vldr s0, .Lliteral_0055ac
     push {r4, lr}
@@ -8604,9 +8958,41 @@ sub_005388:
 .Lloc_005644:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x5648.
 .type sub_005648, %function
 sub_005648:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_005648, 0x2c0
+    .set .Lloc_0056ac, sub_005648 + 0x64
+    .set .Lloc_0056dc, sub_005648 + 0x94
+    .set .Lloc_005704, sub_005648 + 0xbc
+    .set .Lloc_005758, sub_005648 + 0x110
+    .set .Lloc_005788, sub_005648 + 0x140
+    .set .Lloc_0057b0, sub_005648 + 0x168
+    .set .Lloc_005804, sub_005648 + 0x1bc
+    .set .Lloc_005834, sub_005648 + 0x1ec
+    .set .Lloc_005864, sub_005648 + 0x21c
+    .set .Lliteral_00586c, sub_005648 + 0x224
+    .set .Lliteral_005870, sub_005648 + 0x228
+    .set .Lloc_005874, sub_005648 + 0x22c
+    .set .Lloc_005878, sub_005648 + 0x230
+    .set .Lloc_00587c, sub_005648 + 0x234
+    .set .Lloc_005880, sub_005648 + 0x238
+    .set .Ldata_005884, sub_005648 + 0x23c
+    .set .Lloc_005894, sub_005648 + 0x24c
+    .set .Lloc_005898, sub_005648 + 0x250
+    .set .Lloc_00589c, sub_005648 + 0x254
+    .set .Lloc_0058a0, sub_005648 + 0x258
+    .set .Ldata_0058a4, sub_005648 + 0x25c
+    .set .Lloc_0058c0, sub_005648 + 0x278
+    .set .Lloc_0058c4, sub_005648 + 0x27c
+    .set .Lloc_0058c8, sub_005648 + 0x280
+    .set .Lloc_0058cc, sub_005648 + 0x284
+    .set .Ldata_0058d0, sub_005648 + 0x288
+    .set .Lloc_005904, sub_005648 + 0x2bc
+#else
     ldr r0, .Lloc_005874
     vldr s0, .Lliteral_00586c
     push {r4, lr}
@@ -8858,9 +9244,41 @@ sub_005648:
 .Lloc_005904:
     .fill 0x4, 1, 0x00
 
+#endif
+
 @ File offset 0x5908.
 .type sub_005908, %function
 sub_005908:
+#ifdef CRO_USE_CPP
+    cpp_body join_festa_beacon_initialize_scenegraph_at_005908, 0x2c0
+    .set .Lloc_00596c, sub_005908 + 0x64
+    .set .Lloc_00599c, sub_005908 + 0x94
+    .set .Lloc_0059c4, sub_005908 + 0xbc
+    .set .Lloc_005a18, sub_005908 + 0x110
+    .set .Lloc_005a48, sub_005908 + 0x140
+    .set .Lloc_005a70, sub_005908 + 0x168
+    .set .Lloc_005ac4, sub_005908 + 0x1bc
+    .set .Lloc_005af4, sub_005908 + 0x1ec
+    .set .Lloc_005b24, sub_005908 + 0x21c
+    .set .Lliteral_005b2c, sub_005908 + 0x224
+    .set .Lliteral_005b30, sub_005908 + 0x228
+    .set .Lloc_005b34, sub_005908 + 0x22c
+    .set .Lloc_005b38, sub_005908 + 0x230
+    .set .Lloc_005b3c, sub_005908 + 0x234
+    .set .Lloc_005b40, sub_005908 + 0x238
+    .set .Ldata_005b44, sub_005908 + 0x23c
+    .set .Lloc_005b54, sub_005908 + 0x24c
+    .set .Lloc_005b58, sub_005908 + 0x250
+    .set .Lloc_005b5c, sub_005908 + 0x254
+    .set .Lloc_005b60, sub_005908 + 0x258
+    .set .Ldata_005b64, sub_005908 + 0x25c
+    .set .Lloc_005b80, sub_005908 + 0x278
+    .set .Lloc_005b84, sub_005908 + 0x27c
+    .set .Lloc_005b88, sub_005908 + 0x280
+    .set .Lloc_005b8c, sub_005908 + 0x284
+    .set .Ldata_005b90, sub_005908 + 0x288
+    .set .Lloc_005bc4, sub_005908 + 0x2bc
+#else
     ldr r0, .Lloc_005b34
     vldr s0, .Lliteral_005b2c
     push {r4, lr}
@@ -9111,6 +9529,8 @@ sub_005908:
 @ File offset 0x5bc4.
 .Lloc_005bc4:
     .fill 0x4, 1, 0x00
+
+#endif
 
 @ File offset 0x5bc8.
 #include "control_object.inc"
