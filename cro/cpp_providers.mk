@@ -95,10 +95,6 @@ $(eval $(call register_cpp,Battle,battle,armcc, \
     battle_set_byte_10_at_05fb08 \
     battle_test_word_e30_at_05fb14 \
     battle_get_halfword_244_at_05fbf4 \
-    battle_return_2_at_06a228 \
-    battle_return_3_at_06a230 \
-    battle_get_word_224_at_06a238 \
-    battle_get_word_228_at_06a240 \
     battle_test_word_14_at_070c58 \
     battle_clear_fields_at_074f10 \
     battle_test_word_30c_at_075530 \
@@ -162,13 +158,6 @@ $(eval $(call register_cpp,Battle,battle,armcc, \
     battle_get_indirect_word_330_via_c_at_0ddbf0 \
     battle_get_halfword_1fec_at_0ddc60 \
     battle_get_signed_byte_1fee_at_0ddc80 \
-    battle_return_17c_at_0ddcc0 \
-    battle_return_1a8_at_0ddcc8 \
-    battle_return_190_at_0ddcd0 \
-    battle_return_168_at_0ddcd8 \
-    battle_return_150_at_0ddce0 \
-    battle_return_1dc_at_0ddce8 \
-    battle_return_minus_1_at_0ddcf0 \
     battle_get_signed_byte_38_at_0ddcf8 \
     battle_get_signed_byte_ba_at_0ddd20 \
     battle_get_word_0_at_0dde68 \
@@ -2631,3 +2620,19 @@ $(eval $(call register_cpp,Battle,battle_predicates_armcc,armcc, \
 $(eval $(call register_cpp,Battle,battle_local_entries_armcc,armcc, \
     battle_return_input_at_0afc88))
 
+
+# Battle routines with recovered call arguments.
+
+$(eval $(call register_cpp,Battle,battle_conditions_armcc,armcc, \
+    battle_indirect_dispatch_at_0a8f14_uint32))
+
+
+$(eval $(call register_cpp,Battle,battle_stage_bounds_armcc,armcc, \
+    battle_clear_stage_increases_at_08c520 \
+    battle_clear_stage_decreases_at_08c5a8))
+
+$(eval $(call register_cpp,Battle,battle_vector_setters_armcc,armcc, \
+    battle_set_component_at_0dcba0 \
+    battle_fill_vector_at_0dcca4 \
+    battle_set_component_at_0dcd4c \
+    battle_fill_vector_at_0dcda8))

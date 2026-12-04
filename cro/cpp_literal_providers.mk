@@ -1688,3 +1688,26 @@ $(eval $(call register_cpp_literal,Battle,battle_local_entries_armcc,armcc, \
 $(eval $(call register_cpp_literal,Battle,battle_import_calls_armcc,armcc, \
     battle_call_sequence_at_0a2074_uint32))
 
+
+# Battle routines with recovered call arguments.
+
+$(eval $(call register_cpp_literal,Battle,battle_conditions_armcc,armcc, \
+    battle_indirect_dispatch_at_02a97c_uint32 \
+    battle_call_sequence_at_0aa2f4_uint32))
+
+
+$(eval $(call register_cpp_literal,Battle,battle_packed_slots_armcc,armcc,battle_append_packed_slot_at_01e388))
+
+$(eval $(call register_cpp_literal,Battle,battle_slot_selection_armcc,armcc, \
+    battle_select_slot_at_06a1f4 \
+    battle_read_selected_slot_at_0769b0))
+
+$(eval $(call register_cpp_literal,Battle,battle_stage_updates_armcc,armcc, \
+    battle_set_stage_at_08dd6c \
+    battle_lower_stage_at_08de04))
+
+$(eval $(call register_cpp_literal,Battle,battle_stage_updates_armcc,armcc, \
+    battle_raise_stage_at_08ef64))
+
+$(eval $(call register_cpp_literal,Battle,battle_slot_selection_armcc,armcc, \
+    battle_select_value_at_0ddc98))

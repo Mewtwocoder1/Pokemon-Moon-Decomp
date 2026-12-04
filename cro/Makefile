@@ -97,6 +97,11 @@ $(VERIFY_MODULES): verify-%: $(BUILD_DIR)/%.cro
 	cmp -- "$(ROMFS)/$*.cro" "$<"
 	@printf '%s: %s bytes match\n' "$*" "$$(wc -c < "$<")"
 
+.PHONY: verify-Battle-switches
+verify-Battle: verify-Battle-switches
+verify-Battle-switches: $(BUILD_DIR)/Battle.cro
+	$(PYTHON) verify_switch_cases.py "$<" cpp_literal_sites.tsv
+
 $(VERIFY_ASSEMBLY_MODULES): verify-assembly-%: $(BUILD_DIR)/assembly/%.cro
 	cmp -- "$(ROMFS)/$*.cro" "$<"
 	@printf '%s (assembly): %s bytes match\n' "$*" "$$(wc -c < "$<")"

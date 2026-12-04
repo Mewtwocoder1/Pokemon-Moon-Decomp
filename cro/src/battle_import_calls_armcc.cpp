@@ -1,8 +1,7 @@
 #include "leaf_fields.hpp"
-#include <math.h>
 
 // Unattributed call signatures describe the ARM argument words.
-extern "C" uint32_t cro_target_Battle_two_000718(uint32_t, uint32_t);
+extern "C" void cro_target_Battle_two_000718(void *view, uint32_t display);
 extern "C" uint32_t cro_target_Battle_four_000188(uint32_t, uint32_t, uint32_t, uint32_t);
 extern "C" uint32_t cro_target_Battle_one_000d90(uint32_t);
 extern "C" uint32_t cro_target_Battle_three_0004c0(uint32_t, uint32_t, uint32_t);
@@ -11,155 +10,79 @@ extern "C" uint32_t cro_target_Battle_one_001448(uint32_t);
 extern "C" uint32_t cro_target_Battle_one_001450(uint32_t);
 extern "C" uint32_t cro_target_Battle_one_001460(uint32_t);
 
-// CRO file offset 0x30858.
-extern "C" uint32_t battle_bound_reference_at_030858_uint32(uint32_t word_0, uint32_t word_1)
+// The UIView::DrawTree import takes the original display word.
+template<unsigned ViewOffset>
+static inline void draw_view_for_display(const void *state, uint32_t display)
 {
-    if ((static_cast<uint32_t>(word_1) & 0xffu) == 2u) {
-        uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x28);
-        if (loaded_3 != 0u) {
-            return cro_target_Battle_two_000718(loaded_3, word_1);
-        } else {
-            return loaded_3;
-        }
-    } else {
-        return word_0;
+    if (static_cast<uint8_t>(display) == 2) {
+        void *view = cro::field<void *>(state, ViewOffset);
+        if (view)
+            cro_target_Battle_two_000718(view, display);
     }
+}
+
+// CRO file offset 0x30858.
+extern "C" void battle_draw_view_at_030858(const void *state, uint32_t display)
+{
+    draw_view_for_display<0x28>(state, display);
 }
 
 // CRO file offset 0x44758.
-extern "C" uint32_t battle_bound_reference_at_044758_uint32(uint32_t word_0, uint32_t word_1)
+extern "C" void battle_draw_view_at_044758(const void *state, uint32_t display)
 {
-    if ((static_cast<uint32_t>(word_1) & 0xffu) == 2u) {
-        uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x28);
-        if (loaded_3 != 0u) {
-            return cro_target_Battle_two_000718(loaded_3, word_1);
-        } else {
-            return loaded_3;
-        }
-    } else {
-        return word_0;
-    }
+    draw_view_for_display<0x28>(state, display);
 }
 
 // CRO file offset 0x49400.
-extern "C" uint32_t battle_bound_reference_at_049400_uint32(uint32_t word_0, uint32_t word_1)
+extern "C" void battle_draw_view_at_049400(const void *state, uint32_t display)
 {
-    if ((static_cast<uint32_t>(word_1) & 0xffu) == 2u) {
-        uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x28);
-        if (loaded_3 != 0u) {
-            return cro_target_Battle_two_000718(loaded_3, word_1);
-        } else {
-            return loaded_3;
-        }
-    } else {
-        return word_0;
-    }
+    draw_view_for_display<0x28>(state, display);
 }
 
 // CRO file offset 0x4b220.
-extern "C" uint32_t battle_bound_reference_at_04b220_uint32(uint32_t word_0, uint32_t word_1)
+extern "C" void battle_draw_view_at_04b220(const void *state, uint32_t display)
 {
-    if ((static_cast<uint32_t>(word_1) & 0xffu) == 2u) {
-        uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x24);
-        if (loaded_3 != 0u) {
-            uint32_t loaded_6 = cro::field<uint32_t>(reinterpret_cast<const void *>(loaded_3), 0x84);
-            return cro_target_Battle_two_000718(loaded_6, word_1);
-        } else {
-            return loaded_3;
-        }
-    } else {
-        return word_0;
+    if (static_cast<uint8_t>(display) == 2) {
+        void *owner = cro::field<void *>(state, 0x24);
+        if (owner)
+            cro_target_Battle_two_000718(cro::field<void *>(owner, 0x84), display);
     }
 }
 
 // CRO file offset 0x4fc7c.
-extern "C" uint32_t battle_bound_reference_at_04fc7c_uint32(uint32_t word_0, uint32_t word_1)
+extern "C" void battle_draw_view_at_04fc7c(const void *state, uint32_t display)
 {
-    if ((static_cast<uint32_t>(word_1) & 0xffu) == 2u) {
-        uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x34);
-        if (loaded_3 != 0u) {
-            return cro_target_Battle_two_000718(loaded_3, word_1);
-        } else {
-            return loaded_3;
-        }
-    } else {
-        return word_0;
-    }
+    draw_view_for_display<0x34>(state, display);
 }
 
 // CRO file offset 0x51aa8.
-extern "C" uint32_t battle_bound_reference_at_051aa8_uint32(uint32_t word_0, uint32_t word_1)
+extern "C" void battle_draw_view_at_051aa8(const void *state, uint32_t display)
 {
-    if ((static_cast<uint32_t>(word_1) & 0xffu) == 2u) {
-        uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x28);
-        if (loaded_3 != 0u) {
-            return cro_target_Battle_two_000718(loaded_3, word_1);
-        } else {
-            return loaded_3;
-        }
-    } else {
-        return word_0;
-    }
+    draw_view_for_display<0x28>(state, display);
 }
 
 // CRO file offset 0x527e0.
-extern "C" uint32_t battle_bound_reference_at_0527e0_uint32(uint32_t word_0, uint32_t word_1)
+extern "C" void battle_draw_view_at_0527e0(const void *state, uint32_t display)
 {
-    if ((static_cast<uint32_t>(word_1) & 0xffu) == 2u) {
-        uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x30);
-        if (loaded_3 != 0u) {
-            return cro_target_Battle_two_000718(loaded_3, word_1);
-        } else {
-            return loaded_3;
-        }
-    } else {
-        return word_0;
-    }
+    draw_view_for_display<0x30>(state, display);
 }
 
 // CRO file offset 0x52dd8.
-extern "C" uint32_t battle_bound_reference_at_052dd8_uint32(uint32_t word_0, uint32_t word_1)
+extern "C" void battle_draw_view_at_052dd8(const void *state, uint32_t display)
 {
-    if ((static_cast<uint32_t>(word_1) & 0xffu) == 2u) {
-        uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x38);
-        if (loaded_3 != 0u) {
-            return cro_target_Battle_two_000718(loaded_3, word_1);
-        } else {
-            return loaded_3;
-        }
-    } else {
-        return word_0;
-    }
+    draw_view_for_display<0x38>(state, display);
 }
 
 // CRO file offset 0x559f8.
-extern "C" uint32_t battle_bound_reference_at_0559f8_uint32(uint32_t word_0, uint32_t word_1)
+extern "C" void battle_draw_view_at_0559f8(const void *state, uint32_t display)
 {
-    if ((static_cast<uint32_t>(word_1) & 0xffu) == 2u) {
-        uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x28);
-        if (loaded_3 != 0u) {
-            return cro_target_Battle_two_000718(loaded_3, word_1);
-        } else {
-            return loaded_3;
-        }
-    } else {
-        return word_0;
-    }
+    draw_view_for_display<0x28>(state, display);
 }
 
 // CRO file offset 0x5a908.
-extern "C" uint32_t battle_bound_reference_at_05a908_uint32(uint32_t word_0, uint32_t word_1)
+extern "C" void battle_draw_view_at_05a908(const void *state, uint32_t display)
 {
-    if ((static_cast<uint32_t>(word_1) & 0xffu) == 2u) {
-        uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x28);
-        if (loaded_3 != 0u) {
-            return cro_target_Battle_two_000718(loaded_3, word_1);
-        } else {
-            return loaded_3;
-        }
-    } else {
-        return word_0;
-    }
+    draw_view_for_display<0x28>(state, display);
 }
 
 // CRO file offset 0x9b284.

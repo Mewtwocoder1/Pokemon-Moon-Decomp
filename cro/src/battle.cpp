@@ -418,30 +418,6 @@ extern "C" uint32_t battle_get_halfword_244_at_05fbf4(const void *object)
     return cro::field<uint16_t>(object, 0x244);
 }
 
-// CRO file offset 0x6a228.
-extern "C" uint32_t battle_return_2_at_06a228()
-{
-    return 2;
-}
-
-// CRO file offset 0x6a230.
-extern "C" uint32_t battle_return_3_at_06a230()
-{
-    return 3;
-}
-
-// CRO file offset 0x6a238.
-extern "C" uint32_t battle_get_word_224_at_06a238(const void *object)
-{
-    return cro::field<uint32_t>(object, 0x224);
-}
-
-// CRO file offset 0x6a240.
-extern "C" uint32_t battle_get_word_228_at_06a240(const void *object)
-{
-    return cro::field<uint32_t>(object, 0x228);
-}
-
 // CRO file offset 0x70c58.
 extern "C" uint32_t battle_test_word_14_at_070c58(const void *object)
 {
@@ -854,48 +830,6 @@ extern "C" uint32_t battle_get_halfword_1fec_at_0ddc60(const void *object)
 extern "C" int32_t battle_get_signed_byte_1fee_at_0ddc80(const void *object)
 {
     return cro::field<int8_t>(object, 0x1fee);
-}
-
-// CRO file offset 0xddcc0.
-extern "C" uint32_t battle_return_17c_at_0ddcc0()
-{
-    return 0x17c;
-}
-
-// CRO file offset 0xddcc8.
-extern "C" uint32_t battle_return_1a8_at_0ddcc8()
-{
-    return 0x1a8;
-}
-
-// CRO file offset 0xddcd0.
-extern "C" uint32_t battle_return_190_at_0ddcd0()
-{
-    return 0x190;
-}
-
-// CRO file offset 0xddcd8.
-extern "C" uint32_t battle_return_168_at_0ddcd8()
-{
-    return 0x168;
-}
-
-// CRO file offset 0xddce0.
-extern "C" uint32_t battle_return_150_at_0ddce0()
-{
-    return 0x150;
-}
-
-// CRO file offset 0xddce8.
-extern "C" uint32_t battle_return_1dc_at_0ddce8()
-{
-    return 0x1dc;
-}
-
-// CRO file offset 0xddcf0.
-extern "C" int32_t battle_return_minus_1_at_0ddcf0()
-{
-    return -1;
 }
 
 // CRO file offset 0xddcf8.

@@ -120,15 +120,33 @@ def pack_kisekae_lookup(function, image, relocations):
     return image
 
 
-def pack_relative_branches(image, relocations, module, start, size, loader_slots=()):
+def pack_relative_branches(image, relocations, module, start, size, loader_slots=(),
+                           switch_cases=(), switch_base=None):
     if len(image) != size or not relocations or start % 4:
         raise ValueError("C++ function body differs from its recorded extent")
 
+    # The CRO loader fills each jump-table word. Check the ELF target before
+    # clearing its addend, since all case destinations look identical on disk.
+    cases = dict(switch_cases)
+    if cases and (switch_base is None or switch_base % 4 or not 0 <= switch_base < size):
+        raise ValueError("missing or invalid switch base in compiler section")
+    if cases.keys() & set(loader_slots):
+        raise ValueError("switch cases overlap other loader literals")
+    bound_cases = set()
     bound_slots = set()
     for offset, (kind, symbol) in relocations.items():
         if offset % 4 or not 0 <= offset <= len(image) - 4:
             raise ValueError(f"unexpected relocation location {offset:#x} ({symbol})")
         word, = struct.unpack_from("<I", image, offset)
+        if offset in cases:
+            target = cases[offset]
+            if (kind != "R_ARM_ABS32" or symbol != "__switch$$" or target % 4
+                    or not 0 <= target < size or target in cases
+                    or (switch_base + word) & 0xffffffff != target):
+                raise ValueError(f"unexpected compiler switch destination at {start + offset:#x}")
+            struct.pack_into("<I", image, offset, 0)
+            bound_cases.add(offset)
+            continue
         if kind == "R_ARM_ABS32":
             if (offset not in loader_slots or word != 0
                     or symbol != f"cro_address_{module}_{start + offset:06x}"):
@@ -150,9 +168,22 @@ def pack_relative_branches(image, relocations, module, start, size, loader_slots
             raise ValueError(f"ARM branch at {start + offset:#x} cannot reach {destination:#x}")
         struct.pack_into("<I", image, offset, (word & 0xff000000) | ((distance // 4) & 0xffffff))
 
+    if bound_cases != cases.keys():
+        raise ValueError("missing compiler switch relocation")
     if bound_slots != set(loader_slots):
         raise ValueError("compiled C++ did not provide every expected CRO loader literal")
     return image
+
+
+def parse_switch_cases(entries):
+    cases = []
+    for entry in (entries or "").split(","):
+        if entry:
+            slot, target = entry.split(":")
+            cases.append((int(slot, 0), int(target, 0)))
+    if len(dict(cases)) != len(cases):
+        raise ValueError("duplicate switch case slot")
+    return cases
 
 
 def read_branch_site(path, function):
@@ -163,8 +194,9 @@ def read_branch_site(path, function):
         raise ValueError(f"expected one branch placement for {function}")
     row = matches[0]
     slots = tuple(int(slot, 0) for slot in row.get("loader_slots", "").split(",") if slot)
+    cases = parse_switch_cases(row.get("switch_cases"))
     return (
-        (row["module"], int(row["file_offset"], 0), int(row["size"], 0), slots),
+        (row["module"], int(row["file_offset"], 0), int(row["size"], 0), slots, cases),
         row.get("fallthrough") == "1",
     )
 
@@ -216,7 +248,17 @@ def main():
     section = extract(args.prefix, args.object, args.section_prefix + args.function)
     if args.sites is not None:
         site, fallthrough = read_branch_site(args.sites, args.function)
-        image = pack_relative_branches(*section, *site)
+        switch_base = None
+        if site[-1]:
+            name = args.section_prefix + args.function
+            symbols = subprocess.run([args.prefix + "objdump", "-t", "-j", name, str(args.object)],
+                                     check=True, capture_output=True, text=True)
+            bases = re.findall(r"^([0-9a-f]+)\s+\S+\s+F\s+" + re.escape(name)
+                               + r"\s+[0-9a-f]+\s+__switch\$\$$", symbols.stdout, re.M)
+            if len(bases) != 1:
+                raise ValueError(f"expected one switch base in {name}")
+            switch_base = int(bases[0], 16)
+        image = pack_relative_branches(*section, *site, switch_base=switch_base)
         if fallthrough:
             if args.legacy_noop is None:
                 parser.error("tail-branch relaxation requires --legacy-noop")

@@ -121,7 +121,6 @@ $(eval $(call register_cpp_branch,Battle,battle_branches_armcc,armcc, \
     battle_forward_loaded_at_08a280 \
     battle_forward_at_08b5cc \
     battle_forward_loaded_at_08bbec \
-    battle_forward_arguments_at_08ddec \
     battle_forward_loaded_at_090850 \
     battle_forward_loaded_at_0911a0 \
     battle_release_result_at_09a65c \
@@ -4477,16 +4476,26 @@ $(eval $(call register_cpp_branch,Battle,battle_local_entries_armcc,armcc, \
 # Battle routines with recovered call arguments.
 
 $(eval $(call register_cpp_branch,Battle,battle_import_calls_armcc,armcc, \
-    battle_bound_reference_at_030858_uint32 \
-    battle_bound_reference_at_044758_uint32 \
-    battle_bound_reference_at_049400_uint32 \
-    battle_bound_reference_at_04b220_uint32 \
-    battle_bound_reference_at_04fc7c_uint32 \
-    battle_bound_reference_at_051aa8_uint32 \
-    battle_bound_reference_at_0527e0_uint32 \
-    battle_bound_reference_at_052dd8_uint32 \
-    battle_bound_reference_at_0559f8_uint32 \
-    battle_bound_reference_at_05a908_uint32 \
+    battle_draw_view_at_030858 \
+    battle_draw_view_at_044758 \
+    battle_draw_view_at_049400 \
+    battle_draw_view_at_04b220 \
+    battle_draw_view_at_04fc7c \
+    battle_draw_view_at_051aa8 \
+    battle_draw_view_at_0527e0 \
+    battle_draw_view_at_052dd8 \
+    battle_draw_view_at_0559f8 \
+    battle_draw_view_at_05a908 \
     battle_call_sequence_at_09b284_uint32 \
     battle_call_and_return_at_09f648_uint32))
+
+
+# Battle routines with recovered call arguments.
+
+$(eval $(call register_cpp_branch,Battle,battle_conditions_armcc,armcc, \
+    battle_call_and_return_at_05fbc4_uint32 \
+    battle_call_and_return_at_08a034_uint32 \
+    battle_call_and_return_at_08ebd8_uint32 \
+    battle_call_and_return_at_0916f0_uint32 \
+    battle_call_sequence_at_0a6268_uint32))
 

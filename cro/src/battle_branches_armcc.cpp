@@ -759,12 +759,6 @@ extern "C" uint32_t battle_forward_loaded_at_08bbec(uint32_t first, uint32_t sec
     return cro_target_Battle_words_0018c0(cro::field<uint32_t>(reinterpret_cast<const void *>(first), 0), second, third, fourth);
 }
 
-// CRO file offset 0x8ddec.
-extern "C" uint32_t battle_forward_arguments_at_08ddec(uint32_t, uint32_t, uint32_t, uint32_t)
-{
-    return cro_target_Battle_words_000188(0x0u, 0x0u, 0x0u, 0x0u);
-}
-
 // CRO file offset 0x90850.
 extern "C" uint32_t battle_forward_loaded_at_090850(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
