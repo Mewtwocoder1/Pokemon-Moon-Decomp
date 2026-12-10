@@ -1,5 +1,20 @@
 #include "leaf_fields.hpp"
 
+extern "C" void cro_target_Battle_initialize_01294c(void *);
+extern "C" void cro_target_Battle_dispose_061f80(void *);
+
+// CRO file offset 0x12948.
+extern "C" void battle_enter_state_initialization_at_012948(void *state)
+{
+    cro_target_Battle_initialize_01294c(state);
+}
+
+// CRO file offset 0x61f7c.
+extern "C" void battle_enter_scene_disposal_at_061f7c(void *scene)
+{
+    cro_target_Battle_dispose_061f80(scene);
+}
+
 // Unattributed call signatures describe the ARM argument words.
 extern "C" uint32_t cro_target_Battle_four_050170(uint32_t, uint32_t, uint32_t, uint32_t);
 extern "C" uint32_t cro_target_Battle_four_055e04(uint32_t, uint32_t, uint32_t, uint32_t);

@@ -11,7 +11,8 @@ PYTHON ?= python3
 CRO_CXX_FLAGS := -std=c++11 -O2 -march=armv6k -marm -mlittle-endian -mfpu=vfp -mfloat-abi=hard \
                  -ffreestanding -fno-ipa-icf -fno-exceptions -fno-rtti -fno-unwind-tables \
                  -fno-asynchronous-unwind-tables -ffunction-sections
-CRO_ARMCC_CXX_FLAGS := --gnu --cpu=MPCore --arm --fpmode=fast --apcs=/interwork \
+CRO_ARMCC_CPU := MPCore
+CRO_ARMCC_CXX_FLAGS = --gnu --cpu=$(CRO_ARMCC_CPU) --arm --fpmode=fast --apcs=/interwork \
                        -O3 -Otime --split_sections --data_reorder --signed_chars --wchar16 \
                        --multibyte_chars --no_allow_fpreg_for_nonfpdata \
                        --cpp --no_rtti --no_rtti_data --no_exceptions
@@ -111,6 +112,10 @@ inventory:
 
 routine-census:
 	@$(PYTHON) routine_census.py asm $(CPP_ONLY_MODULES)
+
+.PHONY: battle-assembly-coverage
+battle-assembly-coverage: $(BUILD_DIR)/assembly/Battle.o $(BUILD_DIR)/Battle.o
+	@$(PYTHON) assembly_coverage.py "$(ARM_PREFIX)readelf" $(foreach file,$^,"$(file)")
 
 inspect:
 	@$(PYTHON) cro_metadata.py --romfs "$(ROMFS)" inspect "$(MODULE)"

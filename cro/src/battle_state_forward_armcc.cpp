@@ -1,5 +1,6 @@
 extern "C" unsigned cro_address_Battle_035a54;
 extern "C" unsigned cro_address_Battle_0369bc;
+extern "C" unsigned cro_address_Battle_036b0c;
 extern "C" unsigned cro_address_Battle_038384;
 extern "C" unsigned cro_address_Battle_039250;
 extern "C" unsigned cro_address_Battle_03a478;
@@ -52,6 +53,12 @@ extern "C" unsigned battle_set_state_at_0369a0()
 {
     set_battle_state<cro_address_Battle_0369bc>(0xa95);
     return 1;
+}
+
+// CRO file offset 0x36af4.
+extern "C" void battle_set_state_at_036af4()
+{
+    set_battle_state<cro_address_Battle_036b0c>(2704);
 }
 
 extern "C" unsigned battle_set_state_at_038368()

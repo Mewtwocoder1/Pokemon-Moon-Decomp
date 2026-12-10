@@ -87,3 +87,16 @@ $(eval $(call register_cpp_shared_literals,Battle,battle_state_forward_armcc,arm
     battle_set_state_and_forward_at_08e1a8 \
     battle_set_state_and_forward_at_08fc78 \
     battle_set_state_and_forward_at_0900b4))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_parameters_armcc,armcc, \
+    battle_set_parameters_at_037434 \
+    battle_set_parameters_at_037450 \
+    battle_set_parameters_at_03746c \
+    battle_set_parameters_at_0374a4 \
+    battle_set_parameters_at_0374c0 \
+    battle_set_parameters_at_0374dc \
+    battle_set_parameters_at_0374f8))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_small_objects_armcc,armcc, \
+    battle_initialize_command_at_05e8d8 \
+    battle_initialize_command_at_05e920))

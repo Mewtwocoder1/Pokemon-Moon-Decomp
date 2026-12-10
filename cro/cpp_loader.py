@@ -157,8 +157,15 @@ def pack_relative_branches(image, relocations, module, start, size, loader_slots
         target = re.fullmatch(rf"cro_target_{re.escape(module)}_[a-z]+_([0-9a-f]{{6}})", symbol)
         if target is None:
             raise ValueError(f"unexpected branch target at {offset:#x} ({symbol})")
-        opcode = {"R_ARM_CALL": 0x0bfffffe, "R_ARM_JUMP24": 0x0afffffe}.get(kind)
-        if word >> 28 == 0xf or (word & 0x0fffffff) != opcode:
+        condition = word >> 28
+        opcode = word & 0x0fffffff
+        # ARMCC uses the jump relocation for conditional branches with link.
+        # The original condition and link bit are both preserved when packing.
+        call = kind == "R_ARM_CALL" and opcode == 0x0bfffffe
+        jump = kind == "R_ARM_JUMP24" and (
+            opcode == 0x0afffffe or (condition < 0xe and opcode == 0x0bfffffe)
+        )
+        if condition == 0xf or not (call or jump):
             raise ValueError(f"unexpected ARM branch relocation at {offset:#x} ({kind})")
 
         destination = int(target[1], 16)

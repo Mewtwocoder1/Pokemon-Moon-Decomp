@@ -4,6 +4,27 @@
 extern "C" uint32_t cro_target_Battle_fourfpone_072bbc(uint32_t, uint32_t, uint32_t, uint32_t, float);
 extern "C" uint32_t cro_target_Battle_four_077070(uint32_t, uint32_t, uint32_t, uint32_t);
 extern "C" uint32_t cro_target_Battle_onefpone_000928(uint32_t, float);
+extern "C" void cro_target_Battle_volume_001770(float, unsigned);
+
+namespace {
+
+struct AudioFade {
+    uint8_t reserved[12];
+    float volume;
+    uint8_t reserved_flag;
+    uint8_t active;
+};
+
+} // namespace
+
+// CRO file offset 0xdbbd8.
+extern "C" void battle_reset_bgm_fade_at_0dbbd8(AudioFade *fade)
+{
+    fade->active = 0;
+    const float volume = 1.0f;
+    cro_target_Battle_volume_001770(volume, 30);
+    fade->volume = volume;
+}
 
 // CRO file offset 0x3e46c.
 extern "C" uint32_t battle_vfp_call_and_return_at_03e46c_uint32(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)

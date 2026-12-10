@@ -1,3 +1,5 @@
+#include "leaf_fields.hpp"
+
 struct BattleSlotChoiceBlock { float lanes[8]; };
 extern "C" const BattleSlotChoiceBlock cro_address_Battle_06a650;
 extern "C" unsigned cro_target_Battle_record_066454(const void *, BattleSlotChoiceBlock *, int, unsigned);
@@ -53,4 +55,118 @@ extern "C" unsigned battle_submit_local_record_at_06a6b4(const signed char *stat
     BattleSlotChoiceBlock record;
     copy_record(record, cro_address_Battle_06a6e0);
     return cro_target_Battle_record_066454(state, &record, state[164], 4);
+}
+
+struct ChoiceModeValues {
+    unsigned mode_two;
+    unsigned other_modes;
+    unsigned slot_id;
+};
+
+extern "C" const ChoiceModeValues cro_address_Battle_06a2e4[];
+extern "C" unsigned cro_target_Battle_mode_06e924(void *);
+
+// CRO file offset 0x6a250.
+extern "C" unsigned battle_lookup_choice_mode_value_at_06a250(void *context, unsigned id)
+{
+    static const unsigned slot_ids[] = {0, 1, 3, 2};
+    void *child = cro::field<void *>(context, 28);
+    unsigned mode = cro_target_Battle_mode_06e924(cro::field<void *>(child, 16));
+    const ChoiceModeValues *values = cro_address_Battle_06a2e4;
+    if (mode == 2) {
+#pragma unroll(4)
+        for (unsigned i = 0; i < 4; ++i)
+            if (id == slot_ids[i])
+                return static_cast<unsigned char>(values[i].mode_two);
+    } else {
+#pragma unroll(4)
+        for (unsigned i = 0; i < 4; ++i)
+            if (id == slot_ids[i])
+                return static_cast<unsigned char>(values[i].other_modes);
+    }
+    return 0;
+}
+
+struct BattleChoiceSlot {
+    unsigned char reserved_00[17];
+    unsigned char present;
+    unsigned char reserved_12[6];
+    unsigned char active;
+    unsigned char reserved_19[3];
+    unsigned value;
+    unsigned char reserved_20[16];
+};
+
+struct BattleChoiceState {
+    unsigned char reserved_00[32];
+    unsigned char selected;
+    unsigned char reserved_21[15];
+    BattleChoiceSlot slots[4];
+};
+
+extern "C" int cro_target_Battle_select_06a51c(void *, int, BattleChoiceState *);
+
+template <bool SelectPresent>
+static __forceinline void refresh_slot(BattleChoiceSlot &slot)
+{
+    if (!slot.present) {
+        slot.active = SelectPresent ? 0 : 1;
+        if (SelectPresent)
+            slot.value = 255;
+    } else {
+        slot.active = SelectPresent ? 1 : 0;
+        if (!SelectPresent)
+            slot.value = 255;
+    }
+}
+
+// CRO file offset 0x6a3c0.
+extern "C" void battle_refresh_absent_choice_slots_at_06a3c0(
+    void *context, BattleChoiceState *state, int selection)
+{
+    refresh_slot<false>(state->slots[0]);
+    refresh_slot<false>(state->slots[1]);
+    refresh_slot<false>(state->slots[2]);
+    refresh_slot<false>(state->slots[3]);
+    int slot = 0;
+    if (selection != -1)
+        slot = static_cast<signed char>(selection);
+    state->selected = cro_target_Battle_select_06a51c(context, slot, state);
+}
+
+// CRO file offset 0x6a444.
+extern "C" void battle_collect_present_choice_slots_at_06a444(
+    void *context, BattleChoiceState *state, int selection)
+{
+    unsigned count = 0;
+#pragma unroll(4)
+    for (unsigned i = 0; i < 4; ++i) {
+        if (!state->slots[i].present) {
+            state->slots[i].active = 0;
+            state->slots[i].value = 255;
+        } else {
+            state->slots[i].active = 1;
+            state->slots[i].value = 0;
+            // The packed list of present slot IDs starts at state offset 228.
+            reinterpret_cast<unsigned char *>(state)[228 + count++] = i;
+        }
+    }
+    int slot = 2;
+    if (selection != -1)
+        slot = static_cast<signed char>(selection);
+    state->selected = cro_target_Battle_select_06a51c(context, slot, state);
+}
+
+// CRO file offset 0x6a5a0.
+extern "C" void battle_refresh_choice_slots_at_06a5a0(
+    void *context, BattleChoiceState *state, int selection)
+{
+    refresh_slot<true>(state->slots[0]);
+    refresh_slot<true>(state->slots[1]);
+    refresh_slot<true>(state->slots[2]);
+    refresh_slot<true>(state->slots[3]);
+    int slot = 2;
+    if (selection != -1)
+        slot = static_cast<signed char>(selection);
+    state->selected = cro_target_Battle_select_06a51c(context, slot, state);
 }

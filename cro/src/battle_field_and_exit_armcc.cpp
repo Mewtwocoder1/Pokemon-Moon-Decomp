@@ -1,0 +1,177 @@
+typedef unsigned char Byte;
+struct SlotBytes {
+    unsigned count;
+    Byte slots[3];
+};
+struct SlotValue {
+    unsigned value;
+    Byte slot;
+    Byte state;
+    Byte flags;
+};
+
+// CRO file offset 0x2abc4.
+extern "C" void battle_mark_slot_present_at_02abc4(Byte *state, unsigned index)
+{
+    state[2524 + index] = 1;
+}
+
+// CRO file offset 0x3ee28.
+extern "C" int battle_read_indexed_signed_byte_at_03ee28(const signed char *values, unsigned index)
+{
+    return values[index + 49];
+}
+
+// CRO file offset 0x4133c.
+extern "C" unsigned battle_extract_word_flag_at_04133c(unsigned, unsigned packed)
+{
+    return (packed & 0x40000000u) >> 30;
+}
+
+// CRO file offset 0x43860.
+extern "C" bool battle_update_flag_if_changed_at_043860(unsigned *state)
+{
+    const unsigned flags = state[6];
+    if (flags & 0x2000000u) {
+        state[6] = flags & ~0x2000000u;
+        return true;
+    }
+    return false;
+}
+
+// CRO file offsets 0x43ba4, 0x43bd4, 0x43c1c, 0x43c2c, 0x43d08, 0x43d18.
+// CRO file offset 0x440fc.
+extern "C" void battle_store_result_pair_at_043ba4(unsigned *status, unsigned *category)
+{
+    *status = 0;
+    *category = 0;
+}
+
+// CRO file offsets 0x43bb4, 0x43bc4, 0x43bfc, 0x43c0c, 0x43c4c, 0x4410c.
+extern "C" void battle_store_result_pair_at_043bb4(unsigned *status, unsigned *category, unsigned code)
+{
+    *status = code;
+    *category = 6;
+}
+
+// CRO file offset 0x43c3c.
+extern "C" void battle_store_result_pair_at_043c3c(unsigned *status, unsigned *category, unsigned code)
+{
+    *status = code;
+    *category = 1;
+}
+
+// CRO file offsets 0x44154, 0x44160.
+extern "C" void battle_store_result_pair_at_044154(unsigned *status, unsigned *category, unsigned code, unsigned kind)
+{
+    *status = code;
+    *category = kind;
+}
+
+// CRO file offset 0x44b90.
+extern "C" bool battle_update_flag_if_changed_at_044b90(unsigned *state)
+{
+    const unsigned flags = state[6];
+    if (!(flags & 0x2000000u)) {
+        state[6] = flags | 0x2000000u;
+        return true;
+    }
+    return false;
+}
+
+// CRO file offset 0x50094.
+extern "C" void battle_mark_record_present_at_050094(Byte *record)
+{
+    if (record)
+        record[8] = 1;
+}
+
+// CRO file offset 0x61ecc.
+extern "C" int battle_return_constant_at_061ecc()
+{
+    return 2;
+}
+
+// CRO file offset 0x80194.
+extern "C" void battle_set_slot_and_increment_at_080194(SlotBytes *state, Byte value)
+{
+    // Preserve the count load and update on either side of the slot store.
+    const unsigned count = state->count;
+    __schedule_barrier();
+    state->slots[0] = value;
+    __schedule_barrier();
+    state->count = count + 1;
+}
+
+// CRO file offset 0x801a8.
+extern "C" void battle_set_slot_and_increment_at_0801a8(SlotBytes *state, Byte value)
+{
+    // Preserve the count load and update on either side of the slot store.
+    const unsigned count = state->count;
+    __schedule_barrier();
+    state->slots[1] = value;
+    __schedule_barrier();
+    state->count = count + 1;
+}
+
+// CRO file offset 0x801bc.
+extern "C" void battle_set_slot_and_increment_at_0801bc(SlotBytes *state, Byte value)
+{
+    // Preserve the count load and update on either side of the slot store.
+    const unsigned count = state->count;
+    __schedule_barrier();
+    state->slots[2] = value;
+    __schedule_barrier();
+    state->count = count + 1;
+}
+
+// CRO file offset 0x86240.
+extern "C" void battle_increment_from_value_at_086240(unsigned *destination, unsigned value)
+{
+    *destination = value + 1;
+}
+
+// CRO file offset 0x89324.
+extern "C" unsigned battle_forward_third_argument_at_089324(unsigned, unsigned, unsigned value)
+{
+    return value;
+}
+
+// CRO file offset 0x8b82c.
+extern "C" void battle_reset_move_value_at_08b82c(unsigned short *state)
+{
+    state[377] = 0;
+}
+
+// CRO file offset 0x8db30.
+extern "C" unsigned battle_upper_halfword_at_08db30(unsigned packed)
+{
+    return packed >> 16;
+}
+
+// CRO file offset 0x9d390.
+extern "C" void battle_initialize_slot_result_at_09d390(SlotValue *result)
+{
+    result->value = 0;
+    result->slot = 255;
+    result->state = 0;
+    result->flags = 0;
+}
+
+// CRO file offset 0xdb9c8.
+extern "C" int battle_background_is_enabled_at_0db9c8(const signed char *state)
+{
+    return state[32];
+}
+
+// CRO file offset 0xdb9d0.
+extern "C" int battle_background_is_visible_at_0db9d0(const signed char *state)
+{
+    return state[33];
+}
+
+// CRO file offset 0xdddd0.
+extern "C" void * battle_advance_storage_at_0dddd0(Byte *storage, unsigned amount)
+{
+    return storage + amount;
+}

@@ -2636,3 +2636,226 @@ $(eval $(call register_cpp,Battle,battle_vector_setters_armcc,armcc, \
     battle_fill_vector_at_0dcca4 \
     battle_set_component_at_0dcd4c \
     battle_fill_vector_at_0dcda8))
+
+$(eval $(call register_cpp,Battle,battle_ranked_fields_armcc,armcc, \
+    battle_adjust_counter_at_08c640))
+
+$(eval $(call register_cpp,Battle,battle_numerics_armcc,armcc, \
+    battle_copy_float_fields_at_049fd8 \
+    battle_initialize_halfwords_at_070aec))
+
+$(eval $(call register_cpp,Battle,battle_state_dispatch_armcc,armcc, \
+    battle_is_subsystem_active_at_06e574))
+
+$(eval $(call register_cpp,Battle,battle_child_ownership_armcc,armcc, \
+    battle_release_child_at_066bc8 \
+    battle_release_child_at_0a9914 \
+    battle_dispatch_once_at_06d254 \
+    battle_read_view_flag_at_0359d4))
+
+$(eval $(call register_cpp,Battle,battle_list_dispatch_armcc,armcc, \
+    battle_list_is_ready_at_0373b0 \
+    battle_list_is_ready_at_0783c4 \
+    battle_update_list_at_078410))
+
+$(eval $(call register_cpp,Battle,battle_small_objects_armcc,armcc, \
+    battle_initialize_command_at_05e8b4 \
+    battle_initialize_command_at_05e8fc \
+    battle_enable_choice_at_0e0c80 \
+    battle_enable_choice_at_0e119c))
+
+$(eval $(call register_cpp,Battle,battle_ring_buffer_armcc,armcc, \
+    battle_append_entry_at_0b40e8 \
+    battle_clear_ring_at_0b413c \
+    battle_find_marked_type_at_0e03a4))
+
+$(eval $(call register_cpp,Battle,battle_interface_callbacks_armcc,armcc, \
+    battle_dispatch_inverted_at_0e0ad4))
+
+$(eval $(call register_cpp,Battle,battle_slot_history_armcc,armcc, \
+    battle_collect_empty_slots_at_0e0178 \
+    battle_count_empty_slots_at_0e0244))
+
+$(eval $(call register_cpp,Battle,battle_resource_cleanup_armcc,armcc, \
+    battle_release_resource_set_at_0f6d24 \
+    battle_release_resource_set_at_0f6efc \
+    battle_release_resource_set_at_0f70d4 \
+    battle_release_resource_set_at_0f72ac))
+
+$(eval $(call register_cpp,Battle,battle_child_accessors_armcc,armcc, \
+    battle_read_child_byte_at_0855a0 \
+    battle_is_child_mode_at_0dd57c \
+    battle_read_child_word_at_0dd590 \
+    battle_read_child_word_at_0dd4e8))
+
+$(eval $(call register_cpp,Battle,battle_guard_targets_armcc,armcc, \
+    battle_get_guarded_byte_at_0dcee0 \
+    battle_get_guarded_word_at_0dcee8 \
+    battle_reset_guarded_fields_at_042edc \
+    battle_copy_slot_value_at_0dfc28))
+
+$(eval $(call register_cpp,Battle,battle_forwarded_actions_armcc,armcc, \
+    battle_return_at_00cb24))
+
+$(eval $(call register_cpp,Battle,battle_dispatch_loops_armcc,armcc, \
+    battle_visit_slots_at_0754b8))
+
+$(eval $(call register_cpp,Battle,battle_button_handlers_armcc,armcc, \
+    battle_store_button_state_at_079550 \
+    battle_set_command_context_at_05e654))
+
+$(eval $(call register_cpp,Battle,battle_event_arguments_armcc,armcc, \
+    battle_clear_event_flag_at_043430 \
+    battle_clear_event_flag_at_04358c))
+
+$(eval $(call register_cpp,Battle,battle_checked_fields_armcc,armcc, \
+    battle_count_move_slots_at_07ab84))
+
+$(eval $(call register_cpp,Battle,battle_untyped_fields_armcc,armcc, \
+    battle_record_configuration_at_0066c4 \
+    battle_null_selection_at_06f214 \
+    battle_get_byte_at_07ff2c \
+    battle_get_halfword_at_080240 \
+    battle_set_value_at_082af8 \
+    battle_return_true_at_08c68c \
+    battle_default_fixed_point_at_0aca0c \
+    battle_half_multiplier_at_0aca14 \
+    battle_one_and_half_multiplier_at_0aca1c \
+    battle_set_second_word_at_0ad1a4 \
+    battle_set_child_word_at_0af904 \
+    battle_set_second_word_at_0b30d4 \
+    battle_set_packed_mode_at_0dc27c \
+    battle_get_child_at_0dcfa4 \
+    battle_get_byte_at_0de394 \
+    battle_get_word_at_0df384 \
+    battle_get_storage_at_0f6b50))
+
+$(eval $(call register_cpp,Battle,battle_message_fields_armcc,armcc, \
+    battle_append_message_argument_at_07d678 \
+    battle_save_queue_extent_at_085184 \
+    battle_next_buffered_command_at_085b68))
+
+$(eval $(call register_cpp,Battle,battle_field_and_exit_armcc,armcc, \
+    battle_advance_storage_at_0dddd0 \
+    battle_extract_word_flag_at_04133c \
+    battle_forward_third_argument_at_089324 \
+    battle_background_is_enabled_at_0db9c8 \
+    battle_background_is_visible_at_0db9d0 \
+    battle_increment_from_value_at_086240 \
+    battle_initialize_slot_result_at_09d390 \
+    battle_mark_record_present_at_050094 \
+    battle_mark_slot_present_at_02abc4 \
+    battle_read_indexed_signed_byte_at_03ee28 \
+    battle_reset_move_value_at_08b82c \
+    battle_return_constant_at_061ecc \
+    battle_set_slot_and_increment_at_080194 \
+    battle_set_slot_and_increment_at_0801a8 \
+    battle_set_slot_and_increment_at_0801bc \
+    battle_store_result_pair_at_043ba4 \
+    battle_store_result_pair_at_043bb4 \
+    battle_store_result_pair_at_043c3c \
+    battle_store_result_pair_at_044154 \
+    battle_update_flag_if_changed_at_043860 \
+    battle_update_flag_if_changed_at_044b90 \
+    battle_upper_halfword_at_08db30))
+
+$(eval $(call register_cpp,Battle,battle_packed_fields_armcc,armcc, \
+    battle_read_command_flag_at_054d4c \
+    battle_read_command_flag_at_05a2d8 \
+    battle_mark_queued_command_at_0755ac \
+    battle_fill_two_words_at_076000 \
+    battle_has_command_code_at_082d14 \
+    battle_fill_word_and_halfword_at_08c068 \
+    battle_read_command_halfword_at_090978 \
+    battle_read_command_flag_at_090994 \
+    battle_set_type_and_slot_at_0909f4 \
+    battle_set_result_pair_at_0d9478))
+
+$(eval $(call register_cpp,Battle,battle_virtual_events_armcc,armcc, \
+    battle_reset_resource_owner_at_040db4 \
+    battle_select_and_apply_at_043264 \
+    battle_check_controller_mode_at_06eb28 \
+    battle_validate_enabled_listener_at_098c60 \
+    battle_forward_listener_event_at_09a8f0 \
+    battle_forward_listener_event_at_09f424 \
+    battle_forward_listener_event_at_0a096c \
+    battle_forward_listener_event_at_0a2674 \
+    battle_forward_listener_event_at_0a3688 \
+    battle_forward_listener_event_at_0a3e20 \
+    battle_forward_listener_event_at_09e1fc))
+
+$(eval $(call register_cpp,Battle,battle_scene_release_armcc,armcc, \
+    battle_release_scene_resources_at_04f090))
+
+$(eval $(call register_cpp,Battle,battle_slot_records_armcc,armcc, \
+    battle_set_queue_prefix_at_0dc234))
+
+$(eval $(call register_cpp,Battle,battle_record_fields_armcc,armcc, \
+    battle_round_fixed_product_at_082d6c \
+    battle_copy_command_record_at_08a178 \
+    battle_increment_bank_counter_at_08b090 \
+    battle_encode_packed_values_at_0aca94))
+
+$(eval $(call register_cpp,Battle,battle_resource_tables_armcc,armcc, \
+    battle_release_extended_owner_at_0f7588))
+
+$(eval $(call register_cpp,Battle,battle_view_dispatch_armcc,armcc, \
+    battle_contains_move_at_0609b8))
+
+$(eval $(call register_cpp,Battle,battle_branch_entries_armcc,armcc, \
+    battle_clear_seven_fields_at_04b954))
+
+$(eval $(call register_cpp,Battle,battle_scanning_callbacks_armcc,armcc, \
+    battle_show_draw_targets_at_077198 \
+    battle_select_listed_view_key_at_0a8a58 \
+    battle_select_view_slot_at_0a8ff0 \
+    battle_select_view_slot_at_0a9138))
+
+$(eval $(call register_cpp,Battle,battle_recent_selection_armcc,armcc, \
+    battle_find_recent_member_at_0dfcbc))
+
+$(eval $(call register_cpp,Battle,battle_leaf_layouts_armcc,armcc, \
+    battle_initialize_object_defaults_at_00201c \
+    battle_state_flag_is_clear_at_039844 \
+    battle_check_state_mode_at_0612c4 \
+    battle_initialize_argument_at_07fa30 \
+    battle_check_mode_at_08058c \
+    battle_round_nonzero_product_at_080c84 \
+    battle_read_inline_choice_at_081b40 \
+    battle_clear_result_flags_at_08c318 \
+    battle_read_slot_halfword_at_08ca34 \
+    battle_set_path_enabled_at_0aacec \
+    battle_child_flag_is_clear_at_0dd564 \
+    battle_check_packed_limit_at_0df38c \
+    battle_fill_word_and_tail_at_0e2550))
+
+# ARMv6 emits the legacy encoding for __nop() at the inlined boundaries.
+$(BUILD_DIR)/cpp/battle_inlined_scene_armcc.o: private CRO_ARMCC_CPU := ARM1136JF-S
+
+$(eval $(call register_cpp,Battle,battle_inlined_scene_armcc,armcc, \
+    battle_set_child_byte_at_098174 \
+    battle_read_nested_signed_byte_at_0dd928 \
+    battle_read_child_byte_at_0dde10 \
+    battle_read_child_byte_at_0dde58 \
+    battle_read_state_halfword_at_0df5c8 \
+    battle_read_state_halfword_at_0df5d4 \
+    battle_read_child_signed_byte_at_0df5e0 \
+    battle_get_nested_state_at_0dfdf4))
+
+$(eval $(call register_cpp,Battle,battle_checked_entries_armcc,armcc, \
+    battle_compare_slot_values_at_00ef5c \
+    battle_check_mode_values_at_00f028 \
+    battle_clear_scene_child_flag_at_049f54 \
+    battle_check_scene_mode_at_0dd364))
+
+$(eval $(call register_cpp,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_set_scene_halfword_at_09ba5c \
+    battle_finish_scene_hide_at_0afb6c \
+    battle_read_selected_halfword_at_0dde94 \
+    battle_read_selected_halfword_at_0de0e8 \
+    battle_read_selected_halfword_at_0de3b0 \
+    battle_get_record_payload_at_0de774))
+
+$(eval $(call register_cpp,Battle,battle_command_submit_armcc,armcc, \
+    battle_set_command_result_at_054d68 \
+    battle_set_command_result_at_065194))
