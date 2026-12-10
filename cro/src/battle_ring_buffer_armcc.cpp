@@ -16,6 +16,15 @@ static inline int previous_index(int index)
     return index < 0 ? 399 : index;
 }
 
+// CRO file offset 0xb40c4.
+extern "C" void battle_mark_last_entry_at_0b40c4(RingBuffer *ring)
+{
+    int previous = static_cast<int>(static_cast<unsigned>(ring->head) - 1);
+    if (previous < 0)
+        previous = 399;
+    ring->entries[previous].marked = 1;
+}
+
 // CRO file offset 0xb40e8.
 extern "C" void battle_append_entry_at_0b40e8(RingBuffer *ring, unsigned short type, unsigned key, unsigned char detail)
 {

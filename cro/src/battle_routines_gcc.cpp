@@ -61,3 +61,12 @@ extern "C" uint32_t battle_field_access_at_0a09b4_uint32(uint32_t word_0)
     cro::field<uint8_t>(reinterpret_cast<void *>(word_0), 0x20) = 0u;
     return word_0;
 }
+
+// CRO file offset 0x89ac4. Read both words before writing either destination word.
+extern "C" void battle_copy_word_pair_at_089ac4(volatile uint32_t *dest, const volatile uint32_t *src)
+{
+    uint32_t first = src[0];
+    uint32_t second = src[1];
+    dest[0] = first;
+    dest[1] = second;
+}

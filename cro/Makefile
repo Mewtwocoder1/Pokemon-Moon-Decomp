@@ -38,10 +38,11 @@ CPP_LOADER_BODIES := field_debug_init_value kisekae_data_lookup kisekae_short_en
                      kisekae_group_entry kisekae_group_entry_count \
                      kisekae_category_entry kisekae_category_count
 
-# $(1) is the overlay, $(2) the source basename, $(3) the compiler, and $(4) the functions.
+# $(1) is the overlay, $(2) the source basename, $(3) the compiler, and $(4) the sections.
+# $(5) optionally names a packer output that consumes the sections directly.
 define register_cpp
 CPP_BODIES += $(strip $(4))
-$(BUILD_DIR)/$(1).o: $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4)))
+$(BUILD_DIR)/$(if $(5),$(5),$(1).o): $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4)))
 $(BUILD_DIR)/cpp/$(2).o: private CRO_CPP_COMPILER := $(3)
 $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): $(BUILD_DIR)/cpp/$(2).o
 $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): private CRO_CPP_SECTION_PREFIX := $(if $(filter armcc,$(3)),i.,.text.)
@@ -126,6 +127,16 @@ $(CONTROL_ONLY_MODULES:%=$(BUILD_DIR)/%.cro): $(BUILD_DIR)/%.cro: $(BUILD_DIR)/c
 $(BUILD_DIR)/cpp/ariizumi_test.o: private CRO_CPP_COMPILER := armcc
 $(BUILD_DIR)/AriizumiTest.cro: $(BUILD_DIR)/cpp/ariizumi_test.o $(BUILD_DIR)/cpp/cro_control_dispatch.bin $(BUILD_DIR)/cpp/cro_import_veneer.bin ariizumi_test.py scenegraph_initializer.py control_only.py cpp_loader.py cro_metadata.py Makefile
 	$(PYTHON) ariizumi_test.py "$(ARM_PREFIX)" $(foreach file,$(filter %.o %.bin,$^),"$(file)") "$@"
+
+BATTLE_RECORD_SECTIONS := battle_read_only_data battle_module_records battle_import_patches battle_import_records \
+                          battle_internal_patches battle_initialized_data
+BATTLE_RECORD_BINS := $(BATTLE_RECORD_SECTIONS:%=$(BUILD_DIR)/cpp/%.bin)
+
+$(BUILD_DIR)/Battle.cro: $(BUILD_DIR)/Battle.code.bin $(BATTLE_RECORD_BINS) battle_pack.py cro_metadata.py
+	$(PYTHON) battle_pack.py "$(BUILD_DIR)/Battle.code.bin" $(foreach file,$(BATTLE_RECORD_BINS),"$(file)") "$@"
+
+$(BUILD_DIR)/Battle.code.bin: $(BUILD_DIR)/Battle.elf
+	"$(ARM_PREFIX)objcopy" -O binary --only-section=.cro "$<" "$@"
 
 $(BUILD_DIR)/%.cro: $(BUILD_DIR)/%.elf
 	"$(ARM_PREFIX)objcopy" -O binary --only-section=.cro "$<" "$@"

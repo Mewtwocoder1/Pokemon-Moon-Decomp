@@ -2,6 +2,9 @@
 #include "record_macros.inc"
 #include "cpp_body.inc"
 
+#ifdef CRO_USE_CPP
+    .fill 0x180, 1, 0x00
+#else
 @ CRO header digests and section descriptors. Locations are file offsets.
     .word 0xb01240c2, 0x7581a925, 0x2232ad15, 0xdc155807
     .word 0x53b97543, 0xe389a7ac, 0x6a6c0e7e, 0xca481550
@@ -39,6 +42,7 @@ cro_header:
     record_table internal_patches, internal_patches_end, 12  @ internal_patches
     .word 0x11d66c, 0x0  @ unknown_130
     .fill 0x48, 1, 0x00
+#endif
 
 @ Import __aeabi_memset (VA 0x00117624 ARM)
 @ File offset 0x180.
@@ -11586,6 +11590,9 @@ sub_0065f0:
 @ File offset 0x66e0.
 .type sub_0066e0, %function
 sub_0066e0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_clear_configuration_at_0066e0, 0x20
+#else
     mov r2, #0
     add r1, r0, #2560
     str r2, [r0, #2812]
@@ -11594,6 +11601,7 @@ sub_0066e0:
     bic r0, r0, #8
     strb r0, [r1]
     bx lr
+#endif
 
 @ File offset 0x6700.
 .type sub_006700, %function
@@ -57046,6 +57054,10 @@ sub_027618:
 @ File offset 0x27688.
 .type sub_027688, %function
 sub_027688:
+#ifdef CRO_USE_CPP
+    cpp_body battle_expire_counter_at_027688, 0x48
+    .set .Lloc_0276c8, sub_027688 + 0x40
+#else
     ldrb r1, [r0, #1]
     cmp r1, #0
     ldrne r2, [r0, #4]
@@ -57065,9 +57077,6 @@ sub_027688:
 
 @ File offset 0x276c8.
 .Lloc_0276c8:
-#ifdef CRO_USE_CPP
-    cpp_body battle_return_0_at_03349c, 0x8
-#else
     mov r0, #0
     bx lr
 #endif
@@ -68132,6 +68141,9 @@ sub_02f4a0:
 @ File offset 0x2f4bc.
 .type sub_02f4bc, %function
 sub_02f4bc:
+#ifdef CRO_USE_CPP
+    cpp_body battle_byte_matches_at_02f4bc, 0x24
+#else
     push {r4, lr}
     ldr r2, [r1, #4]
     ldr r1, [r1]
@@ -68141,6 +68153,7 @@ sub_02f4bc:
     moveq r0, #1
     movne r0, #0
     pop {r4, pc}
+#endif
 
 @ File offset 0x2f4e0.
 .type sub_02f4e0, %function
@@ -73700,6 +73713,11 @@ sub_0334a4:
 @ File offset 0x3350c.
 .type sub_03350c, %function
 sub_03350c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_gate_active_at_03350c, 0x2c
+    .set .Lloc_033530, sub_03350c + 0x24
+    .set .Lloc_033534, sub_03350c + 0x28
+#else
     push {r4, lr}
     ldr r1, [r0, #484]
     cmp r1, #0
@@ -73717,6 +73735,7 @@ sub_03350c:
 @ File offset 0x33534.
 .Lloc_033534:
     pop {r4, pc}
+#endif
 
 @ File offset 0x33538.
 .type sub_033538, %function
@@ -83577,6 +83596,10 @@ sub_039e08:
 @ File offset 0x39e70.
 .type sub_039e70, %function
 sub_039e70:
+#ifdef CRO_USE_CPP
+    cpp_body battle_read_scene_status_at_039e70, 0x34
+    .set .Lloc_039e94, sub_039e70 + 0x24
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, [r0, #216]
@@ -83593,6 +83616,7 @@ sub_039e70:
     ldr r0, [r0, #1216]
     uxth r0, r0
     pop {r4, pc}
+#endif
 
 @ File offset 0x39ea4.
 .type sub_039ea4, %function
@@ -84022,6 +84046,10 @@ sub_03a2c8:
 @ File offset 0x3a31c.
 .type sub_03a31c, %function
 sub_03a31c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_clear_turn_watcher_at_03a31c, 0x28
+    .set .Lloc_03a338, sub_03a31c + 0x1c
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, [r0, #772]
@@ -84035,6 +84063,7 @@ sub_03a31c:
     mov r0, #0
     str r0, [r4, #772]
     pop {r4, pc}
+#endif
 
 @ File offset 0x3a344.
 .type sub_03a344, %function
@@ -87199,6 +87228,9 @@ sub_03c4f0:
 @ File offset 0x3c764.
 .type sub_03c764, %function
 sub_03c764:
+#ifdef CRO_USE_CPP
+    cpp_body battle_initialize_timing_at_03c764, 0x20
+#else
     mov r3, #1
     mov r1, #0
     strb r3, [r0, #188]
@@ -87207,6 +87239,7 @@ sub_03c764:
     mov r2, #90
     stm r0, {r1, r2}
     bx lr
+#endif
 
 @ File offset 0x3c784.
 .type sub_03c784, %function
@@ -89608,6 +89641,9 @@ sub_03d5b8:
 @ File offset 0x3e3cc.
 .type sub_03e3cc, %function
 sub_03e3cc:
+#ifdef CRO_USE_CPP
+    cpp_body battle_copy_position_at_03e3cc, 0x24
+#else
     ldr r3, [r1]
     str r3, [r0, #84]
     ldr r3, [r1, #4]
@@ -89617,6 +89653,7 @@ sub_03e3cc:
     mov r1, #1
     strb r1, [r0, #56]
     bx lr
+#endif
 
 @ File offset 0x3e3f0.
 .type sub_03e3f0, %function
@@ -89730,6 +89767,10 @@ sub_03e4e0:
 
 @ File offset 0x3e51c.
 .Lloc_03e51c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_poll_pending_animation_at_03e51c, 0x48
+    .set .Lloc_03e55c, .Lloc_03e51c + 0x40
+#else
     push {r4, r5, r6, lr}
     mov r4, r0
     ldr r1, [r0, #16]
@@ -89751,6 +89792,7 @@ sub_03e4e0:
 .Lloc_03e55c:
     mov r0, r5
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x3e564.
 .type sub_03e564, %function
@@ -90378,6 +90420,9 @@ sub_03eca0:
 
 @ File offset 0x3edcc.
 .Lloc_03edcc:
+#ifdef CRO_USE_CPP
+    cpp_body battle_begin_slot_animation_at_03edcc, 0x5c
+#else
     push {r3, r4, r5, lr}
     mov r4, r0
     mov r5, r1
@@ -90401,6 +90446,7 @@ sub_03eca0:
     strb r2, [r0, #49]
     strb r1, [r0, #51]
     pop {r3, r4, r5, pc}
+#endif
 
 @ File offset 0x3ee28.
 .Lloc_03ee28:
@@ -98060,6 +98106,9 @@ sub_044084:
 
 @ File offset 0x4411c.
 .Lloc_04411c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_write_command_result_at_04411c, 0x38
+#else
     push {r4, r5, r6, r7, r8, lr}
     mov r4, r0
     mov r7, r1
@@ -98074,6 +98123,7 @@ sub_044084:
     bl sub_0ab6d8
     str r0, [r4]
     pop {r4, r5, r6, r7, r8, pc}
+#endif
 
 @ File offset 0x44154.
 .Lloc_044154:
@@ -98475,6 +98525,9 @@ sub_044484:
 @ File offset 0x4460c.
 .type sub_04460c, %function
 sub_04460c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_submit_state_at_04460c, 0x28
+#else
     ldrb r2, [r0, #44]
     cmp r2, #3
     movne r0, #0
@@ -98485,6 +98538,7 @@ sub_04460c:
     bl sub_070a00
     mov r0, #1
     pop {r4, pc}
+#endif
 
 @ File offset 0x44634.
 .type sub_044634, %function
@@ -115498,6 +115552,10 @@ sub_050160:
 
 @ File offset 0x50170.
 .Lloc_050170:
+#ifdef CRO_USE_CPP
+    cpp_body battle_write_matched_slot_at_050170, 0x40
+    .set .Lloc_0501ac, .Lloc_050170 + 0x3c
+#else
     push {r4, r5, r6, lr}
     mov r6, r0
     mov r4, r1
@@ -115517,6 +115575,7 @@ sub_050160:
 @ File offset 0x501ac.
 .Lloc_0501ac:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x501b0.
 .type sub_0501b0, %function
@@ -115591,6 +115650,9 @@ sub_050204:
 @ File offset 0x50238.
 .type sub_050238, %function
 sub_050238:
+#ifdef CRO_USE_CPP
+    cpp_body battle_get_event_range_at_050238, 0x30
+#else
     push {r4, r5, r6, lr}
     mov r5, r1
     ldr r0, [r2]
@@ -115603,6 +115665,7 @@ sub_050238:
     ldr r0, [r0]
     str r0, [r5, #4]
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x50268.
 .type sub_050268, %function
@@ -116742,6 +116805,11 @@ sub_050ef8:
 @ File offset 0x50f64.
 .type sub_050f64, %function
 sub_050f64:
+#ifdef CRO_USE_CPP
+    cpp_body battle_process_found_items_at_050f64, 0x48
+    .set .Lloc_050f90, sub_050f64 + 0x2c
+    .set .Lloc_050fa8, sub_050f64 + 0x44
+#else
     push {r3, r4, r5, lr}
     mov r0, r1
     ldr r1, [r2, #12]
@@ -116766,6 +116834,7 @@ sub_050f64:
 @ File offset 0x50fa8.
 .Lloc_050fa8:
     pop {r3, r4, r5, pc}
+#endif
 
 @ File offset 0x50fac.
 .type sub_050fac, %function
@@ -125313,6 +125382,9 @@ sub_057328:
 @ File offset 0x57394.
 .type sub_057394, %function
 sub_057394:
+#ifdef CRO_USE_CPP
+    cpp_body battle_status_field_empty_at_057394, 0x28
+#else
     push {r4, lr}
     mov r4, r2
     bl sub_090034
@@ -125323,6 +125395,7 @@ sub_057394:
     movne r0, #0
     moveq r0, #1
     pop {r4, pc}
+#endif
 
 @ File offset 0x573bc.
 .type sub_0573bc, %function
@@ -133324,6 +133397,11 @@ sub_05d410:
 @ File offset 0x5d548.
 .type sub_05d548, %function
 sub_05d548:
+#ifdef CRO_USE_CPP
+    cpp_body battle_choose_alternate_slot_at_05d548, 0x48
+    .set .Lloc_05d588, sub_05d548 + 0x40
+    .set .Lloc_05d58c, sub_05d548 + 0x44
+#else
     push {r4, r5, r6, lr}
     mov r5, #4
     ldrb r3, [r0, #2660]
@@ -133348,6 +133426,7 @@ sub_05d548:
 @ File offset 0x5d58c.
 .Lloc_05d58c:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x5d590.
 .type sub_05d590, %function
@@ -137422,6 +137501,10 @@ sub_05ffb4:
 @ File offset 0x5ffec.
 .type sub_05ffec, %function
 sub_05ffec:
+#ifdef CRO_USE_CPP
+    cpp_body battle_lookup_slot_at_05ffec, 0x24
+    .set .Lloc_06000c, sub_05ffec + 0x20
+#else
     push {r4, lr}
     ldr r0, [r0, #8]
     bl sub_08d1f0
@@ -137434,6 +137517,7 @@ sub_05ffec:
 @ File offset 0x6000c.
 .Lloc_06000c:
     pop {r4, pc}
+#endif
 
 @ File offset 0x60010.
 .type sub_060010, %function
@@ -139222,6 +139306,10 @@ sub_0613d8:
 @ File offset 0x613f4.
 .type sub_0613f4, %function
 sub_0613f4:
+#ifdef CRO_USE_CPP
+    cpp_body battle_update_children_at_0613f4, 0x34
+    .set .Lloc_061424, sub_0613f4 + 0x30
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, [r0, #40]
@@ -139238,6 +139326,7 @@ sub_0613f4:
 @ File offset 0x61424.
 .Lloc_061424:
     pop {r4, pc}
+#endif
 
 @ File offset 0x61428.
 .type sub_061428, %function
@@ -140915,6 +141004,10 @@ sub_062748:
 @ File offset 0x627b4.
 .type sub_0627b4, %function
 sub_0627b4:
+#ifdef CRO_USE_CPP
+    cpp_body battle_get_output_pair_at_0627b4, 0x3c
+    .set .Lloc_0627ec, sub_0627b4 + 0x38
+#else
     push {r4, lr}
     cmp r1, #2
     mov r4, r0
@@ -140933,10 +141026,15 @@ sub_0627b4:
 @ File offset 0x627ec.
 .Lloc_0627ec:
     pop {r4, pc}
+#endif
 
 @ File offset 0x627f0.
 .type sub_0627f0, %function
 sub_0627f0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_append_record_pointer_at_0627f0, 0x40
+    .set .Lloc_06281c, sub_0627f0 + 0x2c
+#else
     push {r4, r5, r6, lr}
     mov r4, r0
     ldrb r0, [r0, #24]
@@ -140956,6 +141054,7 @@ sub_0627f0:
     strb r1, [r4, #24]
     str r5, [r4, r0, lsl #2]
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x62830.
 .type sub_062830, %function
@@ -160072,6 +160171,10 @@ sub_070490:
 
 @ File offset 0x704ec.
 .Lloc_0704ec:
+#ifdef CRO_USE_CPP
+    cpp_body battle_forward_interest_position_at_0704ec, 0x40
+    .set .Lloc_070528, .Lloc_0704ec + 0x3c
+#else
     push {r4, r5, r6, lr}
     mov r4, r0
     ldr r0, [r0]
@@ -160091,6 +160194,7 @@ sub_070490:
 @ File offset 0x70528.
 .Lloc_070528:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x7052c.
 .type sub_07052c, %function
@@ -164498,10 +164602,14 @@ sub_0739f0:
 
 @ File offset 0x73a4c.
 .Lloc_073a4c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_read_child_float_at_073a4c, 0x10
+#else
     ldr r0, [r0, #160]
     add r0, r0, #6144
     vldr s0, [r0, #816]
     bx lr
+#endif
 
 @ File offset 0x73a5c.
 .Lliteral_073a5c:
@@ -169226,6 +169334,9 @@ sub_076c0c:
 @ File offset 0x76c28.
 .type sub_076c28, %function
 sub_076c28:
+#ifdef CRO_USE_CPP
+    cpp_body battle_open_scene_request_at_076c28, 0x2c
+#else
     push {r3, r4, r5, lr}
     mov r4, r0
     ldr r0, [r0, #4]
@@ -169237,6 +169348,7 @@ sub_076c28:
     bl import_veneer_001750
     str r0, [r4, #12]
     pop {r3, r4, r5, pc}
+#endif
 
 @ File offset 0x76c54.
 .type sub_076c54, %function
@@ -170527,6 +170639,9 @@ sub_077900:
 @ File offset 0x7790c.
 .type sub_07790c, %function
 sub_07790c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_forward_scene_option_at_07790c, 0x2c
+#else
     push {lr}
     sub sp, sp, #12
     mov ip, #0
@@ -170538,6 +170653,7 @@ sub_07790c:
     bl sub_061ad4
     add sp, sp, #12
     pop {pc}
+#endif
 
 @ File offset 0x77938.
 .type sub_077938, %function
@@ -171464,6 +171580,9 @@ sub_078044:
 @ File offset 0x782a8.
 .type sub_0782a8, %function
 sub_0782a8:
+#ifdef CRO_USE_CPP
+    cpp_body battle_begin_scene_request_at_0782a8, 0x30
+#else
     push {r4, lr}
     mov r4, r0
     add r2, r4, #492
@@ -171476,6 +171595,7 @@ sub_0782a8:
     strb r0, [r1, #16]
     strb r0, [r4, #500]
     pop {r4, pc}
+#endif
 
 @ File offset 0x782d8.
 .type sub_0782d8, %function
@@ -176148,6 +176268,11 @@ sub_07b474:
 @ File offset 0x7b488.
 .type sub_07b488, %function
 sub_07b488:
+#ifdef CRO_USE_CPP
+    cpp_body battle_test_option_at_07b488, 0x2c
+    .set .Lloc_07b4ac, sub_07b488 + 0x24
+    .set .Lloc_07b4b0, sub_07b488 + 0x28
+#else
     push {r4, lr}
     ldr r1, [r0, #72]
     tst r1, #7
@@ -176165,6 +176290,7 @@ sub_07b488:
 @ File offset 0x7b4b0.
 .Lloc_07b4b0:
     pop {r4, pc}
+#endif
 
 @ File offset 0x7b4b4.
 .type sub_07b4b4, %function
@@ -182081,6 +182207,11 @@ sub_07f85c:
 @ File offset 0x7f8f4.
 .type sub_07f8f4, %function
 sub_07f8f4:
+#ifdef CRO_USE_CPP
+    cpp_body battle_count_filtered_records_from_at_07f8f4, 0x44
+    .set .Lloc_07f910, sub_07f8f4 + 0x1c
+    .set .Lloc_07f930, sub_07f8f4 + 0x3c
+#else
     push {r4, r5, r6, lr}
     mov r5, r0
     ldrb r0, [r0, #24]
@@ -182104,6 +182235,7 @@ sub_07f8f4:
 .Lloc_07f930:
     and r0, r6, #255
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x7f938.
 .type sub_07f938, %function
@@ -184156,6 +184288,10 @@ sub_080ca8:
 @ File offset 0x80de0.
 .type sub_080de0, %function
 sub_080de0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_set_record_bytes_at_080de0, 0x44
+    .set .Lloc_080e20, sub_080de0 + 0x40
+#else
     push {r4, r5, r6, lr}
     mov r5, r1
     mov r6, r2
@@ -184176,6 +184312,7 @@ sub_080de0:
 @ File offset 0x80e20.
 .Lloc_080e20:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x80e24.
 .type sub_080e24, %function
@@ -196886,11 +197023,15 @@ sub_089a8c:
 @ File offset 0x89ac4.
 .type sub_089ac4, %function
 sub_089ac4:
+#ifdef CRO_USE_CPP
+    cpp_body battle_copy_word_pair_at_089ac4, 0x14
+#else
     ldr r2, [r1]
     ldr r3, [r1, #4]
     str r2, [r0]
     str r3, [r0, #4]
     bx lr
+#endif
 
 @ File offset 0x89ad8.
 .type sub_089ad8, %function
@@ -201838,6 +201979,9 @@ sub_08cc38:
 @ File offset 0x8cc48.
 .type sub_08cc48, %function
 sub_08cc48:
+#ifdef CRO_USE_CPP
+    cpp_body battle_apply_record_setting_at_08cc48, 0x2c
+#else
     push {r3, r4, r5, lr}
     mov ip, r2
     ldr r2, [sp, #16]
@@ -201849,6 +201993,7 @@ sub_08cc48:
     mov r2, r4
     bl sub_0aff28
     pop {r3, r4, r5, pc}
+#endif
 
 @ File offset 0x8cc74.
 .type sub_08cc74, %function
@@ -204621,6 +204766,12 @@ sub_08e780:
 @ File offset 0x8e790.
 .type sub_08e790, %function
 sub_08e790:
+#ifdef CRO_USE_CPP
+    cpp_body battle_check_record_at_08e790, 0x34
+    .set .Lloc_08e7b0, sub_08e790 + 0x20
+    .set .Lloc_08e7bc, sub_08e790 + 0x2c
+    .set .Lloc_08e7c0, sub_08e790 + 0x30
+#else
     push {r4, lr}
     cmp r1, #1
     mov r4, r0
@@ -204643,6 +204794,7 @@ sub_08e790:
 @ File offset 0x8e7c0.
 .Lloc_08e7c0:
     pop {r4, pc}
+#endif
 
 @ File offset 0x8e7c4.
 .type sub_08e7c4, %function
@@ -206370,6 +206522,11 @@ sub_08f910:
 @ File offset 0x8f92c.
 .type sub_08f92c, %function
 sub_08f92c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_count_filtered_records_at_08f92c, 0x44
+    .set .Lloc_08f948, sub_08f92c + 0x1c
+    .set .Lloc_08f968, sub_08f92c + 0x3c
+#else
     push {r4, r5, r6, lr}
     mov r5, r0
     ldrb r0, [r0, #24]
@@ -206393,6 +206550,7 @@ sub_08f92c:
 .Lloc_08f968:
     and r0, r6, #255
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x8f970.
 .type sub_08f970, %function
@@ -208955,6 +209113,11 @@ sub_0912ac:
 @ File offset 0x912d0.
 .type sub_0912d0, %function
 sub_0912d0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_try_scene_update_at_0912d0, 0x38
+    .set .Lloc_0912f0, sub_0912d0 + 0x20
+    .set .Lloc_0912f8, sub_0912d0 + 0x28
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, [r0, #216]
@@ -208975,6 +209138,7 @@ sub_0912d0:
     bl sub_0792bc
     mov r0, #1
     pop {r4, pc}
+#endif
 
 @ File offset 0x91308.
 .type sub_091308, %function
@@ -218467,6 +218631,10 @@ sub_098294:
 @ File offset 0x982cc.
 .type sub_0982cc, %function
 sub_0982cc:
+#ifdef CRO_USE_CPP
+    cpp_body battle_enqueue_layout_draw_at_0982cc, 0x40
+    .set .Lloc_098304, sub_0982cc + 0x38
+#else
     push {r4, r5, lr}
     sub sp, sp, #12
     mov r5, r1
@@ -218486,6 +218654,7 @@ sub_0982cc:
 .Lloc_098304:
     add sp, sp, #12
     pop {r4, r5, pc}
+#endif
 
 @ File offset 0x9830c.
 .type sub_09830c, %function
@@ -221150,6 +221319,9 @@ sub_09a104:
 @ File offset 0x9a240.
 .type sub_09a240, %function
 sub_09a240:
+#ifdef CRO_USE_CPP
+    cpp_body battle_initialize_indexed_state_at_09a240, 0x2c
+#else
     mov r1, #0
     strb r1, [r0]
     mvn r2, #0
@@ -221161,6 +221333,7 @@ sub_09a240:
     str r1, [r0, #24]
     str r1, [r0, #28]
     bx lr
+#endif
 
 @ File offset 0x9a26c.
 .Lloc_09a26c:
@@ -221275,6 +221448,11 @@ sub_09a348:
 @ File offset 0x9a39c.
 .type sub_09a39c, %function
 sub_09a39c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_create_item_manager_at_09a39c, 0x44
+    .set .Lloc_09a3d8, sub_09a39c + 0x3c
+    .set .Lloc_09a3dc, sub_09a39c + 0x40
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, [r0, #100]
@@ -221298,6 +221476,7 @@ sub_09a39c:
 @ File offset 0x9a3dc.
 .Lloc_09a3dc:
     pop {r4, pc}
+#endif
 
 @ File offset 0x9a3e0.
 .type sub_09a3e0, %function
@@ -227333,6 +227512,10 @@ sub_09eb58:
 @ File offset 0x9ebcc.
 .type sub_09ebcc, %function
 sub_09ebcc:
+#ifdef CRO_USE_CPP
+    cpp_body battle_clear_icon_tool_at_09ebcc, 0x2c
+    .set .Lloc_09ebf0, sub_09ebcc + 0x24
+#else
     push {r4, lr}
     mov r4, r0
     ldr r0, [r0, #4]
@@ -227347,6 +227530,7 @@ sub_09ebcc:
 .Lloc_09ebf0:
     mov r0, r4
     pop {r4, pc}
+#endif
 
 @ File offset 0x9ebf8.
 .type sub_09ebf8, %function
@@ -228440,6 +228624,9 @@ sub_09f744:
 @ File offset 0x9f91c.
 .type sub_09f91c, %function
 sub_09f91c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_release_cursor_when_idle_at_09f91c, 0x30
+#else
     push {r4, r5, r6, lr}
     mov r5, r0
     mov r4, #1
@@ -228452,6 +228639,7 @@ sub_09f91c:
     moveq r4, #0
     mov r0, r4
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x9f94c.
 .type sub_09f94c, %function
@@ -230639,6 +230827,9 @@ sub_0a13f0:
 @ File offset 0xa1418.
 .type sub_0a1418, %function
 sub_0a1418:
+#ifdef CRO_USE_CPP
+    cpp_body battle_release_cursor_when_idle_at_0a1418, 0x34
+#else
     push {r4, r5, r6, lr}
     mov r5, r0
     ldr r0, [r0, #448]
@@ -230652,6 +230843,7 @@ sub_0a1418:
     movne r4, #0
     mov r0, r4
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xa144c.
 .type sub_0a144c, %function
@@ -250872,6 +251064,10 @@ sub_0af8e0:
 @ File offset 0xaf910.
 .type sub_0af910, %function
 sub_0af910:
+#ifdef CRO_USE_CPP
+    cpp_body battle_finish_scene_update_at_0af910, 0x34
+    .set .Lloc_0af93c, sub_0af910 + 0x2c
+#else
     push {r4, r5, r6, lr}
     mov r4, r0
     add r0, r0, #1024
@@ -250888,10 +251084,16 @@ sub_0af910:
 .Lloc_0af93c:
     mov r0, r5
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xaf944.
 .type sub_0af944, %function
 sub_0af944:
+#ifdef CRO_USE_CPP
+    cpp_body battle_refresh_scene_icon_at_0af944, 0x48
+    .set .Lloc_0af978, sub_0af944 + 0x34
+    .set .Lloc_0af988, sub_0af944 + 0x44
+#else
     push {r4, lr}
     mov r4, r0
     bl sub_061e78
@@ -250916,6 +251118,7 @@ sub_0af944:
 @ File offset 0xaf988.
 .Lloc_0af988:
     pop {r4, pc}
+#endif
 
 @ File offset 0xaf98c.
 .type sub_0af98c, %function
@@ -255615,6 +255818,9 @@ sub_0b2ee4:
 @ File offset 0xb2f00.
 .type sub_0b2f00, %function
 sub_0b2f00:
+#ifdef CRO_USE_CPP
+    cpp_body battle_clear_slot_state_at_0b2f00, 0x30
+#else
     add r2, r0, #12032
     add r2, r2, #2
     add r3, r0, #12032
@@ -255627,6 +255833,7 @@ sub_0b2f00:
     bic r1, r1, #15
     strb r1, [r0]
     bx lr
+#endif
 
 @ File offset 0xb2f30.
 .type sub_0b2f30, %function
@@ -257159,6 +257366,9 @@ sub_0b40a8:
 @ File offset 0xb40c4.
 .type sub_0b40c4, %function
 sub_0b40c4:
+#ifdef CRO_USE_CPP
+    cpp_body battle_mark_last_entry_at_0b40c4, 0x24
+#else
     ldr r1, [r0]
     sub r1, r1, #1
     cmp r1, #0
@@ -257171,6 +257381,7 @@ sub_0b40c4:
 @ File offset 0xb40e4.
 .Lliteral_0b40e4:
     .word 0x0000018f
+#endif
 
 @ File offset 0xb40e8.
 .type sub_0b40e8, %function
@@ -265322,6 +265533,10 @@ sub_0b8ca4:
 @ File offset 0xb8cfc.
 .type sub_0b8cfc, %function
 sub_0b8cfc:
+#ifdef CRO_USE_CPP
+    cpp_body battle_dispatch_scene_event_at_0b8cfc, 0x40
+    .set .Lloc_0b8d38, sub_0b8cfc + 0x3c
+#else
     push {r4, lr}
     mov r4, r2
     mov r0, #3
@@ -265341,6 +265556,7 @@ sub_0b8cfc:
 @ File offset 0xb8d38.
 .Lloc_0b8d38:
     pop {r4, pc}
+#endif
 
 @ File offset 0xb8d3c.
 .type sub_0b8d3c, %function
@@ -269209,6 +269425,10 @@ sub_0bae8c:
 @ File offset 0xbaf34.
 .type sub_0baf34, %function
 sub_0baf34:
+#ifdef CRO_USE_CPP
+    cpp_body battle_filter_scene_event_at_0baf34, 0x4c
+    .set .Lloc_0baf7c, sub_0baf34 + 0x48
+#else
     push {r4, r5, r6, lr}
     mov r4, r2
     mov r5, r3
@@ -269231,6 +269451,7 @@ sub_0baf34:
 @ File offset 0xbaf7c.
 .Lloc_0baf7c:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xbaf80.
 .type sub_0baf80, %function
@@ -269905,6 +270126,10 @@ sub_0bb638:
 @ File offset 0xbb690.
 .type sub_0bb690, %function
 sub_0bb690:
+#ifdef CRO_USE_CPP
+    cpp_body battle_set_matched_event_result_at_0bb690, 0x40
+    .set .Lloc_0bb6cc, sub_0bb690 + 0x3c
+#else
     push {r4, r5, r6, lr}
     mov r5, r2
     ldr r0, [r3]
@@ -269924,6 +270149,7 @@ sub_0bb690:
 @ File offset 0xbb6cc.
 .Lloc_0bb6cc:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xbb6d0.
 .type sub_0bb6d0, %function
@@ -287512,6 +287738,10 @@ sub_0c65e0:
 @ File offset 0xc66f0.
 .type sub_0c66f0, %function
 sub_0c66f0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_submit_scaled_event_at_0c66f0, 0x48
+    .set .Lloc_0c6734, sub_0c66f0 + 0x44
+#else
     push {r4, r5, r6, lr}
     mov r5, r1
     mov r4, r2
@@ -287533,6 +287763,7 @@ sub_0c66f0:
 @ File offset 0xc6734.
 .Lloc_0c6734:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xc6738.
 .type sub_0c6738, %function
@@ -294111,6 +294342,10 @@ sub_0cb2f0:
 @ File offset 0xcb33c.
 .type sub_0cb33c, %function
 sub_0cb33c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_submit_status_result_at_0cb33c, 0x50
+    .set .Lloc_0cb388, sub_0cb33c + 0x4c
+#else
     push {r4, r5, r6, lr}
     mov r5, r1
     mov r4, r2
@@ -294134,6 +294369,7 @@ sub_0cb33c:
 @ File offset 0xcb388.
 .Lloc_0cb388:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xcb38c.
 .type sub_0cb38c, %function
@@ -296326,6 +296562,10 @@ sub_0ccadc:
 @ File offset 0xccb38.
 .type sub_0ccb38, %function
 sub_0ccb38:
+#ifdef CRO_USE_CPP
+    cpp_body battle_submit_status_result_at_0ccb38, 0x4c
+    .set .Lloc_0ccb80, sub_0ccb38 + 0x48
+#else
     push {r4, r5, r6, lr}
     mov r5, r1
     mov r4, r2
@@ -296348,6 +296588,7 @@ sub_0ccb38:
 @ File offset 0xccb80.
 .Lloc_0ccb80:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xccb84.
 .type sub_0ccb84, %function
@@ -298115,6 +298356,10 @@ sub_0cddcc:
 @ File offset 0xcdea0.
 .type sub_0cdea0, %function
 sub_0cdea0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_submit_status_result_at_0cdea0, 0x4c
+    .set .Lloc_0cdee8, sub_0cdea0 + 0x48
+#else
     push {r4, r5, r6, lr}
     mov r5, r1
     mov r4, r2
@@ -298137,6 +298382,7 @@ sub_0cdea0:
 @ File offset 0xcdee8.
 .Lloc_0cdee8:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xcdeec.
 .type sub_0cdeec, %function
@@ -298241,6 +298487,9 @@ sub_0cdfac:
 @ File offset 0xce014.
 .type sub_0ce014, %function
 sub_0ce014:
+#ifdef CRO_USE_CPP
+    cpp_body battle_reset_result_at_0ce014, 0x20
+#else
     push {r4, lr}
     mov r4, r3
     mov r1, #2
@@ -298249,6 +298498,7 @@ sub_0ce014:
     movne r0, #0
     strne r0, [r4, #24]
     pop {r4, pc}
+#endif
 
 @ File offset 0xce034.
 .type sub_0ce034, %function
@@ -301547,6 +301797,10 @@ sub_0d01e4:
 @ File offset 0xd021c.
 .type sub_0d021c, %function
 sub_0d021c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_toggle_action_result_at_0d021c, 0x4c
+    .set .Lloc_0d0264, sub_0d021c + 0x48
+#else
     push {r4, r5, r6, lr}
     mov r5, r2
     mov r4, r3
@@ -301569,6 +301823,7 @@ sub_0d021c:
 @ File offset 0xd0264.
 .Lloc_0d0264:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xd0268.
 .type sub_0d0268, %function
@@ -305583,6 +305838,10 @@ sub_0d2fb8:
 @ File offset 0xd3000.
 .type sub_0d3000, %function
 sub_0d3000:
+#ifdef CRO_USE_CPP
+    cpp_body battle_write_checked_flag_at_0d3000, 0x44
+    .set .Lloc_0d3040, sub_0d3000 + 0x40
+#else
     push {r4, r5, r6, lr}
     mov r6, r1
     mov r4, r2
@@ -305603,6 +305862,7 @@ sub_0d3000:
 @ File offset 0xd3040.
 .Lloc_0d3040:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xd3044.
 .type sub_0d3044, %function
@@ -305642,6 +305902,10 @@ sub_0d3044:
 @ File offset 0xd30a0.
 .type sub_0d30a0, %function
 sub_0d30a0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_write_unclassified_event_at_0d30a0, 0x54
+    .set .Lloc_0d30f0, sub_0d30a0 + 0x50
+#else
     push {r4, r5, r6, lr}
     mov r0, #0
     str r0, [r3]
@@ -305666,6 +305930,7 @@ sub_0d30a0:
 @ File offset 0xd30f0.
 .Lloc_0d30f0:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xd30f4.
 .type sub_0d30f4, %function
@@ -309354,6 +309619,10 @@ sub_0d5038:
 @ File offset 0xd5048.
 .type sub_0d5048, %function
 sub_0d5048:
+#ifdef CRO_USE_CPP
+    cpp_body battle_clear_event_mode_at_0d5048, 0x34
+    .set .Lloc_0d5078, sub_0d5048 + 0x30
+#else
     push {r4, r5, r6, lr}
     mov r4, r2
     mov r5, r3
@@ -309370,6 +309639,7 @@ sub_0d5048:
 @ File offset 0xd5078.
 .Lloc_0d5078:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xd507c.
 .type sub_0d507c, %function
@@ -310347,6 +310617,10 @@ sub_0d573c:
 @ File offset 0xd5778.
 .type sub_0d5778, %function
 sub_0d5778:
+#ifdef CRO_USE_CPP
+    cpp_body battle_set_paired_event_at_0d5778, 0x34
+    .set .Lloc_0d57a8, sub_0d5778 + 0x30
+#else
     push {r4, r5, r6, lr}
     mov r4, r2
     mov r5, r3
@@ -310363,6 +310637,7 @@ sub_0d5778:
 @ File offset 0xd57a8.
 .Lloc_0d57a8:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xd57ac.
 .type sub_0d57ac, %function
@@ -311426,6 +311701,9 @@ sub_0d5f48:
 @ File offset 0xd5fc8.
 .type sub_0d5fc8, %function
 sub_0d5fc8:
+#ifdef CRO_USE_CPP
+    cpp_body battle_clear_slot_result_at_0d5fc8, 0x24
+#else
     push {r4, r5, r6, lr}
     mov r4, r2
     mov r5, r3
@@ -311435,6 +311713,7 @@ sub_0d5fc8:
     moveq r0, #0
     streq r0, [r5]
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xd5fec.
 .type sub_0d5fec, %function
@@ -316364,6 +316643,9 @@ sub_0d9208:
 @ File offset 0xd92a0.
 .type sub_0d92a0, %function
 sub_0d92a0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_set_nonmatching_slot_at_0d92a0, 0x24
+#else
     push {r4, r5, r6, lr}
     mov r4, r2
     mov r5, r3
@@ -316373,6 +316655,7 @@ sub_0d92a0:
     movne r0, #1
     strne r0, [r5, #8]
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xd92c4.
 .type sub_0d92c4, %function
@@ -317002,6 +317285,9 @@ sub_0d994c:
 @ File offset 0xd996c.
 .type sub_0d996c, %function
 sub_0d996c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_clear_matched_slot_at_0d996c, 0x24
+#else
     push {r4, r5, r6, lr}
     mov r4, r2
     mov r5, r3
@@ -317011,6 +317297,7 @@ sub_0d996c:
     moveq r0, #0
     streq r0, [r5, #4]
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xd9990.
 .type sub_0d9990, %function
@@ -317239,6 +317526,10 @@ sub_0d9b70:
 @ File offset 0xd9bcc.
 .type sub_0d9bcc, %function
 sub_0d9bcc:
+#ifdef CRO_USE_CPP
+    cpp_body battle_write_event_flag_at_0d9bcc, 0x3c
+    .set .Lloc_0d9c04, sub_0d9bcc + 0x38
+#else
     push {r4, r5, r6, lr}
     mov r5, r2
     mov r6, r3
@@ -317257,6 +317548,7 @@ sub_0d9bcc:
 @ File offset 0xd9c04.
 .Lloc_0d9c04:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xd9c08.
 .type sub_0d9c08, %function
@@ -317332,6 +317624,10 @@ sub_0d9c40:
 @ File offset 0xd9cd8.
 .type sub_0d9cd8, %function
 sub_0d9cd8:
+#ifdef CRO_USE_CPP
+    cpp_body battle_write_event_flag_at_0d9cd8, 0x3c
+    .set .Lloc_0d9d10, sub_0d9cd8 + 0x38
+#else
     push {r4, r5, r6, lr}
     mov r5, r2
     mov r6, r3
@@ -317350,6 +317646,7 @@ sub_0d9cd8:
 @ File offset 0xd9d10.
 .Lloc_0d9d10:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xd9d14.
 .type sub_0d9d14, %function
@@ -318090,6 +318387,10 @@ sub_0da5d4:
 @ File offset 0xda60c.
 .type sub_0da60c, %function
 sub_0da60c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_forward_eligible_event_at_0da60c, 0x48
+    .set .Lloc_0da650, sub_0da60c + 0x44
+#else
     push {r4, r5, r6, lr}
     mov r5, r1
     mov r4, r2
@@ -318111,6 +318412,7 @@ sub_0da60c:
 @ File offset 0xda650.
 .Lloc_0da650:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xda654.
 .type sub_0da654, %function
@@ -318349,6 +318651,10 @@ sub_0da8bc:
 @ File offset 0xda940.
 .type sub_0da940, %function
 sub_0da940:
+#ifdef CRO_USE_CPP
+    cpp_body battle_submit_checked_event_at_0da940, 0x40
+    .set .Lloc_0da97c, sub_0da940 + 0x3c
+#else
     push {r4, r5, r6, lr}
     mov r5, r2
     mov r0, #3
@@ -318368,6 +318674,7 @@ sub_0da940:
 @ File offset 0xda97c.
 .Lloc_0da97c:
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xda980.
 .type sub_0da980, %function
@@ -322376,6 +322683,9 @@ sub_0dcfac:
 @ File offset 0xdcfe8.
 .type sub_0dcfe8, %function
 sub_0dcfe8:
+#ifdef CRO_USE_CPP
+    cpp_body battle_check_slot_limit_at_0dcfe8, 0x30
+#else
     push {r4, r5, r6, lr}
     mov r4, r0
     ldrb r1, [r0, #2706]
@@ -322388,6 +322698,7 @@ sub_0dcfe8:
     movhi r0, #1
     movls r0, #0
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0xdd018.
 .type sub_0dd018, %function
@@ -330071,6 +330382,10 @@ sub_0e1238:
 @ File offset 0xe13c0.
 .type sub_0e13c0, %function
 sub_0e13c0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_submit_adjusted_state_at_0e13c0, 0x2c
+    .set .Lloc_0e13e8, sub_0e13c0 + 0x28
+#else
     sub r0, r0, #24
     push {r4, lr}
     ldrb r2, [r0, #44]
@@ -330085,6 +330400,7 @@ sub_0e13c0:
 @ File offset 0xe13e8.
 .Lloc_0e13e8:
     pop {r4, pc}
+#endif
 
 @ File offset 0xe13ec.
 .type sub_0e13ec, %function
@@ -331161,6 +331477,11 @@ sub_0e2034:
 @ File offset 0xe203c.
 .type sub_0e203c, %function
 sub_0e203c:
+#ifdef CRO_USE_CPP
+    cpp_body battle_enable_callback_once_at_0e203c, 0x44
+    .set .Lloc_0e2078, sub_0e203c + 0x3c
+    .set .Lloc_0e207c, sub_0e203c + 0x40
+#else
     push {r4, lr}
     sub r4, r0, #24
     ldrb r0, [r0, #16]
@@ -331184,6 +331505,7 @@ sub_0e203c:
 @ File offset 0xe207c.
 .Lloc_0e207c:
     pop {r4, pc}
+#endif
 
 @ File offset 0xe2080.
 .type sub_0e2080, %function
@@ -367848,6 +368170,7 @@ sub_0f7ad4:
 
 @ File offset 0xf7d44.
 text_end:
+#ifndef CRO_USE_CPP
     .fill 0x2bc, 1, 0x00
 
 @ File offset 0xf8000.
@@ -385486,3 +385809,4 @@ data_end:
     .fill 0xf84, 1, 0xcc
 
 cro_end:
+#endif

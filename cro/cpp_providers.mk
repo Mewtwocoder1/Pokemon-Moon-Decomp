@@ -2044,6 +2044,7 @@ $(eval $(call register_cpp,Battle,battle_routines_armcc,armcc, \
 $(eval $(call register_cpp,Battle,battle_routines_gcc,gcc, \
     battle_field_access_at_07e0cc_uint32 \
     battle_field_access_at_08bfe4_uint32 \
+    battle_copy_word_pair_at_089ac4 \
     battle_field_access_at_0a09b4_uint32))
 
 $(eval $(call register_cpp,BattleRoyalResult,battle_royal_result_routines_armcc,armcc, \
@@ -2665,6 +2666,7 @@ $(eval $(call register_cpp,Battle,battle_small_objects_armcc,armcc, \
     battle_enable_choice_at_0e119c))
 
 $(eval $(call register_cpp,Battle,battle_ring_buffer_armcc,armcc, \
+    battle_mark_last_entry_at_0b40c4 \
     battle_append_entry_at_0b40e8 \
     battle_clear_ring_at_0b413c \
     battle_find_marked_type_at_0e03a4))
@@ -2859,3 +2861,28 @@ $(eval $(call register_cpp,Battle,battle_scene_handoffs_armcc,armcc, \
 $(eval $(call register_cpp,Battle,battle_command_submit_armcc,armcc, \
     battle_set_command_result_at_054d68 \
     battle_set_command_result_at_065194))
+
+$(eval $(call register_cpp,Battle,battle_state_fields_armcc,armcc, \
+    battle_clear_configuration_at_0066e0 \
+    battle_expire_counter_at_027688 \
+    battle_initialize_timing_at_03c764 \
+    battle_copy_position_at_03e3cc \
+    battle_read_child_float_at_073a4c \
+    battle_initialize_indexed_state_at_09a240 \
+    battle_clear_slot_state_at_0b2f00))
+
+$(eval $(call register_cpp,Battle,battle_initialized_data,gcc,battle_initialized_data,Battle.cro))
+$(BUILD_DIR)/cpp/battle_initialized_data.bin: private CRO_CPP_SECTION_PREFIX := .rodata.
+
+$(eval $(call register_cpp,Battle,battle_module_records,gcc,battle_module_records,Battle.cro))
+$(BUILD_DIR)/cpp/battle_module_records.bin: private CRO_CPP_SECTION_PREFIX := .rodata.
+
+$(eval $(call register_cpp,Battle,battle_import_records,gcc,battle_import_records,Battle.cro))
+$(BUILD_DIR)/cpp/battle_import_records.bin: private CRO_CPP_SECTION_PREFIX := .rodata.
+
+$(eval $(call register_cpp,Battle,battle_import_patches,gcc,battle_import_patches,Battle.cro))
+$(eval $(call register_cpp,Battle,battle_internal_patches,gcc,battle_internal_patches,Battle.cro))
+$(BUILD_DIR)/cpp/battle_import_patches.bin $(BUILD_DIR)/cpp/battle_internal_patches.bin: private CRO_CPP_SECTION_PREFIX := .rodata.
+
+$(eval $(call register_cpp,Battle,battle_read_only_data,gcc,battle_read_only_data,Battle.cro))
+$(BUILD_DIR)/cpp/battle_read_only_data.bin: private CRO_CPP_SECTION_PREFIX := .rodata.
