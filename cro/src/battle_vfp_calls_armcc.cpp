@@ -5,17 +5,88 @@ extern "C" uint32_t cro_target_Battle_fourfpone_072bbc(uint32_t, uint32_t, uint3
 extern "C" uint32_t cro_target_Battle_four_077070(uint32_t, uint32_t, uint32_t, uint32_t);
 extern "C" uint32_t cro_target_Battle_onefpone_000928(uint32_t, float);
 extern "C" void cro_target_Battle_volume_001770(float, unsigned);
+extern "C" bool cro_target_Battle_isfade_001910();
+extern "C" void cro_target_Battle_pop_001ef8();
+extern "C" void cro_target_Battle_start_001f08(unsigned, unsigned);
+extern "C" void cro_target_Battle_four_000188(unsigned, unsigned, unsigned, unsigned);
 
 namespace {
 
 struct AudioFade {
     uint8_t reserved[12];
     float volume;
-    uint8_t reserved_flag;
+    uint8_t secondary;
     uint8_t active;
+    uint8_t ducking;
+    uint8_t interrupted;
+};
+
+struct SavedBgm {
+    unsigned reserved;
+    int saved_count;
+};
+
+struct PendingBgm {
+    uint8_t reserved;
+    uint8_t pending;
+    uint8_t padding[6];
+    unsigned track_id;
 };
 
 } // namespace
+
+// CRO file offset 0xdba78.
+extern "C" void battle_pop_saved_bgm_at_0dba78(SavedBgm *state)
+{
+    while (state->saved_count > 0) {
+        __nop();
+        cro_target_Battle_pop_001ef8();
+        --state->saved_count;
+        cro_target_Battle_four_000188(0, 0, 0, 0);
+    }
+}
+
+// CRO file offset 0xdbae4.
+extern "C" void battle_start_bgm_ducking_at_0dbae4(AudioFade *fade)
+{
+    if (!fade->active) {
+        const float volume = 0.85f;
+        cro_target_Battle_volume_001770(volume, 20);
+        fade->ducking = 1;
+        fade->volume = volume;
+    }
+}
+
+// CRO file offset 0xdbb24.
+extern "C" void battle_start_bgm_fade_at_0dbb24(AudioFade *fade)
+{
+    fade->active = 1;
+    const float volume = 0.5f;
+    cro_target_Battle_volume_001770(volume, 30);
+    fade->volume = volume;
+}
+
+// CRO file offset 0xdbb58.
+extern "C" void battle_clear_bgm_ducking_at_0dbb58(AudioFade *fade)
+{
+    if (fade->ducking) {
+        const float volume = 1.0f;
+        cro_target_Battle_volume_001770(volume, 20);
+        fade->ducking = 0;
+        fade->volume = volume;
+    }
+}
+
+// CRO file offset 0xdbb98.
+extern "C" void battle_clear_bgm_interruption_at_0dbb98(AudioFade *fade)
+{
+    if (fade->interrupted) {
+        const float volume = 1.0f;
+        cro_target_Battle_volume_001770(volume, 10);
+        fade->interrupted = 0;
+        fade->volume = volume;
+    }
+}
 
 // CRO file offset 0xdbbd8.
 extern "C" void battle_reset_bgm_fade_at_0dbbd8(AudioFade *fade)
@@ -24,6 +95,33 @@ extern "C" void battle_reset_bgm_fade_at_0dbbd8(AudioFade *fade)
     const float volume = 1.0f;
     cro_target_Battle_volume_001770(volume, 30);
     fade->volume = volume;
+}
+
+// CRO file offset 0xdbc0c.
+extern "C" void battle_start_secondary_fade_at_0dbc0c(AudioFade *fade)
+{
+    fade->secondary = 1;
+    const float volume = 0.75f;
+    cro_target_Battle_volume_001770(volume, 30);
+    fade->volume = volume;
+}
+
+// CRO file offset 0xdbc40.
+extern "C" void battle_reset_secondary_fade_at_0dbc40(AudioFade *fade)
+{
+    fade->secondary = 0;
+    const float volume = 1.0f;
+    cro_target_Battle_volume_001770(volume, 30);
+    fade->volume = volume;
+}
+
+// CRO file offset 0xdbc74.
+extern "C" void battle_service_pending_audio_at_0dbc74(PendingBgm *state)
+{
+    if (state->pending && !cro_target_Battle_isfade_001910()) {
+        state->pending = 0;
+        cro_target_Battle_start_001f08(state->track_id, 0);
+    }
 }
 
 // CRO file offset 0x3e46c.

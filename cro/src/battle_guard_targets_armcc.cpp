@@ -8,6 +8,11 @@ struct HalfwordSlot {
     unsigned short value;
     unsigned short flags;
 };
+struct SlotKeys {
+    unsigned reserved;
+    unsigned key;
+    unsigned slots[4];
+};
 
 // CRO file offset 0xdcee0.
 extern "C" unsigned battle_get_guarded_byte_at_0dcee0(const Byte *state)
@@ -33,4 +38,13 @@ extern "C" const HalfwordSlot *battle_copy_slot_value_at_0dfc28(const HalfwordSl
 {
     *value = slot->value;
     return slot + 1;
+}
+
+// CRO file offset 0xdfc34.
+extern "C" bool battle_slot_key_matches_at_0dfc34(const SlotKeys *state, unsigned index)
+{
+    const unsigned key = state->key;
+    if (key & 0x80000000u)
+        return true;
+    return state->slots[index] == (key & 0x7fffffffu);
 }

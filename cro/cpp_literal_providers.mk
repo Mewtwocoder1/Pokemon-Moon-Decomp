@@ -1672,6 +1672,9 @@ $(eval $(call register_cpp_literal,Battle,battle_predicates_armcc,armcc, \
 
 
 $(eval $(call register_cpp_literal,Battle,battle_local_records_armcc,armcc, \
+    battle_find_slot_group_at_089270 \
+    battle_read_formation_slot_at_089b38 \
+    battle_checked_slot_group_at_088884 \
     battle_lookup_choice_mode_value_at_06a250 \
     battle_submit_local_record_at_06a624 \
     battle_submit_local_record_at_06a654 \
@@ -1748,6 +1751,7 @@ $(eval $(call register_cpp_literal,Battle,battle_command_context_armcc,armcc, \
 
 $(eval $(call register_cpp_literal,Battle,battle_initialization_armcc,armcc, \
     battle_initialize_choice_byte_at_045a4c \
+    battle_initialize_slot_table_at_049f04 \
     battle_initialize_method_bytes_at_050448))
 
 $(eval $(call register_cpp_literal,Battle,battle_guarded_dispatch_armcc,armcc, \

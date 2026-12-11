@@ -131,10 +131,17 @@ extern "C" void battle_increment_from_value_at_086240(unsigned *destination, uns
     *destination = value + 1;
 }
 
-// CRO file offset 0x89324.
-extern "C" unsigned battle_forward_third_argument_at_089324(unsigned, unsigned, unsigned value)
+// CRO file offset 0x892ec, including the shared returns at 0x89314 and 0x89324.
+extern "C" unsigned battle_map_choice_slot_at_0892ec(unsigned mode, unsigned slot, unsigned group)
 {
-    return value;
+    if (mode == 0 || mode == 2)
+        return slot;
+    const unsigned paired = (slot + 2 * group) & 3;
+    if (mode == 1)
+        return paired;
+    if (mode == 3)
+        return slot ? paired : 0;
+    return slot;
 }
 
 // CRO file offset 0x8b82c.

@@ -2633,10 +2633,14 @@ $(eval $(call register_cpp,Battle,battle_stage_bounds_armcc,armcc, \
     battle_clear_stage_decreases_at_08c5a8))
 
 $(eval $(call register_cpp,Battle,battle_vector_setters_armcc,armcc, \
+    battle_initialize_embedded_vector_at_0289dc \
+    battle_initialize_vector_at_0dc9c4 \
     battle_set_component_at_0dcba0 \
     battle_fill_vector_at_0dcca4 \
     battle_set_component_at_0dcd4c \
-    battle_fill_vector_at_0dcda8))
+    battle_fill_vector_at_0dcda8 \
+    battle_scale_vector_at_0dce0c \
+    battle_scale_axes_at_0dce30))
 
 $(eval $(call register_cpp,Battle,battle_ranked_fields_armcc,armcc, \
     battle_adjust_counter_at_08c640))
@@ -2675,6 +2679,7 @@ $(eval $(call register_cpp,Battle,battle_interface_callbacks_armcc,armcc, \
     battle_dispatch_inverted_at_0e0ad4))
 
 $(eval $(call register_cpp,Battle,battle_slot_history_armcc,armcc, \
+    battle_insert_slot_payload_at_049dd4 \
     battle_collect_empty_slots_at_0e0178 \
     battle_count_empty_slots_at_0e0244))
 
@@ -2694,7 +2699,8 @@ $(eval $(call register_cpp,Battle,battle_guard_targets_armcc,armcc, \
     battle_get_guarded_byte_at_0dcee0 \
     battle_get_guarded_word_at_0dcee8 \
     battle_reset_guarded_fields_at_042edc \
-    battle_copy_slot_value_at_0dfc28))
+    battle_copy_slot_value_at_0dfc28 \
+    battle_slot_key_matches_at_0dfc34))
 
 $(eval $(call register_cpp,Battle,battle_forwarded_actions_armcc,armcc, \
     battle_return_at_00cb24))
@@ -2740,7 +2746,7 @@ $(eval $(call register_cpp,Battle,battle_message_fields_armcc,armcc, \
 $(eval $(call register_cpp,Battle,battle_field_and_exit_armcc,armcc, \
     battle_advance_storage_at_0dddd0 \
     battle_extract_word_flag_at_04133c \
-    battle_forward_third_argument_at_089324 \
+    battle_map_choice_slot_at_0892ec \
     battle_background_is_enabled_at_0db9c8 \
     battle_background_is_visible_at_0db9d0 \
     battle_increment_from_value_at_086240 \
@@ -2886,3 +2892,14 @@ $(BUILD_DIR)/cpp/battle_import_patches.bin $(BUILD_DIR)/cpp/battle_internal_patc
 
 $(eval $(call register_cpp,Battle,battle_read_only_data,gcc,battle_read_only_data,Battle.cro))
 $(BUILD_DIR)/cpp/battle_read_only_data.bin: private CRO_CPP_SECTION_PREFIX := .rodata.
+
+$(eval $(call register_cpp,Battle,battle_widget_selection_armcc,armcc, \
+    battle_increment_widget_at_0a862c))
+
+$(eval $(call register_cpp,Battle,battle_child_queries_armcc,armcc, \
+    battle_child_mode_matches_at_0de7f0))
+
+$(eval $(call register_cpp,Battle,battle_local_records_armcc,armcc, \
+    battle_look_up_record_key_at_0885ac \
+    battle_invoke_choice_callback_at_08885c \
+    battle_compare_record_pair_at_0ddecc))

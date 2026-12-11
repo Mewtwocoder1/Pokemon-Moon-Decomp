@@ -1,5 +1,197 @@
 #include "leaf_fields.hpp"
 
+extern "C" void cro_target_Battle_four_000188(unsigned, unsigned, unsigned, unsigned);
+extern "C" void cro_target_Battle_three_0001b8(unsigned, unsigned, unsigned);
+extern "C" unsigned cro_target_Battle_slot_089b38(unsigned, unsigned, unsigned);
+extern "C" unsigned cro_target_Battle_mega_001f50(unsigned);
+extern "C" const unsigned char cro_address_Battle_0888b0[];
+extern "C" const unsigned char cro_address_Battle_0892e0[];
+extern "C" const unsigned char cro_address_Battle_089bd8[];
+extern "C" const unsigned char cro_address_Battle_089bdc[];
+extern "C" const unsigned char cro_address_Battle_089be0[];
+extern "C" const unsigned char cro_address_Battle_089be4[];
+extern "C" const unsigned char cro_address_Battle_089be8[];
+extern "C" const unsigned char cro_address_Battle_089bec[];
+
+struct TaggedRecords {
+    unsigned char reserved[514];
+    struct Record {
+        unsigned short key;
+        unsigned char data[12];
+    } entries[4];
+};
+
+struct RecordPair {
+    unsigned short key;
+    unsigned char first;
+    unsigned char second;
+};
+
+struct ChoiceItem {
+    unsigned char reserved[22];
+    unsigned short type;
+    unsigned char padding[20];
+};
+
+struct ChoiceInventory {
+    unsigned char reserved[2752];
+    ChoiceItem items[4];
+};
+
+struct ChoiceCallbackState {
+    unsigned reserved[13];
+    unsigned (ChoiceCallbackState::*callback)();
+};
+
+// CRO file offset 0x88408.
+extern "C" unsigned battle_map_checked_choice_slot_at_088408(unsigned mode, unsigned slot, unsigned group)
+{
+    unsigned fallback = static_cast<unsigned char>(1 + 2 * group);
+    switch (mode) {
+    case 0:
+        if (group != 0)
+            goto invalid;
+        break;
+    default:
+    invalid:
+        cro_target_Battle_four_000188(0, 0, 0, 0);
+        __nop();
+        __nop();
+        break;
+    case 1:
+        if (group >= 2)
+            goto invalid;
+        break;
+    case 2:
+        if (group >= 3)
+            cro_target_Battle_four_000188(0, 0, 0, 0);
+        return (slot + group + 1) & 3;
+    case 3:
+        if (group >= 2)
+            cro_target_Battle_four_000188(0, 0, 0, 0);
+        return slot != 0 ? 0 : fallback;
+    }
+    if (slot & 1) {
+        // Double the low seven bits of the group within one byte.
+        const unsigned doubled = group << 25;
+        return doubled >> 24;
+    }
+    return fallback;
+}
+
+// CRO file offset 0x885ac.
+extern "C" bool battle_look_up_record_key_at_0885ac(const TaggedRecords *state, unsigned key)
+{
+    return state->entries[0].key == key || state->entries[1].key == key ||
+           state->entries[2].key == key || state->entries[3].key == key;
+}
+
+// CRO file offset 0x8885c.
+extern "C" unsigned battle_invoke_choice_callback_at_08885c(ChoiceCallbackState *state)
+{
+    return (state->*state->callback)();
+}
+
+// CRO file offset 0x88884.
+extern "C" unsigned char battle_checked_slot_group_at_088884(unsigned group)
+{
+    if (group >= 4)
+        cro_target_Battle_three_0001b8(0, 0, 0);
+    return cro_address_Battle_0888b0[group];
+}
+
+// CRO file offset 0x89270.
+extern "C" unsigned battle_find_slot_group_at_089270(unsigned slot)
+{
+    for (unsigned index = 0; index < 4; ++index) {
+        unsigned group = static_cast<unsigned char>(index);
+        if (group >= 4)
+            cro_target_Battle_three_0001b8(0, 0, 0);
+        unsigned base = cro_address_Battle_0892e0[group];
+        unsigned end = base + 5;
+        if (slot >= base && slot <= end)
+            return group;
+    }
+    cro_target_Battle_four_000188(0, 0, 0, 0);
+    return 0;
+}
+
+// CRO file offset 0x894e8.
+extern "C" bool battle_mode_has_slot_at_0894e8(unsigned mode, unsigned formation, unsigned slot)
+{
+    if (slot >= 4)
+        return false;
+    for (unsigned index = 0; index < 4; ++index) {
+        bool matches = cro_target_Battle_slot_089b38(mode, formation, static_cast<unsigned char>(index)) == slot;
+        __schedule_barrier();
+        __nop();
+        if (matches)
+            return true;
+    }
+    return false;
+}
+
+// CRO file offset 0x89b38.
+extern "C" unsigned char battle_read_formation_slot_at_089b38(unsigned mode, unsigned formation, unsigned index)
+{
+    const unsigned char *table;
+    switch (mode) {
+    case 0:
+        if (index < 4) {
+            table = cro_address_Battle_089bd8;
+            goto read_slot;
+        }
+        goto invalid;
+    read_slot:
+        return table[index];
+    case 1:
+        if (index >= 4)
+            goto invalid;
+        if (formation == 1 || formation == 2 || formation == 3) {
+            table = cro_address_Battle_089bdc;
+            goto read_slot;
+        }
+        table = formation == 4 ? cro_address_Battle_089be0 : cro_address_Battle_089be4;
+        goto read_slot;
+    case 2:
+        if (index >= 4)
+            goto invalid;
+        table = cro_address_Battle_089be8;
+        goto read_slot;
+    case 3:
+        if (index < 4) {
+            table = cro_address_Battle_089bec;
+            goto read_slot;
+        }
+    default:
+    invalid:
+        cro_target_Battle_four_000188(0, 0, 0, 0);
+        return 4;
+    }
+}
+
+// CRO file offset 0xddbd4.
+extern "C" unsigned battle_get_choice_mega_item_at_0ddbd4(const ChoiceInventory *state, unsigned index)
+{
+    const ChoiceItem *record = state->items + index;
+    __schedule_barrier();
+    return cro_target_Battle_mega_001f50(record->type & 255);
+}
+
+// CRO file offset 0xddecc.
+extern "C" bool battle_compare_record_pair_at_0ddecc(const unsigned char *state, unsigned index, bool alternate)
+{
+    const unsigned char *block = state + index * 14;
+    if (alternate) {
+        block += 508;
+    } else {
+        block += 512;
+        block += 2;
+    }
+    const RecordPair *record = reinterpret_cast<const RecordPair *>(block);
+    return record->key != 0 && record->first == record->second;
+}
+
 struct BattleSlotChoiceBlock { float lanes[8]; };
 extern "C" const BattleSlotChoiceBlock cro_address_Battle_06a650;
 extern "C" unsigned cro_target_Battle_record_066454(const void *, BattleSlotChoiceBlock *, int, unsigned);

@@ -4375,6 +4375,14 @@ $(eval $(call register_cpp_fallthrough,Battle,battle_local_fallthrough_gcc,gcc, 
 # Battle calls with VFP arguments and return values.
 
 $(eval $(call register_cpp_branch,Battle,battle_vfp_calls_armcc,armcc, \
+    battle_pop_saved_bgm_at_0dba78 \
+    battle_start_bgm_ducking_at_0dbae4 \
+    battle_start_bgm_fade_at_0dbb24 \
+    battle_clear_bgm_ducking_at_0dbb58 \
+    battle_clear_bgm_interruption_at_0dbb98 \
+    battle_start_secondary_fade_at_0dbc0c \
+    battle_reset_secondary_fade_at_0dbc40 \
+    battle_service_pending_audio_at_0dbc74 \
     battle_reset_bgm_fade_at_0dbbd8 \
     battle_vfp_call_and_return_at_03e46c_uint32 \
     battle_vfp_indirect_dispatch_at_069e18_uint32))
@@ -5076,9 +5084,12 @@ $(eval $(call register_cpp_branch,Battle,battle_party_records_armcc,armcc, \
     battle_read_party_marker_at_0df828))
 
 $(eval $(call register_cpp_branch,Battle,battle_local_records_armcc,armcc, \
+    battle_mode_has_slot_at_0894e8 \
+    battle_get_choice_mega_item_at_0ddbd4 \
     battle_refresh_absent_choice_slots_at_06a3c0 \
     battle_collect_present_choice_slots_at_06a444 \
-    battle_refresh_choice_slots_at_06a5a0))
+    battle_refresh_choice_slots_at_06a5a0 \
+    battle_map_checked_choice_slot_at_088408))
 
 $(eval $(call register_cpp_branch,Battle,battle_guarded_queries_armcc,armcc, \
     battle_byte_matches_at_02f4bc \
@@ -5151,3 +5162,29 @@ $(eval $(call register_cpp_branch,Battle,battle_event_results_armcc,armcc, \
     battle_write_event_flag_at_0d9bcc \
     battle_write_event_flag_at_0d9cd8 \
     battle_submit_checked_event_at_0da940))
+
+$(eval $(call register_cpp_branch,Battle,battle_record_predicates_armcc,armcc, \
+    battle_fixed_below_at_02e3cc \
+    battle_fixed_above_at_02e500 \
+    battle_threshold_below_record_at_02e794 \
+    battle_record_equal_at_02e9e0 \
+    battle_threshold_above_record_at_02ea10 \
+    battle_record_unequal_at_02ead4))
+
+$(eval $(call register_cpp_branch,Battle,battle_checked_objects_armcc,armcc, \
+    battle_bind_checked_record_at_0288f0 \
+    battle_is_child_ready_at_0a67e4 \
+    battle_allocate_tagged_block_at_0a9d78))
+
+$(eval $(call register_cpp_branch,Battle,battle_widget_callbacks_armcc,armcc, \
+    battle_has_record_flag_at_0907fc \
+    battle_update_widget_scalar_at_097844 \
+    battle_start_widget_animation_at_098df8 \
+    battle_start_first_child_at_0613d8 \
+    battle_is_animation_idle_at_09d094 \
+    battle_enable_animated_panel_at_098c08))
+
+$(eval $(call register_cpp_branch,Battle,battle_child_queries_armcc,armcc, \
+    battle_read_record_fields_at_0de1dc \
+    battle_check_child_choice_at_0de858 \
+    battle_get_checked_child_at_0dee04))

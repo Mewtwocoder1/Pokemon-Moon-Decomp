@@ -70,3 +70,28 @@ extern "C" MethodBytes *battle_initialize_choice_byte_at_045a4c(
     record->second = cleared;
     return record;
 }
+
+struct SlotTable {
+    const void *methods;
+    void *owner;
+    unsigned slots[4];
+};
+
+extern "C" const unsigned char cro_address_Battle_049f30[];
+
+// CRO file offsets 0x49f04 and 0x49f18.
+extern "C" SlotTable *battle_initialize_slot_table_at_049f04(SlotTable *table, void *owner)
+{
+    unsigned slot = 0;
+    const unsigned fill = slot;
+    table->owner = owner;
+    table->methods = cro_address_Battle_049f30;
+    do {
+        unsigned *destination = &table->slots[slot];
+        // Keep the slot address separate from incrementing the loop index.
+        __schedule_barrier();
+        ++slot;
+        *destination = fill;
+    } while (slot < 4);
+    return table;
+}

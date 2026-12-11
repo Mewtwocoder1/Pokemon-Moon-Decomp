@@ -14,10 +14,69 @@ struct SlotSummary {
     Byte count;
 };
 
+struct SlotPayload {
+    // Transfer the payload as VFP words without interpreting its fields.
+    float words[13];
+};
+
+struct PayloadSlot {
+    SlotPayload payload;
+    Byte occupied;
+    Byte padding[3];
+};
+
 extern "C" void cro_target_Battle_four_000188(unsigned, unsigned, unsigned, unsigned);
 
 extern "C" unsigned cro_target_Battle_one_08926c(unsigned);
 extern "C" Byte cro_target_Battle_two_0e0244(const Slot *, unsigned);
+
+// CRO file offsets 0x49dd4 and 0x49e00.
+extern "C" unsigned battle_insert_slot_payload_at_049dd4(PayloadSlot *table, const SlotPayload *source)
+{
+    unsigned index = 0;
+    for (; index < 16; ++index) {
+        if (!table[index].occupied)
+            goto fill;
+    }
+    return 0;
+
+fill:
+    const float word0 = source->words[0];
+    const float word1 = source->words[1];
+    const float word2 = source->words[2];
+    const float word3 = source->words[3];
+    const float word4 = source->words[4];
+    const float word5 = source->words[5];
+    const float word6 = source->words[6];
+    const float word7 = source->words[7];
+    __schedule_barrier();
+
+    float *remaining_destination = (table + index)->payload.words + 8;
+    const float *remaining_source = source->words + 8;
+    PayloadSlot *destination = table + index;
+    destination->payload.words[0] = word0;
+    destination->payload.words[1] = word1;
+    destination->payload.words[2] = word2;
+    destination->payload.words[3] = word3;
+    destination->payload.words[4] = word4;
+    destination->payload.words[5] = word5;
+    destination->payload.words[6] = word6;
+    destination->payload.words[7] = word7;
+    __schedule_barrier();
+
+    const float word8 = remaining_source[0];
+    const float word9 = remaining_source[1];
+    const float word10 = remaining_source[2];
+    const float word11 = remaining_source[3];
+    const float word12 = remaining_source[4];
+    remaining_destination[0] = word8;
+    remaining_destination[1] = word9;
+    remaining_destination[2] = word10;
+    remaining_destination[3] = word11;
+    remaining_destination[4] = word12;
+    destination->occupied = 1;
+    return index + 1;
+}
 
 // CRO file offset 0xe0178.
 extern "C" Byte battle_collect_empty_slots_at_0e0178(const Slot *slots, unsigned mode, Byte *result)
