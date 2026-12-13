@@ -16,8 +16,11 @@ def literal_encoding(word):
     return None
 
 
-def pack_shared_literals(image, relocations, module, start, size, references):
-    if not 0 < size < len(image) or start % 4 or size % 4 or len(image) % 4:
+def pack_shared_literals(image, relocations, module, start, size, references, fallthrough=False):
+    # A C++ wrapper uses an explicit tail call. At the CRO placement the
+    # adjacent continuation runs immediately after the emitted prefix.
+    code_size = size + 4 if fallthrough else size
+    if not 0 < size <= code_size <= len(image) or start % 4 or size % 4 or len(image) % 4:
         raise ValueError("invalid compiled code or literal-pool extent")
     for offset, (target, _) in references.items():
         if offset % 4 or not 0 <= offset < size or target % 4 or start <= target < start + size:
@@ -39,7 +42,7 @@ def pack_shared_literals(image, relocations, module, start, size, references):
         mask, scale = encoding
         sign = 1 if word & (1 << 23) else -1
         source = offset + 8 + sign * (word & mask) * scale
-        if source < size or source % 4 or source + 4 > len(image):
+        if source < code_size or source % 4 or source + 4 > len(image):
             raise ValueError(f"load at {start + offset:#x} does not address the compiled pool")
         actual_value, = struct.unpack_from("<I", image, source)
         expected_symbol = f"cro_address_{module}_{target:06x}"
@@ -58,12 +61,17 @@ def pack_shared_literals(image, relocations, module, start, size, references):
         word |= (int(displacement >= 0) << 23) | (abs(displacement) // scale)
         struct.pack_into("<I", image, offset, word)
 
-    if used_pool != set(range(size, len(image), 4)):
+    if used_pool != set(range(code_size, len(image), 4)):
         raise ValueError("compiled literal pool contains unbound words")
-    code = image[:size]
-    branches = {offset: relocation for offset, relocation in relocations.items() if offset < size}
+    code = image[:code_size]
+    branches = {offset: relocation for offset, relocation in relocations.items() if offset < code_size}
     if branches:
-        return pack_relative_branches(code, branches, module, start, size)
+        pack_relative_branches(code, branches, module, start, code_size)
+    if fallthrough:
+        if (branches.get(size, (None,))[0] != "R_ARM_JUMP24"
+                or struct.unpack_from("<I", code, size)[0] != 0xeafffffe):
+            raise ValueError("expected an unconditional tail call to the adjacent CRO continuation")
+        del code[size:]
     return code
 
 
@@ -74,13 +82,14 @@ def read_site(path, name):
         raise ValueError(f"expected one separate literal-pool placement for {name}")
     site, = sites
     references = {}
-    for entry in site["literals"].split(","):
+    for entry in filter(None, site["literals"].split(",")):
         offset, target, value = entry.split(":")
         offset = int(offset, 0)
         if offset in references:
             raise ValueError(f"duplicate literal load at {offset:#x} for {name}")
         references[offset] = (int(target, 0), None if value == "loader" else int(value, 0))
-    return site["module"], int(site["file_offset"], 0), int(site["size"], 0), references
+    return (site["module"], int(site["file_offset"], 0), int(site["size"], 0),
+            references, site.get("fallthrough") == "1")
 
 
 def main():

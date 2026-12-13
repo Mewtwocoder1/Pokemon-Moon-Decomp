@@ -9,6 +9,101 @@ extern "C" unsigned cro_target_Battle_one_001ac8(void *);
 extern "C" unsigned cro_target_Battle_one_05d79c(void *, unsigned);
 extern "C" unsigned cro_target_Battle_one_08f92c(void *);
 
+namespace {
+
+struct SceneInputOwner;
+struct SceneInputListener;
+
+struct SceneInputMethods {
+    void (*reserved[2])();
+    unsigned (*query)(SceneInputListener *, SceneInputOwner *, unsigned);
+};
+
+struct SceneInputListener {
+    const SceneInputMethods *methods;
+};
+
+struct SceneInputOwner {
+    Byte reserved[140];
+    SceneInputListener *listener;
+    Byte padding[40];
+    Byte sound;
+};
+
+static __forceinline SceneInputOwner *owner_from_input(Byte *input)
+{
+    return reinterpret_cast<SceneInputOwner *>(input - 128);
+}
+
+} // namespace
+
+extern "C" unsigned cro_target_Battle_touch_001c00(const void *);
+extern "C" unsigned cro_target_Battle_button_0006b0(const void *, unsigned, unsigned);
+extern "C" void cro_target_Battle_sound_000dc0(unsigned, unsigned, int, unsigned);
+
+static __forceinline void notify_scene_input(SceneInputOwner *owner)
+{
+    if (owner->sound)
+        cro_target_Battle_sound_000dc0(0x50007, 0, -1, 0);
+    owner->listener->methods->query(owner->listener, owner, 0);
+}
+
+// CRO file offset 0xa1778.
+extern "C" bool battle_check_scene_button_input_at_0a1778(
+    SceneInputOwner *owner, const void *input)
+{
+    if (owner->listener &&
+        (cro_target_Battle_button_0006b0(input, 32, 0) ||
+         cro_target_Battle_button_0006b0(input, 16, 0))) {
+        notify_scene_input(owner);
+        return false;
+    }
+    return true;
+}
+
+// CRO file offset 0xe0eec. The incoming interface is 128 bytes into its owner.
+extern "C" bool battle_check_scene_button_input_at_0e0eec(Byte *self, const void *input)
+{
+    SceneInputOwner *owner = owner_from_input(self);
+    SceneInputListener *listener = owner->listener;
+    const void *buttons = input;
+    if (!listener)
+        goto ignore;
+    if (!cro_target_Battle_button_0006b0(buttons, 32, 0))
+        goto secondary;
+    goto handle;
+
+ignore:
+    return true;
+
+secondary:
+    {
+        bool none = cro_target_Battle_button_0006b0(buttons, 16, 0) == 0;
+        __schedule_barrier();
+        __nop();
+        if (none)
+            goto ignore;
+    }
+
+handle:
+    notify_scene_input(owner);
+    return false;
+}
+
+// CRO file offset 0xe0f88. The incoming interface is 128 bytes into its owner.
+extern "C" bool battle_check_scene_touch_input_at_0e0f88(Byte *self, const void *input)
+{
+    SceneInputListener *active = owner_from_input(self)->listener;
+    SceneInputOwner *owner = owner_from_input(self);
+    __schedule_barrier();
+    const void *touch = input;
+    if (active && cro_target_Battle_touch_001c00(touch)) {
+        notify_scene_input(owner);
+        return false;
+    }
+    return true;
+}
+
 // CRO file offset 0x982cc.
 extern "C" void battle_enqueue_layout_draw_at_0982cc(unsigned *state, unsigned display)
 {

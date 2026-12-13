@@ -10,7 +10,8 @@ struct Resource {
 };
 
 struct ExtendedOwner {
-    unsigned reserved[16];
+    const void *methods;
+    unsigned reserved[15];
     Resource *first;
     Resource *second;
     Resource *third;
@@ -26,6 +27,9 @@ struct ItemManagerState {
 };
 
 extern "C" ItemManagerState cro_address_Battle_0acc1c;
+extern "C" const unsigned char cro_address_Battle_0f79cc[];
+extern "C" const unsigned char cro_address_Battle_0f7a48[];
+extern "C" void cro_target_Battle_one_000208(void *);
 extern "C" void cro_target_Battle_one_001d98(unsigned short);
 extern "C" unsigned cro_target_Battle_zero_001da0();
 extern "C" unsigned cro_target_Battle_one_001da8(Byte);
@@ -68,8 +72,7 @@ extern "C" void battle_close_item_manager_at_0acbdc()
     }
 }
 
-// CRO file offset 0xf7588.
-extern "C" void battle_release_extended_owner_at_0f7588(ExtendedOwner *owner)
+static __forceinline void release_extended_resources(ExtendedOwner *owner)
 {
     if (owner->first)
         owner->first->methods->release(owner->first);
@@ -79,4 +82,37 @@ extern "C" void battle_release_extended_owner_at_0f7588(ExtendedOwner *owner)
         owner->third->methods->release(owner->third);
     if (owner->fourth)
         owner->fourth->methods->release(owner->fourth);
+}
+
+// CRO file offset 0xf7588.
+extern "C" void battle_release_extended_owner_at_0f7588(ExtendedOwner *owner)
+{
+    release_extended_resources(owner);
+}
+
+// CRO file offset 0xf7950.
+extern "C" void battle_delete_extended_owner_at_0f7950(ExtendedOwner *owner)
+{
+    const void *table = cro_address_Battle_0f79cc;
+    ExtendedOwner *state = owner;
+    state->methods = table;
+    __schedule_barrier();
+    Resource *first = *reinterpret_cast<Resource *volatile *>(&owner->first);
+    if (first)
+        first->methods->release(first);
+    if (state->second)
+        state->second->methods->release(state->second);
+    if (state->third)
+        state->third->methods->release(state->third);
+    if (state->fourth)
+        state->fourth->methods->release(state->fourth);
+    cro_target_Battle_one_000208(state);
+}
+
+// CRO file offset 0xf79d0.
+extern "C" ExtendedOwner *battle_destroy_extended_owner_at_0f79d0(ExtendedOwner *owner)
+{
+    owner->methods = cro_address_Battle_0f7a48;
+    release_extended_resources(owner);
+    return owner;
 }

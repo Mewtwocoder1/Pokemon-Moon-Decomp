@@ -26,3 +26,11 @@ start:
     const unsigned last = count - 1;
     return selected.members[last];
 }
+
+// CRO file offset 0xdfcb8.
+extern "C" unsigned cro_target_Battle_pair_0dfcbc(const RecentSlots *, unsigned);
+
+extern "C" unsigned battle_find_recent_member_from_first_slot_at_0dfcb8(const RecentSlots *slots)
+{
+    return cro_target_Battle_pair_0dfcbc(slots, 0);
+}

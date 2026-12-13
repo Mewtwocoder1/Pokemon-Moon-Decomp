@@ -1,0 +1,127 @@
+- **Pattern / Quirk:** Literal-fed tail wrappers
+- **Observed behavior:** ARMCC emits a PC-relative `ldr` into `r0`, then a tail `b` with an `R_ARM_JUMP24` relocation. The other three argument registers are forwarded as-is. The object puts the constant at function offset `+0x8`. Battle places the constant outside the eight-byte wrapper, so the final load displacement must address the existing pool.
+- **C++ idiom / workaround:** Leave the incoming first argument unnamed and directly return the four-argument callee with a constant first argument and the other arguments forwarded. Use the separate-literal manifest to bind the load to the original pool and resolve the tail branch.
+- **Verified on:** `battle_bound_reference_at_04cf7c_uint32` and `battle_bound_reference_at_04cf84_uint32`. Their pool words at `0x4d03c` and `0x4d040` contain `0x2f6` and `0x302`, respectively. Both packed eight-byte bodies match the reference.
+
+- **Pattern / Quirk:** VFP initializer with a relocated destination literal
+- **Observed behavior:** These ARMCC initializers load the destination address into `r0` with `ldr`, load the float into `s0` with `vldr`, then execute `vstr` and `bx lr`. The float word `0x3f32b8c3` follows the 16-byte body. The following address word carries an ELF `R_ARM_ABS32` relocation and is zero on disk in the CRO, where an internal patch supplies the address at load time.
+- **C++ idiom / workaround:** Declare the destination as an external `float`, assign `0.69813174f`, and return its address. Bind the two PC-relative loads to the original constant and loader slot through the separate-literal manifest.
+- **Verified on:** `battle_store_initial_float_at_0e2580` and `battle_store_initial_float_at_0e2a44`. Both packed bodies match the reference, and the CRO internal patch table covers the zero address slots at `0xe2594` and `0xe2a58`.
+
+- **Pattern / Quirk:** Dense switch with loader-filled jump-table entries
+- **Observed behavior:** For the six-case slot selectors, ARMCC emits `cmp r1, #6` followed by `ldrcc pc, [pc, r1, lsl #2]`. The ELF table words carry case addends with `R_ARM_ABS32` relocations against `__switch$$`. The CRO table words are zero on disk. Segment-zero internal patches carry the case destinations.
+- **C++ idiom / workaround:** Use a dense unsigned `switch` with explicit cases and the original default, as in the shared inline `select_slot` helper. Verify each ELF case destination before clearing the table word during packing, then verify the corresponding CRO patch. A byte comparison alone cannot distinguish case destinations in the zero-filled table.
+- **Verified on:** `battle_select_slot_at_06a1f4` and `battle_read_selected_slot_at_0769b0`. Their first table slots at `0x6a200` and `0x769bc` relocate to `0x6a218` and `0x769d4`, respectively. `make -C cro verify-Battle` checked all 53 registered destinations and matched the full image.
+
+- **Pattern / Quirk:** Explicit aggregate gaps and separate file padding
+- **Observed behavior:** GCC emits the fixed-width word arrays and explicit byte spans of both data aggregates at their asserted offsets and sizes. In the initialized-data aggregate, the first word array starts eight bytes into the segment. The segment ends at `0x13607c` exclusive, and the packer supplies the trailing `0xcc` bytes through the end of the CRO.
+- **C++ idiom / workaround:** Represent reserved spans as explicit `uint8_t` arrays, use fixed-width words for word arrays, and assert the member offsets and aggregate size. Initialize reserved spans with the reference bytes and leave trailing file padding to the packer.
+- **Verified on:** The extracted `battle_read_only_data` section at `0xf8000` (size `0xe404`) and `battle_initialized_data` at `0x135348` (size `0xd34`) each match their reference slice. The reference tail from `0x13607c` to `0x137000` exclusive is entirely `0xcc`.
+
+- **Pattern / Quirk:** Named imports through ARM veneers
+- **Observed behavior:** The caller branches with link to a local two-word veneer. The veneer executes `ldr pc, [pc, #-4]`, which reads the next word. That word is zero on disk, and the named import's kind-2 patch targets the word four bytes after the veneer entry.
+- **C++ idiom / workaround:** Declare the import with its ARM argument signature and use a `cro_target_Battle_...` symbol bound to the veneer entry. Preserve the separate named import record for the veneer word.
+- **Verified on:** The remaining assembly routine `sub_001f88` branches from `0x1fcc` to the `__aeabi_memset` veneer at `0x180`, whose import patch targets `0x184`. The `GFLassert` veneer at `0x188` has the same layout and a patch at `0x18c`. Both builds match the reference.
+
+- **Pattern / Quirk:** Text literals that address BSS
+- **Observed behavior:** A PC-relative load can read a zero word in text whose internal patch uses source segment 3 and a BSS-relative addend. Battle's BSS segment descriptor has size `0xbaa4`, and the separate header BSS size field contains `0xbacc`.
+- **C++ idiom / workaround:** Represent the runtime storage with an external symbol and bind its address literal to the original kind-2 patch with source segment 3. Preserve both recorded BSS sizes in the container.
+- **Verified on:** The C++ wrapper `battle_forward_bss_context_at_087e44` emits an `R_ARM_ABS32` literal and loads the original zero slot at `0x87e4c`. The packed kind-2 patch addresses segment 3 at offset `0xb714`. `make -C cro verify-Battle` matched the full image, and the patch and both BSS sizes were checked explicitly. Assembly examples also remain at `0x3ae8` and `0x2cfe0`.
+
+- **Pattern / Quirk:** Data pointer slots with byte-granular string addends
+- **Observed behavior:** Kind-2 patches can write a pointer into either read-only or initialized data using a byte offset from the source segment base. A word-aligned pointer slot can target a string at an unaligned byte address.
+- **C++ idiom / workaround:** Keep the on-disk pointer slot as a zero-initialized `uint32_t` and preserve the string bytes at their original positions. Encode the exact byte displacement in the patch addend.
+- **Verified on:** The read-only slot at `0xfc050` targets `Bag.cro` at `0x1063ce`. The initialized-data slot at `0x135fe0` targets `p_AIHandler` at `0x1063f8`. Both slots contain zero on disk, and both patches use source segment 1.
+
+- **Pattern / Quirk:** Read-only control pairs at the end of CRO text
+- **Observed behavior:** The extracted C++ control-pair array comes from an ELF `.rodata` section, but the CRO places it at the end of segment 0. The loader boundary literals address its first byte and the one-past-end address, which equals the end of the CRO text segment.
+- **C++ idiom / workaround:** Define fixed-width zero-initialized pairs in an extractable section and place the extracted bytes at their original text offset. Keep the patches for the pair entries and preserve the exclusive end address in the boundary patch.
+- **Verified on:** The extracted `battle_control_pairs` bytes match `0xf7adc` through `0xf7d44` exclusive. Boundary slots `0xf689c` and `0xf68a0` resolve to those endpoints. The first pair's two patches resolve to `0xe597c` and `0xf2db8`.
+
+- **Pattern / Quirk:** Literal-fed tail wrappers that shift arguments
+- **Observed behavior:** ARMCC moves the second and third incoming words to `r0` and `r1`, loads the constant into `r2`, and emits a tail branch with `R_ARM_JUMP24`.
+- **C++ idiom / workaround:** Leave the first parameter unnamed and directly return the three-argument callee with the two forwarded words and the literal. Bind the pool word through the separate-literal manifest.
+- **Verified on:** Battle offsets `0xca100`, `0xcd07c`, and `0xcd090` reproduce the 16-byte bodies and retain the original pool words at body offset `+0x10`.
+
+- **Pattern / Quirk:** Packed aggregate copies with five or six bytes
+- **Observed behavior:** ARMCC emits `__ARM_common_memcpy4_5` and `__ARM_common_memcpy4_6` for packed aggregate assignment. Each helper uses `r2` for the word copy and `r3` for the tail. Explicit field assignments reuse `r1` for the tail.
+- **C++ idiom / workaround:** Assign the packed aggregate and extract the compiler-generated helper section. Packed declarations preserve the caller's alignment contract and the original byte count.
+- **Verified on:** The 20-byte helper bodies match Battle at `0x7b938` and `0xe2528`. Neither helper section has ELF relocations or needs CRO patch slots in its body.
+
+- **Pattern / Quirk:** Scalar float copies before a virtual tail call
+- **Observed behavior:** ARMCC uses VFP transfers for direct float assignments. Per-word `memcpy` emits integer transfers but uses `r2` for the first two words.
+- **Verified on:** Six 40-byte Battle callbacks starting at `0xdcbcc`, `0xdcc7c`, `0xdcd24`, `0xdcd80`, `0xdce58`, and `0xdce98`. The last 24 bytes match, while the first four instructions require `r3`.
+
+- **Pattern / Quirk:** Conditional increment after rounded unsigned division
+- **Observed behavior:** ARMCC lowers `q + (remainder >= 50)` to two conditional moves and an add. An explicit conditional increment lowers to `cmp` and `adc`.
+- **Verified on:** The `sub_07f744` probe matches the 44-byte extent and the reciprocal pool word at `0x7f76c`. Only the three words at `0x7f748` through `0x7f750` differ.
+
+- **Pattern / Quirk:** Local aggregate copy into a virtual tail call
+- **Observed behavior:** ARMCC coalesces the two fields into an `ldm` for direct member copying. Staging the same copy through an address and scheduling barrier can produce `ldrd`.
+- **Verified on:** The direct-copy probe for `sub_0737cc` matches the last 16 bytes and uses `r1` as the load base in the first two instructions, where the reference uses `r0`.
+
+- **Pattern / Quirk:** One-instruction setup before an adjacent continuation
+- **Observed behavior:** ARMCC emits the argument setup followed by a relocated unconditional tail branch. The setup may be a PC-relative literal load or an immediate move.
+- **C++ idiom / workaround:** Compile an explicit tail call, verify its relocation targets the adjacent CRO continuation, and place only the setup instruction. Bind separate literals at their original CRO offsets.
+- **Verified on:** The four-byte prefixes at `0x8fbc`, `0xc56c4`, and `0xdfcb8` match. The packer rejects a modified continuation target or literal at `0x8fbc`.
+
+- **Pattern / Quirk:** Initializer stores after a relocated literal load
+- **Observed behavior:** Compiling the complete routines changed table register allocation or constant scheduling. Compiling each suffix with the table already in its original incoming register matched the reference.
+- **C++ idiom / workaround:** Use the original register order in the suffix signature, volatile member stores, and a scheduling barrier at the original store boundary.
+- **Verified on:** Both 28-byte suffixes at `0x5b038` and `0x91d6c` match. Their separate prefixes retain the loader-bound literal slots.
+
+- **Pattern / Quirk:** Literal load before grouped argument stores
+- **Observed behavior:** A scheduling barrier after acquiring the table address keeps the load ahead of the argument stores. ARMCC emits `stm` for the adjacent argument fields.
+- **Verified on:** The 40-byte initializers at `0x314f8` and `0x42fc0` match with two and three argument words respectively. The first uses volatile word stores for the four separate clears that follow.
+
+- **Pattern / Quirk:** Literal-load scheduling around a single-register save
+- **Observed behavior:** In the packet initializer, a barrier after the literal load alone lets ARMCC schedule the load ahead of the `r4` save. A second barrier before the load keeps the original save/load order.
+- **Verified on:** The 40-byte body at `0x7c738` matches with both barriers and keeps its loader slot at `0x7c760`.
+
+- **Pattern / Quirk:** Two-word copy from an incoming table pointer
+- **Observed behavior:** ARMCC emits the original `ldm` and `stm` register lists when the table arrives in `r3`, but schedules the load before destination address formation and the flag clear constant.
+- **Verified on:** The suffix probe at `0x3748c` differs at its first three words. Staging the destination pointer with a scheduling barrier changes the register allocation.
+
+- **Pattern / Quirk:** Updating one word of a two-word record
+- **Observed behavior:** ARMCC narrows an aggregate writeback to one store when the second word is unchanged. Volatile reads retain the second load, but still allow the compiler to omit that word's store.
+- **Verified on:** The complete probe at `0x501e4` emits a single-word store. A separate C++ tail receiving both words emits the matching `stm` and return at `0x501fc`.
+
+- **Pattern / Quirk:** Packing an index and shift into adjacent continuation arguments
+- **Observed behavior:** ARMCC can mask the bit argument into a scratch register before producing the byte index. Scheduling barriers after forming the base and after shifting the index preserve the original register order.
+- **Verified on:** Five packed-flag prefixes at `0x8bc44`, `0x8bc64`, `0x8c4b8`, `0x8c4d8`, and `0x8c4fc`. The prefix delivers the index in `r0`, the shift in `r1`, and the byte-array base in `r2`.
+
+- **Pattern / Quirk:** Byte load that reuses the base register
+- **Observed behavior:** ARMCC loads into `r2` when the continuation forwards the index in `r0` and takes the loaded byte in place of the base pointer in `r2`.
+- **Verified on:** The eight-byte fragment at `0x83054` emits the original load and supplies `1` in `r3` for the mask calculation at `0x8305c`.
+
+- **Pattern / Quirk:** Scratch registers in packed-flag updates
+- **Observed behavior:** Passing the mask seed as the fourth continuation argument gives GCC `ip` for the byte and `r3` for the seed. A signal fence after the byte read keeps the load before the seed setup and emits no instruction.
+- **Verified on:** The five 12-byte update blocks at `0x8bc50`, `0x8bc74`, `0x8c4c4`, `0x8c4e8`, and `0x8c50c` match, including the shifted `bic` or `orr`.
+
+- **Pattern / Quirk:** Grouped stores with equal values in separate registers
+- **Observed behavior:** ARMCC emits two scalar stores when both fields use the same incoming register. Compiling the pair store with separate incoming arguments emits the required `stm` even when the preceding fragment supplies equal values.
+- **Verified on:** The grouped reset at `0x2d600` matches all 28 bytes with the zero setup, duplicate argument, and two pair stores compiled separately.
+
+- **Pattern / Quirk:** Packet byte stores followed by a length and pointer return
+- **Observed behavior:** A scheduling barrier between volatile byte stores keeps both constants in `r2` in order. Passing the length to a separate store as the fourth argument places the constant in `r3`.
+- **Verified on:** The 32-byte packet writers at `0xab6b8` and `0xab728` match with separate byte-write, result-setup, and length-store fragments.
+
+- **Pattern / Quirk:** Post-indexed store before a continuation
+- **Observed behavior:** ARMCC can move writeback to a later store when the complete function returns the advanced pointer. Passing the advanced pointer to an adjacent continuation keeps writeback on the first store.
+- **Verified on:** The eight-byte prefix at `0x899e4` emits the original zero setup and post-indexed store. The continuation at `0x899ec` retains the literal at `0x899f8`.
+
+- **Pattern / Quirk:** Operand order in the rounded product's long multiply
+- **Observed behavior:** With the reciprocal and product passed in `r0` and `r1`, writing the reciprocal first in the widened multiplication selects the original `umull` operand order.
+- **Verified on:** The 28-byte suffix at `0x7f750` matches, including the final `cmp` and `adc`. A separate setup fragment places the reciprocal and negative scale in their original registers.
+
+- **Pattern / Quirk:** Masked field clears that would fold away
+- **Observed behavior:** ARMCC eliminates the mode-field clear when it sees that the preceding mask already zeroed those bits. Receiving the intermediate word as an argument preserves the original `bic`.
+- **Verified on:** The eight-byte fragment at `0x5f7e4` emits the original mode clear and zero setup, allowing the full 36-byte command initializer to match.
+
+- **Pattern / Quirk:** Stack-pair address retained across calls
+- **Observed behavior:** Staging both field loads before one scheduling barrier and forming the stack-pair address before another makes ARMCC retain the address in `r4`. Direct aggregate assignment instead addresses the pair through `sp`.
+- **Verified on:** The 60-byte pair query at `0xde134` matches the stack layout, store order, call at `0xde154`, and conditional call at `0xde164`.
+
+- **Pattern / Quirk:** Two loads from one loader-bound literal
+- **Observed behavior:** ARMCC reloads a global address after the assert call but shares one relocated pool word between the before-call and after-call loads.
+- **Verified on:** The global clear at `0x81e64` matches all 64 instruction bytes. Its loads at `0x81e64` and `0x81e8c` both address the original slot at `0x81ea4`.

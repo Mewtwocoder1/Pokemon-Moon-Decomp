@@ -45,6 +45,447 @@ __forceinline void release_resource(Resource *&resource)
     }
 }
 
+namespace {
+
+struct SceneInputView {
+    const Byte *methods;
+    unsigned reserved[31];
+    const Byte *responder_methods;
+    Byte padding[148];
+    Byte entries[4][36];
+    void *first_allocation;
+    void *second_allocation;
+    unsigned reserved2;
+    void *message;
+    unsigned reserved3[2];
+    Resource *cursor;
+};
+
+struct ScenePanelMembers {
+    Byte entries[4][72];
+    Byte padding[72];
+    void *buffer;
+};
+
+struct ScenePanelView {
+    const Byte *methods;
+    Byte reserved[124];
+    const Byte *responder_methods;
+    Byte padding[48];
+    Resource *resource;
+    Byte unknown[4];
+    void *buffer;
+    ScenePanelMembers members;
+};
+
+struct SceneResultMembers {
+    Resource *resource;
+    Byte reserved[520];
+    Resource *selection;
+    Byte padding[32];
+    Byte entries[4][96];
+    Resource **holder;
+};
+
+struct SceneResultView {
+    const Byte *methods;
+    Byte reserved[124];
+    const Byte *responder_methods;
+    SceneResultMembers members;
+};
+
+struct SceneResponderView {
+    const Byte *methods;
+    Byte reserved[124];
+    const Byte *responder_methods;
+};
+
+struct SceneListenerView {
+    const Byte *methods;
+    Byte reserved[136];
+    void *listener;
+};
+
+template<unsigned AllocationOffset>
+struct BufferOwner {
+    const Byte *methods;
+    Byte reserved[AllocationOffset - 4];
+    void *allocation;
+    unsigned unknown;
+    Resource *first_resource;
+    Resource *second_resource;
+};
+
+struct PanelAllocationOwner {
+    const Byte *methods;
+    Byte reserved[228];
+    void *allocation;
+};
+
+struct PairedResourceOwner {
+    const Byte *methods;
+    Byte reserved[44];
+    void *allocation;
+    Resource *first_resource;
+    Resource *second_resource;
+};
+
+struct SceneChild {
+    unsigned (**methods)(SceneChild *);
+};
+
+struct SceneChildOwner {
+    const Byte *methods;
+    SceneChild *child;
+};
+
+struct SceneAttachmentOwner {
+    const Byte *methods;
+    unsigned reserved[4];
+    SceneChild *attachment;
+};
+
+template<unsigned AttachmentOffset>
+struct SceneBaseOwner {
+    const Byte *methods;
+    Byte reserved[AttachmentOffset - 4];
+    SceneChild *attachment;
+};
+
+} // namespace
+
+extern "C" const Byte cro_address_Battle_0a1770[];
+extern "C" const Byte cro_address_Battle_0a1774[];
+extern "C" const Byte cro_address_Battle_065500[];
+extern "C" const Byte cro_address_Battle_065504[];
+extern "C" const Byte cro_address_Battle_09ee88[];
+extern "C" const Byte cro_address_Battle_09ee8c[];
+extern "C" const Byte cro_address_Battle_0a2070[];
+extern "C" const Byte cro_address_Battle_0a5354[];
+extern "C" const Byte cro_address_Battle_0a3968[];
+extern "C" const Byte cro_address_Battle_0a40c4[];
+extern "C" const Byte cro_address_Battle_047424[];
+extern "C" const Byte cro_address_Battle_09b834[];
+extern "C" const Byte cro_address_Battle_026b30[];
+extern "C" const Byte cro_address_Battle_027684[];
+extern "C" const Byte cro_address_Battle_041a6c[];
+extern "C" const Byte cro_address_Battle_04a148[];
+extern "C" const Byte cro_address_Battle_04a17c[];
+extern "C" const Byte cro_address_Battle_0a4bec[];
+extern "C" const Byte cro_address_Battle_0a4c5c[];
+extern "C" {
+extern void *cro_address_Battle_0b3520;
+}
+extern "C" void cro_target_Battle_cursor_001ac8(Resource *);
+extern "C" void cro_target_Battle_message_001bf8(void *);
+extern "C" void cro_target_Battle_delete_000208(void *);
+extern "C" void cro_target_Battle_release_001448(SceneInputView *);
+extern "C" void cro_target_Battle_delete_001450(SceneInputView *);
+extern "C" void cro_target_Battle_destroy_001458(void *, const void *, unsigned, unsigned);
+extern "C" void cro_target_Battle_destroy_001460(SceneInputView *);
+extern "C" void cro_target_Battle_delete_0008e8(void *);
+extern "C" void cro_target_Battle_buttons_001448(void *);
+extern "C" void cro_target_Battle_layout_001450(void *);
+extern "C" void *cro_target_Battle_base_001460(void *);
+extern "C" void cro_target_Battle_destroy_07c66c(void *);
+extern "C" void *cro_target_Battle_cleanup_001b80(void *);
+extern "C" void *cro_target_Battle_shutdown_000370(void *);
+extern "C" void *cro_target_Battle_base_000e78(void *);
+
+// CRO file offset 0x473e8.
+extern "C" void *battle_destroy_scene_base_owner_at_0473e8(SceneBaseOwner<200> *owner)
+{
+    SceneChild *attachment = owner->attachment;
+    __schedule_barrier();
+    const Byte *table = cro_address_Battle_047424;
+    owner->methods = table;
+    if (attachment) {
+        attachment->methods[1](attachment);
+        owner->attachment = 0;
+    }
+    return cro_target_Battle_base_000e78(owner);
+}
+
+// CRO file offset 0x9b7e4.
+extern "C" void *battle_destroy_scene_attachment_view_at_09b7e4(SceneBaseOwner<180> *owner)
+{
+    SceneChild *attachment = owner->attachment;
+    __schedule_barrier();
+    const Byte *table = cro_address_Battle_09b834;
+    owner->methods = table;
+    if (attachment) {
+        attachment->methods[1](attachment);
+        owner->attachment = 0;
+    }
+    cro_target_Battle_buttons_001448(owner);
+    SceneBaseOwner<180> *receiver = owner;
+    __schedule_barrier();
+    __nop();
+    cro_target_Battle_layout_001450(receiver);
+    return cro_target_Battle_base_001460(owner);
+}
+
+// CRO file offset 0xa3930.
+extern "C" SceneChildOwner *battle_destroy_scene_child_owner_at_0a3930(SceneChildOwner *owner)
+{
+    SceneChild *child = owner->child;
+    __schedule_barrier();
+    const Byte *table = cro_address_Battle_0a3968;
+    owner->methods = table;
+    if (child) {
+        child->methods[8](child);
+        owner->child = 0;
+    }
+    return owner;
+}
+
+// CRO file offset 0xa408c.
+extern "C" SceneAttachmentOwner *battle_destroy_scene_attachment_owner_at_0a408c(SceneAttachmentOwner *owner)
+{
+    SceneChild *attachment = owner->attachment;
+    __schedule_barrier();
+    const Byte *table = cro_address_Battle_0a40c4;
+    owner->methods = table;
+    if (attachment) {
+        attachment->methods[1](attachment);
+        owner->attachment = 0;
+    }
+    return owner;
+}
+
+// CRO file offset 0x26ac4.
+extern "C" void battle_destroy_buffer_owner_at_026ac4(BufferOwner<28> *owner)
+{
+    void *allocation = owner->allocation;
+    __schedule_barrier();
+    const Byte *table = cro_address_Battle_026b30;
+    owner->methods = table;
+    if (allocation) {
+        cro_target_Battle_delete_000208(allocation);
+        owner->allocation = 0;
+    }
+
+    release_resource(owner->first_resource);
+    release_resource(owner->second_resource);
+    cro_target_Battle_destroy_07c66c(owner);
+}
+
+// CRO file offset 0x27618.
+extern "C" void battle_destroy_buffer_owner_at_027618(BufferOwner<36> *owner)
+{
+    void *allocation = owner->allocation;
+    __schedule_barrier();
+    const Byte *table = cro_address_Battle_027684;
+    owner->methods = table;
+    if (allocation) {
+        cro_target_Battle_delete_000208(allocation);
+        owner->allocation = 0;
+    }
+
+    release_resource(owner->first_resource);
+    release_resource(owner->second_resource);
+    cro_target_Battle_destroy_07c66c(owner);
+}
+
+// CRO file offset 0x41a00.
+extern "C" void battle_destroy_buffer_owner_at_041a00(BufferOwner<32> *owner)
+{
+    void *allocation = owner->allocation;
+    __schedule_barrier();
+    const Byte *table = cro_address_Battle_041a6c;
+    owner->methods = table;
+    if (allocation) {
+        cro_target_Battle_delete_000208(allocation);
+        owner->allocation = 0;
+    }
+
+    release_resource(owner->first_resource);
+    release_resource(owner->second_resource);
+    cro_target_Battle_destroy_07c66c(owner);
+}
+
+// CRO file offset 0x4a114.
+extern "C" void battle_delete_panel_allocation_owner_at_04a114(PanelAllocationOwner *owner)
+{
+    const Byte *table = cro_address_Battle_04a148;
+    void *allocation = owner->allocation;
+    owner->methods = table;
+    if (allocation) {
+        cro_target_Battle_delete_000208(allocation);
+        owner->allocation = 0;
+    }
+    cro_target_Battle_delete_000208(owner);
+}
+
+// CRO file offset 0x4a14c.
+extern "C" PanelAllocationOwner *battle_destroy_panel_allocation_owner_at_04a14c(PanelAllocationOwner *owner)
+{
+    void *allocation = owner->allocation;
+    __schedule_barrier();
+    owner->methods = cro_address_Battle_04a17c;
+    if (allocation) {
+        cro_target_Battle_delete_000208(allocation);
+        owner->allocation = 0;
+    }
+    return owner;
+}
+
+template<const Byte *Table>
+static __forceinline void release_paired_resources(PairedResourceOwner *owner)
+{
+    void *allocation = owner->allocation;
+    __schedule_barrier();
+    owner->methods = Table;
+    if (allocation) {
+        cro_target_Battle_delete_000208(cro_target_Battle_cleanup_001b80(allocation));
+        owner->allocation = 0;
+    }
+    release_resource(owner->second_resource);
+    release_resource(owner->first_resource);
+}
+
+// CRO file offset 0xa4b7c.
+extern "C" void battle_delete_paired_resource_owner_at_0a4b7c(PairedResourceOwner *owner)
+{
+    release_paired_resources<cro_address_Battle_0a4bec>(owner);
+    cro_target_Battle_delete_000208(owner);
+}
+
+// CRO file offset 0xa4bf0.
+extern "C" PairedResourceOwner *battle_destroy_paired_resource_owner_at_0a4bf0(PairedResourceOwner *owner)
+{
+    release_paired_resources<cro_address_Battle_0a4c5c>(owner);
+    return owner;
+}
+
+// CRO file offset 0xb34f8.
+extern "C" void battle_shutdown_shared_resource_at_0b34f8()
+{
+    void *resource = cro_address_Battle_0b3520;
+    if (resource) {
+        cro_target_Battle_delete_000208(cro_target_Battle_shutdown_000370(resource));
+        cro_address_Battle_0b3520 = 0;
+    }
+}
+
+// CRO file offset 0xa203c, including the loader-bound method table.
+extern "C" void battle_delete_scene_responder_view_at_0a203c(SceneResponderView *object)
+{
+    const Byte *table = cro_address_Battle_0a2070;
+    __schedule_barrier();
+    SceneResponderView *view = object;
+    view->responder_methods = table + 100;
+    view->methods = table;
+    cro_target_Battle_buttons_001448(view);
+    cro_target_Battle_layout_001450(view);
+    cro_target_Battle_delete_000208(cro_target_Battle_base_001460(view));
+}
+
+// CRO file offset 0xa5320, including the loader-bound method table.
+extern "C" void battle_delete_scene_listener_view_at_0a5320(SceneListenerView *object)
+{
+    const Byte *table = cro_address_Battle_0a5354;
+    void *empty = 0;
+    SceneListenerView *view = object;
+    object->listener = empty;
+    object->methods = table;
+    cro_target_Battle_buttons_001448(view);
+    cro_target_Battle_layout_001450(view);
+    cro_target_Battle_delete_000208(cro_target_Battle_base_001460(view));
+}
+
+static __forceinline void delete_scene_allocation(void *&allocation)
+{
+    if (allocation) {
+        cro_target_Battle_delete_000208(allocation);
+        allocation = 0;
+    }
+}
+
+static __forceinline void delete_scene_array(void *&allocation)
+{
+    if (allocation) {
+        cro_target_Battle_delete_0008e8(allocation);
+        allocation = 0;
+    }
+}
+
+// CRO file offset 0x65468, including the two loader-bound addresses.
+extern "C" void *battle_destroy_scene_panel_view_at_065468(ScenePanelView *view)
+{
+    const Byte *table = cro_address_Battle_065500;
+    Resource *resource = view->resource;
+    const Byte *responder_table = table + 112;
+    view->methods = table;
+    view->responder_methods = responder_table;
+    if (resource) {
+        resource->methods->release(resource);
+        view->resource = 0;
+    }
+    delete_scene_array(view->buffer);
+    cro_target_Battle_buttons_001448(view);
+    ScenePanelView *receiver = view;
+    __schedule_barrier();
+    __nop();
+    cro_target_Battle_layout_001450(receiver);
+    ScenePanelMembers *members = &view->members;
+    __schedule_barrier();
+    delete_scene_array(members->buffer);
+    cro_target_Battle_destroy_001458(members, cro_address_Battle_065504, 72, 4);
+    return cro_target_Battle_base_001460(
+        reinterpret_cast<void *>(reinterpret_cast<uintptr_t>(members) - 192));
+}
+
+// CRO file offset 0x9edcc, including the two loader-bound addresses.
+extern "C" void *battle_destroy_scene_result_view_at_09edcc(SceneResultView *view)
+{
+    Resource **holder = view->members.holder;
+    __schedule_barrier();
+    const Byte *table = cro_address_Battle_09ee88;
+    const Byte *responder_table = table + 128;
+    view->methods = table;
+    view->responder_methods = responder_table;
+    if (holder) {
+        release_resource(*holder);
+        cro_target_Battle_delete_000208(holder);
+        view->members.holder = 0;
+    }
+    release_resource(view->members.selection);
+    cro_target_Battle_buttons_001448(view);
+    SceneResultView *receiver = view;
+    __schedule_barrier();
+    __nop();
+    cro_target_Battle_layout_001450(receiver);
+    cro_target_Battle_destroy_001458(view->members.entries, cro_address_Battle_09ee8c, 96, 4);
+    SceneResultMembers *members = &view->members;
+    __schedule_barrier();
+    release_resource(members->resource);
+    return cro_target_Battle_base_001460(
+        reinterpret_cast<void *>(reinterpret_cast<uintptr_t>(members) - 132));
+}
+
+// CRO file offset 0xa16b8, including the two loader-bound addresses.
+extern "C" void battle_destroy_scene_input_view_at_0a16b8(SceneInputView *view)
+{
+    const Byte *table = cro_address_Battle_0a1770;
+    const Byte *responder_table = table + 104;
+    view->methods = table;
+    view->responder_methods = responder_table;
+    cro_target_Battle_cursor_001ac8(view->cursor);
+    cro_target_Battle_message_001bf8(view->message);
+    delete_scene_allocation(view->message);
+    release_resource(view->cursor);
+    delete_scene_allocation(view->second_allocation);
+    delete_scene_allocation(view->first_allocation);
+    cro_target_Battle_release_001448(view);
+    SceneInputView *receiver = view;
+    __schedule_barrier();
+    __nop();
+    cro_target_Battle_delete_001450(receiver);
+    cro_target_Battle_destroy_001458(view->entries, cro_address_Battle_0a1774, 36, 4);
+    cro_target_Battle_destroy_001460(view);
+}
+
 // CRO file offset 0x40e00.
 extern "C" void battle_release_scene_owner_at_040e00(SceneOwner *owner)
 {
@@ -267,4 +708,15 @@ extern "C" void battle_close_cursor_state_at_06fc20(CursorState *state)
         }
         state->closing = 1;
     }
+}
+
+// CRO file offsets 0x9ec68 and 0xa31cc.
+extern "C" unsigned battle_wait_four_steps_at_09ec68()
+{
+    unsigned step = 0;
+    do {
+        ++step;
+        __schedule_barrier();
+    } while (step < 4);
+    return step;
 }

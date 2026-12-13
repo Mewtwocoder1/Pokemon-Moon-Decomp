@@ -31,6 +31,25 @@ struct AnimationState {
     Byte current;
 };
 
+struct AnimationModeSource;
+struct AnimationModeMethods {
+    void (*reserved[31])();
+    unsigned (*mode)(AnimationModeSource *);
+};
+
+struct AnimationModeSource {
+    const AnimationModeMethods *methods;
+};
+
+struct AnimationGroup {
+    unsigned reserved;
+    AnimationModeSource *source;
+    Byte padding[1388];
+    Byte layers[4];
+    Byte unused[28];
+    void *layout;
+};
+
 struct ColorTable {
     unsigned header;
     unsigned colors[4][19];
@@ -72,6 +91,31 @@ extern "C" void *cro_target_Battle_finish_0afb6c(void *, unsigned);
 
 extern "C" void cro_target_Battle_select_011064(SelectionState *);
 extern "C" void cro_target_Battle_find_08ac04(Byte *, Byte *, SelectionState *, void *, unsigned);
+
+// Each placement has its own relative call to the animation import.
+#define BATTLE_ANIMATION_GROUP_POLL(name) \
+    extern "C" unsigned name(AnimationGroup *group) \
+    { \
+        if (group->source->methods->mode(group->source) == 2) { \
+            int index = 0; \
+            do { \
+                unsigned ready = cro_target_Battle_finished_0004d0( \
+                    group->layout, 0, group->layers[index]); \
+                bool waiting = ready == 0; \
+                __schedule_barrier(); \
+                __nop(); \
+                if (waiting) \
+                    return ready; \
+                ++index; \
+            } while (index < 4); \
+        } \
+        return 1; \
+    }
+
+// CRO file offsets 0xb06f4 and 0xb074c.
+BATTLE_ANIMATION_GROUP_POLL(battle_poll_animation_group_at_0b06f4)
+BATTLE_ANIMATION_GROUP_POLL(battle_poll_animation_group_at_0b074c)
+#undef BATTLE_ANIMATION_GROUP_POLL
 
 static __forceinline unsigned read_checked_color(unsigned group, const ColorTable *table, unsigned color)
 {
@@ -270,4 +314,177 @@ extern "C" void *battle_hide_scene_selection_pane_at_0afb1c(void *scene)
 extern "C" void *battle_finish_scene_hide_at_0afb6c(void *child, unsigned)
 {
     return child;
+}
+
+namespace {
+
+struct SceneRefreshState {
+    Byte reserved[116];
+    Byte mode;
+};
+
+struct ScenePaneOwner {
+    Byte reserved[12];
+    void *state;
+    void *view;
+    Byte padding[12];
+    void *pane;
+    unsigned unknown;
+    void *fallback;
+    Byte reserved_before_dirty[116];
+    Byte dirty;
+};
+
+} // namespace
+
+extern "C" unsigned cro_target_Battle_query_091660(void *);
+extern "C" void cro_target_Battle_visibility_0004c0(void *, void *, unsigned);
+extern "C" int cro_target_Battle_query_02da4c(SceneRefreshState *);
+extern "C" void cro_target_Battle_refresh_07a41c(SceneRefreshState *);
+extern "C" void cro_target_Battle_activate_000de0(void *, unsigned);
+extern "C" void cro_target_Battle_update_0702d8(void *);
+
+// CRO file offset 0x2925c.
+extern "C" void battle_update_scene_pane_at_02925c(ScenePaneOwner *owner, void *state)
+{
+    ScenePaneOwner *view = owner;
+    owner->state = state;
+    if (cro_target_Battle_query_091660(state)) {
+        cro_target_Battle_visibility_0004c0(view->view, view->pane, 0);
+    } else {
+        const bool show = !cro_target_Battle_query_091660(view->state);
+        __schedule_barrier();
+        __nop();
+        if (show || view->fallback)
+            cro_target_Battle_visibility_0004c0(view->view, view->pane, 1);
+    }
+    view->dirty = 1;
+}
+
+// CRO file offset 0x2d61c.
+extern "C" void battle_refresh_scene_when_needed_at_02d61c(SceneRefreshState *state)
+{
+    if (cro_target_Battle_query_02da4c(state) || state->mode != 2)
+        cro_target_Battle_refresh_07a41c(state);
+}
+
+// CRO file offset 0x464cc.
+extern "C" void battle_activate_scene_and_update_at_0464cc(void *owner)
+{
+    cro_target_Battle_activate_000de0(owner, 1);
+    cro_target_Battle_update_0702d8(owner);
+}
+
+namespace {
+
+struct SceneRenderNode {
+    unsigned reserved;
+    void *drawable;
+};
+
+struct SceneRenderSource {
+    Byte reserved[160];
+    SceneRenderNode *node;
+};
+
+struct SceneRenderBinding {
+    Byte reserved[708];
+    void *first_path;
+    void *second_path;
+    unsigned unknown;
+    SceneRenderSource *source;
+    unsigned state;
+};
+
+} // namespace
+
+extern "C" void cro_target_Battle_remove_001050(void *, void *);
+extern "C" void cro_target_Battle_remove_001058(void *, void *);
+
+// CRO file offset 0x47454.
+extern "C" Byte *battle_reserve_scene_record_at_047454(Byte *pool)
+{
+    unsigned index = cro::field<unsigned>(pool, 0);
+    if (index >= 12) {
+        cro_target_Battle_assert_000188(0, 0, 0, 0);
+        return pool + 576;
+    }
+
+    Byte *entry = pool + 4 + 52 * index;
+    cro::field<unsigned>(pool, 0) = index + 1;
+    return entry;
+}
+
+// CRO file offset 0x4e4ec.
+extern "C" void battle_remove_scene_render_target_at_04e4ec(
+    SceneRenderBinding *owner, SceneRenderSource *source)
+{
+    SceneRenderNode *node = source->node;
+    cro_target_Battle_remove_001050(owner->first_path, node->drawable);
+    node = source->node;
+    cro_target_Battle_remove_001058(owner->second_path, node->drawable);
+    owner->source = source;
+    owner->state = 2;
+}
+
+namespace {
+
+struct SceneCommandContext {
+    Byte reserved[216];
+    void *context;
+};
+
+struct SceneCommandReceiver;
+struct SceneCommandMethods {
+    Byte reserved[324];
+    unsigned (*query)(SceneCommandReceiver *);
+};
+
+struct SceneCommandReceiver {
+    const SceneCommandMethods *methods;
+    Byte reserved[228];
+    void *receiver;
+};
+
+} // namespace
+
+extern "C" void cro_target_Battle_read_000e80(void *, Byte *, unsigned);
+extern "C" void cro_target_Battle_first_07548c(void *);
+extern "C" void cro_target_Battle_second_076f2c(void *);
+extern "C" void cro_target_Battle_read_0005b0(void *, unsigned *, unsigned);
+extern "C" unsigned cro_target_Battle_get_07b448(void *, unsigned, unsigned);
+extern "C" void cro_target_Battle_apply_03c1f8(void *, unsigned, unsigned, unsigned);
+extern "C" void cro_target_Battle_send_055ce4(void *, unsigned, SceneCommandReceiver *);
+
+// CRO file offset 0x50eb0.
+extern "C" void battle_apply_scene_choice_at_050eb0(void *command, SceneCommandContext *scene)
+{
+    Byte value;
+    cro_target_Battle_read_000e80(command, &value, 1);
+    if (value) {
+        cro_target_Battle_first_07548c(scene->context);
+    } else {
+        void *context = scene->context;
+        __schedule_barrier();
+        __nop();
+        cro_target_Battle_second_076f2c(context);
+    }
+}
+
+// CRO file offset 0x56fdc.
+extern "C" void battle_apply_scene_command_at_056fdc(void *command, void *scene)
+{
+    unsigned key;
+    cro_target_Battle_read_0005b0(command, &key, 1);
+    unsigned value = cro_target_Battle_get_07b448(scene, key, 0);
+    cro_target_Battle_apply_03c1f8(scene, value, 1, 1);
+}
+
+// CRO file offset 0x59ea0.
+extern "C" void battle_send_scene_command_at_059ea0(void *command, SceneCommandReceiver *scene)
+{
+    unsigned key;
+    cro_target_Battle_read_0005b0(command, &key, 1);
+    unsigned value = scene->methods->query(scene);
+    cro_target_Battle_send_055ce4(scene->receiver, value, scene);
 }

@@ -42,6 +42,16 @@ void battle_set_component_at_0dcba0(VectorState *state, float value)
     state->methods->notify(state, 1);
 }
 
+// CRO file offset 0xdcbf4.
+void battle_set_vector_at_0dcbf4(VectorState *state, float x, float y, float z)
+{
+    float *values = state->components;
+    values[0] = x;
+    values[1] = y;
+    values[2] = z;
+    state->methods->notify(state, 1);
+}
+
 void battle_fill_vector_at_0dcca4(VectorState *state, float value)
 {
     state->components[15] = value;
@@ -61,6 +71,16 @@ void battle_fill_vector_at_0dcda8(VectorState *state, float value)
     state->components[12] = value;
     state->components[13] = value;
     state->components[14] = value;
+    state->methods->notify(state, 1);
+}
+
+// CRO file offset 0xdcdc4.
+void battle_set_vector_at_0dcdc4(VectorState *state, float x, float y, float z)
+{
+    float *values = state->components + 12;
+    values[0] = x;
+    values[1] = y;
+    values[2] = z;
     state->methods->notify(state, 1);
 }
 
@@ -97,6 +117,26 @@ void battle_scale_axes_at_0dce30(VectorState *state, float scale_x, float scale_
     destination[0] = x;
     destination[1] = y;
     destination[2] = z;
+}
+
+// CRO file offset 0xdce80.
+void battle_set_vector_at_0dce80(VectorState *state, float x, float y, float z)
+{
+    float *values = state->components + 3;
+    values[0] = x;
+    values[1] = y;
+    values[2] = z;
+    state->methods->notify(state, 1);
+}
+
+// CRO file offset 0xdcec0.
+void battle_set_vector_at_0dcec0(VectorState *state, float x, float y, float z)
+{
+    float *values = state->components + 6;
+    values[0] = x;
+    values[1] = y;
+    values[2] = z;
+    state->methods->notify(state, 1);
 }
 
 }

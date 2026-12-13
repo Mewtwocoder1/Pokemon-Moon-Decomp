@@ -1,4 +1,4 @@
-function	module	file_offset	size	literals
+function	module	file_offset	size	literals	fallthrough
 battle_bound_reference_at_04cf7c_uint32	Battle	0x4cf7c	0x8	0x0:0x4d03c:0x2f6
 battle_bound_reference_at_04cf84_uint32	Battle	0x4cf84	0x8	0x0:0x4d040:0x302
 battle_bound_reference_at_04cf94_uint32	Battle	0x4cf94	0x8	0x0:0x4d044:0x32a
@@ -88,3 +88,79 @@ battle_set_parameters_at_0374dc	Battle	0x374dc	0x1c	0x0:0x37514:loader
 battle_set_parameters_at_0374f8	Battle	0x374f8	0x1c	0x0:0x37514:loader
 battle_initialize_command_at_05e8d8	Battle	0x5e8d8	0x24	0x0:0x5e960:0x283
 battle_initialize_command_at_05e920	Battle	0x5e920	0x20	0x0:0x5e964:0x28b
+battle_forward_bss_context_at_087e44	Battle	0x87e44	0x8	0x0:0x87e4c:loader
+battle_forward_event_id_at_0ca100	Battle	0xca100	0x10	0x8:0xca110:0x2be
+battle_forward_event_id_at_0cd07c	Battle	0xcd07c	0x10	0x8:0xcd08c:0x2b6
+battle_forward_event_id_at_0cd090	Battle	0xcd090	0x10	0x8:0xcd0a0:0x2b6
+battle_forward_command_context_at_0d793c	Battle	0xd793c	0x8	0x0:0xd7944:loader
+battle_forward_case_at_008fac	Battle	0x8fac	0x8	0x0:0x9058:0x11a
+battle_forward_case_at_0c56b4	Battle	0xc56b4	0x8	0x0:0xc56d8:0xaac
+battle_fall_through_case_at_008fbc	Battle	0x8fbc	0x4	0x0:0x905c:0x11e	1
+battle_fall_through_case_at_0c56c4	Battle	0xc56c4	0x4		1
+battle_find_recent_member_from_first_slot_at_0dfcb8	Battle	0xdfcb8	0x4		1
+battle_return_6144_case_at_02c8fc	Battle	0x2c8fc	0x4		1
+battle_return_success_case_at_032dd8	Battle	0x32dd8	0x4		1
+battle_select_command_1184_at_04cfbc	Battle	0x4cfbc	0x4		1
+battle_start_record_search_at_050054	Battle	0x50054	0x4		1
+battle_select_embedded_value_at_05ed9c	Battle	0x5ed9c	0x4		1
+battle_return_zero_case_at_08ba68	Battle	0x8ba68	0x4		1
+battle_select_default_methods_at_03c370	Battle	0x3c370	0x4	0x0:0x3c440:loader	1
+battle_start_entry_scan_at_06f1b0	Battle	0x6f1b0	0x4		1
+battle_select_command_1278_at_0774f8	Battle	0x774f8	0x4	0x0:0x778d0:0x4fe	1
+battle_return_zero_case_at_077b80	Battle	0x77b80	0x4		1
+battle_select_embedded_value_at_08f8bc	Battle	0x8f8bc	0x4		1
+battle_select_case_17_at_0c5d24	Battle	0xc5d24	0x4		1
+battle_return_one_case_at_0393d0	Battle	0x393d0	0x4		1
+battle_select_result_code_9_at_069fec	Battle	0x69fec	0x4		1
+battle_select_result_code_5_at_069ff8	Battle	0x69ff8	0x4		1
+battle_select_case_4_at_0c8790	Battle	0xc8790	0x4		1
+battle_use_default_case_at_01754c	Battle	0x1754c	0x4		1
+battle_store_result_byte_at_08216c	Battle	0x8216c	0x4		1
+battle_load_initializer_table_at_05b034	Battle	0x5b034	0x4	0x0:0x5b054:loader	1
+battle_prepare_initializer_at_091d64	Battle	0x91d64	0x8	0x0:0x91d88:loader	1
+battle_initialize_argument_pair_at_0314f8	Battle	0x314f8	0x28	0x0:0x31520:loader
+battle_initialize_argument_trio_at_042fc0	Battle	0x42fc0	0x28	0x4:0x42fe8:loader
+battle_initialize_packet_at_07c738	Battle	0x7c738	0x28	0x4:0x7c760:loader
+battle_prepare_mode_reset_at_08f1d0	Battle	0x8f1d0	0x8	0x0:0x8f1f4:loader	1
+battle_prepare_extended_mode_reset_at_0393e4	Battle	0x393e4	0x8	0x0:0x39418:loader,0x4:0x3941c:0x1070	1
+battle_load_flag_triplet_table_at_043540	Battle	0x43540	0x4	0x0:0x43574:loader	1
+battle_load_default_parameters_at_037488	Battle	0x37488	0x4	0x0:0x37518:loader	1
+battle_prepare_flag_clear_at_08bc44	Battle	0x8bc44	0xc		1
+battle_prepare_flag_clear_at_08bc64	Battle	0x8bc64	0x10		1
+battle_prepare_flag_set_at_08c4b8	Battle	0x8c4b8	0xc		1
+battle_prepare_flag_set_at_08c4d8	Battle	0x8c4d8	0x10		1
+battle_prepare_flag_set_at_08c4fc	Battle	0x8c4fc	0x10		1
+battle_prepare_flag_read_at_083048	Battle	0x83048	0xc		1
+battle_load_flag_byte_at_083054	Battle	0x83054	0x8		1
+battle_clear_packed_flag_at_08bc50	Battle	0x8bc50	0xc		1
+battle_clear_packed_flag_at_08bc74	Battle	0x8bc74	0xc		1
+battle_set_packed_flag_at_08c4c4	Battle	0x8c4c4	0xc		1
+battle_set_packed_flag_at_08c4e8	Battle	0x8c4e8	0xc		1
+battle_set_packed_flag_at_08c50c	Battle	0x8c50c	0xc		1
+battle_start_grouped_reset_at_02d600	Battle	0x2d600	0x4		1
+battle_prepare_grouped_reset_at_02d604	Battle	0x2d604	0x8		1
+battle_clear_first_word_pair_at_02d60c	Battle	0x2d60c	0x4		1
+battle_copy_first_vector_at_07930c	Battle	0x7930c	0x18		1
+battle_prepare_second_vector_at_079324	Battle	0x79324	0x8		1
+battle_write_packet_at_0ab6b8	Battle	0xab6b8	0x10		1
+battle_prepare_packet_result_at_0ab6c8	Battle	0xab6c8	0x8		1
+battle_write_packet_at_0ab728	Battle	0xab728	0x10		1
+battle_prepare_packet_result_at_0ab738	Battle	0xab738	0x8		1
+battle_clear_first_word_at_0899e4	Battle	0x899e4	0x8		1
+battle_initialize_second_word_at_0899ec	Battle	0x899ec	0xc	0x0:0x899f8:0x04040404
+battle_prepare_word_range_at_0b40a8	Battle	0xb40a8	0x4		1
+battle_clear_word_range_count_at_0b40ac	Battle	0xb40ac	0x8		1
+battle_prepare_word_range_bounds_at_0b40b4	Battle	0xb40b4	0x8		1
+battle_load_wraparound_counter_at_0197a0	Battle	0x197a0	0x4		1
+battle_prepare_product_rounding_at_07f744	Battle	0x7f744	0xc	0x4:0x7f76c:0x51eb851f	1
+battle_shift_command_index_at_05f7dc	Battle	0x5f7dc	0x4		1
+battle_mask_command_index_at_05f7e0	Battle	0x5f7e0	0x4		1
+battle_clear_command_mode_at_05f7e4	Battle	0x5f7e4	0x8		1
+battle_prepare_packed_command_at_08cc24	Battle	0x8cc24	0x8		1
+battle_clear_record_words_at_0500c8	Battle	0x500c8	0x2c		1
+battle_load_record_table_at_0500f4	Battle	0x500f4	0x4	0x0:0x50154:loader	1
+battle_finish_record_clear_at_0500f8	Battle	0x500f8	0x10		1
+battle_prepare_resource_buffer_clear_at_02cec4	Battle	0x2cec4	0x8		1
+battle_clear_allocated_resource_words_at_02cf1c	Battle	0x2cf1c	0x10		1
+battle_clear_global_record_at_081e64	Battle	0x81e64	0x40	0x0:0x81ea4:loader,0x28:0x81ea4:loader
+battle_initialize_status_array_at_09a300	Battle	0x9a300	0x2c	0x0:0x9a32c:loader

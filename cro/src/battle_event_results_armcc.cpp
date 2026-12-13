@@ -6,6 +6,10 @@ struct EventResult {
     unsigned value;
 };
 
+struct EventValue {
+    unsigned value;
+};
+
 extern "C" unsigned cro_target_Battle_one_085a08(unsigned);
 extern "C" unsigned cro_target_Battle_two_080b94(unsigned, unsigned);
 extern "C" const Participant *cro_target_Battle_two_090034(void *, unsigned);
@@ -13,6 +17,47 @@ extern "C" unsigned cro_target_Battle_two_086788(const Participant *, unsigned);
 extern "C" unsigned cro_target_Battle_two_083048(const Participant *, unsigned);
 extern "C" unsigned cro_target_Battle_one_05e338(unsigned);
 extern "C" void cro_target_Battle_three_0d4a94(void *, unsigned, unsigned *);
+extern "C" unsigned cro_target_Battle_one_079874(void *);
+extern "C" unsigned cro_target_Battle_one_082c00(unsigned);
+
+// CRO file offset 0xc36d4.
+extern "C" void battle_post_mode_scaled_event_at_0c36d4(void *, void *owner, unsigned slot)
+{
+    if (cro_target_Battle_one_085a08(3) == slot) {
+        unsigned mode = cro_target_Battle_one_079874(owner);
+        unsigned value = 2048;
+        if (mode == 4)
+            value += 684;
+        cro_target_Battle_two_080b94(57, value);
+    }
+}
+
+// CRO file offset 0xc5fe8.
+extern "C" void battle_post_random_magnitude_at_0c5fe8(void *, void *, unsigned slot)
+{
+    if (cro_target_Battle_one_085a08(3) != slot)
+        return;
+    unsigned roll = cro_target_Battle_one_082c00(80);
+    unsigned magnitude;
+    if (roll < 40)
+        magnitude = 40;
+    else if (roll < 70)
+        magnitude = 80;
+    else
+        magnitude = 120;
+    cro_target_Battle_two_080b94(52, magnitude);
+}
+
+// CRO file offset 0xcc594, including the value check at 0xcc5a8.
+extern "C" bool battle_is_supported_event_value_at_0cc594(
+    void *, void *, unsigned category, void *, unsigned value)
+{
+    if (category == 2) {
+        if (value == 0 || value == 1 || value == 17)
+            return true;
+    }
+    return false;
+}
 
 // CRO file offset 0xccb38.
 extern "C" void battle_submit_status_result_at_0ccb38(void *, void *owner, unsigned slot)
@@ -42,6 +87,26 @@ extern "C" void battle_toggle_action_result_at_0d021c(void *, void *, unsigned s
         result->value = cro_target_Battle_two_080b94(38, 19);
         result->flag = 0;
     }
+}
+
+// CRO file offset 0xd1b1c.
+extern "C" void battle_write_move_event_at_0d1b1c(void *, void *, unsigned, EventResult *result)
+{
+    unsigned short move = cro_target_Battle_one_085a08(18);
+    result->flag = 0;
+    if ((move == 153 || move == 120) && !(cro_target_Battle_one_085a08(38) & 255)) {
+        EventResult selected = {cro_target_Battle_two_080b94(38, 19), move};
+        *result = selected;
+    }
+}
+
+// CRO file offset 0xd1f1c.
+extern "C" void battle_write_negated_event_at_0d1f1c(void *, void *, unsigned id, EventValue *output)
+{
+    unsigned slot = id;
+    EventValue *result = output;
+    if (cro_target_Battle_one_085a08(2) == slot)
+        result->value = cro_target_Battle_two_080b94(36, 0u - cro_target_Battle_one_085a08(36));
 }
 
 // CRO file offset 0xd3000.
@@ -160,4 +225,13 @@ extern "C" void battle_submit_checked_event_at_0da940(void *, void *, unsigned s
     unsigned short mode = cro_target_Battle_one_085a08(33);
     if (selected == slot && mode == 5)
         cro_target_Battle_two_080b94(87, 1);
+}
+
+extern "C" unsigned cro_target_Battle_one_0b2c70(unsigned);
+
+// CRO file offset 0x5c924.
+extern "C" bool battle_post_checked_record_event_at_05c924()
+{
+    unsigned short record = cro_target_Battle_one_085a08(18);
+    return cro_target_Battle_one_0b2c70(record) && cro_target_Battle_two_080b94(69, 1);
 }

@@ -47,7 +47,6 @@ extern "C" unsigned cro_target_Battle_four_0c56c8(unsigned, unsigned, unsigned, 
 extern "C" unsigned cro_target_Battle_four_0c5d28(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0c8794(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0c9e70(unsigned, unsigned, unsigned, unsigned);
-extern "C" unsigned cro_target_Battle_four_0dcef0(unsigned, unsigned, unsigned, unsigned);
 
 // CRO file offset 0x8f8c.
 extern "C" unsigned battle_forward_case_at_008f8c(unsigned first, unsigned, unsigned third, unsigned fourth)
@@ -73,10 +72,22 @@ extern "C" unsigned battle_forward_case_at_008fa4(unsigned first, unsigned, unsi
     return cro_target_Battle_four_008fc0(first, 102u, third, fourth);
 }
 
+// CRO file offset 0x8fac.
+extern "C" unsigned battle_forward_case_at_008fac(unsigned first, unsigned, unsigned third, unsigned fourth)
+{
+    return cro_target_Battle_four_008fc0(first, 0x11au, third, fourth);
+}
+
 // CRO file offset 0x8fb4.
 extern "C" unsigned battle_forward_case_at_008fb4(unsigned first, unsigned, unsigned third, unsigned fourth)
 {
     return cro_target_Battle_four_008fc0(first, 284u, third, fourth);
+}
+
+// CRO file offset 0x8fbc.
+extern "C" unsigned battle_fall_through_case_at_008fbc(unsigned first, unsigned, unsigned third, unsigned fourth)
+{
+    return cro_target_Battle_four_008fc0(first, 0x11eu, third, fourth);
 }
 
 // CRO file offset 0xc174.
@@ -616,14 +627,6 @@ extern "C" unsigned battle_continue_case_at_088854(unsigned first, unsigned seco
     return cro_target_Battle_four_08a178((first + 60u), second, third, fourth);
 }
 
-// CRO file offset 0x89c28.
-extern "C" unsigned battle_continue_case_at_089c28(unsigned first, unsigned, unsigned third, unsigned fourth)
-{
-    const unsigned value_0 = cro::field<Byte>(reinterpret_cast<const void *>(first), 2686);
-    const unsigned value_1 = cro::field<unsigned>(reinterpret_cast<const void *>((first + (value_0 << 2))), 2704);
-    return cro_target_Battle_four_0dcef0(value_1, value_0, third, fourth);
-}
-
 // CRO file offset 0x8cc14.
 extern "C" unsigned battle_continue_case_at_08cc14(unsigned first, unsigned second, unsigned third, unsigned fourth)
 {
@@ -761,10 +764,22 @@ extern "C" unsigned battle_forward_case_at_0b7c5c(unsigned first, unsigned secon
     return cro_target_Battle_four_05f900(first, second, third, 3u);
 }
 
+// CRO file offset 0xc56b4.
+extern "C" unsigned battle_forward_case_at_0c56b4(unsigned first, unsigned, unsigned third, unsigned fourth)
+{
+    return cro_target_Battle_four_0c56c8(first, 0xaacu, third, fourth);
+}
+
 // CRO file offset 0xc56bc.
 extern "C" unsigned battle_forward_case_at_0c56bc(unsigned first, unsigned, unsigned third, unsigned fourth)
 {
     return cro_target_Battle_four_0c56c8(first, 1024u, third, fourth);
+}
+
+// CRO file offset 0xc56c4.
+extern "C" unsigned battle_fall_through_case_at_0c56c4(unsigned first, unsigned, unsigned third, unsigned fourth)
+{
+    return cro_target_Battle_four_0c56c8(first, 2048u, third, fourth);
 }
 
 // CRO file offset 0xc5ca4.
@@ -969,4 +984,152 @@ extern "C" unsigned battle_forward_case_at_0d8138(unsigned, unsigned second, uns
 extern "C" unsigned battle_forward_case_at_0d88fc(unsigned, unsigned second, unsigned third, unsigned)
 {
     return cro_target_Battle_four_05dda8(second, third, 1u, 218u);
+}
+
+// CRO file offset 0x2c8fc.
+extern "C" unsigned cro_target_Battle_words_02c900(unsigned result);
+
+extern "C" unsigned battle_return_6144_case_at_02c8fc()
+{
+    return cro_target_Battle_words_02c900(6144);
+}
+
+// CRO file offset 0x32dd8.
+extern "C" unsigned cro_target_Battle_words_032ddc(unsigned result);
+
+extern "C" unsigned battle_return_success_case_at_032dd8()
+{
+    return cro_target_Battle_words_032ddc(1);
+}
+
+// CRO file offset 0x4cfbc.
+extern "C" unsigned cro_target_Battle_words_04cfc0(int command);
+
+extern "C" unsigned battle_select_command_1184_at_04cfbc()
+{
+    return cro_target_Battle_words_04cfc0(1184);
+}
+
+// CRO file offset 0x50054.
+extern "C" void cro_target_Battle_words_050058(void *records, unsigned key, unsigned index);
+
+extern "C" void battle_start_record_search_at_050054(void *records, unsigned key)
+{
+    return cro_target_Battle_words_050058(records, key, 0);
+}
+
+// CRO file offset 0x5ed9c.
+extern "C" int cro_target_Battle_words_05eda0(const unsigned char *value);
+
+extern "C" int battle_select_embedded_value_at_05ed9c(const unsigned char *state)
+{
+    return cro_target_Battle_words_05eda0(state + 496);
+}
+
+// CRO file offset 0x8ba68.
+extern "C" unsigned cro_target_Battle_words_08ba6c(unsigned result);
+
+extern "C" unsigned battle_return_zero_case_at_08ba68()
+{
+    return cro_target_Battle_words_08ba6c(0);
+}
+
+extern "C" const unsigned cro_address_Battle_03c440[];
+
+// CRO file offset 0x3c370.
+extern "C" void cro_target_Battle_words_03c374(void *state, unsigned second, const void *methods);
+
+extern "C" void battle_select_default_methods_at_03c370(void *state, unsigned second)
+{
+    return cro_target_Battle_words_03c374(state, second, cro_address_Battle_03c440);
+}
+
+// CRO file offset 0x6f1b0.
+extern "C" void * cro_target_Battle_words_06f1b4(void *state, unsigned index);
+
+extern "C" void * battle_start_entry_scan_at_06f1b0(void *state)
+{
+    return cro_target_Battle_words_06f1b4(state, 0);
+}
+
+// CRO file offset 0x774f8.
+extern "C" unsigned cro_target_Battle_words_0774fc(unsigned command);
+
+extern "C" unsigned battle_select_command_1278_at_0774f8()
+{
+    return cro_target_Battle_words_0774fc(0x4feu);
+}
+
+// CRO file offset 0x77b80.
+extern "C" unsigned cro_target_Battle_words_077b84(unsigned result);
+
+extern "C" unsigned battle_return_zero_case_at_077b80()
+{
+    return cro_target_Battle_words_077b84(0);
+}
+
+// CRO file offset 0x8f8bc.
+extern "C" int cro_target_Battle_words_08f8c0(const unsigned char *value);
+
+extern "C" int battle_select_embedded_value_at_08f8bc(const unsigned char *state)
+{
+    return cro_target_Battle_words_08f8c0(state + 496);
+}
+
+// CRO file offset 0xc5d24.
+extern "C" unsigned cro_target_Battle_words_0c5d28(unsigned first, unsigned selector);
+
+extern "C" unsigned battle_select_case_17_at_0c5d24(unsigned first)
+{
+    return cro_target_Battle_words_0c5d28(first, 17);
+}
+
+// CRO file offset 0x393d0.
+extern "C" unsigned cro_target_Battle_words_0393d4(unsigned result);
+
+extern "C" unsigned battle_return_one_case_at_0393d0()
+{
+    return cro_target_Battle_words_0393d4(1);
+}
+
+// CRO file offset 0x69fec.
+extern "C" unsigned cro_target_Battle_words_069ff0(unsigned code, unsigned second, unsigned third, unsigned fourth);
+
+extern "C" unsigned battle_select_result_code_9_at_069fec(unsigned, unsigned second, unsigned third, unsigned fourth)
+{
+    return cro_target_Battle_words_069ff0(9, second, third, fourth);
+}
+
+// CRO file offset 0x69ff8.
+extern "C" unsigned cro_target_Battle_words_069ffc(unsigned code, unsigned second, unsigned third, unsigned fourth);
+
+extern "C" unsigned battle_select_result_code_5_at_069ff8(unsigned, unsigned second, unsigned third, unsigned fourth)
+{
+    return cro_target_Battle_words_069ffc(5, second, third, fourth);
+}
+
+// CRO file offset 0xc8790.
+extern "C" unsigned cro_target_Battle_words_0c8794(unsigned first, unsigned selector);
+
+extern "C" unsigned battle_select_case_4_at_0c8790(unsigned first)
+{
+    return cro_target_Battle_words_0c8794(first, 4);
+}
+
+// CRO file offset 0x1754c.
+extern "C" unsigned battle_use_default_case_at_01754c(
+    unsigned first, unsigned second, unsigned, unsigned fourth)
+{
+    return cro_target_Battle_four_017550(first, second, ~0u, fourth);
+}
+
+// CRO file offset 0x8216c.
+extern "C" unsigned cro_target_Battle_words_082170(
+    unsigned first, unsigned second, unsigned result, unsigned char *output);
+
+extern "C" unsigned battle_store_result_byte_at_08216c(
+    unsigned first, unsigned second, unsigned result, unsigned char *output)
+{
+    *output = static_cast<unsigned char>(result);
+    return cro_target_Battle_words_082170(first, second, result, output);
 }

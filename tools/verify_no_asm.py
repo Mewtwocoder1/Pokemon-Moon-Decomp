@@ -20,7 +20,7 @@ INLINE_ASM = re.compile(
 def copy_sources(project, checkout):
     for source in project.iterdir():
         if source.is_file() and (
-            source.name == "Makefile" or source.suffix in {".ld", ".mk", ".py", ".tsv"}
+            source.name == "Makefile" or source.suffix in {".ld", ".mk", ".tsv"}
         ):
             shutil.copyfile(source, checkout / source.name)
 
@@ -35,7 +35,8 @@ def copy_sources(project, checkout):
 
 
 def verify(args):
-    project = Path(__file__).resolve().parent
+    tools_dir = Path(__file__).resolve().parent
+    project = tools_dir.parent / "cro"
     with (project / "inventory.tsv").open() as stream:
         inventory = {row["module"] for row in csv.DictReader(stream, delimiter="\t")}
     references = {path.name: path for path in args.romfs.resolve().glob("*.cro")}
@@ -55,6 +56,7 @@ def verify(args):
         checkout = work / "cro"
         checkout.mkdir()
         copy_sources(project, checkout)
+        shutil.copytree(tools_dir, work / "tools", ignore=shutil.ignore_patterns("__pycache__"))
         images = work / "build"
         command = [
             args.make, "--no-print-directory", "-C", str(checkout), "all",

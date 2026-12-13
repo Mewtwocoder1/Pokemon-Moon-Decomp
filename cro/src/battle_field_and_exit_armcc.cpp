@@ -150,10 +150,18 @@ extern "C" void battle_reset_move_value_at_08b82c(unsigned short *state)
     state[377] = 0;
 }
 
-// CRO file offset 0x8db30.
-extern "C" unsigned battle_upper_halfword_at_08db30(unsigned packed)
+// CRO file offset 0x8daec, including the alternate unpacking path at 0x8db24.
+extern "C" unsigned battle_unpack_record_value_at_08daec(const unsigned *words)
 {
-    return packed >> 16;
+    const unsigned word = words[0];
+    const unsigned kind = word & 7;
+    if (kind == 1 || kind == 3)
+        return (word << 2) >> 16;
+    if (kind == 4)
+        return ((words[1] << 28) | (word >> 4)) >> 16;
+    if (kind == 2)
+        return (word << 2) >> 16;
+    return 0;
 }
 
 // CRO file offset 0x9d390.

@@ -51,8 +51,18 @@ extern "C" void battle_report_invalid_queue_at_08624c(
     cro_target_Battle_four_000188(0, 0, 0, detail);
 }
 
-// CRO file offset 0x8638c.
-extern "C" void battle_report_full_queue_at_08638c()
+struct QueueSlots {
+    unsigned next;
+    uint16_t entries[96];
+};
+
+// CRO file offset 0x8636c, including the full-queue path at 0x8638c.
+extern "C" void battle_claim_queue_slot_at_08636c(QueueSlots *state, unsigned index)
 {
-    cro_target_Battle_three_0001b8(0, 0, 0);
+    if (index < 95) {
+        state->next = index + 1;
+        state->entries[index] = 1;
+    } else {
+        cro_target_Battle_three_0001b8(0, 0, 0);
+    }
 }

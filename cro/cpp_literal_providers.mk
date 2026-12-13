@@ -1739,10 +1739,22 @@ $(eval $(call register_cpp_literal,Battle,battle_resource_cleanup_armcc,armcc, \
     battle_destroy_large_owner_at_094abc \
     battle_destroy_large_owner_at_0970e8 \
     battle_destroy_large_owner_at_097144 \
+    battle_delete_resource_set_at_0f6e30 \
     battle_destroy_resource_set_at_0f6e98 \
+    battle_delete_resource_set_at_0f7008 \
     battle_destroy_resource_set_at_0f7070 \
+    battle_delete_resource_set_at_0f71e0 \
     battle_destroy_resource_set_at_0f7248 \
-    battle_destroy_resource_set_at_0f7420))
+    battle_delete_resource_set_at_0f73b8 \
+    battle_destroy_resource_set_at_0f7420 \
+    battle_release_global_resource_at_02d01c \
+    battle_delete_nested_attachment_at_0a84f4 \
+    battle_clear_nested_attachment_at_0a8534 \
+    battle_delete_nested_attachment_at_0a8a90 \
+    battle_clear_nested_attachment_at_0a8ad0 \
+    battle_delete_nested_attachment_at_0a91e8 \
+    battle_clear_nested_attachment_at_0a9228 \
+    battle_initialize_global_status_at_0aa450))
 
 $(eval $(call register_cpp_literal,Battle,battle_command_context_armcc,armcc, \
     battle_apply_participant_context_at_0cbb34 \
@@ -1771,7 +1783,28 @@ $(eval $(call register_cpp_literal,Battle,battle_packet_lifecycle_armcc,armcc, \
     battle_close_network_owner_at_0ab0cc))
 
 $(eval $(call register_cpp_literal,Battle,battle_resource_tables_armcc,armcc, \
-    battle_close_item_manager_at_0acbdc))
+    battle_close_item_manager_at_0acbdc \
+    battle_delete_extended_owner_at_0f7950 \
+    battle_destroy_extended_owner_at_0f79d0))
+
+$(eval $(call register_cpp_literal,Battle,battle_scene_release_armcc,armcc, \
+    battle_destroy_buffer_owner_at_026ac4 \
+    battle_destroy_buffer_owner_at_027618 \
+    battle_destroy_buffer_owner_at_041a00 \
+    battle_delete_panel_allocation_owner_at_04a114 \
+    battle_destroy_panel_allocation_owner_at_04a14c \
+    battle_destroy_scene_base_owner_at_0473e8 \
+    battle_destroy_scene_panel_view_at_065468 \
+    battle_destroy_scene_attachment_view_at_09b7e4 \
+    battle_destroy_scene_result_view_at_09edcc \
+    battle_destroy_scene_input_view_at_0a16b8 \
+    battle_delete_scene_responder_view_at_0a203c \
+    battle_destroy_scene_child_owner_at_0a3930 \
+    battle_destroy_scene_attachment_owner_at_0a408c \
+    battle_delete_paired_resource_owner_at_0a4b7c \
+    battle_destroy_paired_resource_owner_at_0a4bf0 \
+    battle_delete_scene_listener_view_at_0a5320 \
+    battle_shutdown_shared_resource_at_0b34f8))
 
 $(eval $(call register_cpp_literal,Battle,battle_event_storage_armcc,armcc, \
     battle_is_listed_move_at_05e338))
@@ -1780,6 +1813,35 @@ $(eval $(call register_cpp_literal,Battle,battle_render_packets_armcc,armcc, \
     battle_enqueue_frame_packet_at_067f74))
 
 $(eval $(call register_cpp_literal,Battle,battle_state_forward_armcc,armcc, \
+    battle_select_scene_mode_at_035db0 \
+    battle_clear_and_update_scene_slot_at_03a224 \
+    battle_forward_scene_mode_at_03a3e4 \
+    battle_initialize_scene_mode_at_03a408 \
+    battle_reset_scene_mode_at_03a4a4 \
+    battle_enable_scene_slot_at_03ab98 \
+    battle_visit_scene_slot_at_03af10 \
+    battle_reset_scene_selection_at_08afdc \
+    battle_poll_scene_transition_at_08c69c \
+    battle_reset_active_scene_phase_at_08d40c \
+    battle_poll_scene_effect_at_08f164 \
+    battle_dispatch_scene_event_at_08f970 \
+    battle_dispatch_scene_event_at_08f9dc \
+    battle_apply_ready_scene_mode_at_035964 \
+    battle_check_ready_scene_mode_at_036d58 \
+    battle_check_scene_fade_end_at_039420 \
+    battle_wait_for_scene_mode_at_03a2c8 \
+    battle_poll_scene_leave_at_035e80 \
+    battle_initialize_scene_selection_at_035f48 \
+    battle_check_scene_slot_readiness_at_03947c \
+    battle_reset_scene_slot_at_039aa0 \
+    battle_reset_inactive_scene_phase_at_03ab20 \
+    battle_map_scene_selection_at_0385ec \
+    battle_select_scene_effect_at_038a2c \
+    battle_initialize_scene_resource_at_038f90 \
+    battle_initialize_scene_item_ball_at_03a7f8 \
+    battle_initialize_scene_effect_at_08e1c8 \
+    battle_poll_scene_leave_at_08e270 \
+    battle_poll_scene_leave_at_08fa84 \
     battle_set_state_at_036af4))
 
 $(eval $(call register_cpp_literal,Battle,battle_checked_entries_armcc,armcc, \
@@ -1797,3 +1859,6 @@ $(eval $(call register_cpp_literal,Battle,battle_message_fields_armcc,armcc, \
 
 $(eval $(call register_cpp_literal,Battle,battle_checked_entries_armcc,armcc, \
     battle_compare_status_bytes_at_0884e4))
+
+$(eval $(call register_cpp_literal,Battle,battle_slot_events_armcc,armcc, \
+    battle_initialize_render_payload_at_0531ec))

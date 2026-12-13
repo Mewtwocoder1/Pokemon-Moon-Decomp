@@ -1,6 +1,18 @@
 #include <stddef.h>
 #include <stdint.h>
 
+struct BattleControlPair {
+    uint32_t first;
+    uint32_t second;
+};
+
+// CRO segment 0 at file offsets 0xf7adc–0xf7d43.
+// Internal loader relocations populate both words of every pair.
+extern "C" __attribute__((section(".rodata.battle_control_pairs")))
+const BattleControlPair battle_control_pairs[77] = {};
+
+static_assert(sizeof(battle_control_pairs) == 0x268, "Battle control pair table size");
+
 // CRO segment 1 at file offsets 0xf8000–0x106403.
 // Loader-relocated entries retain their original zero values.
 struct BattleReadOnlyData {

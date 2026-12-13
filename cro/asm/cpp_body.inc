@@ -10,4 +10,9 @@
     .endif
 .endm
 
+@ Include a compiled prefix of an assembly-backed routine.
+.macro cpp_prefix function, size
+    cpp_body \function, \size
+.endm
+
 #endif

@@ -31,6 +31,44 @@ extern "C" void cro_target_Battle_three_03a224(void *, unsigned, void *);
 extern "C" unsigned cro_target_Battle_one_038548(void *);
 extern "C" void cro_target_Battle_two_035db0(void *, Byte);
 
+struct BattleCommandScene;
+extern "C" void cro_target_Battle_three_089e94(BattleCommandScene *, unsigned, unsigned);
+extern "C" unsigned cro_target_Battle_one_089e3c(BattleCommandScene *);
+
+template<unsigned Command, unsigned Waiting, unsigned Done>
+static __forceinline unsigned advance_scene_command(BattleCommandScene *scene, unsigned *phase)
+{
+    switch (*phase) {
+    case 0: {
+        unsigned command = Command;
+        unsigned argument = 4;
+        cro_target_Battle_three_089e94(scene, command, argument);
+        ++*phase;
+        break;
+    }
+    case 1:
+        __nop();
+        if (cro_target_Battle_one_089e3c(scene))
+            return Done;
+        break;
+    }
+    return Waiting;
+}
+
+// CRO file offset 0xcbd4.
+extern "C" unsigned battle_advance_scene_command_at_00cbd4(
+    BattleCommandScene *scene, unsigned *phase)
+{
+    return advance_scene_command<26, 38, 41>(scene, phase);
+}
+
+// CRO file offset 0xd52c.
+extern "C" unsigned battle_advance_scene_command_at_00d52c(
+    BattleCommandScene *scene, unsigned *phase)
+{
+    return advance_scene_command<3, 13, 14>(scene, phase);
+}
+
 // CRO file offset 0x6394.
 extern "C" unsigned battle_start_scene_event_at_006394(
     Owner *owner, unsigned *state, const EventOperands *arguments)

@@ -134,3 +134,15 @@ apply:
     cro_target_Battle_two_001010(owner[156], value);
     cro_target_Battle_two_001008(owner[147], event[1]);
 }
+
+// CRO file offset 0x74668.
+extern "C" void battle_change_slot_display_at_074668(void *owner, int mode)
+{
+    if (cro::field<signed char>(owner, 146) == mode)
+        return;
+    if (mode)
+        cro_target_Battle_two_067c34(owner, 3);
+    else
+        cro_target_Battle_two_067c34(owner, 0);
+    cro::field<Byte>(owner, 146) = mode;
+}

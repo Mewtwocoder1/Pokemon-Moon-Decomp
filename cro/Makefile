@@ -8,6 +8,7 @@ ARM_PREFIX ?= $(ARM_TOOLS)/arm-none-eabi-
 ARMCC_ROOT ?= ../.tools/armcc/4.1/b1049
 ARMCC_RUNNER ?= ../.tools/wibo
 PYTHON ?= python3
+CRO_TOOLS ?= ../tools
 CRO_CXX_FLAGS := -std=c++11 -O2 -march=armv6k -marm -mlittle-endian -mfpu=vfp -mfloat-abi=hard \
                  -ffreestanding -fno-ipa-icf -fno-exceptions -fno-rtti -fno-unwind-tables \
                  -fno-asynchronous-unwind-tables -ffunction-sections
@@ -89,7 +90,7 @@ all: $(IMAGES)
 verify: $(VERIFY_MODULES)
 
 verify-cpp-only verify-no-asm:
-	@$(PYTHON) verify_no_asm.py --romfs "$(ROMFS)" --make "$(MAKE)" --arm-prefix "$(ARM_PREFIX)" \
+	@$(PYTHON) $(CRO_TOOLS)/verify_no_asm.py --romfs "$(ROMFS)" --make "$(MAKE)" --arm-prefix "$(ARM_PREFIX)" \
 	    --armcc-root "$(ARMCC_ROOT)" --armcc-runner "$(ARMCC_RUNNER)" \
 	    $(if $(filter verify-cpp-only,$@),--registered-only) $(CPP_ONLY_MODULES)
 
@@ -102,38 +103,41 @@ $(VERIFY_MODULES): verify-%: $(BUILD_DIR)/%.cro
 .PHONY: verify-Battle-switches
 verify-Battle: verify-Battle-switches
 verify-Battle-switches: $(BUILD_DIR)/Battle.cro
-	$(PYTHON) verify_switch_cases.py "$<" cpp_literal_sites.tsv
+	$(PYTHON) $(CRO_TOOLS)/verify_switch_cases.py "$<" cpp_literal_sites.tsv
 
 $(VERIFY_ASSEMBLY_MODULES): verify-assembly-%: $(BUILD_DIR)/assembly/%.cro
 	cmp -- "$(ROMFS)/$*.cro" "$<"
 	@printf '%s (assembly): %s bytes match\n' "$*" "$$(wc -c < "$<")"
 
 inventory:
-	@$(PYTHON) cro_metadata.py --romfs "$(ROMFS)" inventory
+	@$(PYTHON) $(CRO_TOOLS)/cro_metadata.py --romfs "$(ROMFS)" inventory
 
 routine-census:
-	@$(PYTHON) routine_census.py asm $(CPP_ONLY_MODULES)
+	@$(PYTHON) $(CRO_TOOLS)/routine_census.py asm $(CPP_ONLY_MODULES)
 
-.PHONY: battle-assembly-coverage
-battle-assembly-coverage: $(BUILD_DIR)/assembly/Battle.o $(BUILD_DIR)/Battle.o
-	@$(PYTHON) assembly_coverage.py "$(ARM_PREFIX)readelf" $(foreach file,$^,"$(file)")
+.PHONY: battle-status battle-assembly-coverage
+battle-status: $(BUILD_DIR)/assembly/Battle.o $(BUILD_DIR)/Battle.o
+	@$(PYTHON) "$(CRO_TOOLS)/assembly_coverage.py" "$(ARM_PREFIX)readelf" "$(BUILD_DIR)/assembly/Battle.o" "$(BUILD_DIR)/Battle.o" --ranges
+battle-assembly-coverage: $(BUILD_DIR)/assembly/Battle.o $(BUILD_DIR)/Battle.o $(BUILD_DIR)/Battle.cro
+	@$(PYTHON) $(CRO_TOOLS)/assembly_coverage.py "$(ARM_PREFIX)readelf" "$(BUILD_DIR)/assembly/Battle.o" "$(BUILD_DIR)/Battle.o" \
+	    --audit-targets "$(ARM_PREFIX)objdump" "$(BUILD_DIR)/Battle.cro"
 
 inspect:
-	@$(PYTHON) cro_metadata.py --romfs "$(ROMFS)" inspect "$(MODULE)"
+	@$(PYTHON) $(CRO_TOOLS)/cro_metadata.py --romfs "$(ROMFS)" inspect "$(MODULE)"
 
-$(CONTROL_ONLY_MODULES:%=$(BUILD_DIR)/%.cro): $(BUILD_DIR)/%.cro: $(BUILD_DIR)/cpp/cro_control_dispatch.bin control_only.py cro_metadata.py Makefile
-	$(PYTHON) control_only.py "$*" "$<" "$@"
+$(CONTROL_ONLY_MODULES:%=$(BUILD_DIR)/%.cro): $(BUILD_DIR)/%.cro: $(BUILD_DIR)/cpp/cro_control_dispatch.bin $(CRO_TOOLS)/control_only.py $(CRO_TOOLS)/cro_metadata.py Makefile
+	$(PYTHON) $(CRO_TOOLS)/control_only.py "$*" "$<" "$@"
 
 $(BUILD_DIR)/cpp/ariizumi_test.o: private CRO_CPP_COMPILER := armcc
-$(BUILD_DIR)/AriizumiTest.cro: $(BUILD_DIR)/cpp/ariizumi_test.o $(BUILD_DIR)/cpp/cro_control_dispatch.bin $(BUILD_DIR)/cpp/cro_import_veneer.bin ariizumi_test.py scenegraph_initializer.py control_only.py cpp_loader.py cro_metadata.py Makefile
-	$(PYTHON) ariizumi_test.py "$(ARM_PREFIX)" $(foreach file,$(filter %.o %.bin,$^),"$(file)") "$@"
+$(BUILD_DIR)/AriizumiTest.cro: $(BUILD_DIR)/cpp/ariizumi_test.o $(BUILD_DIR)/cpp/cro_control_dispatch.bin $(BUILD_DIR)/cpp/cro_import_veneer.bin $(CRO_TOOLS)/ariizumi_test.py $(CRO_TOOLS)/scenegraph_initializer.py $(CRO_TOOLS)/control_only.py $(CRO_TOOLS)/cpp_loader.py $(CRO_TOOLS)/cro_metadata.py Makefile
+	$(PYTHON) $(CRO_TOOLS)/ariizumi_test.py "$(ARM_PREFIX)" $(foreach file,$(filter %.o %.bin,$^),"$(file)") "$@"
 
 BATTLE_RECORD_SECTIONS := battle_read_only_data battle_module_records battle_import_patches battle_import_records \
                           battle_internal_patches battle_initialized_data
 BATTLE_RECORD_BINS := $(BATTLE_RECORD_SECTIONS:%=$(BUILD_DIR)/cpp/%.bin)
 
-$(BUILD_DIR)/Battle.cro: $(BUILD_DIR)/Battle.code.bin $(BATTLE_RECORD_BINS) battle_pack.py cro_metadata.py
-	$(PYTHON) battle_pack.py "$(BUILD_DIR)/Battle.code.bin" $(foreach file,$(BATTLE_RECORD_BINS),"$(file)") "$@"
+$(BUILD_DIR)/Battle.cro: $(BUILD_DIR)/Battle.code.bin $(BATTLE_RECORD_BINS) $(CRO_TOOLS)/battle_pack.py $(CRO_TOOLS)/cro_metadata.py
+	$(PYTHON) $(CRO_TOOLS)/battle_pack.py "$(BUILD_DIR)/Battle.code.bin" $(foreach file,$(BATTLE_RECORD_BINS),"$(file)") "$@"
 
 $(BUILD_DIR)/Battle.code.bin: $(BUILD_DIR)/Battle.elf
 	"$(ARM_PREFIX)objcopy" -O binary --only-section=.cro "$<" "$@"
@@ -163,38 +167,38 @@ $(BUILD_DIR)/cpp/control_legacy_noop.o: src/control_legacy_noop.cpp Makefile | $
 	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" --gnu --cpu=ARM926EJ-S --arm \
 	    -O3 --split_sections --cpp --no_exceptions -c "$<" -o "$@"
 
-$(BUILD_DIR)/cpp/cro_control_dispatch.bin: $(BUILD_DIR)/cpp/control_object.o $(BUILD_DIR)/cpp/control_legacy_noop.o cpp_loader.py
-	$(PYTHON) cpp_loader.py cro_control_dispatch "$(ARM_PREFIX)" "$<" "$@" \
+$(BUILD_DIR)/cpp/cro_control_dispatch.bin: $(BUILD_DIR)/cpp/control_object.o $(BUILD_DIR)/cpp/control_legacy_noop.o $(CRO_TOOLS)/cpp_loader.py
+	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py cro_control_dispatch "$(ARM_PREFIX)" "$<" "$@" \
 	    --legacy-noop "$(BUILD_DIR)/cpp/control_legacy_noop.o"
 
 $(BUILD_DIR)/cpp/import_veneer.o: private CRO_CPP_COMPILER := armcc
 $(BUILD_DIR)/cpp/import_veneer.elf: $(BUILD_DIR)/cpp/import_veneer.o import_veneer.ld
 	"$(ARM_PREFIX)ld" -T import_veneer.ld -o "$@" "$<"
 
-$(BUILD_DIR)/cpp/cro_import_veneer.bin: $(BUILD_DIR)/cpp/import_veneer.elf cpp_loader.py
-	$(PYTHON) cpp_loader.py cro_import_veneer "$(ARM_PREFIX)" "$<" "$@"
+$(BUILD_DIR)/cpp/cro_import_veneer.bin: $(BUILD_DIR)/cpp/import_veneer.elf $(CRO_TOOLS)/cpp_loader.py
+	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py cro_import_veneer "$(ARM_PREFIX)" "$<" "$@"
 
-$(CPP_LOADER_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: cpp_loader.py
-	$(PYTHON) cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@"
+$(CPP_LOADER_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_loader.py
+	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@"
 
-$(CPP_BRANCH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: cpp_loader.py cpp_branch_sites.tsv
-	$(PYTHON) cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter-out $(CRO_LEGACY_NOOP),$(filter %.o,$^))" "$@" \
+$(CPP_BRANCH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_loader.py cpp_branch_sites.tsv
+	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter-out $(CRO_LEGACY_NOOP),$(filter %.o,$^))" "$@" \
 	    --branch-sites cpp_branch_sites.tsv --section-prefix "$(CRO_CPP_SECTION_PREFIX)" \
 	    $(if $(CRO_LEGACY_NOOP),--legacy-noop "$(CRO_LEGACY_NOOP)")
 
 $(CPP_FALLTHROUGH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): private CRO_LEGACY_NOOP := $(BUILD_DIR)/cpp/control_legacy_noop.o
 $(CPP_FALLTHROUGH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/control_legacy_noop.o
 
-$(CPP_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: cpp_loader.py cpp_literal_sites.tsv
-	$(PYTHON) cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@" \
+$(CPP_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_loader.py cpp_literal_sites.tsv
+	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@" \
 	    --loader-sites cpp_literal_sites.tsv --section-prefix "$(CRO_CPP_SECTION_PREFIX)"
 
-$(CPP_SHARED_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: cpp_shared_literals.py cpp_loader.py cpp_shared_literal_sites.tsv
-	$(PYTHON) cpp_shared_literals.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@" \
+$(CPP_SHARED_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_shared_literals.py $(CRO_TOOLS)/cpp_loader.py cpp_shared_literal_sites.tsv
+	$(PYTHON) $(CRO_TOOLS)/cpp_shared_literals.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@" \
 	    --sites cpp_shared_literal_sites.tsv --section-prefix "$(CRO_CPP_SECTION_PREFIX)"
 
-$(CPP_SCENEGRAPH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: scenegraph_initializer.py cpp_loader.py cpp_scenegraph_sites.tsv
-	$(PYTHON) scenegraph_initializer.py "$(ARM_PREFIX)" "$*" "$(filter %.o,$^)" cpp_scenegraph_sites.tsv "$@"
+$(CPP_SCENEGRAPH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/scenegraph_initializer.py $(CRO_TOOLS)/cpp_loader.py cpp_scenegraph_sites.tsv
+	$(PYTHON) $(CRO_TOOLS)/scenegraph_initializer.py "$(ARM_PREFIX)" "$*" "$(filter %.o,$^)" cpp_scenegraph_sites.tsv "$@"
 
 $(BUILD_DIR)/cpp/%.o: src/%.cpp $(wildcard src/*.hpp) Makefile $(CPP_MANIFESTS) | $(BUILD_DIR)/cpp
 	$(if $(filter armcc,$(CRO_CPP_COMPILER)),\

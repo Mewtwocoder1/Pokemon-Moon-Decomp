@@ -4,6 +4,18 @@ extern "C" void cro_target_Battle_four_000188(unsigned, unsigned, unsigned, unsi
 extern "C" void cro_target_Battle_three_0001b8(unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_slot_089b38(unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_mega_001f50(unsigned);
+extern "C" unsigned cro_target_Battle_one_0dcef0(void *);
+extern "C" unsigned cro_target_Battle_three_08bf78(const void *, unsigned, unsigned);
+extern "C" void cro_target_Battle_one_06091c(unsigned);
+extern "C" unsigned cro_target_Battle_one_08dc38(void *);
+extern "C" unsigned cro_target_Battle_two_086788(const void *, unsigned);
+extern "C" unsigned cro_target_Battle_two_000388(unsigned, unsigned);
+extern "C" unsigned cro_target_Battle_two_089af8(unsigned, unsigned);
+extern "C" unsigned cro_target_Battle_two_030fcc(unsigned, void *);
+extern "C" void cro_target_Battle_reset_000410(void *);
+extern "C" void cro_target_Battle_two_07bdb4(void *, unsigned);
+extern "C" void cro_target_Battle_one_0018c8(void *);
+extern "C" void cro_target_Battle_four_07bd18(void *, void *, unsigned, unsigned);
 extern "C" const unsigned char cro_address_Battle_0888b0[];
 extern "C" const unsigned char cro_address_Battle_0892e0[];
 extern "C" const unsigned char cro_address_Battle_089bd8[];
@@ -42,6 +54,100 @@ struct ChoiceCallbackState {
     unsigned reserved[13];
     unsigned (ChoiceCallbackState::*callback)();
 };
+
+struct ChoiceCommandConfig {
+    uint8_t reserved[103];
+    uint8_t mode;
+};
+
+struct ChoiceList {
+    unsigned count;
+    uint8_t entries[24];
+};
+
+struct ChoiceBinding {
+    uint8_t reserved[32];
+    void *record;
+    uint8_t padding[10];
+    uint16_t count;
+    uint8_t remainder[2659];
+    uint8_t mode;
+};
+
+struct TimedEvolution {
+    void *creature;
+    unsigned reserved[3];
+    uint16_t remaining;
+};
+
+struct ChoiceRatio {
+    uint16_t reserved[7];
+    uint16_t divisor;
+    uint16_t value;
+};
+
+struct BattleSlotRotation {
+    uint8_t reserved[2660];
+    uint8_t mode;
+    uint8_t padding[26];
+    uint8_t slot;
+};
+
+// CRO file offset 0x5d598, including the two-slot alternate entry at 0x5d5d4.
+extern "C" unsigned battle_rotate_selected_slot_at_05d598(
+    const BattleSlotRotation *state, unsigned offset)
+{
+    unsigned mode = state->mode;
+    unsigned slot = state->slot;
+    if (mode != 0) {
+        if (mode == 2) {
+            slot = (slot + offset) & 3;
+        } else {
+            const bool odd = (offset & 1) != 0;
+            slot &= 1;
+            if (odd)
+                slot ^= 1;
+            slot += offset;
+            if (odd)
+                slot -= 1;
+            slot &= 255;
+        }
+    } else if (offset & 1) {
+        slot = slot == 0;
+    }
+    return slot;
+}
+
+// CRO file offset 0x5d9a8.
+extern "C" unsigned battle_map_formation_code_at_05d9a8(unsigned mode, unsigned index)
+{
+    if (index > 3) {
+        cro_target_Battle_four_000188(0, 0, 0, 0);
+        return 4;
+    }
+    if (mode != 2) {
+        if (index == 0)
+            return 1;
+        return 0;
+    }
+    switch (index) {
+    case 0: return 6;
+    case 1: return 7;
+    case 2: return 8;
+    case 3: return 9;
+    }
+    return 0;
+}
+
+// CRO file offset 0x88160.
+extern "C" void battle_bind_choice_record_at_088160(ChoiceBinding *state, void *record)
+{
+    state->mode = 2;
+    __schedule_barrier();
+    state->record = record;
+    const unsigned count = cro_target_Battle_one_08dc38(state->record);
+    state->count = static_cast<uint16_t>(count);
+}
 
 // CRO file offset 0x88408.
 extern "C" unsigned battle_map_checked_choice_slot_at_088408(unsigned mode, unsigned slot, unsigned group)
@@ -131,6 +237,27 @@ extern "C" bool battle_mode_has_slot_at_0894e8(unsigned mode, unsigned formation
     return false;
 }
 
+// CRO file offset 0x897f0.
+extern "C" unsigned battle_classify_choice_list_at_0897f0(const ChoiceList *list, const void *state,
+                                                          unsigned slot, unsigned mode)
+{
+    unsigned accepted = 0;
+    unsigned rejected = 0;
+    for (unsigned index = 0; index < list->count; ++index) {
+        if (cro_target_Battle_three_08bf78(state, list->entries[index], slot))
+            accepted = 1;
+        else
+            rejected = 1;
+    }
+    if (accepted & rejected) {
+        if (mode != 0 && mode != 1)
+            return 2;
+    } else if (!accepted) {
+        return 4;
+    }
+    return 3;
+}
+
 // CRO file offset 0x89b38.
 extern "C" unsigned char battle_read_formation_slot_at_089b38(unsigned mode, unsigned formation, unsigned index)
 {
@@ -167,6 +294,101 @@ extern "C" unsigned char battle_read_formation_slot_at_089b38(unsigned mode, uns
     invalid:
         cro_target_Battle_four_000188(0, 0, 0, 0);
         return 4;
+    }
+}
+
+// CRO file offsets 0x89c04 and 0x89c28.
+extern "C" unsigned battle_check_active_command_at_089c04(void **state)
+{
+    const uint8_t *fields = reinterpret_cast<const uint8_t *>(state);
+    if (static_cast<ChoiceCommandConfig *>(state[3])->mode == 1 ||
+        *reinterpret_cast<const uint16_t *>(fields + 2678)) {
+        return cro_target_Battle_one_0dcef0(state[676 + fields[2686]]);
+    }
+    return 0;
+}
+
+// CRO file offset 0x8a10c.
+extern "C" void battle_clear_pending_command_at_08a10c(uint8_t *state)
+{
+    uint8_t *pending = state + 12034;
+    unsigned value = *pending;
+    if (value != 0 && value != 4)
+        cro_target_Battle_four_000188(0, 0, 0, 0);
+    uint8_t *flags = state + 12035;
+    *pending = 0;
+    value = *flags;
+    if (value & 240)
+        cro_target_Battle_one_06091c(value);
+}
+
+// CRO file offset 0x8b650.
+extern "C" uint8_t battle_read_move_parameter_at_08b650(unsigned move, const void *state)
+{
+    if (move == 174 && state)
+        return cro_target_Battle_two_086788(state, 7) ? 0 : 7;
+    return cro_target_Battle_two_000388(move, 27);
+}
+
+// CRO file offset 0x8bf78.
+extern "C" bool battle_choices_share_slot_at_08bf78(const uint8_t *state, unsigned first, unsigned second)
+{
+    return first == second || (state[2660] != 2 && ((second + 2) & 3) == first);
+}
+
+// CRO file offset 0x8d04c.
+extern "C" void battle_set_unlisted_choice_at_08d04c(uint8_t *state, unsigned slot, uint8_t value)
+{
+    if (state[484] != slot && state[485] != slot) {
+        state[486] = static_cast<uint8_t>(slot);
+        __schedule_barrier();
+        state[488] = value;
+    }
+}
+
+// CRO file offset 0x8d254.
+extern "C" void battle_prepare_creature_at_08d254(void **state)
+{
+    void *creature;
+    void **owner = state;
+    cro_target_Battle_two_07bdb4(owner, 0);
+    creature = owner[0];
+    cro_target_Battle_one_0018c8(creature);
+    cro_target_Battle_four_07bd18(owner, creature, 1, 1);
+}
+
+// CRO file offset 0x8d2d0.
+extern "C" unsigned battle_forward_mapped_choice_at_08d2d0(const uint8_t *state, void *request)
+{
+    return cro_target_Battle_two_030fcc(cro_target_Battle_two_089af8(state[2660], state[2686]), request);
+}
+
+// CRO file offset 0x8d4c4.
+extern "C" void battle_clear_choice_pair_at_08d4c4(uint8_t *state)
+{
+    if (state[758] != 31) {
+        state[758] = 31;
+        *reinterpret_cast<uint16_t *>(state + 756) = 0;
+    }
+}
+
+// CRO file offset 0x8d8d0, including the three double constants.
+extern "C" int battle_scale_choice_ratio_at_08d8d0(const ChoiceRatio *state)
+{
+    double ratio = static_cast<double>(state->value * 100) /
+                   static_cast<double>(static_cast<unsigned>(state->divisor));
+    return static_cast<int>(ratio > 0.0 ? ratio * 4096.0 + 0.5 : ratio * 4096.0 - 0.5);
+}
+
+// CRO file offset 0x8e6f0.
+extern "C" void battle_advance_evolution_timer_at_08e6f0(TimedEvolution *state, unsigned elapsed)
+{
+    const unsigned remaining = state->remaining;
+    if (remaining > elapsed) {
+        state->remaining = static_cast<uint16_t>(remaining - elapsed);
+    } else {
+        state->remaining = 0;
+        cro_target_Battle_reset_000410(state->creature);
     }
 }
 

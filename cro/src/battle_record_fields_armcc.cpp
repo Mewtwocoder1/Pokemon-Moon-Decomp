@@ -48,3 +48,75 @@ extern "C" void battle_encode_packed_values_at_0aca94(unsigned value, Byte *valu
         value >>= 5;
     }
 }
+
+struct PackedWordPair {
+    unsigned first;
+    unsigned second;
+};
+
+// CRO file offset 0x501fc.
+extern "C" PackedWordPair *battle_store_packed_word_pair_at_0501fc(
+    PackedWordPair *state, unsigned first, unsigned second)
+{
+    state->first = first;
+    state->second = second;
+    return state;
+}
+
+// CRO file offset 0x8cc2c.
+extern "C" unsigned *battle_store_packed_command_at_08cc2c(
+    unsigned *state, unsigned low_bits, unsigned high_bits)
+{
+    *state = low_bits | high_bits;
+    return state;
+}
+
+extern "C" PackedWordPair *cro_target_Battle_words_05f7e0(
+    PackedWordPair *state, unsigned shifted);
+extern "C" PackedWordPair *cro_target_Battle_words_05f7e4(
+    PackedWordPair *state, unsigned shifted, unsigned masked);
+extern "C" PackedWordPair *cro_target_Battle_words_05f7ec(
+    PackedWordPair *state, unsigned extra, unsigned word);
+extern "C" unsigned *cro_target_Battle_four_08cc2c(
+    unsigned *state, unsigned low_bits, unsigned high_bits, unsigned high_mask);
+
+// CRO file offset 0x5f7dc.
+extern "C" PackedWordPair *battle_shift_command_index_at_05f7dc(
+    PackedWordPair *state, unsigned index)
+{
+    return cro_target_Battle_words_05f7e0(state, index << 3);
+}
+
+// CRO file offset 0x5f7e0.
+extern "C" PackedWordPair *battle_mask_command_index_at_05f7e0(
+    PackedWordPair *state, unsigned shifted)
+{
+    return cro_target_Battle_words_05f7e4(state, shifted, shifted & 0xf8u);
+}
+
+// CRO file offset 0x5f7e4.
+extern "C" PackedWordPair *battle_clear_command_mode_at_05f7e4(
+    PackedWordPair *state, unsigned, unsigned word)
+{
+    word &= ~0x3f00u;
+    __schedule_barrier();
+    return cro_target_Battle_words_05f7ec(state, 0, word);
+}
+
+// CRO file offset 0x5f7ec.
+extern "C" PackedWordPair *battle_initialize_command_words_at_05f7ec(
+    PackedWordPair *state, unsigned extra, unsigned word)
+{
+    state->second = extra;
+    state->first = (word | 0xf00u) | 1u;
+    return state;
+}
+
+// CRO file offset 0x8cc24.
+extern "C" unsigned *battle_prepare_packed_command_at_08cc24(
+    unsigned *state, unsigned first, unsigned second, unsigned high_mask)
+{
+    first |= 3u;
+    __schedule_barrier();
+    return cro_target_Battle_four_08cc2c(state, first, (second << 7) & high_mask, high_mask);
+}
