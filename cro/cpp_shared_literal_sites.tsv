@@ -1,4 +1,4 @@
-function	module	file_offset	size	literals	fallthrough
+function	module	file_offset	size	literals	fallthrough	window	section
 battle_bound_reference_at_04cf7c_uint32	Battle	0x4cf7c	0x8	0x0:0x4d03c:0x2f6
 battle_bound_reference_at_04cf84_uint32	Battle	0x4cf84	0x8	0x0:0x4d040:0x302
 battle_bound_reference_at_04cf94_uint32	Battle	0x4cf94	0x8	0x0:0x4d044:0x32a
@@ -101,7 +101,6 @@ battle_find_recent_member_from_first_slot_at_0dfcb8	Battle	0xdfcb8	0x4		1
 battle_return_6144_case_at_02c8fc	Battle	0x2c8fc	0x4		1
 battle_return_success_case_at_032dd8	Battle	0x32dd8	0x4		1
 battle_select_command_1184_at_04cfbc	Battle	0x4cfbc	0x4		1
-battle_start_record_search_at_050054	Battle	0x50054	0x4		1
 battle_select_embedded_value_at_05ed9c	Battle	0x5ed9c	0x4		1
 battle_return_zero_case_at_08ba68	Battle	0x8ba68	0x4		1
 battle_select_default_methods_at_03c370	Battle	0x3c370	0x4	0x0:0x3c440:loader	1
@@ -164,3 +163,61 @@ battle_prepare_resource_buffer_clear_at_02cec4	Battle	0x2cec4	0x8		1
 battle_clear_allocated_resource_words_at_02cf1c	Battle	0x2cf1c	0x10		1
 battle_clear_global_record_at_081e64	Battle	0x81e64	0x40	0x0:0x81ea4:loader,0x28:0x81ea4:loader
 battle_initialize_status_array_at_09a300	Battle	0x9a300	0x2c	0x0:0x9a32c:loader
+battle_initialize_entry_pair_at_02dc64	Battle	0x2dc64	0x30	0x0:0x2dc94:loader,0x18:0x2dc98:loader
+battle_query_index_at_0b2a14	Battle	0xb2a14	0x40	0x10:0xb2a54:loader
+battle_store_resource_argument_at_03ebe0	Battle	0x3ebe0	0x4		1
+battle_set_party_allocation_size_at_0b34d8	Battle	0xb34d8	0x4		1
+battle_select_constructor_pane_at_03ec50	Battle	0x3ec50	0x4		1
+battle_record_constructor_tail_at_03ee4c	Battle	0x3ee34	0x48	0x4:0x3ee7c:loader		0x18:0x48
+battle_prepare_pane_update_at_039ea4	Battle	0x39ea4	0x34			0x0:0x18
+battle_select_layout_pane_at_03e4f8	Battle	0x3e4f8	0x4		1
+battle_load_scene_phase_at_039ee8	Battle	0x39ee8	0x8	0x0:0x39fac:loader,0x4:0x39fb0:0x6f9	1
+battle_update_scene_phase_at_039ef4	Battle	0x39ef4	0xc		1
+battle_select_scene_pane_219_at_03e59c	Battle	0x3e59c	0x4		1
+battle_select_scene_pane_229_at_03e5d8	Battle	0x3e5d8	0x4		1
+battle_select_scene_pane_236_at_03e608	Battle	0x3e608	0x4		1
+battle_finish_default_record_at_001fcc	Battle	0x1f88	0x54			0x44:0x54
+battle_query_event_code_at_050214	Battle	0x50204	0x34			0x10:0x14
+battle_finish_scene_guard_at_052d00	Battle	0x52ce0	0x44			0x20:0x44
+battle_apply_signed_scene_argument_at_05a1dc	Battle	0x5a1dc	0x4c		0
+battle_start_scene_threshold_at_05df98	Battle	0x5df98	0x44			0x0:0x10
+battle_scene_flag_dispatch_at_05a228	Battle	0x5a228	0xb4			0x0:0x6c
+battle_query_scene_gate_at_05e594	Battle	0x5e594	0x48			0x0:0x28
+battle_release_owned_scene_object_at_0dca90	Battle	0xdca90	0x34	0x8:0xdcac4:loader
+battle_reset_owned_scene_object_at_0dcac8	Battle	0xdcac8	0x30	0xc:0xdcaf8:loader
+battle_prepare_extended_dispatch_at_0e0a90	Battle	0xe0a90	0x8		1
+battle_save_dispatch_argument_at_098be0	Battle	0x98bc0	0x44			0x20:0x24
+battle_finish_pending_callback_at_0cac18	Battle	0xcabe0	0x48			0x38:0x48
+battle_finish_pending_callback_at_0cb9a0	Battle	0xcb968	0x48			0x38:0x48
+battle_prepare_pending_command_at_0cac9c	Battle	0xcac9c	0x8		1
+battle_prepare_pending_command_at_0cad00	Battle	0xcad00	0x8		1
+battle_prepare_pending_command_at_0cad18	Battle	0xcad18	0x8		1
+battle_prepare_pending_record_at_0cacc4	Battle	0xcacc4	0xc	0x0:0xcad30:0x5e4	1
+battle_add_edge_targets_at_04ddd0	Battle	0x4ddd0	0x4c			0x30:0x4c
+battle_remove_edge_targets_at_04e410	Battle	0x4e410	0x4c			0x30:0x4c
+battle_check_model_target_at_04e47c	Battle	0x4e45c	0x60			0x20:0x38
+battle_finish_model_target_loop_at_04e4a8	Battle	0x4e45c	0x60			0x4c:0x60
+battle_delete_managed_scene_model_at_04e4bc	Battle	0x4e4bc	0x30			0x28:0x30
+battle_prepare_record_writer_at_04ff88	Battle	0x4ff88	0x64			0x0:0x20	battle_write_record_at_04ff88
+battle_read_record_key_at_04ffa8	Battle	0x4ffa8	0x4		1
+battle_assert_record_writable_at_04ffac	Battle	0x4ff88	0x64			0x24:0x44	battle_write_record_at_04ff88
+battle_return_record_writer_at_04ffe4	Battle	0x4ff88	0x64			0x5c:0x64	battle_write_record_at_04ff88
+battle_return_initialized_records_at_05014c	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x98:0xa0	battle_initialize_records_at_0500b4
+battle_store_record_key_and_value_at_04ffcc	Battle	0x4ffcc	0x8		1
+battle_store_first_record_payload_at_04ffd4	Battle	0x4ffb8	0x34			0x1c:0x20
+battle_store_last_record_payload_at_04ffe0	Battle	0x4ffb0	0x3c			0x30:0x34
+battle_zero_record_index_at_050108	Battle	0x50108	0x4		1
+battle_set_record_loop_count_at_05010c	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x54:0x58	battle_initialize_records_at_0500b4
+battle_clear_record_value_at_050130	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x78:0x80	battle_initialize_records_at_0500b4
+battle_clear_record_final_flags_at_050140	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x88:0x90	battle_initialize_records_at_0500b4
+battle_save_record_initializer_registers_at_0500b4	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x0:0x4	battle_initialize_records_at_0500b4
+battle_select_record_entries_at_0500c4	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x44:0x48	battle_initialize_records_at_0500b4
+battle_set_record_default_flags_at_050110	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x5c:0x68	battle_initialize_records_at_0500b4
+battle_mark_record_empty_at_05012c	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x74:0x78	battle_initialize_records_at_0500b4
+battle_set_record_flags_at_050138	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x80:0x88	battle_initialize_records_at_0500b4
+battle_initialize_record_header_at_0500b8	Battle	0x500b4	0x1c			0x4:0x10
+battle_scale_record_index_at_05011c	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x68:0x6c	battle_initialize_records_at_0500b4
+battle_decrement_record_count_at_050120	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x90:0x94	battle_initialize_records_at_0500b4
+battle_address_record_at_050124	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x70:0x74	battle_initialize_records_at_0500b4
+battle_advance_record_index_at_050128	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x6c:0x70	battle_initialize_records_at_0500b4
+battle_repeat_record_clear_at_050148	Battle	0x500b4	0xa0	0x40:0x50154:loader		0x94:0x98	battle_initialize_records_at_0500b4

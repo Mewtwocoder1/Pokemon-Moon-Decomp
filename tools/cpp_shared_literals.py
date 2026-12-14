@@ -16,7 +16,7 @@ def literal_encoding(word):
     return None
 
 
-def pack_shared_literals(image, relocations, module, start, size, references, fallthrough=False):
+def pack_shared_literals(image, relocations, module, start, size, references, fallthrough=False, window=None):
     # A C++ wrapper uses an explicit tail call. At the CRO placement the
     # adjacent continuation runs immediately after the emitted prefix.
     code_size = size + 4 if fallthrough else size
@@ -72,6 +72,11 @@ def pack_shared_literals(image, relocations, module, start, size, references, fa
                 or struct.unpack_from("<I", code, size)[0] != 0xeafffffe):
             raise ValueError("expected an unconditional tail call to the adjacent CRO continuation")
         del code[size:]
+    if window is not None:
+        begin, end = window
+        if fallthrough or not 0 <= begin < end <= size or begin % 4 or end % 4:
+            raise ValueError("invalid compiled instruction window")
+        return code[begin:end]
     return code
 
 
@@ -88,8 +93,10 @@ def read_site(path, name):
         if offset in references:
             raise ValueError(f"duplicate literal load at {offset:#x} for {name}")
         references[offset] = (int(target, 0), None if value == "loader" else int(value, 0))
-    return (site["module"], int(site["file_offset"], 0), int(site["size"], 0),
-            references, site.get("fallthrough") == "1")
+    window = site.get("window")
+    return (site.get("section") or name, site["module"], int(site["file_offset"], 0), int(site["size"], 0),
+            references, site.get("fallthrough") == "1",
+            tuple(int(bound, 0) for bound in window.split(":")) if window else None)
 
 
 def main():
@@ -102,8 +109,9 @@ def main():
     parser.add_argument("--section-prefix", required=True)
     args = parser.parse_args()
 
-    section = extract(args.prefix, args.object, args.section_prefix + args.function)
-    code = pack_shared_literals(*section, *read_site(args.sites, args.function))
+    function, *placement = read_site(args.sites, args.function)
+    section = extract(args.prefix, args.object, args.section_prefix + function)
+    code = pack_shared_literals(*section, *placement)
     args.output.write_bytes(code)
 
 

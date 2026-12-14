@@ -488,3 +488,16 @@ extern "C" void battle_send_scene_command_at_059ea0(void *command, SceneCommandR
     unsigned value = scene->methods->query(scene);
     cro_target_Battle_send_055ce4(scene->receiver, value, scene);
 }
+
+extern "C" void cro_target_Battle_delete_001040(void *, void *);
+extern "C" void cro_target_Battle_delete_001048(void *, void *);
+
+// CRO file offset 0x4e4bc. Place the return and tail call at 0x4e4e4.
+extern "C" void battle_delete_managed_scene_model_at_04e4bc(
+    SceneRenderBinding *owner, SceneRenderSource *source)
+{
+    SceneRenderNode *node = source->node;
+    cro_target_Battle_delete_001040(owner->first_path, node->drawable);
+    node = source->node;
+    return cro_target_Battle_delete_001048(owner->second_path, node->drawable);
+}

@@ -146,3 +146,15 @@ extern "C" void battle_change_slot_display_at_074668(void *owner, int mode)
         cro_target_Battle_two_067c34(owner, 0);
     cro::field<Byte>(owner, 146) = mode;
 }
+
+extern "C" void cro_target_Battle_four_0e0a98(
+    Byte *owner, unsigned first, unsigned forwarded, unsigned third);
+
+// CRO file offset 0xe0a90.
+extern "C" void battle_prepare_extended_dispatch_at_0e0a90(
+    Byte *interface, unsigned first, unsigned, unsigned third)
+{
+    Byte *owner = interface - 128;
+    __schedule_barrier();
+    return cro_target_Battle_four_0e0a98(owner, first, first, third);
+}

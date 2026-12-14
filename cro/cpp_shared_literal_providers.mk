@@ -117,7 +117,6 @@ $(eval $(call register_cpp_shared_literals,Battle,battle_case_tails_armcc,armcc,
     battle_return_6144_case_at_02c8fc \
     battle_return_success_case_at_032dd8 \
     battle_select_command_1184_at_04cfbc \
-    battle_start_record_search_at_050054 \
     battle_select_embedded_value_at_05ed9c \
     battle_return_zero_case_at_08ba68 \
     battle_select_default_methods_at_03c370 \
@@ -204,3 +203,91 @@ $(eval $(call register_cpp_shared_literals,Battle,battle_resource_pair_armcc,arm
 $(eval $(call register_cpp_shared_literals,Battle,battle_global_status_armcc,armcc, \
     battle_clear_global_record_at_081e64 \
     battle_initialize_status_array_at_09a300))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_indexed_records_armcc,armcc, \
+    battle_initialize_entry_pair_at_02dc64 \
+    battle_query_index_at_0b2a14))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_resource_setup_armcc,armcc, \
+    battle_store_resource_argument_at_03ebe0 \
+    battle_set_party_allocation_size_at_0b34d8))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_constructor_tails_armcc,armcc, \
+    battle_select_constructor_pane_at_03ec50 \
+    battle_record_constructor_tail_at_03ee4c))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_pane_update_armcc,armcc, \
+    battle_prepare_pane_update_at_039ea4 \
+    battle_select_layout_pane_at_03e4f8))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_phase_armcc,armcc, \
+    battle_load_scene_phase_at_039ee8 \
+    battle_update_scene_phase_at_039ef4 \
+    battle_select_scene_pane_219_at_03e59c \
+    battle_select_scene_pane_229_at_03e5d8 \
+    battle_select_scene_pane_236_at_03e608))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_event_record_fragments_armcc,armcc, \
+    battle_finish_default_record_at_001fcc \
+    battle_query_event_code_at_050214))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_callbacks_armcc,armcc, \
+    battle_finish_scene_guard_at_052d00 \
+    battle_apply_signed_scene_argument_at_05a1dc))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_check_windows_armcc,armcc, \
+    battle_start_scene_threshold_at_05df98 \
+    battle_scene_flag_dispatch_at_05a228))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_gate_cleanup_armcc,armcc, \
+    battle_query_scene_gate_at_05e594 \
+    battle_release_owned_scene_object_at_0dca90 \
+    battle_reset_owned_scene_object_at_0dcac8))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_interface_callbacks_armcc,armcc, \
+    battle_prepare_extended_dispatch_at_0e0a90))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_pending_dispatch_armcc,armcc, \
+    battle_save_dispatch_argument_at_098be0 \
+    battle_finish_pending_callback_at_0cac18 \
+    battle_finish_pending_callback_at_0cb9a0 \
+    battle_prepare_pending_command_at_0cac9c \
+    battle_prepare_pending_command_at_0cad00 \
+    battle_prepare_pending_command_at_0cad18 \
+    battle_prepare_pending_record_at_0cacc4))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_edge_targets_armcc,armcc, \
+    battle_add_edge_targets_at_04ddd0 \
+    battle_remove_edge_targets_at_04e410))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_edge_targets_armcc,armcc, \
+    battle_check_model_target_at_04e47c \
+    battle_finish_model_target_loop_at_04e4a8))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_delete_managed_scene_model_at_04e4bc))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_record_updates_armcc,armcc, \
+    battle_prepare_record_writer_at_04ff88 \
+    battle_read_record_key_at_04ffa8 \
+    battle_assert_record_writable_at_04ffac \
+    battle_store_record_key_and_value_at_04ffcc \
+    battle_return_record_writer_at_04ffe4 \
+    battle_return_initialized_records_at_05014c \
+    battle_store_first_record_payload_at_04ffd4 \
+    battle_store_last_record_payload_at_04ffe0 \
+    battle_zero_record_index_at_050108 \
+    battle_set_record_loop_count_at_05010c \
+    battle_clear_record_value_at_050130 \
+    battle_clear_record_final_flags_at_050140 \
+    battle_save_record_initializer_registers_at_0500b4 \
+    battle_initialize_record_header_at_0500b8 \
+    battle_select_record_entries_at_0500c4 \
+    battle_set_record_default_flags_at_050110 \
+    battle_mark_record_empty_at_05012c \
+    battle_set_record_flags_at_050138 \
+    battle_scale_record_index_at_05011c \
+    battle_decrement_record_count_at_050120 \
+    battle_address_record_at_050124 \
+    battle_advance_record_index_at_050128 \
+    battle_repeat_record_clear_at_050148))

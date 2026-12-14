@@ -2762,7 +2762,6 @@ $(eval $(call register_cpp,Battle,battle_field_and_exit_armcc,armcc, \
     battle_background_is_visible_at_0db9d0 \
     battle_increment_from_value_at_086240 \
     battle_initialize_slot_result_at_09d390 \
-    battle_mark_record_present_at_050094 \
     battle_mark_slot_present_at_02abc4 \
     battle_read_indexed_signed_byte_at_03ee28 \
     battle_reset_move_value_at_08b82c \
@@ -2957,3 +2956,7 @@ $(eval $(call register_cpp,Battle,battle_packet_writers_armcc,armcc, \
 
 $(eval $(call register_cpp,Battle,battle_range_initializers_armcc,armcc, \
     battle_store_word_range_at_0b40bc))
+
+$(eval $(call register_cpp,Battle,battle_record_search_armcc,armcc, \
+    battle_set_record_value_at_04ffec \
+    battle_set_record_present_at_050054))

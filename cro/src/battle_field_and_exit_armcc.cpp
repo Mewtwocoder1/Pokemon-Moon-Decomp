@@ -79,13 +79,6 @@ extern "C" bool battle_update_flag_if_changed_at_044b90(unsigned *state)
     return false;
 }
 
-// CRO file offset 0x50094.
-extern "C" void battle_mark_record_present_at_050094(Byte *record)
-{
-    if (record)
-        record[8] = 1;
-}
-
 // CRO file offset 0x61ecc.
 extern "C" int battle_return_constant_at_061ecc()
 {

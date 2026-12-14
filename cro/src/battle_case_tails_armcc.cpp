@@ -1010,14 +1010,6 @@ extern "C" unsigned battle_select_command_1184_at_04cfbc()
     return cro_target_Battle_words_04cfc0(1184);
 }
 
-// CRO file offset 0x50054.
-extern "C" void cro_target_Battle_words_050058(void *records, unsigned key, unsigned index);
-
-extern "C" void battle_start_record_search_at_050054(void *records, unsigned key)
-{
-    return cro_target_Battle_words_050058(records, key, 0);
-}
-
 // CRO file offset 0x5ed9c.
 extern "C" int cro_target_Battle_words_05eda0(const unsigned char *value);
 

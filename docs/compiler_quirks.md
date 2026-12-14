@@ -125,3 +125,43 @@
 - **Pattern / Quirk:** Two loads from one loader-bound literal
 - **Observed behavior:** ARMCC reloads a global address after the assert call but shares one relocated pool word between the before-call and after-call loads.
 - **Verified on:** The global clear at `0x81e64` matches all 64 instruction bytes. Its loads at `0x81e64` and `0x81e8c` both address the original slot at `0x81ea4`.
+
+- **Pattern / Quirk:** Packed halfword store at an odd byte offset
+- **Observed behavior:** ARMCC emits the single `strh` at offset five for a volatile packed halfword pointer. The two-byte copy probe introduced stack traffic.
+- **Verified on:** The 16-byte window at `0x1fcc` matches the import call, returned pointer, halfword store, and epilogue.
+
+- **Pattern / Quirk:** Adjacent stack outputs with mixed widths
+- **Observed behavior:** Separate locals put the signed byte at stack offset zero and the index at offset four. A record with the index first preserves the original offsets.
+- **Verified on:** The 76-byte callback at `0x5a1dc` matches, including the conditional signed load at `0x5a218`.
+
+- **Pattern / Quirk:** Staging a destructor's table and owned pointer loads
+- **Observed behavior:** Capturing the table and owned pointer before a scheduling barrier preserves their load order and keeps the table store ahead of the null test.
+- **Verified on:** All 52 bytes at `0xdca90` match, including the release call, null store, and tail branch.
+
+- **Pattern / Quirk:** Indexed model record base held across an import call
+- **Observed behavior:** ARMCC biases the saved entry pointer by the model offset unless a scheduling barrier follows formation of the indexed base.
+- **Verified on:** The 76-byte probes at `0x4ddd0` and `0x4e410` recover the original field offsets with the barrier. The saved base and entry registers are still exchanged, and both 28-byte tails match.
+
+- **Pattern / Quirk:** Saved-register allocation after inlining a model-removal loop
+- **Observed behavior:** The direct body keeps the source in `r7` and the drawable in `r5`. Inlining that body switches those values to `r5` and `r6`, respectively.
+- **Verified on:** At `0x4e45c`, the direct body matches the model check, and the inlined body matches the second call and loop tail after the reference sets the call argument.
+
+- **Pattern / Quirk:** Null-initialized result in a paired record search
+- **Observed behavior:** Starting with a null match and guarding the store lets ARMCC return directly on loop exhaustion. An explicit post-loop index guard adds a redundant compare and branch.
+- **Verified on:** Both searches at `0x4ffec` and `0x50054` match in full. Passing the constant store through a generic setter instead changes the register allocation and adds a save.
+
+- **Pattern / Quirk:** Record key load with writeback before payload stores
+- **Observed behavior:** ARMCC folds the offset into a writeback load when subsequent stores use the biased entry pointer. Passing the loaded key and untouched base to an adjacent continuation preserves the original load.
+- **Verified on:** The standalone key load at `0x4ffa8` matches, with its continuation at `0x4ffac`. The complete writer probe uses writeback instead.
+
+- **Pattern / Quirk:** Countdown loop condition and flag-setting decrement
+- **Observed behavior:** Decrementing in the loop condition gives ARMCC a flag-setting decrement. An explicit decrement before a scheduling barrier instead yields a separate compare and allocates the count to a different register.
+- **Verified on:** The initializer probe at `0x500b4` now supplies the loop count at `0x5010c`. Its decrement still comes after the stores, so the original loop control is retained.
+
+- **Pattern / Quirk:** Grouped header initialization and saved flag registers
+- **Observed behavior:** Grouping the header as a two-word assignment and placing a scheduling barrier after staging the empty-key default puts the entry base in `r4` and the defaults in `r5–r7`.
+- **Verified on:** The setup at `0x50110–0x5011c` and its three byte stores match. The grouped header assignment itself still uses `r3` as its base.
+
+- **Pattern / Quirk:** Grouped header address retained across a call
+- **Observed behavior:** Keeping the header address live for the return forces ARMCC to preserve it across the call. The two-word assignment then uses the saved address instead of allocating a scratch register.
+- **Verified on:** The 12-byte header window at `0x500b8–0x500c4` matches, including the `stm` through `r4`.
