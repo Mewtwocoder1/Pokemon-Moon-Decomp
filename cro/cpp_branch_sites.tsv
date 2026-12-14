@@ -4491,3 +4491,4 @@ battle_update_source_event_kind_at_0c9e00	Battle	0xc9e00	0x6c
 battle_send_checked_target_packet_at_0c1748	Battle	0xc1748	0x7c
 battle_send_target_entry_packet_at_0ce2dc	Battle	0xce2dc	0x7c
 battle_query_pair_at_0de134	Battle	0xde134	0x3c
+battle_apply_choice_to_recipients_at_050ef8	Battle	0x50ef8	0x6c

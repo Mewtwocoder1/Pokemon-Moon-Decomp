@@ -115839,8 +115839,13 @@ sub_04ff88:
 #else
     strb ip, [r0, #12]
 #endif
+#ifdef CRO_USE_CPP
+    cpp_body battle_store_second_record_payload_at_04ffd8, 0x4
+    cpp_body battle_store_third_record_payload_at_04ffdc, 0x4
+#else
     strb r4, [r0, #13]
     strb r5, [r0, #14]
+#endif
 #ifdef CRO_USE_CPP
     cpp_body battle_store_last_record_payload_at_04ffe0, 0x4
 #else
@@ -116158,12 +116163,16 @@ sub_0501e0:
 @ File offset 0x501e4.
 .type sub_0501e4, %function
 sub_0501e4:
+#ifdef CRO_USE_CPP
+    cpp_body battle_update_packed_index_at_0501e4, 0x18
+#else
     ldr r3, [r0]
     ldr r2, [r0, #4]
     lsl r1, r1, #3
     and r1, r1, #248
     bic r3, r3, #248
     orr r1, r1, r3
+#endif
 
 @ File offset 0x501fc.
 #ifdef CRO_USE_CPP
@@ -116176,17 +116185,17 @@ sub_0501e4:
 @ File offset 0x50204.
 .type sub_050204, %function
 sub_050204:
+#ifdef CRO_USE_CPP
+    cpp_body battle_prepare_event_output_at_050204, 0x10
+    cpp_body battle_write_event_output_at_050214, 0x24
+#else
     push {r4, r5, r6, lr}
     mov r5, r1
     ldr r0, [r2]
     mov r4, r2
 
 @ File offset 0x50214.
-#ifdef CRO_USE_CPP
-    cpp_body battle_query_event_code_at_050214, 0x4
-#else
     bl sub_01285c
-#endif
     strb r0, [r5]
     ldr r0, [r4, #4]
     add r0, r0, #8
@@ -116195,6 +116204,7 @@ sub_050204:
     ldr r0, [r0]
     str r0, [r5, #8]
     pop {r4, r5, r6, pc}
+#endif
 
 @ File offset 0x50238.
 .type sub_050238, %function
@@ -116263,6 +116273,16 @@ sub_050290:
 @ File offset 0x502b8.
 .type sub_0502b8, %function
 sub_0502b8:
+#ifdef CRO_USE_CPP
+    cpp_body battle_save_event_dispatch_at_0502b8, 0x8
+    cpp_body battle_save_event_result_at_0502b8, 0x4
+    cpp_body battle_read_event_flag_at_0502b8, 0x4
+    cpp_body battle_save_event_request_at_0502b8, 0x4
+    cpp_body battle_clear_event_default_at_0502b8, 0x4
+    cpp_body battle_write_event_dispatch_at_0502b8, 0x28
+    cpp_body battle_store_event_count_at_0502b8, 0xc
+    cpp_body battle_return_event_dispatch_at_0502b8, 0x2c
+#else
     push {r4, r5, r6, r7, r8, lr}
     mov r6, r0
     mov r4, r1
@@ -116296,10 +116316,21 @@ sub_0502b8:
     str r7, [r4, #4]
     str r7, [r4, #8]
     pop {r4, r5, r6, r7, r8, pc}
+#endif
 
 @ File offset 0x50330.
 .type sub_050330, %function
 sub_050330:
+#ifdef CRO_USE_CPP
+    cpp_body battle_save_event_dispatch_at_050330, 0x8
+    cpp_body battle_save_event_result_at_050330, 0x4
+    cpp_body battle_read_event_flag_at_050330, 0x4
+    cpp_body battle_save_event_request_at_050330, 0x4
+    cpp_body battle_clear_event_default_at_050330, 0x4
+    cpp_body battle_write_event_dispatch_at_050330, 0x28
+    cpp_body battle_store_event_count_at_050330, 0xc
+    cpp_body battle_return_event_dispatch_at_050330, 0x2c
+#else
     push {r4, r5, r6, r7, r8, lr}
     mov r6, r0
     mov r4, r1
@@ -116333,6 +116364,7 @@ sub_050330:
     str r7, [r4, #4]
     str r7, [r4, #8]
     pop {r4, r5, r6, r7, r8, pc}
+#endif
 
 @ File offset 0x503a8.
 .type sub_0503a8, %function
@@ -116359,6 +116391,16 @@ sub_0503a8:
 @ File offset 0x503d0.
 .type sub_0503d0, %function
 sub_0503d0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_save_event_dispatch_at_0502b8, 0x8
+    cpp_body battle_save_event_result_at_0502b8, 0x4
+    cpp_body battle_read_event_flag_at_0503d0, 0x4
+    cpp_body battle_save_event_request_at_0502b8, 0x4
+    cpp_body battle_clear_event_default_at_0502b8, 0x4
+    cpp_body battle_write_event_dispatch_at_0503d0, 0x28
+    cpp_body battle_store_event_count_at_0502b8, 0xc
+    cpp_body battle_return_event_dispatch_at_0503d0, 0x2c
+#else
     push {r4, r5, r6, r7, r8, lr}
     mov r6, r0
     mov r4, r1
@@ -116392,6 +116434,7 @@ sub_0503d0:
     str r7, [r4, #4]
     str r7, [r4, #8]
     pop {r4, r5, r6, r7, r8, pc}
+#endif
 
 @ File offset 0x50448.
 .type sub_050448, %function
@@ -117322,6 +117365,9 @@ sub_050ef4:
 @ File offset 0x50ef8.
 .type sub_050ef8, %function
 sub_050ef8:
+#ifdef CRO_USE_CPP
+    cpp_body battle_apply_choice_to_recipients_at_050ef8, 0x6c
+#else
     push {r4, r5, lr}
     sub sp, sp, #12
     ldr r5, [r2, #12]
@@ -117355,6 +117401,7 @@ sub_050ef8:
 .Lloc_050f5c:
     add sp, sp, #12
     pop {r4, r5, pc}
+#endif
 
 @ File offset 0x50f64.
 .type sub_050f64, %function
@@ -117543,6 +117590,32 @@ sub_050fac:
 @ File offset 0x51194.
 .type sub_051194, %function
 sub_051194:
+#ifdef CRO_USE_CPP
+    cpp_body battle_save_scene_pan_registers_at_051194, 0x4
+    cpp_body battle_allocate_scene_pan_stack_at_051198, 0x4
+    cpp_body battle_save_scene_pan_command_at_05119c, 0x4
+    cpp_body battle_address_pan_bounds_at_0511a0, 0x4
+    cpp_body battle_load_scene_pan_request_index_at_0511a4, 0x4
+    cpp_body battle_read_pan_bounds_at_0511a8, 0x4
+    cpp_body battle_save_scene_pan_state_at_0511ac, 0x4
+    cpp_body battle_prepare_scene_pan_input_at_0511b0, 0x8
+    cpp_body battle_subtract_scene_pan_bounds_at_0511b8, 0x4
+    cpp_body battle_read_and_query_scene_pan_at_0511bc, 0x40
+    cpp_body battle_branch_on_scene_pan_at_0511fc, 0x10
+    cpp_body battle_load_scene_pan_transition_words_at_05120c, 0x8
+    cpp_body battle_address_scene_pan_source_at_051214, 0x4
+    cpp_body battle_convert_scene_pan_values_at_051218, 0x8
+    cpp_body battle_load_scene_pan_source_at_051220, 0x4
+    cpp_body battle_stage_scene_pan_mode_at_051224, 0x8
+    cpp_body battle_store_scene_pan_index_at_05122c, 0x4
+    cpp_body battle_load_scene_pan_context_at_051230, 0x8
+    cpp_body battle_pass_scene_pan_duration_at_051238, 0x4
+    cpp_body battle_submit_scene_pan_transition_at_05123c, 0x18
+    cpp_body battle_load_scene_pan_immediate_word_at_051254, 0xc
+    cpp_body battle_convert_scene_pan_immediate_at_051260, 0x4
+    cpp_body battle_load_scene_pan_immediate_sound_at_051264, 0x8
+    cpp_body battle_submit_immediate_scene_pan_at_05126c, 0x10
+#else
     push {r4, r5, r6, r7, lr}
     sub sp, sp, #20
     mov r7, r0
@@ -117607,6 +117680,7 @@ sub_051194:
     bl import_veneer_000f68
     add sp, sp, #20
     pop {r4, r5, r6, r7, pc}
+#endif
 
 @ File offset 0x5127c.
 .Lliteral_05127c:
@@ -117616,6 +117690,10 @@ sub_051194:
 .type sub_051280, %function
 sub_051280:
     push {r4, r5, r6, r7, r8, lr}
+#ifdef CRO_USE_CPP
+    .set .Lloc_0512a0, . + 0x1c
+    cpp_body battle_check_scene_handoff_stage_at_051284, 0x24
+#else
     mov r4, r0
     ldrb r0, [r0, #44]
     cmp r0, #1
@@ -117628,34 +117706,58 @@ sub_051280:
 .Lloc_0512a0:
     ldrb r0, [r4, #44]
     cmp r0, #2
+#endif
     bne .Lloc_0512c8
+#ifdef CRO_USE_CPP
+    cpp_body battle_read_scene_handoff_progress_at_0512ac, 0xc
+#else
     ldr r0, [r4, #40]
     ldrb r0, [r0, #168]
     cmp r0, #2
+#endif
     bne .Lloc_051664
+#ifdef CRO_USE_CPP
+    cpp_body battle_advance_scene_handoff_at_0512bc, 0xc
+#else
     mov r1, #3
     mov r0, r4
     bl sub_06c674
+#endif
 
 @ File offset 0x512c8.
 .Lloc_0512c8:
     ldrb r0, [r4, #44]
     cmp r0, #3
     bne .Lloc_051334
+#ifdef CRO_USE_CPP
+    cpp_body battle_read_scene_handoff_phase_at_0512d4, 0x8
+#else
     ldrb r0, [r4, #45]
     cmp r0, #0
+#endif
     beq .Lloc_051664
     cmp r0, #1
     bne .Lloc_051664
+#ifdef CRO_USE_CPP
+    cpp_body battle_check_scene_handoff_progress_at_0512e8, 0x10
+#else
     ldr r0, [r4, #40]
     ldrb r0, [r0, #169]
     cmp r0, #1
     cmpne r0, #2
+#endif
     beq .Lloc_051664
+#ifdef CRO_USE_CPP
+    cpp_body battle_reset_scene_handoff_phase_at_0512fc, 0xc
+#else
     cmp r0, #3
     movne r0, #0
     strbne r0, [r4, #45]
+#endif
     beq .Lloc_051664
+#ifdef CRO_USE_CPP
+    cpp_body battle_update_handoff_responder_at_05130c, 0x28
+#else
     ldr r0, [r4, #28]
     ldr r0, [r0, #36]
     ldr r0, [r0, #112]
@@ -117666,65 +117768,112 @@ sub_051280:
     mov r1, r0
     mov r0, r2
     bl import_veneer_000708
+#endif
+
 
 @ File offset 0x51334.
 .Lloc_051334:
+#ifdef CRO_USE_CPP
+    cpp_body battle_check_handoff_stage_four_at_051334, 0x8
+#else
     ldrb r0, [r4, #44]
     cmp r0, #4
+#endif
     bne .Lloc_05162c
+#ifdef CRO_USE_CPP
+    cpp_body battle_check_handoff_busy_at_051340, 0x14
+#else
     ldr r0, [r4, #40]
     ldr r1, [r0]
     ldr r1, [r1, #32]
     blx r1
     cmp r0, #0
+#endif
     bne .Lloc_05162c
+#ifdef CRO_USE_CPP
+    cpp_body battle_check_handoff_message_enabled_at_051358, 0xc
+#else
     ldr r0, [r4, #28]
     ldrb r1, [r0, #53]
     cmp r1, #0
+#endif
     beq .Lloc_0515e8
+#ifdef CRO_USE_CPP
+    cpp_body battle_check_handoff_message_mode_at_051368, 0x8
+#else
     ldrb r1, [r0, #20]
     cmp r1, #2
+#endif
     bne .Lloc_05139c
+#ifdef CRO_USE_CPP
+    cpp_body battle_check_handoff_message_index_at_051374, 0x8
+#else
     ldr r1, [r0, #24]
     cmn r1, #1
+#endif
     beq .Lloc_05139c
+#ifdef CRO_USE_CPP
+    cpp_body battle_read_handoff_message_at_051380, 0x18
+#else
     ldr r0, [r0, #36]
     ldr r2, [r4, #56]
     ldr r0, [r0, #4]
     bl import_veneer_000ea8
     nop {0}
     nop {0}
+#endif
     b .Lloc_051590
 
 @ File offset 0x5139c.
 .Lloc_05139c:
     ldrh r0, [r0, #54]
+#ifdef CRO_USE_CPP
+    cpp_body battle_query_handoff_selector_at_0513a0, 0x8
+#else
     bl sub_0b2b78
     cmp r0, #0
+#endif
     nop {0}
     beq .Lloc_0513c8
+#ifdef CRO_USE_CPP
+    cpp_body battle_query_handoff_message_source_at_0513b0, 0x10
+#else
     ldr r0, [r4, #28]
     ldr r0, [r0, #36]
     bl sub_09a500
     cmp r0, #0
+#endif
     nop {0}
     beq .Lloc_051408
 
+
 @ File offset 0x513c8.
 .Lloc_0513c8:
+#ifdef CRO_USE_CPP
+    cpp_body battle_read_primary_handoff_choice_at_0513c8, 0xc
+#else
     ldr r0, [r4, #28]
     ldr r2, [r0, #28]
     cmp r2, #0
+#endif
     beq .Lloc_051494
+#ifdef CRO_USE_CPP
+    cpp_body battle_query_primary_handoff_choice_at_0513d8, 0x10
+#else
     mov r1, #19
     mov r0, r2
     bl sub_0907fc
     cmp r0, #0
+#endif
     nop {0}
     beq .Lloc_0515e8
+#ifdef CRO_USE_CPP
+    cpp_body battle_read_primary_handoff_object_at_0513f0, 0xc
+#else
     ldr r0, [r4, #28]
     ldr r0, [r0, #28]
     ldr r0, [r0]
+#endif
     mov r6, r0
     nop {0}
     b .Lloc_0514e4
@@ -117775,28 +117924,43 @@ sub_051280:
     ldr r1, [r0, #32]
     cmp r1, #0
     beq .Lloc_0515e8
+#ifdef CRO_USE_CPP
+    cpp_body battle_query_secondary_handoff_selector_at_0514a0, 0x10
+#else
     ldrh r1, [r0, #54]
     mov r0, #3
     bl import_veneer_001128
     cmp r0, #0
+#endif
     nop {0}
     beq .Lloc_0515e8
+#ifdef CRO_USE_CPP
+    cpp_body battle_query_secondary_handoff_choice_at_0514b8, 0x14
+#else
     ldr r0, [r4, #28]
     mov r1, #19
     ldr r0, [r0, #32]
     bl sub_0907fc
     cmp r0, #0
+#endif
     nop {0}
     beq .Lloc_0515e8
+#ifdef CRO_USE_CPP
+    cpp_body battle_read_secondary_handoff_object_at_0514d4, 0xc
+#else
     ldr r0, [r4, #28]
     ldr r0, [r0, #32]
     ldr r0, [r0]
+#endif
     mov r6, r0
 
 @ File offset 0x514e4.
 .Lloc_0514e4:
     cmp r6, #0
     beq .Lloc_0515e8
+#ifdef CRO_USE_CPP
+    cpp_body battle_allocate_handoff_text_buffer_at_0514ec, 0x34
+#else
     ldr r0, [r4, #32]
     mov r2, #1
     ldr r1, [r0, #8]
@@ -117810,9 +117974,13 @@ sub_051280:
     mov r1, #108
     bl import_veneer_000260
     mov r5, r0
+#endif
 
 @ File offset 0x51520.
 .Lloc_051520:
+#ifdef CRO_USE_CPP
+    cpp_body battle_format_handoff_choice_text_at_051520, 0x54
+#else
     ldr r0, [r4, #28]
     mov r2, r5
     mov r1, #62
@@ -117834,8 +118002,21 @@ sub_051280:
     mov r2, r5
     mov r0, r7
     bl import_veneer_000d88
+#endif
+#ifdef CRO_USE_CPP
+    cpp_body battle_check_handoff_text_buffer_at_051574, 0x4
+#else
     cmp r5, #0
+#endif
+#ifdef CRO_USE_CPP
+    cpp_body battle_pad_handoff_text_check_at_051578, 0x4
+#else
     nop {0}
+#endif
+#ifdef CRO_USE_CPP
+    .set .Lloc_051580, . + 4
+    cpp_body battle_release_handoff_text_buffer_at_05157c, 0x14
+#else
     beq .Lloc_051590
 
 @ File offset 0x51580.
@@ -117844,14 +118025,23 @@ sub_051280:
     ldr r1, [r0, #4]
     mov r0, r5
     blx r1
+#endif
+
 
 @ File offset 0x51590.
 .Lloc_051590:
+#ifdef CRO_USE_CPP
+    cpp_body battle_start_handoff_transition_at_051590, 0x10
+#else
     mov r1, #3
     mov r0, r4
     bl sub_06c674
     ldrb r0, [r4, #44]
+#endif
     mov r5, #1
+#ifdef CRO_USE_CPP
+    cpp_body battle_assert_handoff_transition_stage_at_0515a4, 0x1c
+#else
     cmp r0, #3
     beq .Lloc_0515c0
     mov r3, #0
@@ -117859,22 +118049,34 @@ sub_051280:
     mov r1, r3
     mov r0, r3
     bl import_veneer_000188
+#endif
 
 @ File offset 0x515c0.
 .Lloc_0515c0:
+#ifdef CRO_USE_CPP
+    cpp_body battle_set_handoff_phase_and_input_at_0515c0, 0x10
+#else
     strb r5, [r4, #45]
     ldr r0, [r4, #40]
     mov r1, #0
     bl import_veneer_000708
+#endif
+#ifdef CRO_USE_CPP
+    cpp_body battle_update_handoff_output_at_0515d0, 0x14
+#else
     ldr r0, [r4, #40]
     ldr r1, [r4, #56]
     bl sub_06754c
     nop {0}
     nop {0}
+#endif
     b .Lloc_05162c
 
 @ File offset 0x515e8.
 .Lloc_0515e8:
+#ifdef CRO_USE_CPP
+    cpp_body battle_report_handoff_fallback_at_0515e8, 0x3c
+#else
     ldrb r0, [r4, #62]
     cmp r0, #0
     bne .Lloc_05162c
@@ -117893,14 +118095,27 @@ sub_051280:
     mov r1, #5
     mov r0, r4
     bl sub_06c674
+#endif
 
 @ File offset 0x51624.
 .Lloc_051624:
+#ifdef CRO_USE_CPP
+    cpp_body battle_mark_handoff_reported_at_051624, 0x8
+#else
     mov r1, #1
     strb r1, [r4, #62]
+#endif
+
 
 @ File offset 0x5162c.
 .Lloc_05162c:
+#ifdef CRO_USE_CPP
+    .set .Lloc_051654, . + 0x28
+    .set .Lloc_051664, . + 0x38
+    .set .Lloc_051674, . + 0x48
+    cpp_body battle_finish_scene_handoff_at_05162c, 0x48
+    cpp_body battle_restore_scene_handoff_at_051674, 0x4
+#else
     ldrb r0, [r4, #44]
     cmp r0, #5
     bne .Lloc_051654
@@ -117929,6 +118144,7 @@ sub_051280:
 @ File offset 0x51674.
 .Lloc_051674:
     pop {r4, r5, r6, r7, r8, pc}
+#endif
 
 @ File offset 0x51678.
 .Lliteral_051678:

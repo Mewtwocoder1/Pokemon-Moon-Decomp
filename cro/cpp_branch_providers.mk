@@ -5070,6 +5070,7 @@ $(eval $(call register_cpp_branch,Battle,battle_scene_handoffs_armcc,armcc, \
     battle_reserve_scene_record_at_047454 \
     battle_remove_scene_render_target_at_04e4ec \
     battle_apply_scene_choice_at_050eb0 \
+    battle_apply_choice_to_recipients_at_050ef8 \
     battle_apply_scene_command_at_056fdc \
     battle_send_scene_command_at_059ea0 \
     battle_poll_animation_group_at_0b06f4 \

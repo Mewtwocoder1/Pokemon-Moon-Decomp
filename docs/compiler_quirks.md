@@ -165,3 +165,39 @@
 - **Pattern / Quirk:** Grouped header address retained across a call
 - **Observed behavior:** Keeping the header address live for the return forces ARMCC to preserve it across the call. The two-word assignment then uses the saved address instead of allocating a scratch register.
 - **Verified on:** The 12-byte header window at `0x500b8–0x500c4` matches, including the `stm` through `r4`.
+
+- **Pattern / Quirk:** Scheduling a packed-word update before a pair-store continuation
+- **Observed behavior:** Volatile reads followed by barriers after the read pair and the shift preserve the two loads and the separate shift, mask, clear, and merge.
+- **Verified on:** The 24-byte prefix at `0x501e4` matches, with the pair-store continuation at `0x501fc`.
+
+- **Pattern / Quirk:** Saved-register allocation for an event request and result
+- **Observed behavior:** In the event-output probe, ARMCC assigns the second and third formal arguments to `r4` and `r5`. Exchanging the formals gives the original saved registers in the output window.
+- **Verified on:** The output window at `0x50214–0x50238` and the prologue from the companion helper produce an exact 52-byte body.
+
+- **Pattern / Quirk:** Staging the event payload before computing the body address
+- **Observed behavior:** A scheduling barrier after loading the payload keeps the query-code comparison and body-address calculation in the original instruction order.
+- **Verified on:** The 40-byte windows at `0x502d0` and `0x50348` match. The same probe changes the saved registers used by the exit, which matches from the unstaged variant.
+
+- **Pattern / Quirk:** Keep an event code live during the count copy
+- **Observed behavior:** Returning the event code in the probe keeps it in `r0`, so ARMCC performs the count load and store through `r1`.
+- **Verified on:** The 12-byte windows at `0x502f8` and `0x50370` match. The probe's return and cleanup stay outside the placed windows.
+
+- **Pattern / Quirk:** Staging an indirect scene-choice call
+- **Observed behavior:** Barriers after loading the method table and function pointer keep the table in `r1`, the function in `r2`, and the signed choice load immediately before the call.
+- **Verified on:** All 108 bytes at `0x50ef8` match, including the stack outputs and loop.
+
+- **Pattern / Quirk:** Loading raw stack words into VFP argument registers
+- **Observed behavior:** Passing the stack words through the float members of a union gives direct VFP loads. Casting the integer members to float first uses core-register loads and transfers.
+- **Verified on:** The original loads at `0x5120c` and `0x51254` match. The placed code keeps the original signed conversion after the loads.
+
+- **Pattern / Quirk:** Grouped bounds load into nonadjacent continuation arguments
+- **Observed behavior:** Passing a two-word record's fields as the first and fourth continuation arguments selects `ldm r0, {r0, r3}`. The full scene-pan probe instead groups the index with one of the bounds.
+- **Verified on:** The four-byte window at `0x511a8` matches and forwards both bounds to the continuation at `0x511ac`.
+
+- **Pattern / Quirk:** Conditional branch distances across outgoing stack arguments
+- **Observed behavior:** Giving the probe equal trailing arguments removes one instruction from the transition path, which brings both branch distances into line with the original body.
+- **Verified on:** The 16-byte window at `0x511fc–0x5120c` matches after rebinding the scale load. The probe's call arguments are outside the placed window.
+
+- **Pattern / Quirk:** Saving a bounds difference across a call
+- **Observed behavior:** Keeping two values derived from the middle arguments live across the first call gives the subtraction a third saved register. Forwarding the first argument in its original position keeps that operand in `r0`.
+- **Verified on:** The bounds subtraction at `0x511b8` matches as `sub r6, r3, r0`.

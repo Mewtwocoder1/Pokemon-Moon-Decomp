@@ -120,3 +120,18 @@ extern "C" unsigned *battle_prepare_packed_command_at_08cc24(
     __schedule_barrier();
     return cro_target_Battle_four_08cc2c(state, first, (second << 7) & high_mask, high_mask);
 }
+
+extern "C" PackedWordPair *cro_target_Battle_words_0501fc(PackedWordPair *, unsigned, unsigned);
+
+// CRO file offset 0x501e4.
+extern "C" PackedWordPair *battle_update_packed_index_at_0501e4(
+    PackedWordPair *state, unsigned value)
+{
+    const volatile PackedWordPair *words = state;
+    const unsigned first = words->first;
+    const unsigned second = words->second;
+    __schedule_barrier();
+    const unsigned shifted = value << 3;
+    __schedule_barrier();
+    return cro_target_Battle_words_0501fc(state, (shifted & 0xf8u) | (first & ~0xf8u), second);
+}

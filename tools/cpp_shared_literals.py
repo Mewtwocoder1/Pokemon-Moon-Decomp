@@ -22,8 +22,14 @@ def pack_shared_literals(image, relocations, module, start, size, references, fa
     code_size = size + 4 if fallthrough else size
     if not 0 < size <= code_size <= len(image) or start % 4 or size % 4 or len(image) % 4:
         raise ValueError("invalid compiled code or literal-pool extent")
+    begin, end = 0, size
+    if window is not None:
+        begin, end = window
+        if fallthrough or not 0 <= begin < end <= size or begin % 4 or end % 4:
+            raise ValueError("invalid compiled instruction window")
+    # Only the selected instructions occupy the CRO addresses for a window.
     for offset, (target, _) in references.items():
-        if offset % 4 or not 0 <= offset < size or target % 4 or start <= target < start + size:
+        if offset % 4 or not 0 <= offset < size or target % 4 or start + begin <= target < start + end:
             raise ValueError(f"invalid separate literal placement at {start + offset:#x}")
     if any(offset % 4 or not 0 <= offset < len(image) for offset in relocations):
         raise ValueError("unrecognized relocation extent in compiler section")
@@ -73,9 +79,6 @@ def pack_shared_literals(image, relocations, module, start, size, references, fa
             raise ValueError("expected an unconditional tail call to the adjacent CRO continuation")
         del code[size:]
     if window is not None:
-        begin, end = window
-        if fallthrough or not 0 <= begin < end <= size or begin % 4 or end % 4:
-            raise ValueError("invalid compiled instruction window")
         return code[begin:end]
     return code
 

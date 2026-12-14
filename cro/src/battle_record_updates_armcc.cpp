@@ -169,3 +169,35 @@ extern "C" HeaderPair *battle_initialize_record_header_at_0500b8(
     cro_target_Battle_words_0500c8(table, context, 0);
     return header;
 }
+
+// CRO file offset 0x4ffd8. Place the second payload store from this probe.
+extern "C" void battle_store_second_record_payload_at_04ffd8(
+    Byte *base, unsigned key, unsigned value, unsigned other,
+    unsigned first, unsigned second, unsigned third, unsigned fourth)
+{
+    if (key != 31)
+        return cro_target_Battle_words_04ffb4(base, key, value, other);
+
+    volatile Byte *out = base;
+    out[12] = first;
+    out[13] = second;
+    out[14] = third;
+    out[15] = fourth;
+}
+
+// CRO file offset 0x4ffdc. Stage the flag stores to reproduce the third
+// payload operand's saved register, then place just that store.
+extern "C" void battle_store_third_record_payload_at_04ffdc(
+    Byte *base, unsigned key, unsigned value, unsigned other,
+    unsigned first, unsigned third, unsigned second, unsigned fourth)
+{
+    if (key != 31)
+        return cro_target_Battle_words_04ffb4(base, key, value, other);
+
+    volatile Byte *out = base;
+    out[13] = second;
+    __schedule_barrier();
+    out[14] = third;
+    out[12] = first;
+    out[15] = fourth;
+}

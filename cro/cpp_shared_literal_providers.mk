@@ -186,6 +186,7 @@ $(eval $(call register_cpp_shared_literals,Battle,battle_numerics_armcc,armcc, \
     battle_prepare_product_rounding_at_07f744))
 
 $(eval $(call register_cpp_shared_literals,Battle,battle_record_fields_armcc,armcc, \
+    battle_update_packed_index_at_0501e4 \
     battle_shift_command_index_at_05f7dc \
     battle_mask_command_index_at_05f7e0 \
     battle_clear_command_mode_at_05f7e4 \
@@ -229,7 +230,7 @@ $(eval $(call register_cpp_shared_literals,Battle,battle_scene_phase_armcc,armcc
 
 $(eval $(call register_cpp_shared_literals,Battle,battle_event_record_fragments_armcc,armcc, \
     battle_finish_default_record_at_001fcc \
-    battle_query_event_code_at_050214))
+    battle_write_event_output_at_050214))
 
 $(eval $(call register_cpp_shared_literals,Battle,battle_scene_callbacks_armcc,armcc, \
     battle_finish_scene_guard_at_052d00 \
@@ -275,6 +276,8 @@ $(eval $(call register_cpp_shared_literals,Battle,battle_record_updates_armcc,ar
     battle_return_record_writer_at_04ffe4 \
     battle_return_initialized_records_at_05014c \
     battle_store_first_record_payload_at_04ffd4 \
+    battle_store_second_record_payload_at_04ffd8 \
+    battle_store_third_record_payload_at_04ffdc \
     battle_store_last_record_payload_at_04ffe0 \
     battle_zero_record_index_at_050108 \
     battle_set_record_loop_count_at_05010c \
@@ -291,3 +294,115 @@ $(eval $(call register_cpp_shared_literals,Battle,battle_record_updates_armcc,ar
     battle_address_record_at_050124 \
     battle_advance_record_index_at_050128 \
     battle_repeat_record_clear_at_050148))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_request_checks_armcc,armcc, \
+    battle_prepare_event_output_at_050204))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_event_record_fragments_armcc,armcc, \
+    battle_save_event_dispatch_at_0502b8 \
+    battle_write_event_dispatch_at_0502b8 \
+    battle_return_event_dispatch_at_0502b8 \
+    battle_save_event_dispatch_at_050330 \
+    battle_write_event_dispatch_at_050330 \
+    battle_return_event_dispatch_at_050330))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_event_record_fragments_armcc,armcc, \
+    battle_save_event_result_at_0502b8 \
+    battle_read_event_flag_at_0502b8 \
+    battle_store_event_count_at_0502b8 \
+    battle_save_event_result_at_050330 \
+    battle_read_event_flag_at_050330 \
+    battle_store_event_count_at_050330))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_event_record_fragments_armcc,armcc, \
+    battle_save_event_request_at_0502b8 \
+    battle_clear_event_default_at_0502b8 \
+    battle_save_event_request_at_050330 \
+    battle_clear_event_default_at_050330))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_event_record_fragments_armcc,armcc, \
+    battle_read_event_flag_at_0503d0 \
+    battle_write_event_dispatch_at_0503d0 \
+    battle_return_event_dispatch_at_0503d0))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_read_and_query_scene_pan_at_0511bc \
+    battle_convert_scene_pan_values_at_051218 \
+    battle_load_scene_pan_context_at_051230 \
+    battle_submit_scene_pan_transition_at_05123c \
+    battle_submit_immediate_scene_pan_at_05126c))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_save_scene_pan_registers_at_051194 \
+    battle_allocate_scene_pan_stack_at_051198 \
+    battle_save_scene_pan_command_at_05119c \
+    battle_load_scene_pan_transition_words_at_05120c \
+    battle_load_scene_pan_immediate_word_at_051254 \
+    battle_load_scene_pan_immediate_sound_at_051264))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_address_pan_bounds_at_0511a0 \
+    battle_load_scene_pan_request_index_at_0511a4 \
+    battle_read_pan_bounds_at_0511a8 \
+    battle_save_scene_pan_state_at_0511ac \
+    battle_prepare_scene_pan_input_at_0511b0 \
+    battle_pass_scene_pan_duration_at_051238))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_branch_on_scene_pan_at_0511fc \
+    battle_address_scene_pan_source_at_051214 \
+    battle_load_scene_pan_source_at_051220 \
+    battle_stage_scene_pan_mode_at_051224 \
+    battle_store_scene_pan_index_at_05122c \
+    battle_convert_scene_pan_immediate_at_051260))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_subtract_scene_pan_bounds_at_0511b8))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_check_scene_handoff_stage_at_051284 \
+    battle_read_scene_handoff_progress_at_0512ac \
+    battle_advance_scene_handoff_at_0512bc \
+    battle_read_scene_handoff_phase_at_0512d4 \
+    battle_check_scene_handoff_progress_at_0512e8 \
+    battle_reset_scene_handoff_phase_at_0512fc))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_update_handoff_responder_at_05130c \
+    battle_check_handoff_stage_four_at_051334 \
+    battle_check_handoff_busy_at_051340))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_check_handoff_message_enabled_at_051358 \
+    battle_check_handoff_message_mode_at_051368 \
+    battle_check_handoff_message_index_at_051374 \
+    battle_read_handoff_message_at_051380 \
+    battle_query_handoff_selector_at_0513a0 \
+    battle_query_handoff_message_source_at_0513b0))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_read_primary_handoff_choice_at_0513c8 \
+    battle_query_primary_handoff_choice_at_0513d8 \
+    battle_read_primary_handoff_object_at_0513f0 \
+    battle_query_secondary_handoff_selector_at_0514a0 \
+    battle_query_secondary_handoff_choice_at_0514b8 \
+    battle_read_secondary_handoff_object_at_0514d4))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_allocate_handoff_text_buffer_at_0514ec \
+    battle_format_handoff_choice_text_at_051520 \
+    battle_check_handoff_text_buffer_at_051574 \
+    battle_pad_handoff_text_check_at_051578 \
+    battle_release_handoff_text_buffer_at_05157c))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_start_handoff_transition_at_051590 \
+    battle_assert_handoff_transition_stage_at_0515a4 \
+    battle_set_handoff_phase_and_input_at_0515c0 \
+    battle_update_handoff_output_at_0515d0 \
+    battle_report_handoff_fallback_at_0515e8 \
+    battle_mark_handoff_reported_at_051624))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc,     battle_finish_scene_handoff_at_05162c))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_event_record_fragments_armcc,armcc,     battle_restore_scene_handoff_at_051674))
