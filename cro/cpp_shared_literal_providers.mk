@@ -406,3 +406,122 @@ $(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,ar
 $(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc,     battle_finish_scene_handoff_at_05162c))
 
 $(eval $(call register_cpp_shared_literals,Battle,battle_event_record_fragments_armcc,armcc,     battle_restore_scene_handoff_at_051674))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_allocate_player_handoff_text_at_051408 \
+    battle_load_player_handoff_box_at_05143c \
+    battle_format_handoff_player_text_at_051440))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_record_fields_armcc,armcc, \
+    battle_shift_packed_index_at_07e560 \
+    battle_mask_packed_index_at_07e564 \
+    battle_clear_packed_extra_at_07e568 \
+    battle_shift_packed_mode_at_07e56c \
+    battle_clear_packed_mode_bits_at_07e570 \
+    battle_mask_packed_mode_at_07e574 \
+    battle_set_packed_flags_at_07e578))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_move_queries_armcc,armcc, \
+    battle_save_move_query_register \
+    battle_prepare_handoff_output_at_06754c \
+    battle_forward_move_query_at_02e5dc \
+    battle_forward_move_query_at_02ee18 \
+    battle_forward_move_query_at_02ee2c \
+    battle_forward_move_query_at_02f4f8 \
+    battle_forward_move_query_at_02f6fc \
+    battle_forward_move_query_at_02fa58))
+
+$(eval $(call register_cpp_shared_literals,Battle,battle_responder_view_armcc,armcc, \
+    battle_initialize_responder_view_at_067584 \
+    battle_check_responder_view_mode_at_0675bc \
+    battle_dispatch_responder_view_mode_at_0675cc \
+    battle_apply_responder_cursor_visibility_at_0675f0 \
+    battle_prepare_responder_visible_pane_at_067610 \
+    battle_start_responder_visible_pane_at_067644 \
+    battle_show_responder_view_message_at_06765c \
+    battle_save_responder_animation_at_0675b8 \
+    battle_forward_hidden_animation_at_06760c \
+    battle_forward_visible_animation_at_067640 \
+    battle_forward_message_animation_at_067654 \
+    battle_dispatch_responder_choice \
+    battle_save_responder_choice_at_0676f0 \
+    battle_check_responder_choice_at_067700 \
+    battle_query_responder_choice_at_067728 \
+    battle_load_responder_choices_at_067770 \
+    battle_check_responder_choice_result_at_06777c \
+    battle_exit_hidden_responder_at_067794 \
+    battle_apply_choice_cursor_at_067798 \
+    battle_prepare_responder_animation_at_0677c8 \
+    battle_update_responder_mode_at_0677d0 \
+    battle_start_responder_pose_at_067824 \
+    battle_find_pose_context_at_067838 \
+    battle_index_responder_pose_at_067850 \
+    battle_load_responder_pose_at_06786c \
+    battle_validate_responder_pose_at_067888 \
+    battle_restore_responder_pose_frame_at_0678cc \
+    battle_load_responder_cleanup_methods \
+    battle_cleanup_responder_choice_body \
+    battle_start_choice_visibility_loop_at_0679d4 \
+    battle_query_choice_animation_at_0679e8 \
+    battle_check_choice_animation_at_067a00 \
+    battle_update_choice_animation_at_067a18 \
+    battle_prepare_choice_transition_at_067a3c \
+    battle_disable_choice_animation_at_067a58 \
+    battle_check_choice_transition_at_067a84 \
+    battle_stop_previous_choice_animations_at_067aac \
+    battle_save_choice_visibility_at_067af4 \
+    battle_begin_visible_choice_at_067b04 \
+    battle_finish_choice_transition_at_067b1c \
+    battle_attach_choice_object \
+    battle_initialize_choice_mode_at_067b74 \
+    battle_test_initial_choice_mode_at_067b90 \
+    battle_dispatch_active_choice_mode_at_067b9c \
+    battle_call_choice_animations_at_067bc0 \
+    battle_forward_choice_animation_at_067bfc \
+    battle_show_choice_message_at_067c04 \
+    battle_update_choice_control \
+    battle_select_responder_entry \
+    battle_check_choice_frame_index_at_067e10 \
+    battle_assert_base_choice_frame_at_067e28 \
+    battle_check_choice_frame_counter_at_067e44 \
+    battle_read_choice_frame_counter_at_067e50 \
+    battle_restore_choice_frame_at_067e8c \
+    battle_save_choice_event_frame_at_067e90 \
+    battle_read_choice_event_cursor_at_067ea0 \
+    battle_check_choice_event_capacity_at_067ebc \
+    battle_wrap_choice_event_cursor_at_067ed0 \
+    battle_append_choice_event_at_067eec \
+    battle_finish_choice_event_search_at_067f50 \
+    battle_check_animated_choice_mode_at_067ff0 \
+    battle_test_zero_choice_mode_at_068024 \
+    battle_store_animation_choice_mode_at_06802c \
+    battle_play_visible_choice_mode_at_068048 \
+    battle_clear_hidden_choice_channel_at_068084 \
+    battle_play_hidden_choice_mode_at_06808c \
+    battle_save_choice_initialization_frame_at_0680cc \
+    battle_start_choice_initialization_at_0680d0 \
+    battle_load_choice_method_table \
+    battle_load_first_choice_array_initializer_at_068184 \
+    battle_construct_and_validate_choice_arrays_at_06818c \
+    battle_set_choice_mode_sync_at_067b98 \
+    battle_pass_choice_mode_sync_at_067bbc \
+    battle_pass_choice_message_sync_at_067c00 \
+    battle_reset_choice_animation_mode_at_0682b8 \
+    battle_repeat_choice_frame_initialization_at_068300 \
+    battle_return_initialized_choice_view_at_06830c \
+    battle_fill_choice_request_result \
+    battle_clear_choice_position_vectors_at_0696ec \
+    battle_check_choice_mirroring_at_069738 \
+    battle_query_choice_rotation_at_0697a0 \
+    battle_update_choice_position_y_at_0697e8 \
+    battle_prepare_choice_attachment_at_06981c \
+    battle_dispatch_choice_attachment_at_069840 \
+    battle_load_choice_command_pivot_at_069880 \
+    battle_dispatch_choice_command_at_069894 \
+    battle_reject_choice_command_at_069980 \
+    battle_save_choice_mode_state_at_069994 \
+    battle_guard_choice_mode_change_at_0699a8 \
+    battle_forward_choice_mode_input_at_069a04 \
+    battle_enable_choice_mode_at_069a18 \
+    battle_play_choice_mode_animation_at_069a38 \
+    battle_play_alternate_choice_mode_at_069a6c))

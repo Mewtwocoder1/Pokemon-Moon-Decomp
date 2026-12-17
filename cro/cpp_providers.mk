@@ -2960,3 +2960,9 @@ $(eval $(call register_cpp,Battle,battle_range_initializers_armcc,armcc, \
 $(eval $(call register_cpp,Battle,battle_record_search_armcc,armcc, \
     battle_set_record_value_at_04ffec \
     battle_set_record_present_at_050054))
+
+$(eval $(call register_cpp,Battle,battle_scene_handoffs_armcc,armcc, \
+    battle_initialize_short_record_at_088184))
+
+$(eval $(call register_cpp,Battle,battle_record_fields_armcc,armcc, \
+    battle_store_packed_fields_at_07e580))

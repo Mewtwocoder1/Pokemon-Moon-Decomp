@@ -201,3 +201,63 @@
 - **Pattern / Quirk:** Saving a bounds difference across a call
 - **Observed behavior:** Keeping two values derived from the middle arguments live across the first call gives the subtraction a third saved register. Forwarding the first argument in its original position keeps that operand in `r0`.
 - **Verified on:** The bounds subtraction at `0x511b8` matches as `sub r6, r3, r0`.
+
+- **Pattern / Quirk:** Mutable locals across a scheduling barrier
+- **Observed behavior:** ARMCC 4.1 stages the mutable inactive-result local across the barrier. Declaring it `const` folds it back into the conditional move.
+- **Verified on:** At `0x6768c` and `0x6769c`, the staged form emits `mov r2, #0` and `moveq r0, r2`. Staging the synchronization flag also leaves the animation handle in `r6`.
+
+- **Pattern / Quirk:** Argument order affects saved registers reused later in the function
+- **Observed behavior:** Putting the choice mode before visibility in the probe leaves the animation handle in `r7` after the visibility test.
+- **Verified on:** The cursor and mode-update windows at `0x67798–0x677c4` and `0x677d0–0x67818` match. The probe entry stays outside both windows.
+
+- **Pattern / Quirk:** Separate float locals keep a six-word pose in VFP registers
+- **Observed behavior:** Copying an aggregate into a local uses core-register and stack traffic. Loading its six float components into separate locals allows ARMCC to group them in `s16–s21` across calls.
+- **Verified on:** The `vldmia` at `0x67870` and the VFP restore at `0x678cc` match. The emitted grouped store still uses a different base register.
+
+- **Pattern / Quirk:** Loader literal plus a method-table offset
+- **Observed behavior:** Referencing both an external table and its offset in one function lets ARMCC put the offset into the literal relocation and derive the base with a subtraction.
+- **Verified on:** The separate load at `0x678dc` retains the base literal, and receiving that pointer as the second argument emits the original addition at `0x678e8`.
+
+- **Pattern / Quirk:** Byte-sized state before transition setup
+- **Observed behavior:** Staging the transition state as an unsigned byte before computing the transition address lets the visibility comparison fall between the two address additions.
+- **Verified on:** The instructions at `0x67a3c–0x67a44` match. The earlier addition still uses a different base register.
+
+- **Pattern / Quirk:** Keeping a Boolean argument live through a state update
+- **Observed behavior:** Using the incoming visibility flag for the visible-state store makes ARMCC keep the animation handle in `r6`. A literal state value assigns the handle to `r7`.
+- **Verified on:** The animation-stop sequence at `0x67aac–0x67af0` matches. The final visible-state store still differs at `0x67b18`.
+
+- **Pattern / Quirk:** Staging both flags in a five-argument animation call
+- **Observed behavior:** Taking both flags from a staged Boolean lets ARMCC save the animation handle in `r6` across the preceding call. Passing two literals instead puts it in `r7`.
+- **Verified on:** The handle save at `0x67b88` and its reload at `0x67bfc` match. The choice-handler probe supplies the original synchronization flag at `0x67b98` and both stack stores at `0x67bbc` and `0x67c00`.
+
+- **Pattern / Quirk:** Returning the last entry visited by a loop
+- **Observed behavior:** Returning the entry pointer keeps it in `r0` through the loop tail and puts its selection flag in `r1`. A void result exchanges those registers.
+- **Verified on:** The selected-byte store at `0x67e04` and all 180 bytes of the selection handler at `0x67d5c` match.
+
+- **Pattern / Quirk:** Writing a wrapped cursor through a local
+- **Observed behavior:** Storing the cursor before the wrap check, then updating a local and storing it again, emits an unconditional second store. Assigning only in the wrap branch predicates the second store.
+- **Verified on:** The cursor update at `0x67f38–0x67f50` matches with two unconditional stores.
+
+- **Pattern / Quirk:** Staging a signed mode byte across a scheduling barrier
+- **Observed behavior:** A local for the signed mode byte followed by a barrier makes ARMCC save the animation handle in `ip` and use `r0` for both the offset literal and the byte load.
+- **Verified on:** The first 44 bytes at `0x67ff0` match with the `0x289` literal at `0x680c8`.
+
+- **Pattern / Quirk:** Keeping configuration in its original saved register across array construction
+- **Observed behavior:** Compiling the two array constructors with the following configuration checks keeps the configuration pointer in `r4`. Including the preceding field initialization changes that assignment.
+- **Verified on:** The 232-byte window at `0x6818c–0x68274` matches, including the separate literal at `0x68324`.
+
+- **Pattern / Quirk:** Separate assignments produce predicated status stores
+- **Observed behavior:** Assigning the two status values in explicit branches lets ARMCC predicate the stores. A conditional expression instead selects the value in a register and emits one store.
+- **Verified on:** The status stores at `0x695c0–0x695c8` and the full 296-byte handler at `0x69510` match.
+
+- **Pattern / Quirk:** Staging a shared float zero for two output vectors
+- **Observed behavior:** ARMCC lowers aggregate zero initializers to integer stores. Staging one float zero and assigning the six members before a barrier emits separate VFP stores in address order.
+- **Verified on:** The 24 bytes at `0x696ec–0x69704` match all six original stores.
+
+- **Pattern / Quirk:** Staged false value keeps a shared switch exit
+- **Observed behavior:** A false Boolean staged before the switch keeps failed helper calls branching to a shared false return. With a direct Boolean result, ARMCC can instead return with the helper’s zero already in `r0`.
+- **Verified on:** The dispatch window at `0x69894–0x69980` matches all original branch encodings.
+
+- **Pattern / Quirk:** Isolating a mode-specific call sequence
+- **Observed behavior:** Removing the dispatch from the mode-one probe makes ARMCC keep the state in `r4` across the calls. The full dispatch probe uses `r5`.
+- **Verified on:** The call sequence at `0x69a18–0x69a38` matches. The probe’s smaller frame stays outside the placed window.

@@ -135,3 +135,68 @@ extern "C" PackedWordPair *battle_update_packed_index_at_0501e4(
     __schedule_barrier();
     return cro_target_Battle_words_0501fc(state, (shifted & 0xf8u) | (first & ~0xf8u), second);
 }
+extern "C" unsigned *cro_target_Battle_words_07e564(unsigned *, unsigned, unsigned, unsigned);
+
+// CRO file offset 0x7e560.
+extern "C" unsigned *battle_shift_packed_index_at_07e560(unsigned *words, unsigned index, unsigned mode, unsigned bits)
+{
+    return cro_target_Battle_words_07e564(words, index << 3, mode, bits);
+}
+
+extern "C" unsigned *cro_target_Battle_words_07e568(unsigned *, unsigned, unsigned, unsigned);
+
+// CRO file offset 0x7e564.
+extern "C" unsigned *battle_mask_packed_index_at_07e564(unsigned *words, unsigned index, unsigned mode, unsigned)
+{
+    return cro_target_Battle_words_07e568(words, index, mode, index & 0xf8u);
+}
+
+extern "C" unsigned *cro_target_Battle_words_07e56c(unsigned *, unsigned, unsigned, unsigned);
+
+// CRO file offset 0x7e568.
+extern "C" unsigned *battle_clear_packed_extra_at_07e568(unsigned *words, unsigned, unsigned mode, unsigned bits)
+{
+    return cro_target_Battle_words_07e56c(words, 0, mode, bits);
+}
+
+extern "C" unsigned *cro_target_Battle_words_07e570(unsigned *, unsigned, unsigned, unsigned);
+
+// CRO file offset 0x7e56c.
+extern "C" unsigned *battle_shift_packed_mode_at_07e56c(unsigned *words, unsigned index, unsigned mode, unsigned bits)
+{
+    return cro_target_Battle_words_07e570(words, index, mode << 8, bits);
+}
+
+extern "C" unsigned *cro_target_Battle_words_07e574(unsigned *, unsigned, unsigned, unsigned);
+
+// CRO file offset 0x7e570.
+extern "C" unsigned *battle_clear_packed_mode_bits_at_07e570(unsigned *words, unsigned index, unsigned mode, unsigned bits)
+{
+    return cro_target_Battle_words_07e574(words, index, mode, bits & ~0x3f00u);
+}
+
+extern "C" unsigned *cro_target_Battle_words_07e578(unsigned *, unsigned, unsigned, unsigned);
+
+// CRO file offset 0x7e574.
+extern "C" unsigned *battle_mask_packed_mode_at_07e574(unsigned *words, unsigned index, unsigned mode, unsigned bits)
+{
+    return cro_target_Battle_words_07e578(words, index, mode & 0x3f00u, bits);
+}
+
+extern "C" unsigned *cro_target_Battle_words_07e57c(unsigned *, unsigned, unsigned, unsigned);
+
+// CRO file offset 0x7e578.
+extern "C" unsigned *battle_set_packed_flags_at_07e578(unsigned *words, unsigned index, unsigned mode, unsigned bits)
+{
+    return cro_target_Battle_words_07e57c(words, index, mode, bits | 3u);
+}
+
+// CRO file offset 0x7e580.
+extern "C" unsigned *battle_store_packed_fields_at_07e580(volatile unsigned *words, unsigned extra, unsigned mode, unsigned index)
+{
+    unsigned packed = mode | index;
+    __schedule_barrier();
+    words[1] = extra;
+    words[0] = packed;
+    return const_cast<unsigned *>(words);
+}

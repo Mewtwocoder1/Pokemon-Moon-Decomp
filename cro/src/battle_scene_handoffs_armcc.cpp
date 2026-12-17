@@ -1084,3 +1084,36 @@ update:
         cro_target_Battle_exit_000700(view);
     return 0;
 }
+
+extern "C" const void *cro_target_Battle_text_0dfba4(HandoffTextContext *);
+extern "C" void cro_target_Battle_text_001120(HandoffWordSet *, unsigned, const void *);
+
+// CRO file offset 0x5143c.
+extern "C" void battle_format_handoff_player_text(HandoffTextBuffer *buffer, HandoffTextState *state)
+{
+    HandoffTextContext *text = state->box->text;
+    HandoffWordSet *words = text->words;
+    cro_target_Battle_text_000ea8(text->messages, 65, buffer);
+    const void *player = cro_target_Battle_text_0dfba4(state->box->text);
+    cro_target_Battle_text_001120(words, 0, player);
+    cro_target_Battle_text_000d88(words, state->output, buffer);
+    if (buffer)
+        buffer->methods->destroy(buffer);
+    return cro_target_Battle_text_051590(state);
+}
+
+// CRO file offset 0x88184.
+extern "C" void battle_initialize_short_record_at_088184(volatile unsigned *record, unsigned first, unsigned second)
+{
+    const unsigned old_word = record[1];
+    __schedule_barrier();
+    record[0] = first;
+    __schedule_barrier();
+    const unsigned high_bit = old_word & 0x80000000u;
+    record[1] = (high_bit | second) & 0x7fffffffu;
+    __schedule_barrier();
+    record[2] = 0;
+    record[3] = 0;
+    record[4] = 0;
+    record[5] = 0;
+}
