@@ -1123,3 +1123,34 @@ $(eval $(call register_cpp_scenegraph,Zukan,ariizumi_test,armcc, \
     zukan_initialize_scenegraph_at_02e82c \
     zukan_initialize_scenegraph_at_02eaec \
     zukan_initialize_scenegraph_at_02edac))
+
+$(eval $(call register_cpp_scenegraph,Battle,battle_scenegraph_0f03c4_armcc,armcc, \
+    battle_initialize_scenegraph_at_0f03c4_window_080))
+
+$(eval $(call register_cpp_scenegraph,Battle,battle_scenegraph_0f2db8_armcc,armcc, \
+    battle_initialize_scenegraph_at_0f2db8_window_000 \
+    battle_initialize_scenegraph_at_0f2db8_window_00c \
+    battle_initialize_scenegraph_at_0f2db8_window_024 \
+    battle_initialize_scenegraph_at_0f2db8_window_0bc \
+    battle_initialize_scenegraph_at_0f2db8_window_0c8 \
+    battle_initialize_scenegraph_at_0f2db8_window_0d4 \
+    battle_initialize_scenegraph_at_0f2db8_window_0e8 \
+    battle_initialize_scenegraph_at_0f2db8_window_214 \
+    battle_initialize_scenegraph_at_0f2db8_window_220 \
+    battle_initialize_scenegraph_at_0f2db8_window_22c \
+    battle_initialize_scenegraph_at_0f2db8_window_240))
+
+$(eval $(call register_cpp_scenegraph,Battle,battle_scenegraph_48_armcc,armcc, \
+    battle_initialize_scenegraph_at_0e5124))
+
+$(eval $(call register_cpp_scenegraph,Battle,battle_scenegraph_4_armcc,armcc, \
+    battle_initialize_scenegraph_at_0e2fdc \
+    battle_initialize_scenegraph_at_0e64ac \
+    battle_initialize_scenegraph_at_0e8bd4 \
+    battle_initialize_scenegraph_at_0e8e94))
+
+$(eval $(call register_cpp_scenegraph,Battle,battle_scenegraph_72_armcc,armcc, \
+    battle_initialize_scenegraph_at_0e4074))
+
+$(eval $(call register_cpp_scenegraph,Battle,battle_scenegraph_8_armcc,armcc, \
+    battle_initialize_scenegraph_at_0e61ec))

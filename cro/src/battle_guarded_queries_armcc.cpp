@@ -218,3 +218,175 @@ extern "C" void battle_forward_interest_position_at_0704ec(InterestListener *lis
     if (position && listener->enabled)
         cro_target_Battle_two_001660(listener->model, forwarded);
 }
+
+struct InterestPosition {
+    float x;
+    float y;
+    float z;
+};
+
+struct InterestJointModel {
+    Byte reserved[0x12a8];
+    const void *interest_joints;
+};
+
+struct InterestCallback {
+    void *owner;
+};
+
+struct InterestCountdown {
+    unsigned reserved_00;
+    int remaining;
+    InterestListener *volatile listener;
+    InterestPosition position;
+};
+
+extern "C" void cro_target_Battle_interestrelease_000dd0(void *, InterestCallback *);
+extern "C" void cro_target_Battle_interestforward_0704ec(InterestListener *, const InterestPosition *);
+extern "C" void cro_target_Battle_interestenable_07052c(InterestListener *, unsigned);
+extern "C" void cro_target_Battle_interestsetposition_001660(void *, const InterestPosition *);
+extern "C" int cro_target_Battle_interestcount_001668(const void *);
+extern "C" void cro_target_Battle_interestspeed_001670(void *, unsigned, float);
+
+// CRO file offset 0x70490. Clear the interest position as the countdown expires.
+extern "C" void battle_advance_interest_countdown(InterestCallback *callback, InterestCountdown *state)
+{
+    const int remaining = static_cast<int>(static_cast<unsigned>(state->remaining) - 1);
+    state->remaining = remaining;
+    if (remaining < -16) {
+        cro_target_Battle_interestenable_07052c(state->listener, 0);
+        return cro_target_Battle_interestrelease_000dd0(callback->owner, callback);
+    }
+
+    if (remaining <= 0)
+        return cro_target_Battle_interestforward_0704ec(state->listener, 0);
+    return cro_target_Battle_interestforward_0704ec(state->listener, &state->position);
+}
+
+// CRO file offset 0x7052c. Set the interest flag and initialize speed for each joint.
+extern "C" void battle_set_interest_enabled(InterestListener *listener, unsigned enabled)
+{
+    if (!listener->ops->is_ready(listener))
+        return;
+
+    InterestJointModel *model = static_cast<InterestJointModel *>(listener->model);
+    if (!model->interest_joints)
+        return;
+
+    listener->enabled = enabled;
+    if (enabled != 1) {
+        const InterestListenerOps *ops = listener->ops;
+        __schedule_barrier();
+        const InterestPosition *clear_position = 0;
+        if (ops->is_ready(listener) && listener->enabled)
+            return cro_target_Battle_interestsetposition_001660(listener->model, clear_position);
+        return;
+    }
+
+    int count = cro_target_Battle_interestcount_001668(model);
+    for (int joint = 0; joint < count; ++joint)
+        cro_target_Battle_interestspeed_001670(listener->model, joint, 0.075f);
+}
+
+struct BattlePositionMessageOwner {
+    unsigned reserved_000[168];
+    void *message_buffer;
+};
+
+struct BattlePositionAnimationIds {
+    unsigned enter;
+    unsigned exit;
+};
+
+struct BattlePositionDisplay {
+    unsigned reserved_000;
+    BattlePositionMessageOwner *owner;
+    void *layout;
+    void *pane_layout;
+    unsigned layout_index;
+    void *text_pane;
+    unsigned slot_panes[2];
+    BattlePositionAnimationIds animations[2];
+    Byte active_slot;
+    Byte entering[2];
+    Byte position[2];
+};
+
+struct BattlePositionParticipant {
+    Byte reserved_000[25];
+    Byte text_variant;
+};
+
+extern "C" void *cro_target_Battle_layout_000650(void *, unsigned);
+extern "C" void *cro_target_Battle_pane_000658(void *, unsigned);
+extern "C" void *cro_target_Battle_pose_0004d8(void *, unsigned);
+extern "C" void *cro_target_Battle_selecttext_0004e8(void *, unsigned, unsigned, void *);
+extern "C" void cro_target_Battle_formattext_0004f0(void *, void *, unsigned);
+extern "C" void cro_target_Battle_settextparameter_072264(void *, unsigned, unsigned, unsigned, unsigned);
+extern "C" unsigned cro_target_Battle_positionattribute_0903c4(const BattlePositionParticipant *, unsigned);
+
+// CRO file offset 0x3eb64. Start the enter animation and mirror its ID to the paired exit slot.
+extern "C" void battle_restore_position_animation(BattlePositionDisplay *display)
+{
+    const unsigned layout_index = display->layout_index;
+    const unsigned animation = display->animations[0].enter;
+    __schedule_barrier();
+    cro_target_Battle_five_0004c8(display->layout, layout_index, animation, true, true);
+    display->animations[0].exit = display->animations[0].enter;
+    return cro_target_Battle_three_0004c0(display->layout, display->slot_panes[0], true);
+}
+
+// CRO file offset 0x3ec00. Resolve the text and slot panes and set their animation IDs.
+extern "C" void battle_initialize_position_display(BattlePositionDisplay *display)
+{
+    display->layout_index = 0;
+    display->text_pane = cro_target_Battle_layout_000650(display->pane_layout, display->layout_index);
+
+    void *resource = cro_target_Battle_layout_000650(display->pane_layout, 0);
+    void *pane = cro_target_Battle_pane_000658(resource, 52);
+    const unsigned exit_animation = 44;
+    __schedule_barrier();
+    display->slot_panes[0] = reinterpret_cast<unsigned>(pane);
+    display->animations[0].exit = exit_animation;
+    __schedule_barrier();
+    display->animations[0].enter = 42;
+    __schedule_barrier();
+    display->slot_panes[1] = reinterpret_cast<unsigned>(
+        cro_target_Battle_pane_000658(cro_target_Battle_layout_000650(display->pane_layout, 0), 57));
+    display->animations[1].enter = 47;
+    display->animations[1].exit = 49;
+}
+
+// CRO file offset 0x3ecf0. Update the selected position's text, pane, and entry animation.
+extern "C" void battle_enter_display_position(
+    BattlePositionDisplay *display, unsigned slot, unsigned position, const BattlePositionParticipant *participant)
+{
+    void *pose = cro_target_Battle_pose_0004d8(display->layout, display->layout_index);
+    const unsigned text_id = slot == 0 ? 289 : 300;
+    unsigned &pane = display->slot_panes[slot];
+    void *text = cro_target_Battle_selecttext_0004e8(display->text_pane, pane, text_id, pose);
+
+    const unsigned variant = participant->text_variant;
+    const unsigned attribute = cro_target_Battle_positionattribute_0903c4(participant, 16);
+    BattlePositionMessageOwner *const owner = display->owner;
+    __schedule_barrier();
+    cro_target_Battle_settextparameter_072264(owner->message_buffer, 114, 2, variant, static_cast<unsigned short>(attribute));
+    cro_target_Battle_formattext_0004f0(text, display->owner->message_buffer, 10);
+
+    cro_target_Battle_five_0004c8(display->layout, display->layout_index, display->animations[slot].enter, true, true);
+    cro_target_Battle_three_0004c0(display->layout, pane, true);
+    display->active_slot = slot;
+    display->entering[slot] = 1;
+    display->position[slot] = position;
+}
+
+
+extern "C" void battle_volatile_view_restore_position_animation(volatile BattlePositionDisplay *display)
+{
+    const unsigned layout_index = display->layout_index;
+    const unsigned animation = display->animations[0].enter;
+    __schedule_barrier();
+    cro_target_Battle_five_0004c8(display->layout, layout_index, animation, true, true);
+    display->animations[0].exit = display->animations[0].enter;
+    return cro_target_Battle_three_0004c0(display->layout, display->slot_panes[0], true);
+}

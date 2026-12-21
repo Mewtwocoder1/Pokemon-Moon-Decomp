@@ -1,42 +1,63 @@
-struct State {
-    const void *table;
-    unsigned word;
-    unsigned long long pair;
-    int index;
-    unsigned fields[3];
-    unsigned char reserved[17];
-    unsigned char a;
-    unsigned char b;
-    unsigned char c;
-    unsigned char d;
+struct BattlePositionDisplayRecord {
+    const void *methods;
+    void *owner;
+    unsigned long long layout_handles;
+    int layout_index;
+    void *text_pane;
+    void *slot_panes[2];
+    unsigned char reserved_020[17];
+    unsigned char entering[2];
+    unsigned char position[2];
 };
 
 extern "C" const unsigned char cro_address_Battle_03ee7c[];
-extern "C" void cro_target_Battle_words_03ec54(void *layout, unsigned pane);
 
-// CRO file offset 0x3ec50.
-extern "C" void battle_select_constructor_pane_at_03ec50(void *layout)
+// CRO file offset 0x3ee34. Initialize the display's layout and mark both positions unset.
+extern "C" BattlePositionDisplayRecord *battle_initialize_position_record(
+    BattlePositionDisplayRecord *record, void *owner, unsigned long long handles)
 {
-    return cro_target_Battle_words_03ec54(layout, 57);
+    const void *methods = cro_address_Battle_03ee7c;
+    volatile BattlePositionDisplayRecord *fields = record;
+    __schedule_barrier();
+    record->owner = owner;
+    record->methods = methods;
+    fields->layout_index = -1;
+    fields->text_pane = 0;
+    fields->slot_panes[0] = 0;
+    record->layout_handles = handles;
+    __schedule_barrier();
+    fields->entering[0] = 0;
+    fields->position[0] = 255;
+    fields->slot_panes[1] = 0;
+    fields->entering[1] = 0;
+    fields->position[1] = 255;
+    return record;
 }
 
-// Only the matching tail of this compiled body is placed in Battle.
-extern "C" State *battle_record_constructor_tail_at_03ee4c(State *state, unsigned word, unsigned long long pair)
+struct BattleAnimationResourceRecord {
+    const void *methods;
+    void *owner;
+    unsigned long long layout_handles;
+    unsigned reserved_010[5];
+    int pending_animation;
+    unsigned pending_frame;
+    unsigned pending_flags;
+};
+
+extern "C" const unsigned char cro_address_Battle_03ebf4[];
+
+// CRO file offset 0x3ebc4. Initialize the animation resource record.
+extern "C" BattleAnimationResourceRecord *battle_initialize_animation_resource(
+    BattleAnimationResourceRecord *record, void *owner, unsigned long long handles)
 {
-    const void *table = cro_address_Battle_03ee7c;
-    volatile State *fields = state;
+    const void *methods = cro_address_Battle_03ebf4;
+    volatile BattleAnimationResourceRecord *fields = record;
     __schedule_barrier();
-    fields->word = word;
-    fields->table = table;
-    fields->index = -1;
-    fields->fields[0]=0;
-    fields->fields[1]=0;
-    state->pair = pair;
-    __schedule_barrier();
-    fields->a = 0;
-    fields->c = 255;
-    fields->fields[2]=0;
-    fields->b = 0;
-    fields->d = 255;
-    return state;
+    fields->pending_animation = -1;
+    fields->pending_frame = 0;
+    fields->methods = methods;
+    fields->owner = owner;
+    fields->pending_flags = 0;
+    record->layout_handles = handles;
+    return record;
 }

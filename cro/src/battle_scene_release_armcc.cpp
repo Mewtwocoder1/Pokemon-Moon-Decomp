@@ -720,3 +720,23 @@ extern "C" unsigned battle_wait_four_steps_at_09ec68()
     } while (step < 4);
     return step;
 }
+
+extern "C" const Byte cro_address_Battle_0419fc[];
+
+// CRO file offset 0x41984. Delete the participant's buffer, child objects, and owner.
+extern "C" void battle_delete_participant_resources(BufferOwner<32> *owner)
+{
+    const Byte *table = cro_address_Battle_0419fc;
+    void *allocation = owner->allocation;
+    __schedule_barrier();
+    owner->methods = table;
+    if (allocation) {
+        cro_target_Battle_delete_000208(allocation);
+        owner->allocation = 0;
+    }
+
+    release_resource(owner->first_resource);
+    release_resource(owner->second_resource);
+    __nop();
+    return cro_target_Battle_delete_000208(owner);
+}

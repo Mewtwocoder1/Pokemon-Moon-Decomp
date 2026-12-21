@@ -54,6 +54,134 @@ struct PackedWordPair {
     unsigned second;
 };
 
+// CRO file offset 0x44bac. Replace the index field for either record format.
+extern "C" void battle_update_packed_record_index(PackedWordPair *record, unsigned index)
+{
+    const volatile PackedWordPair *const fields = record;
+    const unsigned format = fields->first & 7;
+    if (format == 3) {
+        PackedWordPair words;
+        const unsigned shifted = index << 8;
+        words.second = fields->second;
+        const unsigned first = fields->first;
+        const unsigned masked = shifted & 0x3f00u;
+        __schedule_barrier();
+        words.first = (first & ~0x3f00u) | masked;
+        *record = words;
+    } else if (format == 4) {
+        PackedWordPair words;
+        words.second = fields->second;
+        const unsigned first = fields->first;
+        const unsigned shifted = index << 14;
+        __schedule_barrier();
+        const unsigned masked = shifted & 0xfc000u;
+        __schedule_barrier();
+        words.first = (first & ~0xfc000u) | masked;
+        *record = words;
+    }
+}
+
+static __forceinline unsigned packed_command_index(unsigned first)
+{
+    return (first << 18) >> 26;
+}
+
+static __forceinline unsigned replace_packed_command_index(unsigned first, unsigned index)
+{
+    const unsigned shifted = index << 8;
+    __schedule_barrier();
+    const unsigned bits = shifted & 0x3f00u;
+    return (first & ~0x3f00u) | bits;
+}
+
+// CRO file offset 0x41348. Advance the index in supported command formats.
+extern "C" void battle_advance_packed_command_index(volatile PackedWordPair *record, unsigned amount)
+{
+    const unsigned initial = record->first;
+    if ((initial & 7) == 2) {
+        const unsigned long long index = packed_command_index(initial);
+        if (index < 8) {
+            const unsigned changed = static_cast<unsigned>(index) + amount;
+            __schedule_barrier();
+            const unsigned first = record->first;
+            const unsigned second = record->second;
+            const unsigned updated = replace_packed_command_index(first, changed);
+            __schedule_barrier();
+            record->second = second;
+            record->first = updated;
+        }
+    }
+
+    const unsigned current = record->first;
+    if ((current & 7) == 4) {
+        const unsigned long long index = packed_command_index(current);
+        if (index < 8) {
+            const unsigned changed = static_cast<unsigned>(index) + amount;
+            __schedule_barrier();
+            const unsigned first = record->first;
+            const unsigned second = record->second;
+            const unsigned updated = replace_packed_command_index(first, changed);
+            __schedule_barrier();
+            record->second = second;
+            record->first = updated;
+        }
+    }
+}
+
+// CRO file offset 0x413ec. Update the enabled flag in its format-specific word.
+extern "C" void battle_set_packed_command_enabled(PackedWordPair *record, unsigned enabled)
+{
+    const volatile PackedWordPair *fields = record;
+    const unsigned kind = fields->first & 7;
+    if (kind != 1 && kind != 3) {
+        if (kind == 4) {
+            volatile unsigned &flag_word = record->second;
+            const unsigned second = flag_word;
+            __schedule_barrier();
+            flag_word = (second & ~16u) | (enabled << 4);
+            return;
+        }
+        if (kind != 2)
+            return;
+    }
+    const unsigned first = fields->first;
+    const unsigned shifted = enabled << 30;
+    __schedule_barrier();
+    PackedWordPair updated;
+    updated.second = fields->second;
+    __schedule_barrier();
+    const unsigned bit = shifted & 0x40000000u;
+    __schedule_barrier();
+    updated.first = (first & ~0x40000000u) | bit;
+    *record = updated;
+}
+
+// CRO file offset 0x41450. Replace the index in supported command formats.
+extern "C" void battle_set_packed_command_index(PackedWordPair *record, unsigned value)
+{
+    volatile PackedWordPair *fields = record;
+    const unsigned initial = fields->first;
+    if ((initial & 7) == 2 && static_cast<unsigned long long>(packed_command_index(initial)) < 8) {
+        __schedule_barrier();
+        const unsigned first = fields->first;
+        const unsigned second = fields->second;
+        const unsigned updated = replace_packed_command_index(first, value);
+        __schedule_barrier();
+        fields->second = second;
+        fields->first = updated;
+    }
+
+    const unsigned current = fields->first;
+    if ((current & 7) == 4 && static_cast<unsigned long long>(packed_command_index(current)) < 8) {
+        __schedule_barrier();
+        PackedWordPair updated;
+        const unsigned first = fields->first;
+        updated.second = fields->second;
+        updated.first = replace_packed_command_index(first, value);
+        *record = updated;
+    }
+}
+
 // CRO file offset 0x501fc.
 extern "C" PackedWordPair *battle_store_packed_word_pair_at_0501fc(
     PackedWordPair *state, unsigned first, unsigned second)

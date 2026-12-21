@@ -19,6 +19,8 @@ extern "C" void cro_target_Battle_one_00419c(void *);
 extern "C" void cro_target_Battle_one_00b230(void *);
 extern "C" void cro_target_Battle_one_062da0(ListObject *);
 extern "C" void cro_target_Battle_one_062d64(ListObject *);
+extern "C" void cro_target_Battle_hidepanes_061f44(ListObject *);
+extern "C" void cro_target_Battle_resetpanestore_061f0c(ListObject *);
 extern "C" void cro_target_Battle_one_0618ac(ListObject *);
 extern "C" void cro_target_Battle_two_061a3c(ListObject *, unsigned);
 
@@ -40,6 +42,93 @@ extern "C" void battle_visit_slots_at_076f2c(ListObject *const *state)
         if (object)
             cro_target_Battle_one_062d64(object);
     }
+}
+
+struct BattleSlotPaneMode;
+struct BattleSlotPaneModeMethods {
+    unsigned reserved_000[31];
+    unsigned (*get_mode)(BattleSlotPaneMode *);
+};
+struct BattleSlotPaneMode {
+    const BattleSlotPaneModeMethods *methods;
+};
+struct BattleSlotPaneState {
+    unsigned reserved_000;
+    BattleSlotPaneMode *mode;
+    Byte reserved_008[1340];
+    ListObject *panes[4];
+    Byte reserved_554[16];
+    ListObject *mode_two_panes[4];
+};
+
+// CRO file offset 0x76f58. Hide the slot panes and reset the extra pane stores in mode two.
+extern "C" void battle_hide_slot_panes(BattleSlotPaneState *state)
+{
+    for (int index = 0; index < 4; ++index) {
+        ListObject *pane = state->panes[index];
+        if (pane)
+            cro_target_Battle_hidepanes_061f44(pane);
+    }
+
+    BattleSlotPaneMode *mode = state->mode;
+    if (mode->methods->get_mode(mode) == 2) {
+        for (int index = 0; index < 4; ++index) {
+            ListObject *pane = state->mode_two_panes[index];
+            if (pane)
+                cro_target_Battle_resetpanestore_061f0c(pane);
+        }
+    }
+}
+
+struct BattleSlotTransition;
+struct BattleSlotTransitionMethods {
+    unsigned reserved_000[72];
+    unsigned (*use_timed_transition)(BattleSlotTransition *);
+};
+struct BattleTransitionTarget;
+struct BattleTransitionTargetMethods {
+    unsigned reserved_000[33];
+    unsigned (*skip_timed_transition)(BattleTransitionTarget *);
+};
+struct BattleTransitionTarget {
+    const BattleTransitionTargetMethods *methods;
+    Byte reserved_004[215];
+    Byte transition_flag;
+};
+struct BattleSlotTransition {
+    const BattleSlotTransitionMethods *methods;
+    Byte reserved_004[236];
+    BattleTransitionTarget *targets[4];
+    Byte reserved_100[332];
+    unsigned duration;
+    Byte reserved_250[8];
+    unsigned transition;
+    Byte reserved_25c[62];
+    Byte target_flag;
+};
+
+extern "C" unsigned cro_address_Battle_077044;
+
+// CRO file offset 0x76fbc. Set the transition and copy its target flag.
+extern "C" void battle_set_slot_transition(
+    BattleSlotTransition *state, unsigned slot, unsigned transition, unsigned extended)
+{
+    const unsigned transition_marker = 0xd72;
+    if (cro_address_Battle_077044 != transition_marker)
+        cro_address_Battle_077044 = transition_marker;
+    state->transition = transition;
+    state->target_flag = state->targets[slot]->transition_flag;
+    unsigned duration;
+    if (state->methods->use_timed_transition(state)) {
+        duration = extended ? 120 : 100;
+    } else {
+        BattleTransitionTarget *target = state->targets[slot];
+        if (target->methods->skip_timed_transition(target))
+            duration = 0;
+        else
+            duration = extended ? 120 : 100;
+    }
+    state->duration = duration;
 }
 
 // CRO file offset 0x77c18.

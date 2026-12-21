@@ -59,6 +59,26 @@ def extract(prefix, object_path, section):
         return bytearray(path.read_bytes()), relocations
 
 
+def read_switch_bases(prefix, object_path, section):
+    """Read each jump-table relocation's symbol value from the ELF."""
+    listing = subprocess.run(
+        [prefix + "readelf", "-rW", str(object_path)],
+        check=True, capture_output=True, text=True, env={**os.environ, "LC_ALL": "C"},
+    ).stdout
+    section_header = f"Relocation section '.rel{section}'"
+    bases = {}
+    active = False
+    for line in listing.splitlines():
+        if line.startswith("Relocation section '"):
+            active = line.startswith(section_header)
+        if not active:
+            continue
+        match = re.fullmatch(r"\s*([0-9a-f]+)\s+[0-9a-f]+\s+R_ARM_ABS32\s+([0-9a-f]+)\s+__switch\$\$\s*", line)
+        if match:
+            bases[int(match[1], 16)] = int(match[2], 16)
+    return bases
+
+
 def pack_control(image, relocations, noop_section, noop_relocations):
     if (len(image) != CONTROL_SIZE
             or struct.unpack_from("<I", image, 0x10)[0] != 0xea000015
@@ -121,15 +141,19 @@ def pack_kisekae_lookup(function, image, relocations):
 
 
 def pack_relative_branches(image, relocations, module, start, size, loader_slots=(),
-                           switch_cases=(), switch_base=None):
-    if len(image) != size or not relocations or start % 4:
+                           switch_cases=(), switch_bases=None, switch_extent=None, allow_unrelocated=False):
+    if len(image) != size or (not relocations and not allow_unrelocated) or start % 4:
         raise ValueError("C++ function body differs from its recorded extent")
 
     # The CRO loader fills each jump-table word. Check the ELF target before
     # clearing its addend, since all case destinations look identical on disk.
     cases = dict(switch_cases)
-    if cases and (switch_base is None or switch_base % 4 or not 0 <= switch_base < size):
-        raise ValueError("missing or invalid switch base in compiler section")
+    # A switch window can end before its cases. In that case, the compiler
+    # section still bounds the target offsets checked against the CRO manifest.
+    target_limit = size if switch_extent is None else switch_extent
+    bases = switch_bases or {}
+    if cases.keys() != bases.keys() or any(base % 4 or not 0 <= base < size for base in bases.values()):
+        raise ValueError("missing or invalid switch bases in compiler section")
     if cases.keys() & set(loader_slots):
         raise ValueError("switch cases overlap other loader literals")
     bound_cases = set()
@@ -141,8 +165,8 @@ def pack_relative_branches(image, relocations, module, start, size, loader_slots
         if offset in cases:
             target = cases[offset]
             if (kind != "R_ARM_ABS32" or symbol != "__switch$$" or target % 4
-                    or not 0 <= target < size or target in cases
-                    or (switch_base + word) & 0xffffffff != target):
+                    or not 0 <= target < target_limit or target in cases
+                    or (bases[offset] + word) & 0xffffffff != target):
                 raise ValueError(f"unexpected compiler switch destination at {start + offset:#x}")
             struct.pack_into("<I", image, offset, 0)
             bound_cases.add(offset)
@@ -168,18 +192,38 @@ def pack_relative_branches(image, relocations, module, start, size, loader_slots
         if condition == 0xf or not (call or jump):
             raise ValueError(f"unexpected ARM branch relocation at {offset:#x} ({kind})")
 
-        destination = int(target[1], 16)
-        # ARM branch immediates measure words from the instruction address plus eight.
-        distance = destination - (start + offset + 8)
-        if distance % 4 or not -(1 << 25) <= distance < (1 << 25):
-            raise ValueError(f"ARM branch at {start + offset:#x} cannot reach {destination:#x}")
-        struct.pack_into("<I", image, offset, (word & 0xff000000) | ((distance // 4) & 0xffffff))
+        write_branch_destination(image, offset, word, start + offset, int(target[1], 16))
 
     if bound_cases != cases.keys():
         raise ValueError("missing compiler switch relocation")
     if bound_slots != set(loader_slots):
         raise ValueError("compiled C++ did not provide every expected CRO loader literal")
     return image
+
+
+def write_branch_destination(image, offset, word, address, destination):
+    # ARM branch immediates measure words from the instruction address plus eight.
+    distance = destination - (address + 8)
+    if distance % 4 or not -(1 << 25) <= distance < (1 << 25):
+        raise ValueError(f"ARM branch at {address:#x} cannot reach {destination:#x}")
+    struct.pack_into("<I", image, offset, (word & 0xff000000) | ((distance // 4) & 0xffffff))
+
+
+def place_local_branches(image, relocations, start, section_offset, section_size, branches):
+    seen = set()
+    for offset, original_target, destination in branches:
+        if (offset in seen or offset in relocations or offset % 4
+                or not 0 <= offset <= len(image) - 4
+                or not 0 <= original_target < section_size or original_target % 4):
+            raise ValueError(f"invalid local branch placement at {start + offset:#x}")
+        seen.add(offset)
+        word, = struct.unpack_from("<I", image, offset)
+        immediate = word & 0xffffff
+        displacement = (immediate ^ 0x800000) - 0x800000
+        target = section_offset + offset + 8 + displacement * 4
+        if word >> 28 == 0xf or word & 0x0f000000 != 0x0a000000 or target != original_target:
+            raise ValueError(f"unexpected compiler branch destination at {start + offset:#x}")
+        write_branch_destination(image, offset, word, start + offset, destination)
 
 
 def parse_switch_cases(entries):
@@ -194,17 +238,48 @@ def parse_switch_cases(entries):
 
 
 def read_branch_site(path, function):
-    with path.open(newline="") as stream:
-        rows = csv.DictReader(stream, delimiter="\t")
-        matches = [row for row in rows if row["function"] == function]
+    # Generated manifests use unquoted, LF-delimited TSV with the function
+    # in the first column. Parse only matching rows in this common case.
+    # Keep the CSV reader for manifests using quoting or other layouts.
+    data = path.read_bytes()
+    if (data.startswith(b"function\t") and b"\n" in data
+            and b'"' not in data and b"\r" not in data):
+        header = data[:data.index(b"\n")].decode()
+        needle = b"\n" + function.encode()
+        lines = [header]
+        cursor = 0
+        while True:
+            start = data.find(needle, cursor)
+            if start < 0:
+                break
+            cursor = start + len(needle)
+            if cursor == len(data) or data[cursor:cursor + 1] in (b"\t", b"\n"):
+                end = data.find(b"\n", cursor)
+                lines.append(data[start + 1:end if end >= 0 else len(data)].decode())
+        matches = list(csv.DictReader(lines, delimiter="\t"))
+    else:
+        with path.open(newline="") as stream:
+            rows = csv.DictReader(stream, delimiter="\t")
+            matches = [row for row in rows if row["function"] == function]
     if len(matches) != 1:
         raise ValueError(f"expected one branch placement for {function}")
     row = matches[0]
-    slots = tuple(int(slot, 0) for slot in row.get("loader_slots", "").split(",") if slot)
+    slots = tuple(int(slot, 0) for slot in (row.get("loader_slots") or "").split(",") if slot)
     cases = parse_switch_cases(row.get("switch_cases"))
+    # A separately placed dispatch window can use the original CRO case
+    # destinations even when its compiler section lays out the cases differently.
+    if row.get("switch_elf_cases"):
+        elf_cases = parse_switch_cases(row["switch_elf_cases"])
+        if dict(elf_cases).keys() != dict(cases).keys():
+            raise ValueError(f"{function}: ELF and CRO switch entries name different slots")
+        cases = elf_cases
     return (
         (row["module"], int(row["file_offset"], 0), int(row["size"], 0), slots, cases),
         row.get("fallthrough") == "1",
+        int(row["section_offset"], 0) if row.get("section_offset") else None,
+        row.get("section") or function,
+        [tuple(int(field, 0) for field in item.split(":"))
+         for item in (row.get("local_branches") or "").split(",") if item],
     )
 
 
@@ -252,20 +327,43 @@ def main():
     known = ("cro_control_dispatch", "field_debug_init_value", *KISEKAE_LOOKUPS)
     if args.sites is None and args.function not in known:
         parser.error(f"unknown function {args.function}")
-    section = extract(args.prefix, args.object, args.section_prefix + args.function)
+    section_name = args.function
     if args.sites is not None:
-        site, fallthrough = read_branch_site(args.sites, args.function)
-        switch_base = None
+        site, fallthrough, section_offset, section_name, local_branches = read_branch_site(
+            args.sites, args.function)
+    name = args.section_prefix + section_name
+    section = extract(args.prefix, args.object, name)
+    if args.sites is not None:
+        section_size = len(section[0])
+        switch_bases = {}
+        switch_extent = None
         if site[-1]:
-            name = args.section_prefix + args.function
-            symbols = subprocess.run([args.prefix + "objdump", "-t", "-j", name, str(args.object)],
-                                     check=True, capture_output=True, text=True)
-            bases = re.findall(r"^([0-9a-f]+)\s+\S+\s+F\s+" + re.escape(name)
-                               + r"\s+[0-9a-f]+\s+__switch\$\$$", symbols.stdout, re.M)
-            if len(bases) != 1:
-                raise ValueError(f"expected one switch base in {name}")
-            switch_base = int(bases[0], 16)
-        image = pack_relative_branches(*section, *site, switch_base=switch_base)
+            switch_bases = read_switch_bases(args.prefix, args.object, name)
+        if section_offset is not None:
+            data, relocations = section
+            end = section_offset + site[2]
+            if (section_offset < 0 or section_offset % 4 or end > len(data)
+                    or (fallthrough and end != len(data))):
+                raise ValueError(f"invalid compiled section range for {args.function}")
+            section = (data[section_offset:end], {
+                offset - section_offset: relocation
+                for offset, relocation in relocations.items() if section_offset <= offset < end
+            })
+            if site[-1]:
+                switch_bases = {
+                    offset - section_offset: base - section_offset
+                    for offset, base in switch_bases.items() if section_offset <= offset < end
+                }
+                switch_extent = len(data) - section_offset
+        # A window can lie between relocations in its enclosing function.
+        image = pack_relative_branches(*section, *site, switch_bases=switch_bases,
+                                       switch_extent=switch_extent,
+                                       allow_unrelocated=section_offset is not None)
+        if local_branches:
+            if section_offset is None:
+                raise ValueError("local branches require a compiler section window")
+            place_local_branches(image, section[1], site[1], section_offset, section_size,
+                                 local_branches)
         if fallthrough:
             if args.legacy_noop is None:
                 parser.error("tail-branch relaxation requires --legacy-noop")

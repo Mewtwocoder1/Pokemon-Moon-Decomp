@@ -1,7 +1,7 @@
 typedef unsigned char Byte;
 struct SlotBytes {
     unsigned count;
-    Byte slots[3];
+    Byte slots[4];
 };
 struct SlotValue {
     unsigned value;
@@ -20,12 +20,6 @@ extern "C" void battle_mark_slot_present_at_02abc4(Byte *state, unsigned index)
 extern "C" int battle_read_indexed_signed_byte_at_03ee28(const signed char *values, unsigned index)
 {
     return values[index + 49];
-}
-
-// CRO file offset 0x4133c.
-extern "C" unsigned battle_extract_word_flag_at_04133c(unsigned, unsigned packed)
-{
-    return (packed & 0x40000000u) >> 30;
 }
 
 // CRO file offset 0x43860.
@@ -118,10 +112,32 @@ extern "C" void battle_set_slot_and_increment_at_0801bc(SlotBytes *state, Byte v
     state->count = count + 1;
 }
 
-// CRO file offset 0x86240.
-extern "C" void battle_increment_from_value_at_086240(unsigned *destination, unsigned value)
+// CRO file offset 0x80130. Insert a slot at the first vacant position.
+extern "C" void battle_insert_slot_once(SlotBytes *state, unsigned slot)
 {
-    *destination = value + 1;
+    const unsigned first = state->slots[0];
+    if (first == slot)
+        return;
+    if (first == 4)
+        return battle_set_slot_and_increment_at_080194(state, static_cast<Byte>(slot));
+    const unsigned second = state->slots[1];
+    if (second == slot)
+        return;
+    if (second == 4)
+        return battle_set_slot_and_increment_at_0801a8(state, static_cast<Byte>(slot));
+    const unsigned third = state->slots[2];
+    if (third == slot)
+        return;
+    if (third == 4)
+        return battle_set_slot_and_increment_at_0801bc(state, static_cast<Byte>(slot));
+    const unsigned fourth = state->slots[3];
+    if (fourth == slot || fourth != 4)
+        return;
+    const unsigned count = state->count;
+    __schedule_barrier();
+    state->slots[3] = static_cast<Byte>(slot);
+    __schedule_barrier();
+    state->count = count + 1;
 }
 
 // CRO file offset 0x892ec, including the shared returns at 0x89314 and 0x89324.

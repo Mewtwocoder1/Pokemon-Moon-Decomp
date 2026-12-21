@@ -50,9 +50,19 @@ struct AnimationGroup {
     void *layout;
 };
 
+struct SceneColor;
+struct SceneColorMethods {
+    void (*destroy)(SceneColor *);
+    void (*release)(SceneColor *);
+};
+struct SceneColor {
+    const SceneColorMethods *methods;
+    Byte index;
+    Byte reserved_005[19];
+};
 struct ColorTable {
-    unsigned header;
-    unsigned colors[4][19];
+    const void *methods;
+    SceneColor *colors[4][19];
 };
 
 struct RenderBuffers {
@@ -83,6 +93,13 @@ extern "C" unsigned cro_target_Battle_poll_03ec78(AnimationState *);
 extern "C" unsigned cro_target_Battle_finish_03eca8(AnimationState *);
 extern "C" unsigned cro_target_Battle_color_043978(const ColorTable *, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_color_0df4dc(const ColorTable *, unsigned, unsigned);
+extern "C" void cro_target_Battle_resetcolor_08b034(SceneColor *);
+extern "C" SceneColor *cro_target_Battle_allocatecolor_000210(unsigned, void *);
+extern "C" SceneColor *cro_target_Battle_initializecolor_0414f8(SceneColor *, unsigned);
+extern "C" void cro_target_Battle_freecolortable_000208(ColorTable *);
+extern "C" const unsigned char cro_address_Battle_043ac4[];
+extern "C" const unsigned char cro_address_Battle_043b34[];
+extern "C" const unsigned char cro_address_Battle_043ba0[];
 extern "C" unsigned cro_target_Battle_selected_0af1a4(void *);
 extern "C" void *cro_target_Battle_ui_000d90(void *);
 extern "C" void *cro_target_Battle_layout_000650(void *, unsigned);
@@ -123,7 +140,7 @@ static __forceinline unsigned read_checked_color(unsigned group, const ColorTabl
         cro_target_Battle_assert_000188(0, 0, 0, 0);
         return 0;
     }
-    return table->colors[group][color];
+    return reinterpret_cast<unsigned>(table->colors[group][color]);
 }
 
 // CRO file offset 0x1105c.
@@ -268,6 +285,75 @@ extern "C" unsigned battle_read_scene_color_at_043970(const void *owner, unsigne
 extern "C" unsigned battle_read_checked_color_at_043978(const ColorTable *table, unsigned group, unsigned color)
 {
     return read_checked_color(group, table, color);
+}
+
+// CRO file offset 0x439d4. Reset each checked color in the table.
+extern "C" void battle_reset_scene_colors(ColorTable *table)
+{
+    unsigned index;
+    for (unsigned group = 0; group < 4; ++group) {
+        SceneColor **const colors = table->colors[static_cast<Byte>(group)];
+        for (index = 0; index < 19; ++index) {
+            const unsigned group_index = static_cast<Byte>(group);
+            const unsigned color = static_cast<Byte>(index);
+            __schedule_barrier();
+            SceneColor *entry;
+            if (cro_target_Battle_check_07f708(group_index) && color < 19) {
+                entry = colors[color];
+            } else {
+                cro_target_Battle_assert_000188(0, 0, 0, 0);
+                entry = 0;
+            }
+            cro_target_Battle_resetcolor_08b034(entry);
+        }
+    }
+}
+
+// CRO file offset 0x43a58. Allocate the four groups of scene colors.
+extern "C" ColorTable *battle_initialize_scene_color_table(ColorTable *table, void *heap)
+{
+    table->methods = cro_address_Battle_043ac4;
+    for (unsigned group = 0; group < 4; ++group) {
+        for (unsigned index = 0; index < 19; ++index) {
+            const unsigned color_index = static_cast<Byte>(index);
+            __schedule_barrier();
+            SceneColor *color = cro_target_Battle_allocatecolor_000210(sizeof(SceneColor), heap);
+            if (color)
+                color = cro_target_Battle_initializecolor_0414f8(color, color_index);
+            table->colors[group][index] = color;
+        }
+    }
+    return table;
+}
+
+static __forceinline void release_scene_colors(ColorTable *table)
+{
+    for (unsigned group = 0; group < 4; ++group) {
+        for (unsigned index = 0; index < 19; ++index) {
+            SceneColor *&entry = table->colors[group][index];
+            SceneColor *const color = entry;
+            if (color) {
+                color->methods->release(color);
+                entry = 0;
+            }
+        }
+    }
+}
+
+// CRO file offset 0x43ac8. Release the scene colors and delete their table.
+extern "C" void battle_delete_scene_color_table(ColorTable *table)
+{
+    table->methods = cro_address_Battle_043b34;
+    release_scene_colors(table);
+    return cro_target_Battle_freecolortable_000208(table);
+}
+
+// CRO file offset 0x43b38. Release the scene colors and return their table.
+extern "C" ColorTable *battle_destroy_scene_color_table(ColorTable *table)
+{
+    table->methods = cro_address_Battle_043ba0;
+    release_scene_colors(table);
+    return table;
 }
 
 // CRO file offset 0xaf198.

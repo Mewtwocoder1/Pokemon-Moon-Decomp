@@ -57,6 +57,22 @@ extern "C" void battle_start_bgm_ducking_at_0dbae4(AudioFade *fade)
     }
 }
 
+// CRO file offset 0x79260. Lower the BGM volume during a voice event.
+extern "C" void battle_duck_bgm_for_voice(AudioFade *fade)
+{
+    if (fade->secondary || fade->ducking)
+        return;
+    const bool active = fade->active != 0;
+    const float volume = active ? 0.0f : 0.75f;
+    __schedule_barrier();
+    if (active)
+        return;
+    cro_target_Battle_volume_001770(volume, 10);
+    fade->interrupted = 1;
+    __schedule_barrier();
+    fade->volume = volume;
+}
+
 // CRO file offset 0xdbb24.
 extern "C" void battle_start_bgm_fade_at_0dbb24(AudioFade *fade)
 {

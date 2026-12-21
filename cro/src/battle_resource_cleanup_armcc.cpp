@@ -551,3 +551,48 @@ extern "C" bool battle_initialize_global_status_at_0aa450()
     }
     return true;
 }
+
+// CRO file offset 0xf6aec. Advance a linear scalar tween.
+extern "C" float *battle_update_linear_scalar_tween(ScalarTween *state)
+{
+    if (state->finished != 1) {
+        ResourceSteps steps = state->steps;
+        ++steps.count;
+        state->steps.count = steps.count;
+        const int elapsed = static_cast<int>(steps.count);
+        if (steps.limit > elapsed) {
+            const float end = static_cast<volatile ScalarTween *>(state)->end;
+            const float start = state->start;
+            const float distance = end - start;
+            state->current = (distance * static_cast<float>(elapsed)) / steps.limit + start;
+        } else {
+            finish_scalar_tween(state);
+        }
+    }
+    return &state->current;
+}
+
+// CRO file offset 0xf6b60. Advance a cosine-eased scalar tween.
+extern "C" float *battle_update_cosine_scalar_tween(ScalarTween *state)
+{
+    if (state->finished != 1) {
+        ResourceSteps steps = state->steps;
+        ++steps.count;
+        state->steps.count = steps.count;
+        if (steps.limit > static_cast<int>(steps.count)) {
+            const float elapsed_float = static_cast<float>(static_cast<int>(steps.count));
+            const float limit_float = static_cast<float>(steps.limit);
+            const float pi = 3.14159265f;
+            const float progress = elapsed_float / limit_float;
+            float angle = pi;
+            angle += progress * pi;
+            const float cosine = cro_target_Battle_cos_000b18(angle * 40.7436637878418f);
+            const float shifted = cosine + 1.0f;
+            const float wave = shifted * 0.5f;
+            state->current = state->start + (state->end - state->start) * wave;
+        } else {
+            finish_scalar_tween(state);
+        }
+    }
+    return &state->current;
+}

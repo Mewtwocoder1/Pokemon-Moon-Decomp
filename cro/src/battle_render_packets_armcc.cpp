@@ -41,3 +41,40 @@ extern "C" void battle_enqueue_frame_packet_at_067f74(
 {
     enqueue_frame_packet(manager, view, listener, duration, value);
 }
+
+struct BattleSlotPacketOwner {
+    unsigned char reserved[565];
+    unsigned char packet_pending;
+};
+
+struct BattleSlotPacketPayload {
+    BattleSlotPacketOwner *owner;
+    unsigned char slot;
+    unsigned char argument;
+    unsigned char reserved[6];
+    void *action;
+};
+
+struct BattleSlotPacket {
+    unsigned reserved[4];
+    BattleSlotPacketPayload *payload;
+};
+
+extern "C" const unsigned char cro_address_Battle_073728[];
+extern "C" BattleSlotPacket *cro_target_Battle_slotpacket_000ed8(
+    void *, const unsigned char *, unsigned, unsigned);
+
+// CRO file offset 0x736e4. Queue a slot packet and mark it pending on the owner.
+extern "C" void battle_enqueue_slot_packet(
+    void *manager, void *, BattleSlotPacketOwner *owner, unsigned char slot, unsigned char argument)
+{
+    const unsigned char packet_argument = argument;
+    __schedule_barrier();
+    BattleSlotPacketPayload *payload = cro_target_Battle_slotpacket_000ed8(
+        manager, cro_address_Battle_073728, sizeof(BattleSlotPacketPayload), 48)->payload;
+    payload->owner = owner;
+    payload->slot = slot;
+    payload->argument = packet_argument;
+    payload->action = 0;
+    owner->packet_pending = 1;
+}

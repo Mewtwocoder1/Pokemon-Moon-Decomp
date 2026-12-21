@@ -64,3 +64,40 @@ extern "C" unsigned short battle_find_marked_type_at_0e03a4(const RingBuffer *ri
             return ring->entries[index].type;
     }
 }
+
+// CRO file offset 0xe02e0. Check the populated history for a matching type and key.
+extern "C" unsigned battle_history_contains_type_and_key(const RingBuffer *ring, unsigned type, unsigned key)
+{
+    int index = ring->head;
+    const int stop = index;
+    for (;;) {
+        index = previous_index(index);
+        if (stop == index)
+            return 0;
+        const unsigned char *slot = reinterpret_cast<const unsigned char *>(ring) + index * 8;
+        const unsigned short entry_type = *reinterpret_cast<const unsigned short *>(slot + 8);
+        if (!entry_type)
+            return 0;
+        if (entry_type == type && *reinterpret_cast<const unsigned *>(slot + 4) == key)
+            return 1;
+    }
+}
+
+// CRO file offset 0xe0344. Count matching type and key entries in the populated history.
+extern "C" unsigned battle_history_count_type_and_key(const RingBuffer *ring, unsigned type, unsigned key)
+{
+    int index = ring->head;
+    const int stop = index;
+    unsigned count = 0;
+    for (;;) {
+        index = previous_index(index);
+        if (stop == index)
+            return count;
+        const unsigned char *slot = reinterpret_cast<const unsigned char *>(ring) + index * 8;
+        const unsigned short entry_type = *reinterpret_cast<const unsigned short *>(slot + 8);
+        if (!entry_type)
+            return count;
+        if (entry_type == type && *reinterpret_cast<const unsigned *>(slot + 4) == key)
+            ++count;
+    }
+}

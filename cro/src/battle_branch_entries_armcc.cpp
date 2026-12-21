@@ -21,7 +21,6 @@ extern "C" unsigned cro_target_Battle_four_02c2b0(unsigned, unsigned, unsigned, 
 extern "C" unsigned cro_target_Battle_four_035418(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_039c50(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_041744(unsigned, unsigned, unsigned, unsigned);
-extern "C" unsigned cro_target_Battle_four_043714(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_04b5f4(unsigned *, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0553f8(unsigned, unsigned, Byte *, unsigned);
 extern "C" unsigned cro_target_Battle_four_06657c(unsigned, unsigned, unsigned, unsigned);
@@ -34,7 +33,6 @@ extern "C" unsigned cro_target_Battle_four_084d04(unsigned, unsigned, unsigned, 
 extern "C" unsigned cro_target_Battle_four_08abac(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0aa618(Byte *, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0aaf8c(Byte *, unsigned, unsigned, unsigned);
-extern "C" unsigned cro_target_Battle_four_0b1fec(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0c1b94(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0db398(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0dc55c(unsigned, Byte *, unsigned, unsigned);
@@ -228,12 +226,6 @@ extern "C" unsigned battle_forward_branch_argument_at_041648(unsigned, unsigned 
     return cro_target_Battle_four_041744(6, second, third, fourth);
 }
 
-// CRO file offset 0x436bc.
-extern "C" unsigned battle_forward_branch_argument_at_0436bc(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_043714(6, second, third, fourth);
-}
-
 // CRO file offset 0x4b598.
 extern "C" unsigned battle_store_entry_word_at_04b598(unsigned *first, unsigned second, unsigned third, unsigned fourth)
 {
@@ -350,12 +342,6 @@ extern "C" unsigned battle_store_entry_mode_at_0aaec8(Byte *first, unsigned seco
 {
     first[14] = second;
     return cro_target_Battle_four_0aaf8c(first, second, third, fourth);
-}
-
-// CRO file offset 0xb1f94.
-extern "C" unsigned battle_forward_branch_argument_at_0b1f94(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_0b1fec(3, second, third, fourth);
 }
 
 // CRO file offset 0xc1ba0.

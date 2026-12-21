@@ -24,14 +24,10 @@ extern "C" unsigned cro_target_Battle_four_05ea50(unsigned, unsigned, unsigned, 
 extern "C" unsigned cro_target_Battle_four_05eda0(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_05f900(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_05feb8(unsigned, unsigned, unsigned, unsigned);
-extern "C" unsigned cro_target_Battle_four_069ff0(unsigned, unsigned, unsigned, unsigned);
-extern "C" unsigned cro_target_Battle_four_06a954(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_06aa20(unsigned, unsigned, unsigned, unsigned);
-extern "C" unsigned cro_target_Battle_four_06bc6c(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0702d8(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_076464(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0774fc(unsigned, unsigned, unsigned, unsigned);
-extern "C" unsigned cro_target_Battle_four_0803bc(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_082258(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_0855a0(unsigned, unsigned, unsigned, unsigned);
 extern "C" unsigned cro_target_Battle_four_086ec8(unsigned, unsigned, unsigned, unsigned);
@@ -445,95 +441,10 @@ extern "C" unsigned battle_continue_case_at_06966c(unsigned first, unsigned seco
     return cro_target_Battle_four_0855a0(value_0, second, third, fourth);
 }
 
-// CRO file offset 0x69fdc.
-extern "C" unsigned battle_forward_case_at_069fdc(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_069ff0(7u, second, third, fourth);
-}
-
-// CRO file offset 0x6a8f0.
-extern "C" unsigned battle_forward_case_at_06a8f0(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(5u, second, third, fourth);
-}
-
-// CRO file offset 0x6a8f8.
-extern "C" unsigned battle_forward_case_at_06a8f8(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(6u, second, third, fourth);
-}
-
-// CRO file offset 0x6a900.
-extern "C" unsigned battle_forward_case_at_06a900(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(3u, second, third, fourth);
-}
-
-// CRO file offset 0x6a908.
-extern "C" unsigned battle_forward_case_at_06a908(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(2u, second, third, fourth);
-}
-
-// CRO file offset 0x6a910.
-extern "C" unsigned battle_forward_case_at_06a910(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(4u, second, third, fourth);
-}
-
-// CRO file offset 0x6a918.
-extern "C" unsigned battle_forward_case_at_06a918(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(7u, second, third, fourth);
-}
-
-// CRO file offset 0x6a920.
-extern "C" unsigned battle_forward_case_at_06a920(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(9u, second, third, fourth);
-}
-
-// CRO file offset 0x6a928.
-extern "C" unsigned battle_forward_case_at_06a928(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(8u, second, third, fourth);
-}
-
-// CRO file offset 0x6a930.
-extern "C" unsigned battle_forward_case_at_06a930(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(10u, second, third, fourth);
-}
-
-// CRO file offset 0x6a938.
-extern "C" unsigned battle_forward_case_at_06a938(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(11u, second, third, fourth);
-}
-
-// CRO file offset 0x6a940.
-extern "C" unsigned battle_forward_case_at_06a940(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(12u, second, third, fourth);
-}
-
-// CRO file offset 0x6a948.
-extern "C" unsigned battle_forward_case_at_06a948(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_06a954(13u, second, third, fourth);
-}
-
 // CRO file offset 0x6ab5c.
 extern "C" unsigned battle_continue_case_at_06ab5c(unsigned first, unsigned second, unsigned third, unsigned fourth)
 {
     return cro_target_Battle_four_06aa20(static_cast<signed char>(first), second, third, fourth);
-}
-
-// CRO file offset 0x6bc88.
-extern "C" unsigned battle_continue_case_at_06bc88(unsigned first, unsigned, unsigned third, unsigned fourth)
-{
-    const unsigned value_0 = cro::field<unsigned>(reinterpret_cast<const void *>(first), 0);
-    return cro_target_Battle_four_06bc6c(first, value_0, third, fourth);
 }
 
 // CRO file offset 0x75b30.
@@ -568,30 +479,6 @@ extern "C" unsigned battle_continue_case_at_07c660(unsigned first, unsigned seco
 {
     const unsigned value_0 = cro::field<Byte>(reinterpret_cast<const void *>(first), 2660);
     return cro_target_Battle_four_05d9a8(value_0, second, third, fourth);
-}
-
-// CRO file offset 0x80384.
-extern "C" unsigned battle_forward_case_at_080384(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_0803bc(0u, second, third, fourth);
-}
-
-// CRO file offset 0x8038c.
-extern "C" unsigned battle_forward_case_at_08038c(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_0803bc(3u, second, third, fourth);
-}
-
-// CRO file offset 0x80394.
-extern "C" unsigned battle_forward_case_at_080394(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_0803bc(2u, second, third, fourth);
-}
-
-// CRO file offset 0x8039c.
-extern "C" unsigned battle_forward_case_at_08039c(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_four_0803bc(1u, second, third, fourth);
 }
 
 // CRO file offset 0x82228.
@@ -1082,22 +969,6 @@ extern "C" unsigned cro_target_Battle_words_0393d4(unsigned result);
 extern "C" unsigned battle_return_one_case_at_0393d0()
 {
     return cro_target_Battle_words_0393d4(1);
-}
-
-// CRO file offset 0x69fec.
-extern "C" unsigned cro_target_Battle_words_069ff0(unsigned code, unsigned second, unsigned third, unsigned fourth);
-
-extern "C" unsigned battle_select_result_code_9_at_069fec(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_words_069ff0(9, second, third, fourth);
-}
-
-// CRO file offset 0x69ff8.
-extern "C" unsigned cro_target_Battle_words_069ffc(unsigned code, unsigned second, unsigned third, unsigned fourth);
-
-extern "C" unsigned battle_select_result_code_5_at_069ff8(unsigned, unsigned second, unsigned third, unsigned fourth)
-{
-    return cro_target_Battle_words_069ffc(5, second, third, fourth);
 }
 
 // CRO file offset 0xc8790.

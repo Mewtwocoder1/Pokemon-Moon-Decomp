@@ -20,3 +20,59 @@ extern "C" void battle_dispatch_event_category_at_086260(unsigned event, unsigne
 {
     cro_target_Battle_four_070800(event, target, 9, 0);
 }
+
+union EventListenerFlags {
+    unsigned word;
+    struct {
+        unsigned short counter;
+        unsigned short state;
+    } fields;
+};
+
+struct EventListenerNode {
+    unsigned reserved_00;
+    EventListenerNode *next;
+    unsigned char reserved_08[16];
+    EventListenerFlags flags;
+};
+
+struct EventListenerList {
+    unsigned reserved_00;
+    EventListenerNode *head;
+    unsigned reserved_08;
+    unsigned depth;
+};
+
+extern "C" EventListenerList cro_address_Battle_0708b4;
+extern "C" EventListenerNode *cro_target_Battle_notifylistener_0dbda4(
+    unsigned, unsigned, unsigned, unsigned, EventListenerNode *);
+
+// CRO file offset 0x70800. Notify listeners and clear traversal counters on the outermost return.
+extern "C" void battle_notify_event_listeners(unsigned event, unsigned target, unsigned category,
+    unsigned options)
+{
+    EventListenerList *list = &cro_address_Battle_0708b4;
+    ++list->depth;
+    __schedule_barrier();
+    EventListenerNode *node = list->head;
+    while (node) {
+        EventListenerNode *next = cro_target_Battle_notifylistener_0dbda4(
+            event, target, category, options, node);
+        if (!next)
+            break;
+        const unsigned active = 1u << 29;
+        const unsigned queued = 1u << 31;
+        unsigned flags = next->flags.word;
+        if ((flags & active) && (flags & queued)) {
+            node = next;
+            node->flags.word = flags & ~queued;
+        } else {
+            node = node->next;
+        }
+    }
+
+    if (--list->depth == 0) {
+        for (EventListenerNode *entry = list->head; entry; entry = entry->next)
+            entry->flags.fields.counter = 0;
+    }
+}

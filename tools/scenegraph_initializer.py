@@ -15,6 +15,18 @@ LAYOUTS = {
                    "i.ariizumi_initialize_inheritance"),
     "inheritance_only": (0x218, ("dag_inheritance_guard", 4), (0x50, 0xfc, 0x1a8),
                          "i.kisekae_initialize_inheritance"),
+    "with_float_4": (0x224, (0, 4, "initial_float"), (0x5c, 0x108, 0x1b4),
+                     "i.battle_initialize_inheritance_float_4"),
+    "with_float_8": (0x224, (0, 4, "initial_float"), (0x5c, 0x108, 0x1b4),
+                     "i.battle_initialize_inheritance_float_8"),
+    "with_float_48": (0x224, (0, 4, "initial_float"), (0x5c, 0x108, 0x1b4),
+                      "i.battle_initialize_inheritance_float_48"),
+    "with_float_72": (0x224, (0, 4, "initial_float"), (0x5c, 0x108, 0x1b4),
+                      "i.battle_initialize_inheritance_float_72"),
+    "with_12_fields": (0x28c, (4, "initial_member", "initial_table", 12),
+                       (0xc4, 0x170, 0x21c), "i.battle_initialize_inheritance_fields"),
+    "with_11_fields": (0x284, (4, "initial_member", "initial_table", 12),
+                       (0xbc, 0x168, 0x214), "i.battle_initialize_inheritance_fields"),
 }
 
 
@@ -148,6 +160,14 @@ def main():
                                 entry["module"], start, variant, veneers)
     if len(code) != size:
         raise ValueError(f"unexpected scenegraph initializer size for {args.function}")
+    # Windows preserve the full initializer address when its surrounding
+    # compiler output differs, keeping the original pool-relative operands.
+    window = entry.get("window")
+    if window:
+        begin, end = (int(offset, 0) for offset in window.split(":"))
+        if begin % 4 or end % 4 or not 0 <= begin < end <= size:
+            raise ValueError(f"invalid initializer window for {args.function}")
+        code = code[begin:end]
     args.output.write_bytes(code)
 
 

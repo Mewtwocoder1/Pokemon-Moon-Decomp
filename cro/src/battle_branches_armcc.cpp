@@ -27,7 +27,6 @@ extern "C" uint32_t cro_target_Battle_words_0004c0(uint32_t, uint32_t, uint32_t,
 extern "C" uint32_t cro_target_Battle_words_001250(uint32_t, uint32_t, uint32_t, uint32_t);
 extern "C" uint32_t cro_target_Battle_words_0014e8(uint32_t, uint32_t, uint32_t, uint32_t);
 extern "C" uint32_t cro_target_Battle_words_091738(uint32_t, uint32_t, uint32_t, uint32_t);
-extern "C" uint32_t cro_target_Battle_words_069ffc(uint32_t, uint32_t, uint32_t, uint32_t);
 extern "C" uint32_t cro_target_Battle_words_000548(uint32_t, uint32_t, uint32_t, uint32_t);
 extern "C" uint32_t cro_target_Battle_words_082bac(uint32_t, uint32_t, uint32_t, uint32_t);
 extern "C" uint32_t cro_target_Battle_words_0843e8(uint32_t, uint32_t, uint32_t, uint32_t);
@@ -637,66 +636,6 @@ extern "C" uint32_t battle_forward_loaded_at_066f60(uint32_t first, uint32_t sec
 extern "C" uint32_t battle_forward_loaded_at_06998c(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
     return cro_target_Battle_words_091738(cro::field<uint32_t>(reinterpret_cast<const void *>(first), 4), second, third, fourth);
-}
-
-// CRO file offset 0x69f94.
-extern "C" uint32_t battle_forward_arguments_at_069f94(uint32_t, uint32_t second, uint32_t third, uint32_t fourth)
-{
-    return cro_target_Battle_words_069ffc(0xau, second, third, fourth);
-}
-
-// CRO file offset 0x69f9c.
-extern "C" uint32_t battle_forward_arguments_at_069f9c(uint32_t, uint32_t second, uint32_t third, uint32_t fourth)
-{
-    return cro_target_Battle_words_069ffc(0xeu, second, third, fourth);
-}
-
-// CRO file offset 0x69fa4.
-extern "C" uint32_t battle_forward_arguments_at_069fa4(uint32_t, uint32_t second, uint32_t third, uint32_t fourth)
-{
-    return cro_target_Battle_words_069ffc(0x1u, second, third, fourth);
-}
-
-// CRO file offset 0x69fac.
-extern "C" uint32_t battle_forward_arguments_at_069fac(uint32_t, uint32_t second, uint32_t third, uint32_t fourth)
-{
-    return cro_target_Battle_words_069ffc(0x0u, second, third, fourth);
-}
-
-// CRO file offset 0x69fb4.
-extern "C" uint32_t battle_forward_arguments_at_069fb4(uint32_t, uint32_t second, uint32_t third, uint32_t fourth)
-{
-    return cro_target_Battle_words_069ffc(0x2u, second, third, fourth);
-}
-
-// CRO file offset 0x69fbc.
-extern "C" uint32_t battle_forward_arguments_at_069fbc(uint32_t, uint32_t second, uint32_t third, uint32_t fourth)
-{
-    return cro_target_Battle_words_069ffc(0x3u, second, third, fourth);
-}
-
-// CRO file offset 0x69fc4.
-extern "C" uint32_t battle_forward_arguments_at_069fc4(uint32_t, uint32_t second, uint32_t third, uint32_t fourth)
-{
-    return cro_target_Battle_words_069ffc(0x4u, second, third, fourth);
-}
-
-// CRO file offset 0x69fcc.
-extern "C" uint32_t battle_forward_arguments_at_069fcc(uint32_t, uint32_t second, uint32_t third, uint32_t fourth)
-{
-    return cro_target_Battle_words_069ffc(0x8u, second, third, fourth);
-}
-
-// CRO file offset 0x69fd4.
-extern "C" uint32_t battle_forward_arguments_at_069fd4(uint32_t, uint32_t second, uint32_t third, uint32_t fourth)
-{
-    return cro_target_Battle_words_069ffc(0x7u, second, third, fourth);
-}
-
-// CRO file offset 0x69fe4.
-extern "C" uint32_t battle_forward_arguments_at_069fe4(uint32_t, uint32_t second, uint32_t third, uint32_t fourth)
-{
-    return cro_target_Battle_words_069ffc(0x9u, second, third, fourth);
 }
 
 // CRO file offset 0x797d0.

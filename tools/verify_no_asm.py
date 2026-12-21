@@ -57,6 +57,13 @@ def verify(args):
         checkout.mkdir()
         copy_sources(project, checkout)
         shutil.copytree(tools_dir, work / "tools", ignore=shutil.ignore_patterns("__pycache__"))
+        if "Battle.cro" in cpp_modules:
+            # Battle also uses ARMCC 4.1 build 561. Its executable is a Make
+            # prerequisite, so keep the path relative even in a checkout with spaces.
+            secondary = work / ".tools" / "armcc" / "4.1" / "b561"
+            secondary.parent.mkdir(parents=True, exist_ok=True)
+            compiler = Path(os.environ.get("ARMCC_B561_ROOT", args.armcc_root.parent / "b561"))
+            secondary.symlink_to(compiler.resolve(), target_is_directory=True)
         images = work / "build"
         command = [
             args.make, "--no-print-directory", "-C", str(checkout), "all",
@@ -66,7 +73,7 @@ def verify(args):
             f"PYTHON={sys.executable}",
         ]
         environment = {key: value for key, value in os.environ.items()
-                       if key not in {"MAKEFLAGS", "MFLAGS", "MAKEOVERRIDES"}}
+                       if key not in {"MAKEFLAGS", "MFLAGS", "MAKEOVERRIDES", "ARMCC_B561_ROOT"}}
         subprocess.run(command, env=environment, check=True)
 
         actual = {path.name: path for path in images.glob("*.cro")}

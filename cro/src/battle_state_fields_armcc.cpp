@@ -90,3 +90,109 @@ extern "C" void battle_copy_position_at_03e3cc(Byte *state, const unsigned *posi
     __schedule_barrier();
     state[56] = 1;
 }
+
+struct SceneScaleFactors {
+    float reserved;
+    float multiplier;
+    float adjustment;
+};
+
+struct SceneScaleOwner {
+    Byte reserved_000[160];
+    const SceneFloatState *child;
+    Byte reserved_0a4[55];
+    Byte mode;
+    Byte reserved_0dc[36];
+    const SceneScaleFactors *factors;
+    Byte preset;
+};
+
+static __forceinline float scene_preset_scale(Byte preset)
+{
+    if (preset == 0)
+        return 0.65f;
+    if (preset != 2)
+        return 1.1f;
+    return 1.4f;
+}
+
+extern "C" float cro_target_Battle_childscale_073a4c(const SceneScaleOwner *);
+
+// CRO file offset 0x739f0. Use the preset scale or read the current child scale.
+extern "C" float battle_read_scene_scale(const SceneScaleOwner *state)
+{
+    if (state->mode == 1)
+        return scene_preset_scale(state->preset);
+    const SceneScaleFactors *factors = state->factors;
+    if (factors->adjustment == 0.0f)
+        return cro_target_Battle_childscale_073a4c(state);
+    const SceneFloatState *child = state->child;
+    const float multiplier = factors->multiplier;
+    __schedule_barrier();
+    return child->value * multiplier;
+}
+
+// CRO file offset 0x73a6c. Blend the scale halfway toward one and apply the adjustment.
+extern "C" float battle_read_blended_scene_scale(const SceneScaleOwner *state)
+{
+    float base = state->child->value;
+    if (state->mode == 1)
+        base = scene_preset_scale(state->preset);
+    const SceneScaleFactors *factors = state->factors;
+    const float difference = base - 1.0f;
+    const float adjustment = factors->adjustment;
+    __schedule_barrier();
+    float scale = 1.0f + difference * 0.5f;
+    if (adjustment != 0.0f)
+        scale = adjustment * scale;
+    return scale;
+}
+
+struct ScenePendingSlot;
+struct ScenePendingSlotMethods {
+    unsigned reserved[65];
+    void (*finish)(ScenePendingSlot *, unsigned);
+};
+
+struct ScenePendingSlot {
+    const ScenePendingSlotMethods *methods;
+    Byte reserved_004[688];
+    const void *resource;
+    Byte reserved_2b8[107];
+    Byte needs_refresh;
+};
+
+struct ScenePendingSlotView {
+    Byte reserved[256];
+    ScenePendingSlot *slot;
+};
+
+struct ScenePendingSlotState {
+    Byte reserved[756];
+    Byte pending;
+    unsigned index;
+};
+
+extern "C" void cro_target_Battle_prepareslot_0016e0(ScenePendingSlot *);
+extern "C" void cro_target_Battle_refreshslot_0016e8(ScenePendingSlot *);
+
+// CRO file offset 0x73b48. Refresh and finalize the pending slot.
+extern "C" void battle_finish_pending_scene_slot(ScenePendingSlotState *state)
+{
+    if (!state->pending)
+        return;
+
+    Byte *base = reinterpret_cast<Byte *>(state);
+    const ScenePendingSlotView *entry = reinterpret_cast<const ScenePendingSlotView *>(
+        base + state->index * sizeof(ScenePendingSlot *));
+    ScenePendingSlot *slot = entry->slot;
+    const volatile ScenePendingSlot *pending_slot = slot;
+    if (pending_slot->resource) {
+        if (pending_slot->needs_refresh) {
+            cro_target_Battle_prepareslot_0016e0(slot);
+            cro_target_Battle_refreshslot_0016e8(slot);
+        }
+    }
+    slot->methods->finish(slot, 4);
+    state->pending = 0;
+}

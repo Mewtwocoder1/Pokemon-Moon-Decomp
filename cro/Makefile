@@ -24,6 +24,11 @@ CONTROL_ONLY_MODULES := AnaiTest ArakiTest CharaViewer DebugBattle DebugItemMake
                     MutoTest NakahiroTest ObataTest PeteTest PokeIconView PokeViewer RoTest \
                     SimpleAppTest SoundTest TakedaTest UIUnitTest
 CPP_ONLY_MODULES := $(CONTROL_ONLY_MODULES) AriizumiTest
+BATTLE_LAYOUT := battle_code_layout.tsv
+BATTLE_LAYOUT_COMPLETE := $(shell awk -F '\t' 'NR > 1 && $$3 == "-" { missing = 1 } END { if (NR > 1 && !missing) print "yes" }' "$(BATTLE_LAYOUT)")
+ifeq ($(BATTLE_LAYOUT_COMPLETE),yes)
+CPP_ONLY_MODULES += Battle
+endif
 ASSEMBLY_MODULES := $(basename $(notdir $(wildcard asm/*.S)))
 MODULES := $(sort $(ASSEMBLY_MODULES) $(CPP_ONLY_MODULES))
 IMAGES := $(MODULES:%=$(BUILD_DIR)/%.cro)
@@ -45,6 +50,8 @@ define register_cpp
 CPP_BODIES += $(strip $(4))
 $(BUILD_DIR)/$(if $(5),$(5),$(1).o): $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4)))
 $(BUILD_DIR)/cpp/$(2).o: private CRO_CPP_COMPILER := $(3)
+$(BUILD_DIR)/cpp/$(2).o: $(BUILD_DIR)/cpp/$(2).compiler
+$(BUILD_DIR)/cpp/$(2).compiler: private CRO_CPP_COMPILER := $(3)
 $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): $(BUILD_DIR)/cpp/$(2).o
 $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): private CRO_CPP_SECTION_PREFIX := $(if $(filter armcc,$(3)),i.,.text.)
 endef
@@ -79,6 +86,32 @@ include cpp_branch_providers.mk
 include cpp_literal_providers.mk
 include cpp_shared_literal_providers.mk
 include cpp_scenegraph_providers.mk
+
+CPP_BRANCH_SITE_DIR := $(BUILD_DIR)/cpp/sites/branch
+CPP_LITERAL_SITE_DIR := $(BUILD_DIR)/cpp/sites/literal
+CPP_SHARED_LITERAL_SITE_DIR := $(BUILD_DIR)/cpp/sites/shared_literal
+
+-include $(CPP_BRANCH_SITE_DIR)/index.mk
+-include $(CPP_LITERAL_SITE_DIR)/index.mk
+-include $(CPP_SHARED_LITERAL_SITE_DIR)/index.mk
+
+$(CPP_BRANCH_SITE_DIR)/index.mk: cpp_branch_sites.tsv $(CRO_TOOLS)/cpp_site_shards.py Makefile
+	$(PYTHON) $(CRO_TOOLS)/cpp_site_shards.py "$<" "$@"
+
+$(CPP_LITERAL_SITE_DIR)/index.mk: cpp_literal_sites.tsv $(CRO_TOOLS)/cpp_site_shards.py Makefile
+	$(PYTHON) $(CRO_TOOLS)/cpp_site_shards.py "$<" "$@"
+
+$(CPP_SHARED_LITERAL_SITE_DIR)/index.mk: cpp_shared_literal_sites.tsv $(CRO_TOOLS)/cpp_site_shards.py Makefile
+	$(PYTHON) $(CRO_TOOLS)/cpp_site_shards.py "$<" "$@"
+
+$(CPP_BRANCH_SITE_DIR)/%.tsv:
+	$(PYTHON) $(CRO_TOOLS)/cpp_site_shards.py cpp_branch_sites.tsv "$(CPP_BRANCH_SITE_DIR)/index.mk" --function "$*"
+
+$(CPP_LITERAL_SITE_DIR)/%.tsv:
+	$(PYTHON) $(CRO_TOOLS)/cpp_site_shards.py cpp_literal_sites.tsv "$(CPP_LITERAL_SITE_DIR)/index.mk" --function "$*"
+
+$(CPP_SHARED_LITERAL_SITE_DIR)/%.tsv:
+	$(PYTHON) $(CRO_TOOLS)/cpp_site_shards.py cpp_shared_literal_sites.tsv "$(CPP_SHARED_LITERAL_SITE_DIR)/index.mk" --function "$*"
 
 CPP_MANIFESTS := cpp_providers.mk cpp_branch_providers.mk cpp_literal_providers.mk cpp_shared_literal_providers.mk cpp_scenegraph_providers.mk
 CPP_LEAF_BODIES := $(filter-out $(CPP_LOADER_BODIES) $(CPP_BRANCH_BODIES) $(CPP_LITERAL_BODIES) $(CPP_SHARED_LITERAL_BODIES) $(CPP_SCENEGRAPH_BODIES),$(CPP_BODIES))
@@ -139,8 +172,16 @@ BATTLE_RECORD_BINS := $(BATTLE_RECORD_SECTIONS:%=$(BUILD_DIR)/cpp/%.bin)
 $(BUILD_DIR)/Battle.cro: $(BUILD_DIR)/Battle.code.bin $(BATTLE_RECORD_BINS) $(CRO_TOOLS)/battle_pack.py $(CRO_TOOLS)/cro_metadata.py
 	$(PYTHON) $(CRO_TOOLS)/battle_pack.py "$(BUILD_DIR)/Battle.code.bin" $(foreach file,$(BATTLE_RECORD_BINS),"$(file)") "$@"
 
+ifeq ($(BATTLE_LAYOUT_COMPLETE),yes)
+BATTLE_EXECUTABLE_PROVIDERS := $(sort $(shell awk -F '\t' 'NR > 1 { print $$3 }' "$(BATTLE_LAYOUT)"))
+BATTLE_EXECUTABLE_BINS := $(BATTLE_EXECUTABLE_PROVIDERS:%=$(BUILD_DIR)/cpp/%.bin)
+
+$(BUILD_DIR)/Battle.code.bin: $(BATTLE_LAYOUT) $(BATTLE_EXECUTABLE_BINS) $(CRO_TOOLS)/battle_code_layout.py $(CRO_TOOLS)/battle_pack.py
+	$(PYTHON) $(CRO_TOOLS)/battle_code_layout.py pack "$(BATTLE_LAYOUT)" "$(BUILD_DIR)/cpp" "$@"
+else
 $(BUILD_DIR)/Battle.code.bin: $(BUILD_DIR)/Battle.elf
 	"$(ARM_PREFIX)objcopy" -O binary --only-section=.cro "$<" "$@"
+endif
 
 $(BUILD_DIR)/%.cro: $(BUILD_DIR)/%.elf
 	"$(ARM_PREFIX)objcopy" -O binary --only-section=.cro "$<" "$@"
@@ -181,26 +222,67 @@ $(BUILD_DIR)/cpp/cro_import_veneer.bin: $(BUILD_DIR)/cpp/import_veneer.elf $(CRO
 $(CPP_LOADER_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_loader.py
 	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@"
 
-$(CPP_BRANCH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_loader.py cpp_branch_sites.tsv
+$(CPP_BRANCH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_loader.py $(CPP_BRANCH_SITE_DIR)/%.tsv
 	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter-out $(CRO_LEGACY_NOOP),$(filter %.o,$^))" "$@" \
-	    --branch-sites cpp_branch_sites.tsv --section-prefix "$(CRO_CPP_SECTION_PREFIX)" \
+	    --branch-sites "$(CPP_BRANCH_SITE_DIR)/$*.tsv" --section-prefix "$(CRO_CPP_SECTION_PREFIX)" \
 	    $(if $(CRO_LEGACY_NOOP),--legacy-noop "$(CRO_LEGACY_NOOP)")
 
 $(CPP_FALLTHROUGH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): private CRO_LEGACY_NOOP := $(BUILD_DIR)/cpp/control_legacy_noop.o
 $(CPP_FALLTHROUGH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/control_legacy_noop.o
 
-$(CPP_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_loader.py cpp_literal_sites.tsv
-	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@" \
-	    --loader-sites cpp_literal_sites.tsv --section-prefix "$(CRO_CPP_SECTION_PREFIX)"
+$(CPP_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_loader.py $(CPP_LITERAL_SITE_DIR)/%.tsv
+	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter-out $(CRO_LEGACY_NOOP),$(filter %.o,$^))" "$@" \
+	    --loader-sites "$(CPP_LITERAL_SITE_DIR)/$*.tsv" --section-prefix "$(CRO_CPP_SECTION_PREFIX)" \
+	    $(if $(CRO_LEGACY_NOOP),--legacy-noop "$(CRO_LEGACY_NOOP)")
 
-$(CPP_SHARED_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_shared_literals.py $(CRO_TOOLS)/cpp_loader.py cpp_shared_literal_sites.tsv
+$(CPP_SHARED_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_shared_literals.py $(CRO_TOOLS)/cpp_loader.py $(CPP_SHARED_LITERAL_SITE_DIR)/%.tsv
 	$(PYTHON) $(CRO_TOOLS)/cpp_shared_literals.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@" \
-	    --sites cpp_shared_literal_sites.tsv --section-prefix "$(CRO_CPP_SECTION_PREFIX)"
+	    --sites "$(CPP_SHARED_LITERAL_SITE_DIR)/$*.tsv" --section-prefix "$(CRO_CPP_SECTION_PREFIX)"
 
 $(CPP_SCENEGRAPH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/scenegraph_initializer.py $(CRO_TOOLS)/cpp_loader.py cpp_scenegraph_sites.tsv
 	$(PYTHON) $(CRO_TOOLS)/scenegraph_initializer.py "$(ARM_PREFIX)" "$*" "$(filter %.o,$^)" cpp_scenegraph_sites.tsv "$@"
 
-$(BUILD_DIR)/cpp/%.o: src/%.cpp $(wildcard src/*.hpp) Makefile $(CPP_MANIFESTS) | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/battle_local_records_ordered_armcc.o: src/battle_local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_ordered_armcc.o: src/battle_queued_events_armcc.cpp
+
+$(BUILD_DIR)/cpp/battle_action_effect_commands_captured_armcc.o: src/battle_action_effect_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_captured_armcc.o: src/battle_local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_captured_armcc.o: src/battle_queued_events_armcc.cpp
+
+$(BUILD_DIR)/cpp/battle_action_effect_commands_staged_armcc.o: src/battle_action_effect_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_staged_armcc.o: src/battle_local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_staged_armcc.o: src/battle_queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_action_effect_commands_sequenced_armcc.o: src/battle_action_effect_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_sequenced_armcc.o: src/battle_local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_sequenced_armcc.o: src/battle_queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_state_forward_sequenced_armcc.o: src/battle_state_forward_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_flow_armcc.o: src/battle_local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_flow_armcc.o: src/battle_queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_scene_camera_workers_flow_armcc.o: src/battle_scene_camera_workers_armcc.cpp
+$(BUILD_DIR)/cpp/battle_skill_selection_frames_flow_armcc.o: src/battle_skill_selection_frames_armcc.cpp
+$(BUILD_DIR)/cpp/battle_action_effect_commands_qualified_armcc.o: src/battle_action_effect_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_qualified_armcc.o: src/battle_local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_qualified_armcc.o: src/battle_queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_scene_camera_workers_qualified_armcc.o: src/battle_scene_camera_workers_armcc.cpp
+$(BUILD_DIR)/cpp/battle_skill_selection_frames_qualified_armcc.o: src/battle_skill_selection_frames_armcc.cpp
+
+$(BUILD_DIR)/cpp/battle_camera_float_refine_armcc.o: src/battle_camera_update_armcc.cpp
+$(BUILD_DIR)/cpp/battle_choice_setup_stack_refine_armcc.o: src/battle_queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_entry_confirmation_frame_refine_armcc.o: src/battle_entry_confirmation_scratch_refine_armcc.cpp
+$(BUILD_DIR)/cpp/battle_frustum_stack_refine_armcc.o: src/battle_numerics_armcc.cpp
+$(BUILD_DIR)/cpp/battle_presentation_matrix_refine_armcc.o: src/battle_presentation_dispatch_armcc.cpp
+
+$(BUILD_DIR)/cpp/battle_presentation_manager_scratch_armcc.o: src/battle_presentation_dispatch_armcc.cpp
+$(BUILD_DIR)/cpp/battle_frustum_box_scratch_armcc.o: src/battle_numerics_armcc.cpp
+
+# Provider manifests can add placements without changing the compiler of
+# existing source units. Preserve the stamp timestamp when its value agrees.
+$(BUILD_DIR)/cpp/%.compiler: $(CPP_MANIFESTS) Makefile | $(BUILD_DIR)/cpp
+	@if ! printf '%s\n' "$(CRO_CPP_COMPILER)" | cmp -s - "$@"; then \
+	    printf '%s\n' "$(CRO_CPP_COMPILER)" > "$@"; \
+	fi
+
+$(BUILD_DIR)/cpp/%.o: src/%.cpp $(wildcard src/*.hpp) Makefile | $(BUILD_DIR)/cpp
 	$(if $(filter armcc,$(CRO_CPP_COMPILER)),\
 	    "$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(CRO_ARMCC_CXX_FLAGS) -I"$(ARMCC_ROOT)/include",\
 	    "$(ARM_PREFIX)g++" $(CRO_CXX_FLAGS)) -c "$<" -o "$@"

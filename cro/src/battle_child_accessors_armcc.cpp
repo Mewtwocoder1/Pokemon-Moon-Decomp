@@ -3,6 +3,19 @@ typedef unsigned char Byte;
 extern "C" void cro_target_Battle_four_000188(unsigned, unsigned, unsigned, unsigned);
 extern "C" void cro_target_Battle_three_0001b8(unsigned, unsigned, unsigned);
 
+struct BattleChildModeOwner {
+    unsigned reserved;
+    const Byte *child;
+};
+
+extern "C" unsigned cro_target_Battle_readchildmode_0855a0(const Byte *);
+
+// CRO file offset 0x85590. Resolve the owner's child before reading its mode.
+extern "C" unsigned battle_get_child_mode(const BattleChildModeOwner *owner)
+{
+    return cro_target_Battle_readchildmode_0855a0(owner->child);
+}
+
 // CRO file offset 0x855a0.
 extern "C" unsigned battle_read_child_byte_at_0855a0(const Byte *state)
 {
