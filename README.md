@@ -4,7 +4,13 @@ This project reconstructs the Nintendo 3DS game Pokémon Moon (title ID `0004000
 
 The current build reproduces all **5,713,920 bytes** of `dump/content0.game/exefs/.code` from assembly, C, and C++. The ongoing work is to translate the assembly into readable C and C++ while preserving the exact bytes produced by the matching build.
 
-## Translation progress
+## RomFS overlays
+
+[Battle.cro](cro/src/Battle/README.md) builds from C++ and metadata with **100% byte coverage**. All 1,273,856 bytes, 1,535 switch destinations and 10,967 patch records match the base game. Some routines combine multiple compiler-generated ranges. The [Battle source tree](cro/src/Battle/) groups providers by subsystem and preserves original offsets in the [symbol map](cro/src/Battle/SYMBOL_MAP.md).
+
+Run `make -C cro verify-Battle` for the image and switch checks or `CRO_VERIFY_JOBS=8 make -C cro verify-cpp-only` for a clean isolated build of all 30 assembly-free overlays. See [RomFS overlays](cro/README.md) for compiler profiles and the full 115-module inventory.
+
+## ExeFS translation progress
 
 | Function status | Count | Share of estimated functions |
 | --- | ---: | ---: |
@@ -32,6 +38,7 @@ make -j4 verify verify-assembly non-matching
 | --- | --- |
 | `asm/` | ARM and Thumb assembly, matching fallbacks, and initialized-data providers |
 | `src/`, `include/` | C and C++ source, comparison drafts, and headers |
+| [`cro/`](cro/README.md) | RomFS overlay sources, placement manifests and verifiers |
 | `config/` | Ordered text and data slice manifests |
 | `tools/` | Function census and export lookup tools |
 | `docs/` | Build instructions, research notes, and field audit |

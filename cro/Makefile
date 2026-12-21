@@ -81,6 +81,26 @@ CPP_SCENEGRAPH_BODIES += $(strip $(4))
 $(call register_cpp,$(1),$(2),$(3),$(4))
 endef
 
+# The source must precede the compiler stamp and any included .cpp files
+# in the prerequisites so that $< selects the translation unit.
+# Keep provider IDs stable while grouping Battle sources by subsystem.
+BATTLE_SOURCES := $(filter-out src/Battle/core/battle.cpp,$(wildcard src/Battle/*/*.cpp))
+BATTLE_OBJECTS := $(patsubst %.cpp,$(BUILD_DIR)/cpp/battle_%.o,$(notdir $(BATTLE_SOURCES)))
+BATTLE_HEADERS := $(wildcard src/Battle/*/*.hpp)
+vpath %.cpp $(sort $(dir $(BATTLE_SOURCES)))
+
+define compile_cpp
+	$(if $(filter armcc,$(CRO_CPP_COMPILER)),\
+	    "$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(CRO_ARMCC_CXX_FLAGS) -I"$(ARMCC_ROOT)/include",\
+	    "$(ARM_PREFIX)g++" $(CRO_CXX_FLAGS)) -c "$<" -o "$@"
+endef
+
+$(BATTLE_OBJECTS): $(BUILD_DIR)/cpp/battle_%.o: %.cpp $(wildcard src/*.hpp) $(BATTLE_HEADERS) Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/battle.o: src/Battle/core/battle.cpp $(wildcard src/*.hpp) Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
 include cpp_providers.mk
 include cpp_branch_providers.mk
 include cpp_literal_providers.mk
@@ -242,38 +262,38 @@ $(CPP_SHARED_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $
 $(CPP_SCENEGRAPH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/scenegraph_initializer.py $(CRO_TOOLS)/cpp_loader.py cpp_scenegraph_sites.tsv
 	$(PYTHON) $(CRO_TOOLS)/scenegraph_initializer.py "$(ARM_PREFIX)" "$*" "$(filter %.o,$^)" cpp_scenegraph_sites.tsv "$@"
 
-$(BUILD_DIR)/cpp/battle_local_records_ordered_armcc.o: src/battle_local_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_queued_events_ordered_armcc.o: src/battle_queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_ordered_armcc.o: src/Battle/records/local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_ordered_armcc.o: src/Battle/moves/queued_events_armcc.cpp
 
-$(BUILD_DIR)/cpp/battle_action_effect_commands_captured_armcc.o: src/battle_action_effect_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_local_records_captured_armcc.o: src/battle_local_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_queued_events_captured_armcc.o: src/battle_queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_action_effect_commands_captured_armcc.o: src/Battle/commands/action_effect_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_captured_armcc.o: src/Battle/records/local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_captured_armcc.o: src/Battle/moves/queued_events_armcc.cpp
 
-$(BUILD_DIR)/cpp/battle_action_effect_commands_staged_armcc.o: src/battle_action_effect_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_local_records_staged_armcc.o: src/battle_local_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_queued_events_staged_armcc.o: src/battle_queued_events_armcc.cpp
-$(BUILD_DIR)/cpp/battle_action_effect_commands_sequenced_armcc.o: src/battle_action_effect_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_local_records_sequenced_armcc.o: src/battle_local_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_queued_events_sequenced_armcc.o: src/battle_queued_events_armcc.cpp
-$(BUILD_DIR)/cpp/battle_state_forward_sequenced_armcc.o: src/battle_state_forward_armcc.cpp
-$(BUILD_DIR)/cpp/battle_local_records_flow_armcc.o: src/battle_local_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_queued_events_flow_armcc.o: src/battle_queued_events_armcc.cpp
-$(BUILD_DIR)/cpp/battle_scene_camera_workers_flow_armcc.o: src/battle_scene_camera_workers_armcc.cpp
-$(BUILD_DIR)/cpp/battle_skill_selection_frames_flow_armcc.o: src/battle_skill_selection_frames_armcc.cpp
-$(BUILD_DIR)/cpp/battle_action_effect_commands_qualified_armcc.o: src/battle_action_effect_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_local_records_qualified_armcc.o: src/battle_local_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_queued_events_qualified_armcc.o: src/battle_queued_events_armcc.cpp
-$(BUILD_DIR)/cpp/battle_scene_camera_workers_qualified_armcc.o: src/battle_scene_camera_workers_armcc.cpp
-$(BUILD_DIR)/cpp/battle_skill_selection_frames_qualified_armcc.o: src/battle_skill_selection_frames_armcc.cpp
+$(BUILD_DIR)/cpp/battle_action_effect_commands_staged_armcc.o: src/Battle/commands/action_effect_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_staged_armcc.o: src/Battle/records/local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_staged_armcc.o: src/Battle/moves/queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_action_effect_commands_sequenced_armcc.o: src/Battle/commands/action_effect_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_sequenced_armcc.o: src/Battle/records/local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_sequenced_armcc.o: src/Battle/moves/queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_state_forward_sequenced_armcc.o: src/Battle/core/state_forward_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_flow_armcc.o: src/Battle/records/local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_flow_armcc.o: src/Battle/moves/queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_scene_camera_workers_flow_armcc.o: src/Battle/camera/scene_camera_workers_armcc.cpp
+$(BUILD_DIR)/cpp/battle_skill_selection_frames_flow_armcc.o: src/Battle/interface/skill_selection_frames_armcc.cpp
+$(BUILD_DIR)/cpp/battle_action_effect_commands_qualified_armcc.o: src/Battle/commands/action_effect_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_local_records_qualified_armcc.o: src/Battle/records/local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_queued_events_qualified_armcc.o: src/Battle/moves/queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_scene_camera_workers_qualified_armcc.o: src/Battle/camera/scene_camera_workers_armcc.cpp
+$(BUILD_DIR)/cpp/battle_skill_selection_frames_qualified_armcc.o: src/Battle/interface/skill_selection_frames_armcc.cpp
 
-$(BUILD_DIR)/cpp/battle_camera_float_refine_armcc.o: src/battle_camera_update_armcc.cpp
-$(BUILD_DIR)/cpp/battle_choice_setup_stack_refine_armcc.o: src/battle_queued_events_armcc.cpp
-$(BUILD_DIR)/cpp/battle_entry_confirmation_frame_refine_armcc.o: src/battle_entry_confirmation_scratch_refine_armcc.cpp
-$(BUILD_DIR)/cpp/battle_frustum_stack_refine_armcc.o: src/battle_numerics_armcc.cpp
-$(BUILD_DIR)/cpp/battle_presentation_matrix_refine_armcc.o: src/battle_presentation_dispatch_armcc.cpp
+$(BUILD_DIR)/cpp/battle_camera_float_refine_armcc.o: src/Battle/camera/camera_update_armcc.cpp
+$(BUILD_DIR)/cpp/battle_choice_setup_stack_refine_armcc.o: src/Battle/moves/queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_entry_confirmation_frame_refine_armcc.o: src/Battle/commands/entry_confirmation_scratch_refine_armcc.cpp
+$(BUILD_DIR)/cpp/battle_frustum_stack_refine_armcc.o: src/Battle/math/numerics_armcc.cpp
+$(BUILD_DIR)/cpp/battle_presentation_matrix_refine_armcc.o: src/Battle/presentation/presentation_dispatch_armcc.cpp
 
-$(BUILD_DIR)/cpp/battle_presentation_manager_scratch_armcc.o: src/battle_presentation_dispatch_armcc.cpp
-$(BUILD_DIR)/cpp/battle_frustum_box_scratch_armcc.o: src/battle_numerics_armcc.cpp
+$(BUILD_DIR)/cpp/battle_presentation_manager_scratch_armcc.o: src/Battle/presentation/presentation_dispatch_armcc.cpp
+$(BUILD_DIR)/cpp/battle_frustum_box_scratch_armcc.o: src/Battle/math/numerics_armcc.cpp
 
 # Provider manifests can add placements without changing the compiler of
 # existing source units. Preserve the stamp timestamp when its value agrees.
@@ -283,9 +303,7 @@ $(BUILD_DIR)/cpp/%.compiler: $(CPP_MANIFESTS) Makefile | $(BUILD_DIR)/cpp
 	fi
 
 $(BUILD_DIR)/cpp/%.o: src/%.cpp $(wildcard src/*.hpp) Makefile | $(BUILD_DIR)/cpp
-	$(if $(filter armcc,$(CRO_CPP_COMPILER)),\
-	    "$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(CRO_ARMCC_CXX_FLAGS) -I"$(ARMCC_ROOT)/include",\
-	    "$(ARM_PREFIX)g++" $(CRO_CXX_FLAGS)) -c "$<" -o "$@"
+	$(compile_cpp)
 
 $(BUILD_DIR) $(BUILD_DIR)/assembly $(BUILD_DIR)/cpp:
 	mkdir -p "$@"

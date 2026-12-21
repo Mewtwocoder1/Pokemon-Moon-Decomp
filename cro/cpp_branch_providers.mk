@@ -104610,7 +104610,7 @@ $(eval $(call register_cpp_branch,Battle,battle_scene_resource_lifecycle_armcc,a
 $(eval $(call register_cpp_branch,Battle,battle_scene_dispatch_callbacks_armcc,armcc, \
     battle_case_order_poll_scene_transition_sequence_at_0e0e44))
 
-$(BUILD_DIR)/cpp/battle_actor_panel_scratch_armcc.o: src/battle_scene_panel_armcc.cpp
+$(BUILD_DIR)/cpp/battle_actor_panel_scratch_armcc.o: src/Battle/presentation/scene_panel_armcc.cpp
 
 $(eval $(call register_cpp_branch,Battle,battle_action_camera_notices_armcc,armcc, \
     battle_camera_resource_anchor_at_0020f8 \
@@ -106756,7 +106756,7 @@ $(eval $(call register_cpp_branch,Battle,battle_controller_slot_finalize_armcc,a
 $(eval $(call register_cpp_branch,Battle,battle_action_effect_commands_qualified_armcc,armcc, \
     battle_volatile_fields_background_plane_animate_at_0c9f5c))
 
-$(BUILD_DIR)/cpp/battle_damage_result_homes_armcc.o: src/battle_damage_resolution_armcc.cpp
+$(BUILD_DIR)/cpp/battle_damage_result_homes_armcc.o: src/Battle/damage/damage_resolution_armcc.cpp
 
 $(eval $(call register_cpp_branch,Battle,battle_vfp_live_call_windows_armcc,armcc, \
     battle_vfp_call_window_at_04b72c_0_fields_at_002250 \
@@ -107202,7 +107202,7 @@ $(eval $(call register_cpp_branch,Battle,battle_move_queries_armcc,armcc, \
     battle_dispatch_registered_event_at_0dbf5c \
     battle_dispatch_registered_event_at_0dbf68))
 
-$(BUILD_DIR)/cpp/battle_camera_rotation_live_armcc.o: src/battle_camera_update_armcc.cpp
+$(BUILD_DIR)/cpp/battle_camera_rotation_live_armcc.o: src/Battle/camera/camera_update_armcc.cpp
 
 $(eval $(call register_cpp_branch,Battle,battle_record_initialization_windows_armcc,armcc, \
     battle_record_fields_at_00419c_0_fields_staged_at_0041a4 \
@@ -107567,7 +107567,7 @@ $(eval $(call register_cpp_branch,Battle,battle_camera_placement_table_armcc,arm
     battle_lookup_camera_placement_vector_assignment_at_09fe6c \
     battle_lookup_camera_placement_vector_assignment_at_0b260c))
 
-$(BUILD_DIR)/cpp/battle_camera_placement_table_armcc.o: src/battle_scene_geometry_armcc.cpp
+$(BUILD_DIR)/cpp/battle_camera_placement_table_armcc.o: src/Battle/presentation/scene_geometry_armcc.cpp
 
 $(eval $(call register_cpp_branch,Battle,battle_generalized_check_continuations_armcc,armcc, \
     battle_resume_general_condition_at_00215c_fall_first_at_00215c \
@@ -110170,43 +110170,43 @@ $(eval $(call register_cpp_branch,Battle,battle_switch_tables_armcc,armcc, \
     battle_switch_table_word_at_083ae0 \
     battle_switch_table_word_at_083ae4))
 
-$(BUILD_DIR)/cpp/battle_camera_quaternion_helpers_armcc.o: src/battle_camera_rotation_live_armcc.cpp src/battle_camera_update_armcc.cpp
-$(BUILD_DIR)/cpp/battle_move_choice_animation_ids_armcc.o: src/battle_move_choice_layout_requests_armcc.cpp
-$(BUILD_DIR)/cpp/battle_skill_view_draw_frame_armcc.o: src/battle_skill_view_draw_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_action_camera_notices_armcc.o: src/battle_action_camera_notices_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_action_effect_commands_armcc.o: src/battle_action_effect_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_actor_model_commands_armcc.o: src/battle_actor_model_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_actor_script_commands_armcc.o: src/battle_actor_script_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_controller_phases_armcc.o: src/battle_controller_phases_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_controller_teardown_armcc.o: src/battle_controller_teardown_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_controller_updates_armcc.o: src/battle_controller_updates_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_damage_dispatch_armcc.o: src/battle_damage_dispatch_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_damage_resolution_armcc.o: src/battle_damage_resolution_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_geometry_bounds_armcc.o: src/battle_geometry_bounds_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_guarded_queries_armcc.o: src/battle_guarded_queries_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_item_effects_armcc.o: src/battle_item_effects_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_local_records_armcc.o: src/battle_local_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_message_widget_armcc.o: src/battle_message_widget_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_move_effect_resolution_armcc.o: src/battle_move_effect_resolution_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_move_queries_armcc.o: src/battle_move_queries_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_notification_presentation_armcc.o: src/battle_notification_presentation_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_participant_effects_armcc.o: src/battle_participant_effects_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_participant_views_armcc.o: src/battle_participant_views_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_queued_events_armcc.o: src/battle_queued_events_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_resource_pair_armcc.o: src/battle_resource_pair_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_responder_view_armcc.o: src/battle_responder_view_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_scene_actions_armcc.o: src/battle_scene_actions_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_scene_actor_callbacks_armcc.o: src/battle_scene_actor_callbacks_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_scene_camera_workers_armcc.o: src/battle_scene_camera_workers_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_scene_handoffs_armcc.o: src/battle_scene_handoffs_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_scene_intro_phases_armcc.o: src/battle_scene_intro_phases_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_scene_panel_armcc.o: src/battle_scene_panel_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_scene_records_armcc.o: src/battle_scene_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_skill_selection_frames_armcc.o: src/battle_skill_selection_frames_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_status_frame_commands_armcc.o: src/battle_status_frame_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_target_message_resources_armcc.o: src/battle_target_message_resources_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_timed_scene_armcc.o: src/battle_timed_scene_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_turn_checks_armcc.o: src/battle_turn_checks_armcc.cpp
+$(BUILD_DIR)/cpp/battle_camera_quaternion_helpers_armcc.o: src/Battle/camera/camera_rotation_live_armcc.cpp src/Battle/camera/camera_update_armcc.cpp
+$(BUILD_DIR)/cpp/battle_move_choice_animation_ids_armcc.o: src/Battle/moves/move_choice_layout_requests_armcc.cpp
+$(BUILD_DIR)/cpp/battle_skill_view_draw_frame_armcc.o: src/Battle/interface/skill_view_draw_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_action_camera_notices_armcc.o: src/Battle/camera/action_camera_notices_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_action_effect_commands_armcc.o: src/Battle/commands/action_effect_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_actor_model_commands_armcc.o: src/Battle/participants/actor_model_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_actor_script_commands_armcc.o: src/Battle/participants/actor_script_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_controller_phases_armcc.o: src/Battle/commands/controller_phases_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_controller_teardown_armcc.o: src/Battle/commands/controller_teardown_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_controller_updates_armcc.o: src/Battle/commands/controller_updates_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_damage_dispatch_armcc.o: src/Battle/damage/damage_dispatch_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_damage_resolution_armcc.o: src/Battle/damage/damage_resolution_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_geometry_bounds_armcc.o: src/Battle/math/geometry_bounds_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_guarded_queries_armcc.o: src/Battle/core/guarded_queries_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_item_effects_armcc.o: src/Battle/effects/item_effects_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_local_records_armcc.o: src/Battle/records/local_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_message_widget_armcc.o: src/Battle/interface/message_widget_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_move_effect_resolution_armcc.o: src/Battle/moves/move_effect_resolution_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_move_queries_armcc.o: src/Battle/moves/move_queries_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_notification_presentation_armcc.o: src/Battle/notifications/notification_presentation_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_participant_effects_armcc.o: src/Battle/participants/participant_effects_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_participant_views_armcc.o: src/Battle/participants/participant_views_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_queued_events_armcc.o: src/Battle/moves/queued_events_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_resource_pair_armcc.o: src/Battle/presentation/resource_pair_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_responder_view_armcc.o: src/Battle/notifications/responder_view_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_scene_actions_armcc.o: src/Battle/presentation/scene_actions_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_scene_actor_callbacks_armcc.o: src/Battle/presentation/scene_actor_callbacks_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_scene_camera_workers_armcc.o: src/Battle/camera/scene_camera_workers_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_scene_handoffs_armcc.o: src/Battle/presentation/scene_handoffs_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_scene_intro_phases_armcc.o: src/Battle/presentation/scene_intro_phases_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_scene_panel_armcc.o: src/Battle/presentation/scene_panel_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_scene_records_armcc.o: src/Battle/presentation/scene_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_skill_selection_frames_armcc.o: src/Battle/interface/skill_selection_frames_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_status_frame_commands_armcc.o: src/Battle/damage/status_frame_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_target_message_resources_armcc.o: src/Battle/moves/target_message_resources_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_timed_scene_armcc.o: src/Battle/presentation/timed_scene_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_turn_checks_armcc.o: src/Battle/moves/turn_checks_armcc.cpp
 
 $(eval $(call register_cpp_branch,Battle,battle_executable_data_armcc,armcc, \
     battle_executable_data_at_0093ec \

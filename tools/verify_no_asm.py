@@ -66,7 +66,7 @@ def verify(args):
             secondary.symlink_to(compiler.resolve(), target_is_directory=True)
         images = work / "build"
         command = [
-            args.make, "--no-print-directory", "-C", str(checkout), "all",
+            args.make, "--no-print-directory", "-j", os.environ.get("CRO_VERIFY_JOBS", "1"), "-C", str(checkout), "all",
             f"BUILD_DIR={images}", f"ROMFS={work / 'absent-romfs'}",
             f"ARM_PREFIX={Path(args.arm_prefix).absolute()}",
             f"ARMCC_ROOT={args.armcc_root.resolve()}", f"ARMCC_RUNNER={args.armcc_runner.resolve()}",

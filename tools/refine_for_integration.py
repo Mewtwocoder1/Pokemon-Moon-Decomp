@@ -432,7 +432,8 @@ def main() -> int:
         "--include-dir",
         action="append",
         type=Path,
-        default=[REPO_ROOT / "cro/include", REPO_ROOT / "cro/src"],
+        default=[REPO_ROOT / "cro/include", REPO_ROOT / "cro/src",
+                 *sorted(path for path in (REPO_ROOT / "cro/src/Battle").glob("*") if path.is_dir())],
     )
     args = parser.parse_args()
 
