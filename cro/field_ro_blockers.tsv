@@ -1,0 +1,286 @@
+file_offset	blocker	resume_when
+0x24b4	The 76-byte position callback retains the owner in r2 and uses r3 for the copy after three adjustments including a virtual method and copy constructor. The b561 probe also differs	Keep the owner in r3 and the stack record address in r2 at +0x1c, using ip for the first two words and method lookup
+0x2524	The segment-box draft in core/field_ro_segment_projection.cpp emits 424 of 436 bytes including pools after three adjustments. b1049 saves d8 through d10 and b561 saves d8 through d9	Reload endpoint and axis components to keep only d8 live and place the half constant load after the midpoint sums
+0x2610	All five axis and cross-product comparisons and exits to 0x26c0 now match as partial placements. The whole-function draft still selects different registers	Keep the projected magnitudes and half extents in s10 and s11 through the first three tests, then preserve the original cross-product operand order
+0x2c58	After three b1049 adjustments the child-pair setup still loads the allocator slot at +0xc and sets the size after the method lookup. A b561 probe shortens the body to 112 bytes	Keep the slot in r5 at +8, use r3 for the paired store and prepare 116 in r1 before publishing the allocator for both calls
+0x2cd0	After three b1049 adjustments the member notification still loads its arguments individually at +0x10 and +0x18. The b561 probe also differs	Form the argument pair at +12 and load both words together after the method lookup
+0x2d5c	Deleting destructor matches the 120-byte extent but delays the table load and alters seven words	Keep the method-table load before the saved registers and use the matched nondeleting destructor as evidence
+0x2e78	Parameter copies have the correct 52-byte extent, but b1049 moves the flag initialization ahead of the copies	Delay the flag value until the four sequential word copies finish
+0x48f0	Parameter initialization matches extent with four register operands swapped	Keep sixteen in r3 and thirty-two in ip
+0x4f88	Rotation forwarding emits a 16-byte tail call instead of the original 24-byte call frame	Retain the floating register moves around the saved link
+0x527c	At this site and 0x37a6c the closest b1049 cleanup swaps the literal load and object save at +4 and +8. A b561 probe changes the store order	Keep the object in r4 before loading the table in r1
+0x5d74	Camera value difference matches extent but swaps two saved registers	Keep output pointer in r5 and camera version in r6
+0x5ee0	After three b1049 adjustments all five switch slots at 0x5f70 match, but 11 words differ at +4,+c,+3c,+50,+5c,+70,+78,+84,+c4,+d4,+100 (hex)	Keep detail in r5, image and result in r6, zero in r7. See core/field_ro_save_image.cpp
+0x6184	After three b1049 adjustments the rate setter emits 40 bytes and duplicates the zero. The b561 probe differs in eight words	Reuse r1 for the flag store and the slot argument
+0x622c	At this site, 0x6280 and 0x62d4 the b1049 factories swap two arguments in four words. The b561 probe adds a move before allocation	Preserve config in r5 and heap in r6 while passing the original r1 to allocation
+0x6614	Available matrix copy expands from 36 to 64 bytes	Recover the two aligned VFP transfers and grouped pointer advance
+0x6984	The transform copy in core/field_ro_transform_record.cpp matches 88 bytes in extent after three adjustments. b1049 advances the source at +4 and b561 emits separate VFP loads and stores	Retain the destination writeback at +0x18 and advance the source at +0x40 before the grouped component transfer
+0x6a2c	Animation resource wrapper emits 44 of 48 bytes	Keep the destination in r3 across the register restore and use r0 for the return from the resource lookup
+0x6da8	Model system termination emits 108 of 100 bytes with a different slot loop frame	Keep the slot index in r4 and owner in r5, and share the zero used by the clear
+0x84a0	Pending mode latch emits 36 of 32 bytes	Use the shared conditional return and set r1 to one only on the satisfied path
+0x9a20	The phase dispatch reaches 236 bytes on b1049 but has shifted switch destinations after the conditional member load. b561 gives 228 or 244 bytes	Recover the reload and compare of the service member at 0x9a8c and preserve the common tail
+0xa534	Here and at 0x157bc the voice command on b1049 is 168 bytes instead of 164 after three adjustments. A b561 probe also differs	Load species, form and type together while keeping volume in s17 and pan in s16
+0xa604	Background visibility and unload at 0xb8f8 change the load order and register allocation for script and parts	Keep script in r4 and visibility or parts in r5
+0xa658	Rate conversion loads through an integer register and vmov on both profiles	Load the signed argument into s0 before conversion
+0xaa30	Party feeding emits 84 of 88 bytes	Load both arguments together and retain the system in r4 and the party member in r6
+0xabe0	BGM lookup emits 92 of 100 bytes with a different system reload order	Keep the two system reads and conditional boolean conversion
+0xac44	Script enqueue emits 96 of 100 bytes	Use the argument writeback load and keep the queue subobject in r4
+0xaf28	Script model release matches extent but changes initial load order and compares	Load the script state and pending byte before saving the receiver
+0xb09c	At this site and 0xf244 both profiles fold the zero result of the boolean conversion into the compare operand	Keep the explicit conditional zero at +0x1c for a 52-byte display command
+0xb1f8	Here and at 0xc6d0 the byte command combines two argument loads after three b1049 adjustments	Separate the loads at +8 and +20 and recover the six prologue words
+0xb2a4	Character motion script command emits 144 of 156 bytes	Match the register allocation, conditional assertion and return sequence
+0xb4bc	Motion blur command varies the first context load and paired operand load	Keep the context load before both operand loads and preserve both loader slots
+0xb5a4	The relative index folds both subtractions into one instruction and emits 40 of 44 bytes	Keep the separate gt and le subtractions with the index in r0
+0xb61c	Number-format command matches the extent with 15 differing instruction words	Recover the original signed division loop and argument order
+0xc440	Script wait has the correct extent but swaps r5 and r6	Keep argument pointer in r5 and script receiver in r6
+0xc650	Background parts load has ten differing instructions	Keep script and part managers in r4 and r5 with the source id in r6
+0xcbc0	The script scene command matches 92 bytes but has 12 differing words, including the saved system and script pointers. Matching instruction windows are supplied	Keep the system in r4 and script in r5, with the file argument in r3 before the final configuration call
+0xcd64	The mask command at 0xcd64 has a different shared exit after three b1049 adjustments	Keep method 29 after the assertion return and branch to the method 30 exit
+0xcefc	The record query gives 324 versus 328 bytes with reordered local slots. The aggregate work-area version changes the saved registers	Recover record at sp, address output at sp+20 and reader at sp+24 with all six table destinations
+0xd0c0	Trial model load uses integer registers for its stack argument and omits writeback on the index load	Preserve the s0 transfer and ip writeback load at +0xc
+0xd7dc	Paired dynamic animation wait at this site and 0xe1e8 differs in nine register operands	Keep argument id in r4, resource in r5 and script in r6
+0xd87c	The second argument to 0x6ec uses mov from r7 here and from r8 at 0xedac and one more site, but the typed call emits uxth	Establish the narrow argument at the earlier definition before moving it
+0xd8b8	Trainer message query emits 48 of 44 bytes	Load the two operands together and narrow into r5 and r4 before the heap call
+0xd920	Resource wait emits 100 of 104 bytes	Keep resource subobject base and reload its member after the enable call
+0xdab4	Script position copy emits 56 of 48 bytes	Recover the grouped VFP copy and byte flag store
+0xe1b8	Here and at 0x13950 b1049 folds the conditional zero. The second handler also folds the member adjustment	Keep both boolean moves and the separate eight-byte adjustment at 0x13950
+0xf424	Here and at 0x11870 the pair command uses a single three-word load and compiles to 144 of 148 bytes	Keep argument 3 in r5 and load it before the pair
+0xfa20	Drop item handler emits 112 of 104 bytes	Use the shared group lookup and preserve the selected manager through the conditional loads
+0x10414	Event creation emits 112 of 116 bytes	Keep constructor result separate from the first argument and the three initializer stores in order
+0x104e0	Script task release matches the extent with six differing words	Match the early phase load and member pointer calculation
+0x11404	Indexed event creation here and at 0x14ec4 emits 184 of 192 bytes	Retain the original event pointer across the grouped table and state stores
+0x114c4	Next event queue here and at 0x13d5c matches method lengths after correcting allocation fallback but differs in twelve words	Recover the nonmatching constructor call sequence and original call padding
+0x11904	Effect release matches extent with nine differences	Keep the script effect manager in r4, entity group in r5 and id in r6
+0x11abc	Motion task construction emits 116 of 132 bytes with an earlier loader slot	Recover the original repeated base initialization stores
+0x11b40	Both model transition commands here and at 0x11d78 compile to 560 versus 568 bytes. The matching windows preserve the branch and call destinations	Recover the stage and event pointers in r7 and r4, retain the diagnostic checks and the original loader slot
+0x1264c	Here and at 0x12700 both projections have a 24-byte frame but ten words differ after three b1049 adjustments	Keep system in r4 and manager in r5 through the lookup
+0x127f0	Script command parameter creation matches extent with reordered arguments	Keep world in r4, context arg in r5 and file manager in r6
+0x13884	Two Pokecen commands here and at 0x13be4 load the arguments as a pair and save the arguments in r5. A b561 probe still lacks writeback	Use r4 for the incremented argument address and r5 for the gimmick
+0x138dc	Script byte read and release emits 112 of 116 bytes	Keep the work address writeback and the resource subobject base
+0x142f8	Dress-up resource unload swaps r4 and r5 and schedules the id differently	Retain the resource base in r4 and the id in r5
+0x145ec	Model completion matches extent with eight register and load differences	Keep the script state in r4, result in r5 and id in r6
+0x146c0	Dress-up animation wait differs in nine words	Retain the script pointer, dress-up params, id and heap in their original saved registers
+0x1481c	Time jump lookup has four different words in the load sequence on b1049. The b561 probe differs in five	Keep the argument in r2 and the owner in r1 before narrowing
+0x14834	Form event creation emits 156 of 160 bytes	Keep the newly allocated event in r4 and one in r7
+0x14ac8	The explicit action loads two stack arguments through integer registers. Its default counterpart at 0x10a00 matches	Preserve the s0-s1 stack copy after loading three words into r1-r3
+0x14f84	The script word setter emits 32 of 36 bytes	Add the saved r4 and lr through the original source call or frame usage
+0x15730	Model load wait emits 132 of 140 bytes	Recover the load predicate and original suspend call padding
+0x159f0	The daycare commands here and at 0x15a48 miss the s16 save and restore. A typed transfer adds a move	Keep the last argument in s16 through the script lookup
+0x15ec8	Battle event handler has eight differing words	Keep the context in r4 and paired arguments in r5 and r7
+0x164c8	Battle selection result has four differing loads	Retain the writeback from context work to the script work pointer
+0x16524	Ribbon setup differs at +4,+8,+10,+14 (hex) on both builds	Use a writeback load for the ID then narrow the two arguments in order
+0x16604	The scout reset reaches 56 bytes but the paired save and battle pointers have different lifetimes	Use writeback at +0xc and keep save in r2
+0x16980	Chara animation setup differs in four register operands	Keep animation id in r5 and relocated allocator in r6
+0x169dc	Dress-up setup matches extent but changes register roles and fourteen loads or moves	Keep the allocator in r7, heap in r8, id in r4 and params in r6
+0x16a78	Message creation matches extent with four register and pair store differences	Retain the pair in r5 and r6 and use the grouped store
+0x176c0	View-container delete emits 56 of 60 bytes	Keep the initial member load and saved object before calling its cleanup method
+0x185cc	The assert tail call and 20 related placements copy r3 to r1 while b1049 forwards the r2 copy	Keep the shared input live in r3 for all three arguments
+0x185dc	Member-function effect dispatch here and at 0x186d4 emits 244 of 248 bytes	Recover the byte pair base calculation and increment scheduling
+0x1a7b0	Timed position record matches extent once its stacked words use float transfers, but initialization order still differs	Keep table load before the stack load and preserve the original field write order
+0x1aa18	Float-to-unsigned conversion emits 32 of 28 bytes	Store the converted VFP register to the word field without vmov
+0x1ab28	The closest two-way frame update in core/field_ro_record_access.cpp merges the indirect calls and uses 172 of 176 bytes	Keep separate callbacks and share the false exit with the repeat case
+0x1c114	Scene allocator initialization compiles to 704 versus 712 bytes with mismatched constructor branch layout and shifted pools. Matching windows are supplied	Recover the four heap allocations, two item loops, and final setup with the original five loader slots
+0x1c970	Resource array setup matches exact length but changes initial size scheduling and the array header store address	Keep the allocated record base in r0 after the eight-byte advance
+0x1cf28	Member-array reset emits 56 of 60 bytes	Retain the member load before the null test and the five individual clears
+0x1d728	Reset here and at 0xca0b0 writes the two tail words separately instead of the grouped store	Retain the pair address in r3 and use stm for zero and minus one
+0x1dec0	Slot release at 0x1dec0 and 0x66070 matches extent with a different conditional prologue	Recover the early return and delayed push
+0x1df08	Extended initialization here and at 0x63d6c omits repeated float stores and subobject base calculations	Recover the member constructors and original base addressing
+0x1e088	Matrix copy with flags emits 48 of 40 bytes	Recover the eight-register VFP transfer before the scalar fields
+0x1e0d0	Model detach state machine emits 148 of 144 bytes	Keep the member in r1 and maintain the common zero return
+0x1e614	Model group release matches the 212-byte extent but changes the three saved registers and load ordering	Keep the receiver in r5 and zero in r7 throughout cleanup
+0x1eadc	The 204-byte event initializer after three b1049 adjustments has the correct pool offset but adds a placement-new guard and changes the store registers from +0x08. The b561 probe spans 172 bytes. Separate providers cover the flag and method writes	Recover the nested options and flag initialization without a null check and preserve the original event in r1
+0x1ef3c	The entry-reset loop compiles to 52 bytes rather than the 48-byte body ending at 0x1ef6c	Retain the index-derived 52-byte entry address and original loop frame
+0x1fe68	Group reset emits 128 of 92 bytes because b1049 changes the loop body and register saves	Recover the paired index advance and two adjacent slot stores per group
+0x21788	Both event factories here and at 0x23d20 merge method stores on b1049. The helper version gives 504 and 516 bytes versus 552 and 560. The b561 probe also shifts the literal pools	Preserve all six constructor tails and the shared null result in r5 before binding the ten switch slots per factory
+0x239dc	Subobject forwarding here and at 0x59de8 and 0x8e9e0 emits 8 of 16 bytes	Retain the original call frame after adjusting the receiver
+0x23a0c	The render setup functions here and at 0x2b69c compile to 588 versus 584 bytes after inlining the two extent methods. Matching windows are supplied	Resolve the graphics state in r7 and preserve the original command-data literal ordering
+0x24370	Resource creation here and at 0x24c68 matches extent with ten differing instruction words	Match singleton load and outgoing zero-argument store scheduling
+0x255b0	View child visit matches extent but changes allocation of the subobject base and stack operand	Keep receiver plus 288 in r4 and the passed pointer at sp
+0x25614	Child detach emits 44 of 40 bytes	The owner subobject address needs to be kept in r4 before the parent load
+0x25a30	Available model attach emits 84 of 80 bytes	Share the false return after the guarded model check
+0x25dc8	Actor binding at 0x25dc8 and 0x2aff8 emits 136 of 128 bytes	Match the saved registers and structure-copy load/store groups
+0x26364	Here and at 0x6438c array cleanup swaps r4 and r5 on b1049. The b561 probe reverses the zero initializations at +0x1c and +0x20	Initialize r6 before the index in r4
+0x26420	Parameter initialization matches 372-byte extent using a typed destination but exchanges the saved source and destination registers. b561 also differs	Resolve the initial register allocation and parameter load scheduled before the eighth store
+0x269f8	Tail clears here, 0x26b70 and 0x51d14 swap r5 and r6 after three b1049 adjustments	Keep the list in r6 and the current base in r5
+0x26f98	Both member searches here and at 0x6b38c produce 68 versus 88 bytes after the diagnostic no-op	Recover the six-register frame, compare and separate success return
+0x2751c	Counted clears here, 0x27584 and 0x27cf4 differ in 12 words on b1049 and six on the b561 probe	Preserve r4 for the loop index and r7 for the list
+0x276b8	Activation loops here, 0x28434 and 0x28f80 swap r4 and r7 in the closest b1049 draft	Keep the current base in r4 and group data in r7 across the condition call
+0x27d5c	Tail visitors here and at 0x28a1c compile to 52 of 56 bytes on both profiles	Keep capacities 32 and 16 in r6 for the loop back edge
+0x27dd4	Checked method calls here and at 0x28a98 differ in 13 words on b1049 after three adjustments. The b561 probe also differs	Keep the index in r4 and slot in r5, moving it to r0 for the info load
+0x29344	Here and at 0x294ec the closest b1049 paired dispatch differs in seven words after three adjustments. A b561 probe also differs	Keep the owner and key in r6 and r7 with the indexed address in r5
+0x29bac	The member directory initializer matches its 708-byte extent and loader slots but differs in 26 words after the shared loop counter and field ordering adjustments. Matching windows are supplied	Preserve the original scalar store order and the remaining unrolled loop index registers
+0x29ec0	Six release wrappers in core/field_ro_object_lifetimes.cpp add a move before cleanup on b1049 and b561	Load the table before the push and keep the slot at +0x20
+0x2ac58	Resource update at 0x2ac58 and 0x858f0 matches extent with different conditional load ordering	Preserve the conditional memory path and common tail call
+0x2cc14	Resource shutdown state machine emits 224 of 204 bytes	Reproduce the initial dispatch and increment shared by the original transitions
+0x2cf40	The closest edge target registration swaps r4 and r5 in four words on b1049 and b561	Keep the object in r5 and the node in r4 across the first call
+0x2d010	Edge target detach matches length but swaps r4 and r5 and uses a tail call	Keep the owner in r5 and retain the final call and return
+0x2d7ac	Active object reset matches extent with five register differences	Keep the method lookup in r0 and r1 before restoring the receiver
+0x2d7f8	Mode dispatch here and at 0x2d8c0 has a 192-byte draft versus 200 bytes. The b561 probe also loses the register copies	Keep mode in r5 before the item check and ID in r6 through the switch
+0x2d990	Motion reset has separate zero stores and different return value scheduling	Recover the paired store at +44 and keep one in r1
+0x2d9f8	Deleting model slot and nondeleting slot at 0x2da40 still change early table load, member load and zero store order	Preserve receiver and zero across the virtual cleanup
+0x32420	Deleting view group emits 56 of 48 bytes	Keep the two table stores and base calls with the original frame
+0x32ae0	Quaternion result setup at 0x32ae0, 0x32bd4 and 0x32ccc retains a constant-data relocation or expands the stack setup	Recover the original vector literal pool and three-word copy
+0x331dc	Deleting member view at 0x331dc differs in seven instructions	Keep the table load before the save and use the matching nondeleting destructor as evidence
+0x344d8	Repeated view-rate calls match their extent but b1049 hoists the owner member address into r4	Keep the original receiver in r4 and the three loads from offset 204
+0x34bcc	Matrix parameter initialization emits 368 of 372 bytes with reordered literal slots	Match the constructor call and float store order
+0x35aa0	Model buffer destructors here and at 0x35ae0 have correct extents after explicit layout changes but table and buffer loads are reordered	Keep table initialization ahead of the buffer lookup and reuse zero
+0x36404	Resource-pair cleanup matches the 108-byte extent with saved receiver and child registers swapped	Keep receiver in r5, resource pair in r4 and zero in r6
+0x367cc	Resource initialization matches the 60-byte extent but reorders the table and sentinel stores	Keep table in r3, zero in r1 and minus one in r2
+0x369c0	Node array cleanup here and 0x36a40 matches both extents but swaps the saved array and count registers	Keep owner in r5, zero in r6 and index in r4
+0x37cac	Collision resource cleanup here and at 0x37d18 is four bytes too long	Use the original saved receiver and first table load order
+0x38600	Two-view deletion emits 92 of 96 bytes	Keep first member in r1 and method in r2 while installing the table
+0x391e4	Position refresh here, at 0x39420 and at 0x394f8 gives 128 and 108 bytes instead of 132 and 116 after three b1049 adjustments. A b561 probe also differs	Keep the scalar copies separate, delay the state clear and share the return after reset
+0x39e24	Transform configuration initialization emits 452 of 560 bytes	Recover repeated nested initializer stores and base pointer regions
+0x3a054	Deleting effect constructors at 0x3a054, 0x78780 and 0x78d10 emit four fewer bytes per body with shifted loader slots	Match the table load, member deletion and tail call
+0x3a0d0	Actor setup at 0x3a0d0, 0x3f608 and 0x48dc0 emits 268 of 248 bytes	Recover the 56-byte frame, record copies and indirect tail call
+0x3a1c8	After three b1049 adjustments core/field_ro_start_interpolation.cpp spans 232 bytes but differs in 38 words from +0x20. A b561 probe expands it to 244 bytes. Separate providers cover the copies and conversions	Preserve ip for both four-word copies and convert duration to s4, s3, s2 and s1 in that order in one function
+0x3a5b8	Effect dispatch at 0x3a5b8 and 0x3b754 emits 60 of 64 bytes	Match the stack argument group and move scheduling
+0x3a62c	Effect translation at 0x3a62c and 0x3b44c combines equal trigonometric values differently	Recover the interpolation temporaries and saved VFP register layout
+0x3adb0	Here and at 0x4b96c the first draft omits a conditional zero after allocating the handle. Later b1049 and b561 drafts move the loader slot	Keep the redundant conditional zero and the separate type and model registers
+0x3b200	Three indexed model loaders and four indexed motion loaders in core/field_ro_resources.cpp match the b1049 frame and pools with 25 and 23 different words respectively. The b561 probe shifts the pools by four bytes	Preserve the object in r4, data in r5, index in r6 and depth and current slot addresses in r8 and r9
+0x3baf8	The closest b1049 animation advance has the 112-byte extent but differs at +4, +0x44 and +0x48 after three source versions. The scoped b561 probe also differs	Keep the original object base in r4 and the VFP condition flags and owner reload
+0x3bc98	View draw emits 88 of 84 bytes	Keep the two stack argument stores grouped and avoid extra shuffle of the renderer
+0x3bff4	Effect projection at 0x3bff4 and 0x567d4 differs in matrix initialization and conversion scheduling	Recover array row stores and intermediate integer-to-float conversions
+0x3c268	Indexed view update emits 84 of 80 bytes	Keep the writeback of the view base and the signed table-byte load before the final call
+0x3c6b0	Edge target removal here, at 0x4330c, 0x43fb0 and 0x45eb0 swaps the clear and branch at +8 after three b1049 adjustments. A b561 probe also differs	Set r1 to zero between the flag comparison and the conditional return
+0x3caa4	View allocation matches 92 bytes but changes parameter copy ordering	Retain the writeback receiver and the three initial scalar copies
+0x3d320	Nested view cleanup here and at 0x3d378 differs in the first table load and subobject frame	Retain the two table stores and adjust the destructor result before releasing the array
+0x3d618	View heap release has the expected 124-byte size but changes call and clear scheduling	Keep zero in r5 after the initial utility test and clear the same saved receiver
+0x3dfb8	Slot cleanup emits 132 of 128 bytes	Keep current index in r4, base in r5, zero in r7 and use the shared alternate method path
+0x3e038	The 640-byte cleanup matches except for two reordered pairs of local registration stores at 0x3e22c and 0x3e270. Matching spans are supplied	Preserve registration first word before its ID while retaining the original constant scheduling
+0x3e3b8	Emitter vector copies at 0x3e3b8 and 0x46f10 use VFP loads or omit the destination writeback	Recover the three word stores and stack argument order
+0x3e444	Emitter predicate emits 60 of 56 bytes	Retain owner in r4 and initialize false in r5 after comparing the handle
+0x3f388	The five-word parameter copy uses r4 and ip in b1049 instead of vldmia and vstmia for the final two words. After three adjustments b561 expands the original 24 bytes to 36	Recover the split between the first three words and the two stack arguments without changing the surrounding registers
+0x3f7ec	Mesh actor initialization at 0x3f7ec, 0x479d0, 0x49090, 0x49c90 and 0x4a890 emits 792 of 840 bytes	Match the node traversal, member stores and call scheduling
+0x3fb34	Thirteen model and ten motion loaders listed in core/field_ro_resources.cpp differ in 17 words each on b1049. A b561 probe also shifted the pools	Keep the allocator and node in r5, data in r6, depth in r7 and current allocator slot in r8
+0x403dc	Pose actor constructors at 0x403dc, 0x48528, 0x49be8, 0x4a7e8 and 0x4b3e8 emit 108 of 124 bytes	Recover the original vector field initialization and store order
+0x40484	Emitter creation here, 0x41c84, 0x485e4 and 0x48c7c swaps r4 and r5 after three b1049 variants. The b561 probe differs in 12 words	Keep state in r4 and arguments in r5 through allocation
+0x40530	Effect rotation at 0x40530, 0x41d30 and 0x48690 emits 452 of 492 bytes	Match the table interpolation and VFP register scheduling
+0x407d4	The model type tests here, at 0x409dc and at 0x45954 differ in nine words in the closest draft	Preserve expected ID in r4 and model in r6 before the virtual call
+0x4085c	Effect creation at 0x4085c, 0x40a64 and 0x4d3e0 has two mismatched instructions after separate scalar stack arguments and explicit vector stores on b1049. The b561 probe emits 184 rather than 172 bytes	Schedule the third zero vector store before the mov r1, #0
+0x40984	Effect constructors at 0x40984, 0x40b8c and 0x45a5c emit 56 of 68 bytes and move the loader literal	Recover pointer writeback and float field stores
+0x410b4	Model animation query matches extent with different entry and conditional branches	Keep model in r3 and a shared zero return path
+0x410f4	The 64-byte resource stop routine matches its extent but differs in three words after the virtual call	Preserve the flag load into r0 and the member-pair load around the condition flags
+0x41ac0	The 104-byte effect release routine matches its extent but differs at five words after the detach call	Retain the zero in r0 and the original owner base through each effect query
+0x41b28	Scene owner call uses r1 for the vtable after three b1049 variants	Recover the separate r0 reload before calling method 6
+0x4296c	Actor resource setup has the correct extent with 25 differing words	Keep initialization order and register allocation through both allocator calls
+0x42d58	Actor model release emits 220 of 232 bytes	Keep the two detach paths expanded with their own null checks
+0x42f10	Linked actor initialization at 0x42f10 and 0x45ab4 emits 300 of 312 bytes	Recover the saved-register allocation and conditional resource calls
+0x4315c	Linked motion at 0x4315c and 0x45d00 matches extent with register and scheduling differences	Match the original resource lookup and call argument registers
+0x43294	Here and at 0x45e38 the first 64 bytes of pose copying match. Three b1049 adjustments and a b561 probe failed on the quaternion copy	Group the first three components in r1 through r3 and store w before xyz
+0x43724	Resource matrix initialization here and at 0x4536c emits 148 of 152 bytes with earlier loader slots	Recover the row pointer adjustment before the final four stores
+0x46590	The two model initializers here and at 0x469f4 match their extents but have differing early argument registers and later resource load order. Matching spans are supplied	Preserve the model in r4, source in r5 and secondary resource arguments in r7 and r8
+0x46778	Extra animation loading at 0x46778 and 0x46c48 matches extent with register and scheduling differences	Match loop registers and resource setup
+0x4758c	View base destruction emits 48 of 44 bytes	Derive the returned base address from the destructor result
+0x475e4	Cached resource loading at 0x475e4 and 0x47734 matches extent with register and scheduling differences	Match cache lookup and creation register allocation
+0x47fa4	Mesh pose transform at 0x47fa4, 0x49664, 0x4a264 and 0x4ae64 emits 1176 of 1216 bytes	Recover the matrix and quaternion VFP dataflow and frame
+0x48a24	View allocation uses writeback and changes ten instructions	Retain the original receiver in r4 and pass the loaded heap after copying the parameters
+0x4b580	Here and at 0x4bde8 b1049 initializes r5 after killing the emitter instead of after the first comparison	Preserve zero across all emitter checks and the release
+0x4c5dc	Both mode switches here and at 0x4c884 have mismatched VFP schedules and literal pool ordering. Neither b1049 nor b561 matches both tables	Preserve the scale address slot, zero and 0.8f literals and all five destinations
+0x4d674	Here and at 0x8d41c the rotation save still differs at the grouped transfer after three b1049 adjustments. The b561 probe also differs	Keep work in r5, store w first and write xyz together to work +4
+0x50f1c	Slot initialization emits 40 of 44 bytes with the wrong first store order	Keep the paired value address in ip and six scalar zero stores
+0x51460	Five-value table copy expands to 56 of 32 bytes	Recover the grouped VFP load and store
+0x51d78	Paired model cleanup emits 160 of 156 bytes	Keep both owners in saved registers and clear the secondary pointer unconditionally after both calls
+0x5294c	Resource child initialization here and at 0x52c80 emits 344 of 396 bytes	Match stack record layout, VFP vector stores and loop registers
+0x53834	Grid cell queries here and at 0x538c4 are four bytes too long	Recover the simultaneous coordinate stack load and signed bounds comparisons
+0x53e9c	Unused slot traversal emits 72 of 76 bytes	Keep the capacity in r6 across calls
+0x541c0	The positioned effect call compiles to 56 bytes against the original 60	Match the saved registers, 12-byte outgoing argument area and paired load
+0x54260	UI flags initializer matches length but reorders the table, zero and one loads	Keep table in r3 before the first byte stores
+0x55f3c	The closest position-state initializer emits 92 bytes of the original 96 after struct and scalar copy variants. The scoped b561 probe also differs	Match the writeback on the first coordinate store, subsequent loads and record base
+0x57880	Quaternion effect update here and at 0x57c30 emits 868 of 940 bytes	Match normalized quaternion Euler extraction and sine table interpolation register allocation
+0x587b8	After three b1049 adjustments the 64-byte record initializer places the table at +0x3c. The b561 probe places the table correctly but differs in seven words	Load the table into r1 from +0x38 before setting r2 to zero and loading the float at +0x3c
+0x588a4	Member allocation emits 64 of 68 bytes	Retain the conditional null assignment before the pair store
+0x592c4	Four-slot ascending search compiles to a 56-byte loop or 72-byte unroll instead of 84 bytes	Need the index live before testing the loaded slot
+0x59318	Four-slot descending search differs in the same index lifetime after three b1049 variants	Check descending 43 through 40 with the ascending search
+0x5a1b4	View allocator constructor matches extent but changes table load and field write order	Keep table in r3 and size in r2
+0x5bc9c	Three b1049 cross-product adjustments produced 56, 72 and 64 bytes for the 52-byte routine. Advancing the right operand loads s3 instead of s7 at entry. The b561 probe uses s0	Keep the first right component in s7 while loading the other two together into s4 and s5 and return the three products with one group store
+0x5c118	The scaled-position initializer has a 100-byte closest body against 104 bytes, with the same scalar copy scheduling gap. The scoped b561 probe also differs	Preserve the allocation result and adjusted record base through all coordinate stores
+0x5c180	Owned resource creation here and at 0x68400 emits 124 of 120 bytes	Recover conditional allocation and original loader slot
+0x5d27c	The four-component snapshot at +0x10 is still scheduled after the first clear on b1049. After three adjustments the block clear moves the store to +0x20 and b561 splits it into scalar copies	Keep the group store to offset 92 before all four zero writes to offsets 76 through 88
+0x5d7e8	Word copies here and at 0x6dbe8 have exact extents after explicit field assignments. b1049 and b561 still differ in register selection	Keep the first four copies in r2 and the remaining copies in r3 through the last source load
+0x5fdfc	Animation unregistration emits 1220 of 1240 bytes and preserves 25 table entries with different case offsets	Match the two search loops, resource pointer and saved registers
+0x6029c	Unregistration cleanup differs in the frame exit and zero register after deallocation	Recover the original saved-register epilogue and r0 member clear
+0x602d4	Animation resource initialization emits 136 of 132 bytes with an explicit tail branch at the original fallthrough	Recover the original adjacent routine entry and stack exit
+0x60358	Animation registration dispatch matches switch structure but differs in saved registers, stack argument scheduling and case layout	Recover original prologue and all case offsets, retaining the 25 verified loader destinations
+0x60c30	Registration cleanup matches the release and resource destruction calls but still has a different parent-frame exit	Recover the 12-byte stack adjustment and saved-register pop
+0x60c5c	Animation archive loading emits 668 of 672 bytes and differs in request-field setup and saved-register allocation	Recover the two archive request paths, flag-dependent calls and original stack layout
+0x628bc	Model edge disable and enable at 0x629d0 emit 96 of 104 bytes	The original receiver reloads and method lookup order must be preserved
+0x62944	Here and at 0x64408 detach loops swap r4 and r5 on b1049. The b561 probe adds an extra branch	Keep the index in r4, list in r5 and predicated call at +0x3c
+0x6432c	Free-model initialization matches extent but reorders its two exit blocks and call setup	Place the assertion tail before the successful initialization path
+0x6631c	Zone resource lookup matches length with different preserved registers	Keep the zone index in r5 and original base in r4, with a shared null return
+0x6643c	Three attachment releases match length but differ in seven register and scheduling words	Preserve the table and first member before the new table stores
+0x668d4	The 484-byte range search has two differing words at 0x66924 and 0x66928 because b1049 uses r1 for the first bound. Matching spans are supplied	Load the first bound into r2 without changing the remaining range tests
+0x66de0	The 40-byte flag helper clears bit 2 before setting bit 1 in both b1049 expressions	Keep the original set followed by the clear without disturbing the zero-float pool
+0x66e08	The 4 by 4 inverse in core/field_ro_matrix_inverse.cpp emits 820 of 844 bytes after three b1049 changes. The final column order avoids spills but saves d8 through d15. The b561 probe saves d8 through d14 and emits 824 bytes	Retain the first column in s0 through s3, reload the first three cofactors for the determinant, and keep the constructor and two float constants at 0x67148 through 0x67150
+0x67d5c	Manager initializer emits 340 of 348 bytes with a shifted loader slot	Recover nested arrays and original pointer addressing
+0x67ecc	After three b1049 adjustments the absolute matrix draft groups the input and emits 112 of 168 bytes. The b561 probe emits 232 bytes	Load each row into s0 through s3 and keep the absolute values in separate saved registers across the array constructor
+0x67f74	The closest 84-byte normalization draft differs in nine words after three b1049 adjustments. The b561 probe differs in twelve	Keep x through w in s4 through s1 in descending order and emit four scalar stores
+0x67fc8	After three b1049 adjustments the closest 108-byte transpose still differs at +0x4c through +0x5c. The b561 probe emits 168 bytes	Advance the destination by 48 before storing the final row relative to that address
+0x692e8	Two coordinate reads here and at 0x69330 retain the correct extent but b1049 moves the output pointer before checking the member	Keep the member in r0 through the null test, then preserve the destination in r4
+0x69510	List flag traversal and the predicate at 0x87dd8 change sentinel and first-node load order	Follow the two loads of the sentinel before reading its next pointer
+0x69b88	Field key update swaps r4 and r5 in four words	Keep owner in r5 and key in r4
+0x6df9c	Primary slot replacement emits 116 of 112 bytes	Retain the replacement pointer in r5 and use the writeback base on the final virtual call
+0x6e120	Camera position at 0x6e120 and 0x6e470 emits 432 of 476 bytes	Match the angle wrap and matrix register allocation
+0x6e64c	Animation selection emits 44 of 48 bytes	Retain the unsigned-byte mask and original shared false branch
+0x6eba8	Voice play emits 80 of 76 bytes with different word and byte loads	Keep the channel word in its original field and narrow to eight bits in argument setup
+0x6f144	Both coordinate copies and the 104-byte extent match but the owner address differs at +0x10 and +0x3c	Preserve the base and reload the pointer at offset 8 before the second query
+0x6fe50	Recursive field lookup here and at 0x70680 tail-calls itself on b1049	Recover the original recursive call frame and return
+0x6feb0	Scene node initialization emits 88 of 84 bytes	Recover the paired first fields and the post-constructor subobject address
+0x70370	After three b1049 adjustments core/field_ro_rotation_rows.cpp spans 252 bytes for a 248-byte body and shifts the loader word to +0xf8. The b561 probe spans 304 bytes. The incoming x component at +0xc matches	Retain the sine of z in s25 and allocate the four middle products to s21 through s24 before the row constructor
+0x704d0	Axis rotation constructors at 0x704d0, 0x70560 and 0x705f0 differ in saved VFP registers and literal ordering	Recover per-row stores and VFP constants live across the array constructor
+0x71ab0	Heap state initializer emits 68 of 72 bytes	Keep the pair address separate from the saved object for stm
+0x71db0	Refresh wrapper emits 28 of 32 bytes	Save the owner before loading one into r0 and restore the call receiver
+0x720ac	The four linked object passes here and at 0x721c0, 0x72210 and 0x72250 load the head directly into r5. The b561 probe also folds the entry test	Preserve the move to r5 and load the first link from the original register
+0x73e1c	Heap owner destruction here and at 0x73e70 is four bytes too long	Retain the single shared owner check and table load
+0x74ed4	Paired grid update here and at 0x75128 matches both extents but swaps loop roles on b1049 and b561	Keep owner, index, cell pointer and result in r6, r4, r5 and r8
+0x75ff0	Linked state destruction here and at 0x76034 is four bytes too long	Keep the predicated second-pointer test and call
+0x7613c	The identical pending-resource loops here and at 0x762f0 match the 436-byte extent but differ in register allocation and list traversal scheduling	Preserve the iterator in r5, entry in r4 and status constants in sl and fp
+0x76ef8	Resource table lookup matches length with nine register and move differences	Keep copied table in r1 and enumerated index in r0
+0x76f84	Mode transitions here and at 0x77064 differ in temporary register selection	Keep pending state in r2 and one in r1
+0x77200	After three b1049 adjustments buffer release has the correct size but 14 register differences. The b561 probe also differs	Preserve the index in r4 and owner in r5 through the three frees
+0x77c14	Paired reset emits 56 of 60 bytes with different clear scheduling	Retain zero in r0 for the store and load the first call argument before initializing r1
+0x786c0	Optional state reset emits 48 of 44 bytes	Predicate the flag assignment and store
+0x78b30	Transition wrapper emits 68 of 64 bytes with folded member address and different branches	Keep the two comparisons separate and reuse the original object register
+0x78db8	Pair copy swaps the owner and source registers in four words	Keep owner in r5 and source in r4
+0x78e54	UI subobject destruction here and at 0x78e80 is four bytes short	Keep the base and subobject address updates in the original order
+0x7d7b4	Scene actor cleanup matches 204 bytes after hoisting the group pointer before the active check, but r4 and r5 are exchanged in 19 words. Matching windows are supplied	Keep the scene in r5 and loop counter in r4
+0x7d880	The scene member update matches the 412-byte extent, call sequence and literal but differs in seven register operands in the alternate scene check. Matching windows are supplied	Keep the first flag in r1 and use r2 for the conditional load before the update
+0x7db3c	Scene draw emits 92 of 96 bytes	Use the r3 renderer receiver before the first draw and keep the optional final call
+0x7dfdc	Scene parameter initialization emits 428 of 420 bytes	Recover field-copy sequence and sentinel loop registers
+0x7e180	Resource groups cleanup emits 140 of 136 bytes	Keep the current group pointer in r4 and subtract 20 between clears
+0x7e490	Location event initialization emits 124 of 116 bytes	Recover the grouped VFP location copy and writeback stores
+0x7e504	Owned block destruction here and at 0x7e53c matches both extents but changes the first pointer load and zero register	Keep the table load ahead of the buffer and compare after installing the table
+0x7e8fc	Two node member destructors here and at 0x7e970 change table loads and saved receiver order	Keep the original conditional member calls and secondary table update
+0x7f1d0	The closest b1049 counter increment uses r3 for the sign extension, comparison and store. The b561 probe also changes the branch	Preserve the increment in r1 at +0x20 through +0x28
+0x808d4	Five paired animation commands in core/field_ro_paired_animation.cpp still differ in actor and work registers, search scheduling and the frame conversion after three b1049 adjustments. The b561 probe shifts the pools	Keep the actor in r4, work in r5 and command in r6. Preserve the extra mode read and the VFP store in the four single-step commands
+0x81fc8	The 13-entry action table reaches 136 bytes but loads the method table before the vtable and holds the count in ip	Load the vtable at +0x80 before the method table at +0x84 and set r1 to 13 after the last paired load
+0x82058	At this site and 0x825c8 b1049 reverses the two address calculations at +0x18 and +0x1c	Compute the entry in r2 before the array pointer in r0
+0x82680	The frame increment on b1049 uses an integer load then vmov at +0x2c after three adjustments. The b561 probe also changes the exit	Load the signed count directly into s1 before conversion
+0x839e4	Process reset emits 156 of 160 bytes	Keep the two assertion checks and byte clear in their original order
+0x83da8	Command reset has the correct 48-byte extent and a reordered initialization	Allocate zero in r3 before the first parameter store
+0x84000	Index array initialization emits 84 of 88 bytes	Retain the unrolled two stores and separate count and index
+0x84118	Node resource deletion here and at 0x8ed64 and 0x8edd8 has eight register and load differences	Keep secondary-table setup ahead of the prologue and preserve pointer adjustment
+0x84f08	The four-pointer stack copy uses ldm and stm with a different saved set after three b1049 adjustments. The b561 probe expands 36 bytes to 48	Match the original 20-byte frame, ip and s0 through s3 before the call to 0x697b8
+0x84f70	The indexed record search gives 216 versus 232 bytes with different registers and addressing of the paired records	Match the two index loops using the 20-byte stride and halfword at +16
+0x8527c	Model field predicate emits 108 of 104 bytes	Recover the shared false return and predicated pointer tests
+0x85718	Three record counters here and at 0x85c48 and 0x85fbc still unroll the loops on b1049. A b561 probe also differs	Recover the single load and stride increment followed by subs and branch
+0x85790	At this site and 0x85ff4 the 76-byte loops in core/field_ro_empty_records.cpp differ in ten register operands after three adjustments. The b561 probe unrolls the loops	Preserve the list in r4, count in r1 and iterator in r2 while loading the tested field into ip
+0x85978	Grid record lookup matches extent with ten differing instructions	Keep the condition flags through the multiply and load path
+0x859d4	At this site and 0x85a14 the closest b1049 relative lookup has four differences after loading the offset	Load the count before the base and compare before adding the offset
+0x86048	Model vector copy differs in four register operands	Keep r2 for both scalar loads and stores
+0x86978	Two collision record queries match length but differ in nineteen saved register and stack operands	Keep the two-record array at sp +16 and the input/output vector at sp
+0x86f64	Guarded vector read differs in the shared early zero return layout	Share the return at +0xc between the flag and pointer conditions
+0x890e8	After three b1049 adjustments the 64-byte draft in core/field_ro_npc_limits.cpp still differs at +0, +4 and +0x10. The b561 probe also differs	Keep the sum in s2 and the 77.0 literal in s1 before choosing the extent at +60 or +76
+0x89128	After three b1049 adjustments the 184-byte draft in core/field_ro_npc_limits.cpp differs at +0, +4 and +0x18 through +0x20. The b561 probe changes the early exit	Keep the sum in s3, load 77.0 into s2 and subtract before selecting the first extent
+0x891e0	After three b1049 adjustments the 144-byte draft in core/field_ro_npc_limits.cpp differs at +0, +4 and +0x10. The b561 probe spans 148 bytes	Retain the sum in s4 and the 77.0 literal in s2 before the three bounds checks
+0x892b0	Animation restore matches length but changes final method receiver and index loads	Keep model in r5 and load the method and saved animation id before restoring registers
+0x8a410	The 292-byte animation setup matches all seven switch destinations but differs in three words at 0x8a454. Matching spans are supplied	Recover the load and store in r0 before the two zero stores
+0x8a570	Animation flag update matches length with four differing operand loads	Keep actor in r1, animation in r2 and saved work in r4
+0x8a9e8	Move-work dispatch emits 84 of 88 bytes	The member-pointer table index and receiver adjustment need the original virtual and direct dispatch sequence
+0x8b4a0	Pose history at 0x8b4a0 and 0x8d558 emits 420 of 348 bytes	Match the quaternion copy and history loop VFP scheduling
+0x8e8bc	Adjusted node destructors here and at 0x8e944 differ in table-store and saved receiver order	Keep base adjustment and first member lookup in the original order
+0x91eec	Culling initializer saves r4-r6 and lr and tests external names for empty strings	Match the extended frame, indirect names and shared hash slot in r5
+0xbc528	Two vector stores differ in multiplier load order and hash registers at +0x240 and +0x57c	Check both three-component stores and both loop schedules with the split pool
+0xc9404	Three attachment deleting and nondeleting destructors here and at 0xc948c match both extents but reorder the prologue and table stores	Keep the first member in r1 and both table pointers in r2 and r3
+0xc9594	The piecewise back curve emits 144 bytes against 140, with different VFP register assignments	Match the half-interval branches, shared constants and saved products
+0xc9ed8	The elastic-out curve emits 88 bytes against 92 with a different exponent schedule	Compute the exponent before the sine call and preserve the wave through the power call

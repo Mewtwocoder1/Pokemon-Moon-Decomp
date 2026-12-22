@@ -142,6 +142,7 @@ def main():
     parser.add_argument("object", type=Path)
     parser.add_argument("sites", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--hashes", type=Path)
     args = parser.parse_args()
 
     with args.sites.open() as stream:
@@ -155,9 +156,15 @@ def main():
     start = int(entry["file_offset"], 0)
     size = int(entry["size"], 0)
     veneers = {name: int(entry[name], 0) for name in VENEER_SYMBOLS}
-    section = LAYOUTS[variant][3]
-    code, _ = place_initializer(*extract(args.prefix, args.object, section),
-                                entry["module"], start, variant, veneers)
+    if variant.startswith("field_ro_nodes_"):
+        from field_ro_nodes import place_nodes
+        if entry["module"] != "FieldRo" or not args.hashes:
+            raise ValueError("FieldRo node constructors need the hash provider")
+        code = place_nodes(args.prefix, args.object, args.hashes, variant, start, veneers)
+    else:
+        section = LAYOUTS[variant][3]
+        code, _ = place_initializer(*extract(args.prefix, args.object, section),
+                                    entry["module"], start, variant, veneers)
     if len(code) != size:
         raise ValueError(f"unexpected scenegraph initializer size for {args.function}")
     # Windows preserve the full initializer address when its surrounding

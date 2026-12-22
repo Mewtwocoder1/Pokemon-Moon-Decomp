@@ -22,8 +22,8 @@ ANCHOR = re.compile(r"@ File offset (0x[0-9a-f]+)\.")
 ALIAS = re.compile(r"[.A-Za-z_][.A-Za-z0-9_]*\s*=\s*.*")
 
 
-def validate_layout(placements):
-    cursor = TEXT_START
+def validate_layout(placements, start=TEXT_START, end=TEXT_END):
+    cursor = start
     for row in placements:
         if row.offset != cursor or row.size <= 0:
             raise ValueError(f"invalid executable layout at {row.offset:#x}, expected {cursor:#x}")
@@ -33,8 +33,8 @@ def validate_layout(placements):
         elif not PROVIDER.fullmatch(row.provider):
             raise ValueError(f"invalid provider name at {row.offset:#x}")
         cursor += row.size
-    if cursor != TEXT_END:
-        raise ValueError(f"executable layout ends at {cursor:#x}, expected {TEXT_END:#x}")
+    if cursor != end:
+        raise ValueError(f"layout ends at {cursor:#x}, expected {end:#x}")
 
 
 def extract_layout(assembly):
@@ -119,13 +119,13 @@ def write_layout(path, placements):
         writer.writerows((hex(row.offset), hex(row.size), row.provider) for row in placements)
 
 
-def read_layout(path):
+def read_layout(path, start=TEXT_START, end=TEXT_END):
     with path.open(newline="") as stream:
         placements = [
             Placement(int(row["file_offset"], 0), int(row["size"], 0), row["provider"])
             for row in csv.DictReader(stream, delimiter="\t")
         ]
-    validate_layout(placements)
+    validate_layout(placements, start, end)
     return placements
 
 
@@ -156,13 +156,13 @@ def audit_layout(placements, directory, comparison):
     return provided, remaining
 
 
-def pack_layout(placements, directory):
+def pack_layout(placements, directory, start=TEXT_START):
     missing = [row for row in placements if row.provider == "-"]
     if missing:
-        raise ValueError(f"{sum(row.size for row in missing):,} instruction bytes remain "
+        raise ValueError(f"{sum(row.size for row in missing):,} unprovided bytes remain "
                          f"across {len(missing):,} ranges; first range at {missing[0].offset:#x}")
     cache = {}
-    image = bytearray(TEXT_START)
+    image = bytearray(start)
     for row in placements:
         image.extend(provider_data(directory, row, cache))
     return image

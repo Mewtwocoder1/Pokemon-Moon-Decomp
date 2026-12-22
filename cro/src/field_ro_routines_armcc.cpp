@@ -849,12 +849,6 @@ extern "C" uint32_t field_ro_call_and_return_at_024564_uint32(uint32_t word_0, u
     return 0x13ecu;
 }
 
-// CRO file offset 0x25484.
-extern "C" uint32_t field_ro_field_access_at_025484_uint32(uint32_t word_0)
-{
-    return (static_cast<uint32_t>((static_cast<uint32_t>(word_0) + 0x800u)) + 0x36cu);
-}
-
 // CRO file offset 0x26d24.
 extern "C" uint32_t field_ro_field_access_at_026d24_uint32(uint32_t word_0, uint32_t word_1)
 {

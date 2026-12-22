@@ -181,42 +181,6 @@ extern "C" void field_ro_set_word_20_at_024ce4(void *object, uint32_t value)
     cro::field<uint32_t>(object, 0x20) = value;
 }
 
-// CRO file offset 0x2546c.
-extern "C" uint32_t field_ro_add_constant_at_02546c(uint32_t value)
-{
-    return value + 0x120;
-}
-
-// CRO file offset 0x25474.
-extern "C" uint32_t field_ro_add_constant_at_025474(uint32_t value)
-{
-    return value + 0x8c;
-}
-
-// CRO file offset 0x2547c.
-extern "C" uint32_t field_ro_get_word_88_at_02547c(const void *object)
-{
-    return cro::field<uint32_t>(object, 0x88);
-}
-
-// CRO file offset 0x25508.
-extern "C" uint32_t field_ro_add_constant_at_025508(uint32_t value)
-{
-    return value + 0x1f8;
-}
-
-// CRO file offset 0x25510.
-extern "C" uint32_t field_ro_add_constant_at_025510(uint32_t value)
-{
-    return value + 0x3a0;
-}
-
-// CRO file offset 0x25534.
-extern "C" uint32_t field_ro_add_constant_at_025534(uint32_t value)
-{
-    return value + 0x2cc;
-}
-
 // CRO file offset 0x25fb4.
 extern "C" void field_ro_set_word_0_at_025fb4(void *object)
 {
@@ -676,72 +640,6 @@ extern "C" uint32_t field_ro_test_byte_18_at_086fa4(const void *object)
 extern "C" uint32_t field_ro_get_word_38_at_08752c(const void *object)
 {
     return cro::field<uint32_t>(object, 0x38);
-}
-
-// CRO file offset 0x878b4.
-extern "C" uint32_t field_ro_return_13_at_0878b4()
-{
-    return 0x13;
-}
-
-// CRO file offset 0x878bc.
-extern "C" uint32_t field_ro_return_14_at_0878bc()
-{
-    return 0x14;
-}
-
-// CRO file offset 0x878c4.
-extern "C" uint32_t field_ro_return_15_at_0878c4()
-{
-    return 0x15;
-}
-
-// CRO file offset 0x878cc.
-extern "C" uint32_t field_ro_return_16_at_0878cc()
-{
-    return 0x16;
-}
-
-// CRO file offset 0x878d4.
-extern "C" uint32_t field_ro_return_17_at_0878d4()
-{
-    return 0x17;
-}
-
-// CRO file offset 0x878dc.
-extern "C" uint32_t field_ro_return_18_at_0878dc()
-{
-    return 0x18;
-}
-
-// CRO file offset 0x878e4.
-extern "C" uint32_t field_ro_return_19_at_0878e4()
-{
-    return 0x19;
-}
-
-// CRO file offset 0x878ec.
-extern "C" uint32_t field_ro_return_1a_at_0878ec()
-{
-    return 0x1a;
-}
-
-// CRO file offset 0x878f4.
-extern "C" uint32_t field_ro_return_1b_at_0878f4()
-{
-    return 0x1b;
-}
-
-// CRO file offset 0x878fc.
-extern "C" uint32_t field_ro_return_1c_at_0878fc()
-{
-    return 0x1c;
-}
-
-// CRO file offset 0x87904.
-extern "C" int32_t field_ro_return_minus_1_at_087904()
-{
-    return -1;
 }
 
 // CRO file offset 0x8e874.

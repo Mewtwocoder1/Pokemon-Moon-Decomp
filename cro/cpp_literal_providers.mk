@@ -854,6 +854,160 @@ $(eval $(call register_cpp_literal,FieldMenu,field_menu_literals_armcc,armcc, \
     field_menu_initialize_and_forward_write_at_00f71c \
     field_menu_write_fields_return_at_00f73c))
 
+$(BUILD_DIR)/cpp/field_ro_slot_search.o: src/FieldRo/core/field_ro_slot_search.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+CPP_FALLTHROUGH_BODIES += field_ro_slot_search_at_0592bc
+$(eval $(call register_cpp_literal,FieldRo,field_ro_scalar_defaults,armcc,field_ro_initialize_scalar_300 \
+    field_ro_initialize_scalar_334))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_resource_initialization,armcc,field_ro_toggle_resource_02b4dc \
+    field_ro_toggle_resource_0242d4))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_matrix_core,armcc,field_ro_compose_matrix))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_script_state_switches,armcc,field_ro_query_event_state))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_scene_state_machine,armcc,field_ro_update_scene_task))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_scene_setup_dispatch,armcc,field_ro_update_scene_setup))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_single_object_b561,armcc,field_ro_release_single_object_070ffc))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_script_wait_commands,armcc,field_ro_check_camera_version_006124 \
+    field_ro_check_script_work_slot_012d8c))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_method_table_members,armcc,field_ro_destroy_animation_node_0067c8 \
+    field_ro_initialize_timed_record_01a4b0 \
+    field_ro_read_checked_table_0249b0 \
+    field_ro_read_checked_table_024f18 \
+    field_ro_release_member_views_033258 \
+    field_ro_release_heap_and_views_033d38 \
+    field_ro_release_heap_and_views_033dd8 \
+    field_ro_initialize_timed_mode_record_062ab4 \
+    field_ro_initialize_ui_member_078e34))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_member_table_setup,armcc,field_ro_destroy_nested_arrays_029e70 \
+    field_ro_initialize_nested_view_03d2b8))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_model_lifetime_tables,armcc,field_ro_release_view_container_0176fc \
+    field_ro_initialize_member_array_01cc48 \
+    field_ro_initialize_model_header_0263dc \
+    field_ro_initialize_model_record_02abd0 \
+    field_ro_initialize_view_state_02f2e4 \
+    field_ro_release_view_group_032450 \
+    field_ro_initialize_actor_fields_035508 \
+    field_ro_release_three_owned_buffers_037930 \
+    field_ro_initialize_model_view_043c84 \
+    field_ro_initialize_model_slots_0458c4 \
+    field_ro_release_view_member_0593e0 \
+    field_ro_initialize_model_state_061e88 \
+    field_ro_release_three_owned_models_070b5c \
+    field_ro_destroy_node_members_070c28 \
+    field_ro_initialize_heap_record_073db8 \
+    field_ro_release_three_arrays_0ca044))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_action_tables,armcc,field_ro_initialize_actions_07f250 \
+    field_ro_initialize_actions_07fe4c \
+    field_ro_initialize_actions_08078c \
+    field_ro_initialize_actions_080d88 \
+    field_ro_initialize_actions_0824d4 \
+    field_ro_initialize_actions_082d44 \
+    field_ro_initialize_actions_0830c8))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_object_lifetimes,armcc,field_ro_destroy_derived_0052b4 \
+    field_ro_initialize_derived_024408 \
+    field_ro_initialize_derived_024530 \
+    field_ro_initialize_derived_03317c \
+    field_ro_destroy_derived_0378d0 \
+    field_ro_destroy_derived_037aa4 \
+    field_ro_destroy_derived_03a098 \
+    field_ro_initialize_derived_03bbd4 \
+    field_ro_initialize_derived_03d694 \
+    field_ro_initialize_derived_03f778 \
+    field_ro_initialize_derived_0423f0 \
+    field_ro_initialize_derived_0428f4 \
+    field_ro_initialize_derived_0433e4 \
+    field_ro_forward_member_0437c0 \
+    field_ro_initialize_derived_0442d0 \
+    field_ro_forward_member_045408 \
+    field_ro_initialize_derived_045f88 \
+    field_ro_initialize_derived_046510 \
+    field_ro_initialize_derived_047450 \
+    field_ro_forward_member_0489dc \
+    field_ro_initialize_derived_04901c \
+    field_ro_initialize_derived_0624d0 \
+    field_ro_initialize_derived_062534 \
+    field_ro_initialize_derived_06264c \
+    field_ro_destroy_derived_077db4 \
+    field_ro_destroy_derived_0787c4 \
+    field_ro_destroy_derived_078d54 \
+    field_ro_initialize_derived_082088 \
+    field_ro_initialize_derived_082600 \
+    field_ro_destroy_derived_0c9fe4))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_type_checks,armcc,field_ro_has_type_0845e0 \
+    field_ro_has_type_084638 \
+    field_ro_has_type_084768 \
+    field_ro_has_type_0847c0 \
+    field_ro_has_type_084818 \
+    field_ro_has_type_084974 \
+    field_ro_has_type_0849cc \
+    field_ro_has_type_084a24 \
+    field_ro_has_type_084b6c \
+    field_ro_has_type_084bc4 \
+    field_ro_has_type_084c1c \
+    field_ro_has_type_084c74 \
+    field_ro_has_type_084ccc \
+    field_ro_has_type_084d24 \
+    field_ro_has_type_084d7c))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_slot_search,armcc, \
+    field_ro_slot_search_at_058b70 \
+    field_ro_slot_search_at_058cd4 \
+    field_ro_slot_search_at_058d00 \
+    field_ro_slot_search_at_058d30 \
+    field_ro_slot_search_at_058d5c \
+    field_ro_slot_search_at_058d8c \
+    field_ro_slot_search_at_058db8 \
+    field_ro_slot_search_at_058de4 \
+    field_ro_slot_search_at_058e0c \
+    field_ro_slot_search_at_058e34 \
+    field_ro_slot_search_at_058e5c \
+    field_ro_slot_search_at_058e84 \
+    field_ro_slot_search_at_058eac \
+    field_ro_slot_search_at_058ed8 \
+    field_ro_slot_search_at_058f00 \
+    field_ro_slot_search_at_058f28 \
+    field_ro_slot_search_at_058f50 \
+    field_ro_slot_search_at_058f7c \
+    field_ro_slot_search_at_058fa8 \
+    field_ro_slot_search_at_058fd0 \
+    field_ro_slot_search_at_058ffc \
+    field_ro_slot_search_at_059024 \
+    field_ro_slot_search_at_059050 \
+    field_ro_slot_search_at_05907c \
+    field_ro_slot_search_at_0590a8 \
+    field_ro_slot_search_at_0590d4 \
+    field_ro_slot_search_at_059100 \
+    field_ro_slot_search_at_059128 \
+    field_ro_slot_search_at_059150 \
+    field_ro_slot_search_at_05917c \
+    field_ro_slot_search_at_0591a4 \
+    field_ro_slot_search_at_0591d0 \
+    field_ro_slot_search_at_0591fc \
+    field_ro_slot_search_at_059228 \
+    field_ro_slot_search_at_059230 \
+    field_ro_slot_search_at_05925c \
+    field_ro_slot_search_at_059288 \
+    field_ro_slot_search_at_0592bc))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_selectors,armcc,field_ro_select_indexed_member field_ro_dense_index))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_records,armcc,field_ro_read_record))
+
+$(eval $(call register_cpp_literal,FieldRo,field_ro_members,armcc,field_ro_select_member))
+
 $(eval $(call register_cpp_literal,FieldRo,field_ro_literals_armcc,armcc, \
     field_ro_initialize_and_forward_write_at_00234c \
     field_ro_initialize_floats_return_at_002364 \

@@ -24,6 +24,11 @@ CONTROL_ONLY_MODULES := AnaiTest ArakiTest CharaViewer DebugBattle DebugItemMake
                     MutoTest NakahiroTest ObataTest PeteTest PokeIconView PokeViewer RoTest \
                     SimpleAppTest SoundTest TakedaTest UIUnitTest
 CPP_ONLY_MODULES := $(CONTROL_ONLY_MODULES) AriizumiTest
+FIELD_LAYOUT := field_ro_layout.tsv
+FIELD_COMPLETE := $(shell awk 'NR > 1 && $$3 == "-" { missing = 1 } END { if (NR > 1 && !missing) print "yes" }' $(FIELD_LAYOUT))
+ifeq ($(FIELD_COMPLETE),yes)
+CPP_ONLY_MODULES += FieldRo
+endif
 BATTLE_LAYOUT := battle_code_layout.tsv
 BATTLE_LAYOUT_COMPLETE := $(shell awk -F '\t' 'NR > 1 && $$3 == "-" { missing = 1 } END { if (NR > 1 && !missing) print "yes" }' "$(BATTLE_LAYOUT)")
 ifeq ($(BATTLE_LAYOUT_COMPLETE),yes)
@@ -153,6 +158,47 @@ $(VERIFY_MODULES): verify-%: $(BUILD_DIR)/%.cro
 	cmp -- "$(ROMFS)/$*.cro" "$<"
 	@printf '%s: %s bytes match\n' "$*" "$$(wc -c < "$<")"
 
+.PHONY: verify-FieldRo-clean field-ro-sync field-ro-audit verify-FieldRo-loader
+verify-FieldRo: verify-FieldRo-loader
+verify-FieldRo-loader: $(BUILD_DIR)/FieldRo.cro
+	$(PYTHON) $(CRO_TOOLS)/field_ro.py verify "$<" --reference "$(ROMFS)/FieldRo.cro"
+
+verify-FieldRo-clean:
+	@$(PYTHON) $(CRO_TOOLS)/verify_no_asm.py --romfs "$(ROMFS)" --make "$(MAKE)" --arm-prefix "$(ARM_PREFIX)" \
+	    --armcc-root "$(ARMCC_ROOT)" --armcc-runner "$(ARMCC_RUNNER)" --registered-only --selected FieldRo
+
+field-ro-sync: $(BUILD_DIR)/FieldRo.o
+	$(PYTHON) $(CRO_TOOLS)/field_ro.py sync "$(BUILD_DIR)/FieldRo.cro" --prefix "$(ARM_PREFIX)"
+
+$(BUILD_DIR)/FieldRo.cro: $(BUILD_DIR)/FieldRo.code.bin $(FIELD_RECORD_BINS) $(CRO_TOOLS)/field_ro_pack.py $(CRO_TOOLS)/cro_metadata.py
+	$(PYTHON) $(CRO_TOOLS)/field_ro_pack.py "$(BUILD_DIR)/FieldRo.code.bin" $(foreach file,$(FIELD_RECORD_BINS),"$(file)") "$@"
+
+# Keep the assembly comparison available after the manifest is complete.
+# Only the hybrid verifier requires it as a prerequisite.
+field-ro-audit: $(BUILD_DIR)/FieldRo.cro $(BUILD_DIR)/FieldRo.o $(BUILD_DIR)/assembly/FieldRo.o
+	$(PYTHON) $(CRO_TOOLS)/field_ro.py audit "$<" --prefix "$(ARM_PREFIX)"
+
+# Check the split four-case dispatches before either route writes text.
+define check_field_four_way
+	$(PYTHON) $(CRO_TOOLS)/field_ro_four_way.py "$(ARM_PREFIX)" "$(FIELD_FOUR_OBJECT)" "$(BUILD_DIR)/cpp/field_ro_internal_patches.bin" "$(FIELD_LAYOUT)"
+endef
+
+ifeq ($(FIELD_COMPLETE)$(wildcard asm/FieldRo.S),asm/FieldRo.S)
+$(BUILD_DIR)/FieldRo.code.bin: $(BUILD_DIR)/FieldRo.elf
+	$(check_field_four_way)
+	"$(ARM_PREFIX)objcopy" -O binary --only-section=.cro "$<" "$@"
+
+verify-FieldRo: field-ro-audit
+else
+FIELD_PROVIDERS := $(sort $(shell awk 'NR > 1 && $$3 != "-" {print $$3}' $(FIELD_LAYOUT)))
+$(BUILD_DIR)/FieldRo.code.bin: $(FIELD_LAYOUT) $(FIELD_PROVIDERS:%=$(BUILD_DIR)/cpp/%.bin) $(CRO_TOOLS)/field_ro.py $(CRO_TOOLS)/field_ro_pack.py $(CRO_TOOLS)/battle_code_layout.py
+	$(check_field_four_way)
+	$(PYTHON) $(CRO_TOOLS)/field_ro.py pack "$@"
+endif
+
+$(BUILD_DIR)/FieldRo.code.bin: $(FIELD_LAYOUT) $(FIELD_FOUR_OBJECT) $(BUILD_DIR)/cpp/field_ro_internal_patches.bin \
+    $(CRO_TOOLS)/field_ro_four_way.py $(CRO_TOOLS)/field_ro_dispatch.py
+
 .PHONY: verify-Battle-switches
 verify-Battle: verify-Battle-switches
 verify-Battle-switches: $(BUILD_DIR)/Battle.cro
@@ -260,7 +306,8 @@ $(CPP_SHARED_LITERAL_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $
 	    --sites "$(CPP_SHARED_LITERAL_SITE_DIR)/$*.tsv" --section-prefix "$(CRO_CPP_SECTION_PREFIX)"
 
 $(CPP_SCENEGRAPH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/scenegraph_initializer.py $(CRO_TOOLS)/cpp_loader.py cpp_scenegraph_sites.tsv
-	$(PYTHON) $(CRO_TOOLS)/scenegraph_initializer.py "$(ARM_PREFIX)" "$*" "$(filter %.o,$^)" cpp_scenegraph_sites.tsv "$@"
+	$(PYTHON) $(CRO_TOOLS)/scenegraph_initializer.py "$(ARM_PREFIX)" "$*" "$(filter-out $(FIELD_HASHES_OBJ),$(filter %.o,$^))" cpp_scenegraph_sites.tsv "$@" \
+	    $(if $(filter $(FIELD_HASHES_OBJ),$^),--hashes "$(FIELD_HASHES_OBJ)")
 
 $(BUILD_DIR)/cpp/battle_local_records_ordered_armcc.o: src/Battle/records/local_records_armcc.cpp
 $(BUILD_DIR)/cpp/battle_queued_events_ordered_armcc.o: src/Battle/moves/queued_events_armcc.cpp

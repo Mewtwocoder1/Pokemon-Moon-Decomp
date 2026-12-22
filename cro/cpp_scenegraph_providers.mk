@@ -324,6 +324,255 @@ $(eval $(call register_cpp_scenegraph,FieldMenu,ariizumi_test,armcc, \
     field_menu_initialize_scenegraph_at_010aa0 \
     field_menu_initialize_scenegraph_at_012274))
 
+FIELD_NODE_SOURCES := $(wildcard src/FieldRo/scenegraph/*.cpp)
+FIELD_NODE_OBJECTS := $(patsubst %.cpp,$(BUILD_DIR)/cpp/%.o,$(notdir $(FIELD_NODE_SOURCES)))
+FIELD_HASHES_OBJ := $(BUILD_DIR)/cpp/field_ro_nodes_hashes.o
+$(FIELD_NODE_OBJECTS): $(BUILD_DIR)/cpp/%.o: src/FieldRo/scenegraph/%.cpp src/FieldRo/scenegraph/field_ro_nodes.hpp src/scenegraph_initializer.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(FIELD_HASHES_OBJ): private CRO_CPP_COMPILER := armcc
+
+define register_field_nodes
+$(call register_cpp_scenegraph,FieldRo,$(1),armcc,$(2))
+$(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(2))): $(FIELD_HASHES_OBJ) $(CRO_TOOLS)/field_ro_nodes.py
+endef
+
+$(eval $(call register_field_nodes,field_ro_nodes_base, \
+    field_ro_initialize_scenegraph_at_08f1d8 \
+    field_ro_initialize_scenegraph_at_08f9cc \
+    field_ro_initialize_scenegraph_at_090d44 \
+    field_ro_initialize_scenegraph_at_093d20 \
+    field_ro_initialize_scenegraph_at_0945fc \
+    field_ro_initialize_scenegraph_at_0950f8 \
+    field_ro_initialize_scenegraph_at_095714 \
+    field_ro_initialize_scenegraph_at_0964e4 \
+    field_ro_initialize_scenegraph_at_096b00 \
+    field_ro_initialize_scenegraph_at_0975a0 \
+    field_ro_initialize_scenegraph_at_09862c \
+    field_ro_initialize_scenegraph_at_09a76c \
+    field_ro_initialize_scenegraph_at_09c198 \
+    field_ro_initialize_scenegraph_at_09d0f8 \
+    field_ro_initialize_scenegraph_at_09dff0 \
+    field_ro_initialize_scenegraph_at_09ec28 \
+    field_ro_initialize_scenegraph_at_0a11e8 \
+    field_ro_initialize_scenegraph_at_0a1804 \
+    field_ro_initialize_scenegraph_at_0a1e20 \
+    field_ro_initialize_scenegraph_at_0a3e2c \
+    field_ro_initialize_scenegraph_at_0a4448 \
+    field_ro_initialize_scenegraph_at_0a4a64 \
+    field_ro_initialize_scenegraph_at_0a5080 \
+    field_ro_initialize_scenegraph_at_0a9328 \
+    field_ro_initialize_scenegraph_at_0a9db4 \
+    field_ro_initialize_scenegraph_at_0aa3d0 \
+    field_ro_initialize_scenegraph_at_0aa9ec \
+    field_ro_initialize_scenegraph_at_0ab008 \
+    field_ro_initialize_scenegraph_at_0ac650 \
+    field_ro_initialize_scenegraph_at_0acf2c \
+    field_ro_initialize_scenegraph_at_0ad548 \
+    field_ro_initialize_scenegraph_at_0adb64 \
+    field_ro_initialize_scenegraph_at_0af6ac \
+    field_ro_initialize_scenegraph_at_0b0324 \
+    field_ro_initialize_scenegraph_at_0b2808 \
+    field_ro_initialize_scenegraph_at_0b3770 \
+    field_ro_initialize_scenegraph_at_0b55a8 \
+    field_ro_initialize_scenegraph_at_0b5bc4 \
+    field_ro_initialize_scenegraph_at_0b6c64 \
+    field_ro_initialize_scenegraph_at_0b7280 \
+    field_ro_initialize_scenegraph_at_0b88a4 \
+    field_ro_initialize_scenegraph_at_0b9adc \
+    field_ro_initialize_scenegraph_at_0ba0f8 \
+    field_ro_initialize_scenegraph_at_0ba714 \
+    field_ro_initialize_scenegraph_at_0bb358 \
+    field_ro_initialize_scenegraph_at_0be820 \
+    field_ro_initialize_scenegraph_at_0bee3c \
+    field_ro_initialize_scenegraph_at_0bf458 \
+    field_ro_initialize_scenegraph_at_0c03cc \
+    field_ro_initialize_scenegraph_at_0c09e8 \
+    field_ro_initialize_scenegraph_at_0c20c0 \
+    field_ro_initialize_scenegraph_at_0c5ae8 \
+    field_ro_initialize_scenegraph_at_0c6bb4 \
+    field_ro_initialize_scenegraph_at_0c71d0 \
+    field_ro_initialize_scenegraph_at_0c77ec))
+
+$(eval $(call register_field_nodes,field_ro_nodes_early, \
+    field_ro_initialize_scenegraph_at_099ce0 \
+    field_ro_initialize_scenegraph_at_09b560 \
+    field_ro_initialize_scenegraph_at_09bb7c \
+    field_ro_initialize_scenegraph_at_09d714 \
+    field_ro_initialize_scenegraph_at_09e60c \
+    field_ro_initialize_scenegraph_at_0a243c \
+    field_ro_initialize_scenegraph_at_0a3448 \
+    field_ro_initialize_scenegraph_at_0a67b4 \
+    field_ro_initialize_scenegraph_at_0ae180 \
+    field_ro_initialize_scenegraph_at_0ae79c \
+    field_ro_initialize_scenegraph_at_0b61e0 \
+    field_ro_initialize_scenegraph_at_0c35b8 \
+    field_ro_initialize_scenegraph_at_0c482c \
+    field_ro_initialize_scenegraph_at_0c4e48))
+
+$(eval $(call register_field_nodes,field_ro_nodes_step_20, \
+    field_ro_initialize_scenegraph_at_0a5b0c))
+
+$(eval $(call register_field_nodes,field_ro_nodes_step_16, \
+    field_ro_initialize_scenegraph_at_0a8d0c \
+    field_ro_initialize_scenegraph_at_0c3bd4))
+
+$(eval $(call register_field_nodes,field_ro_nodes_step_4, \
+    field_ro_initialize_scenegraph_at_0c1488))
+
+$(eval $(call register_field_nodes,field_ro_nodes_step_12, \
+    field_ro_initialize_scenegraph_at_0c1aa4))
+
+$(eval $(call register_field_nodes,field_ro_nodes_instance_child, \
+    field_ro_initialize_scenegraph_at_08f7f4 \
+    field_ro_initialize_scenegraph_at_0903c4 \
+    field_ro_initialize_scenegraph_at_090b6c \
+    field_ro_initialize_scenegraph_at_09c7b4 \
+    field_ro_initialize_scenegraph_at_0afcc8))
+
+$(eval $(call register_field_nodes,field_ro_nodes_five_float, \
+    field_ro_initialize_scenegraph_at_08ffe8 \
+    field_ro_initialize_scenegraph_at_098c48 \
+    field_ro_initialize_scenegraph_at_099024 \
+    field_ro_initialize_scenegraph_at_0c8b98 \
+    field_ro_initialize_scenegraph_at_0c8f74))
+
+$(eval $(call register_field_nodes,field_ro_nodes_five_early, \
+    field_ro_initialize_scenegraph_at_092750 \
+    field_ro_initialize_scenegraph_at_092df0 \
+    field_ro_initialize_scenegraph_at_0936ac \
+    field_ro_initialize_scenegraph_at_0a7090 \
+    field_ro_initialize_scenegraph_at_0a7948 \
+    field_ro_initialize_scenegraph_at_0a8454 \
+    field_ro_initialize_scenegraph_at_0b4898 \
+    field_ro_initialize_scenegraph_at_0b4c60))
+
+$(eval $(call register_field_nodes,field_ro_nodes_external, \
+    field_ro_initialize_scenegraph_at_094c18 \
+    field_ro_initialize_scenegraph_at_0ac170))
+
+$(eval $(call register_field_nodes,field_ro_nodes_field, \
+    field_ro_initialize_scenegraph_at_09c98c \
+    field_ro_initialize_scenegraph_at_0c5464))
+
+$(eval $(call register_field_nodes,field_ro_nodes_transform_child, \
+    field_ro_initialize_scenegraph_at_09f244))
+
+$(eval $(call register_field_nodes,field_ro_nodes_six_step_12, \
+    field_ro_initialize_scenegraph_at_09f8cc))
+
+$(eval $(call register_field_nodes,field_ro_nodes_object_children, \
+    field_ro_initialize_scenegraph_at_0a0010 \
+    field_ro_initialize_scenegraph_at_0b8358 \
+    field_ro_initialize_scenegraph_at_0bd2bc \
+    field_ro_initialize_scenegraph_at_0bd808 \
+    field_ro_initialize_scenegraph_at_0bdd54))
+
+$(eval $(call register_field_nodes,field_ro_nodes_five, \
+    field_ro_initialize_scenegraph_at_0a3a64 \
+    field_ro_initialize_scenegraph_at_0b15f0))
+
+$(eval $(call register_field_nodes,field_ro_nodes_transform_external, \
+    field_ro_initialize_scenegraph_at_0a6128 \
+    field_ro_initialize_scenegraph_at_0b30e4))
+
+$(eval $(call register_field_nodes,field_ro_nodes_six_float, \
+    field_ro_initialize_scenegraph_at_0a7fd0 \
+    field_ro_initialize_scenegraph_at_0afea0 \
+    field_ro_initialize_scenegraph_at_0b789c \
+    field_ro_initialize_scenegraph_at_0bc0a4 \
+    field_ro_initialize_scenegraph_at_0bcb78 \
+    field_ro_initialize_scenegraph_at_0c1004 \
+    field_ro_initialize_scenegraph_at_0c7e20 \
+    field_ro_initialize_scenegraph_at_0c8714))
+
+$(eval $(call register_field_nodes,field_ro_nodes_external_transform, \
+    field_ro_initialize_scenegraph_at_0b8ec0))
+
+$(eval $(call register_field_nodes,field_ro_nodes_six_early, \
+    field_ro_initialize_scenegraph_at_09160c \
+    field_ro_initialize_scenegraph_at_091a7c \
+    field_ro_initialize_scenegraph_at_099400 \
+    field_ro_initialize_scenegraph_at_099870 \
+    field_ro_initialize_scenegraph_at_0a569c \
+    field_ro_initialize_scenegraph_at_0a9944 \
+    field_ro_initialize_scenegraph_at_0aedb8 \
+    field_ro_initialize_scenegraph_at_0b2398 \
+    field_ro_initialize_scenegraph_at_0b4428 \
+    field_ro_initialize_scenegraph_at_0bb974))
+
+$(eval $(call register_field_nodes,field_ro_nodes_external_float, \
+    field_ro_initialize_scenegraph_at_0931b8 \
+    field_ro_initialize_scenegraph_at_095ff0 \
+    field_ro_initialize_scenegraph_at_0c26dc \
+    field_ro_initialize_scenegraph_at_0c2bd0 \
+    field_ro_initialize_scenegraph_at_0c30c4))
+
+$(eval $(call register_field_nodes,field_ro_nodes_six_early_float, \
+    field_ro_initialize_scenegraph_at_09711c \
+    field_ro_initialize_scenegraph_at_0af228 \
+    field_ro_initialize_scenegraph_at_0c5664))
+
+$(eval $(call register_field_nodes,field_ro_nodes_object_child_float, \
+    field_ro_initialize_scenegraph_at_09813c \
+    field_ro_initialize_scenegraph_at_0a0808 \
+    field_ro_initialize_scenegraph_at_0a0cf8 \
+    field_ro_initialize_scenegraph_at_0a7458 \
+    field_ro_initialize_scenegraph_at_0a881c \
+    field_ro_initialize_scenegraph_at_0b0940 \
+    field_ro_initialize_scenegraph_at_0b0e30 \
+    field_ro_initialize_scenegraph_at_0b19b8 \
+    field_ro_initialize_scenegraph_at_0b1ea8 \
+    field_ro_initialize_scenegraph_at_0bfedc))
+
+$(eval $(call register_field_nodes,field_ro_nodes_six, \
+    field_ro_initialize_scenegraph_at_09a2fc \
+    field_ro_initialize_scenegraph_at_0c6744 \
+    field_ro_initialize_scenegraph_at_0c82a4))
+
+$(eval $(call register_field_nodes,field_ro_nodes_five_early_float, \
+    field_ro_initialize_scenegraph_at_0b3d8c))
+
+$(eval $(call register_field_nodes,field_ro_nodes_model, \
+    field_ro_initialize_scenegraph_at_09059c))
+
+$(eval $(call register_field_nodes,field_ro_nodes_array_transform, \
+    field_ro_initialize_scenegraph_at_09ad88))
+
+$(eval $(call register_field_nodes,field_ro_nodes_array, \
+    field_ro_initialize_scenegraph_at_0a2a58 \
+    field_ro_initialize_scenegraph_at_0bfa74))
+
+$(eval $(call register_field_nodes,field_ro_nodes_array_field, \
+    field_ro_initialize_scenegraph_at_0a2ec0))
+
+$(eval $(call register_field_nodes,field_ro_nodes_siblings, \
+    field_ro_initialize_scenegraph_at_0ab624))
+
+$(eval $(call register_field_nodes,field_ro_nodes_center, \
+    field_ro_initialize_scenegraph_at_0abbe4))
+
+$(eval $(call register_field_nodes,field_ro_nodes_positive, \
+    field_ro_initialize_scenegraph_at_0b1320))
+
+$(eval $(call register_field_nodes,field_ro_nodes_array_late, \
+    field_ro_initialize_scenegraph_at_0b67fc))
+
+$(eval $(call register_field_nodes,field_ro_nodes_zero_vector, \
+    field_ro_initialize_scenegraph_at_0b7d20))
+
+$(eval $(call register_field_nodes,field_ro_nodes_negative, \
+    field_ro_initialize_scenegraph_at_0b954c))
+
+$(eval $(call register_field_nodes,field_ro_nodes_angles, \
+    field_ro_initialize_scenegraph_at_0bad30))
+
+$(eval $(call register_field_nodes,field_ro_nodes_vertical, \
+    field_ro_initialize_scenegraph_at_0c41f0))
+
+$(eval $(call register_field_nodes,field_ro_nodes_offset, \
+    field_ro_initialize_scenegraph_at_0c6104))
+
 $(eval $(call register_cpp_scenegraph,FieldRo,ariizumi_test,armcc, \
     field_ro_initialize_scenegraph_at_08ef18 \
     field_ro_initialize_scenegraph_at_092490 \

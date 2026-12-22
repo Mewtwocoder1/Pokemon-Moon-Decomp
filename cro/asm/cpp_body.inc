@@ -4,6 +4,9 @@
 @ Include a compiled C++ body packed for its original CRO location.
 .macro cpp_body function, size
 .Lcpp_body_\@:
+#ifdef FIELD_RO_LAYOUT
+field_provider_\@_\function:
+#endif
     .incbin "\function\().bin"
     .if . - .Lcpp_body_\@ != \size
     .error "Wrong size for compiled C++ body \function"

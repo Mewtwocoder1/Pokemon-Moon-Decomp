@@ -520,6 +520,779 @@ $(eval $(call register_cpp,FieldMenu,field_menu_armcc,armcc, \
     field_menu_set_byte_cc_at_00bd5c \
     field_menu_clear_fields_at_00f6dc))
 
+FIELD_TEXT_CONSTANTS := \
+    field_ro_float_at_00245c \
+    field_ro_float_at_002460 \
+    field_ro_float_at_0026d0 \
+    field_ro_float_at_0026d4 \
+    field_ro_float_at_0036dc \
+    field_ro_float_at_004cb8 \
+    field_ro_word_at_00566c \
+    field_ro_word_at_005fe8 \
+    field_ro_string_waist \
+    field_ro_word_at_006780 \
+    field_ro_float_at_006b0c \
+    field_ro_float_at_006cfc \
+    field_ro_float_at_007244 \
+    field_ro_float_at_007248 \
+    field_ro_string_origin \
+    field_ro_word_at_007254 \
+    field_ro_word_at_007640 \
+    field_ro_float_at_007648 \
+    field_ro_float_at_0079a4 \
+    field_ro_float_at_0079a8 \
+    field_ro_float_at_00816c \
+    field_ro_float_at_008328 \
+    field_ro_float_at_008808 \
+    field_ro_float_at_008814 \
+    field_ro_float_at_008fc4 \
+    field_ro_float_at_008fc8 \
+    field_ro_word_at_00b6a0 \
+    field_ro_word_at_00b8c4 \
+    field_ro_float_at_00bf68 \
+    field_ro_float_at_00bf6c \
+    field_ro_word_at_00bf70 \
+    field_ro_string_cam_tgt_head \
+    field_ro_word_at_00cab0 \
+    field_ro_float_at_00cab4 \
+    field_ro_word_at_00d8a0 \
+    field_ro_word_at_00d8a4 \
+    field_ro_word_at_00e3ac \
+    field_ro_word_at_00ecb0 \
+    field_ro_word_at_00f194 \
+    field_ro_float_at_00f7d0 \
+    field_ro_float_at_01318c \
+    field_ro_float_at_0131a0 \
+    field_ro_float_at_0131a4 \
+    field_ro_word_at_015094 \
+    field_ro_float_at_01591c \
+    field_ro_word_at_0162bc \
+    field_ro_word_at_0165cc \
+    field_ro_word_at_01675c \
+    field_ro_word_at_017190 \
+    field_ro_word_at_019fcc \
+    field_ro_float_at_019fd0 \
+    field_ro_float_at_01c030 \
+    field_ro_float_at_01c918 \
+    field_ro_float_at_01d1d0 \
+    field_ro_float_at_01e278 \
+    field_ro_string_capture \
+    field_ro_float_at_01f284 \
+    field_ro_float_at_01fd98 \
+    field_ro_float_at_0204c0 \
+    field_ro_float_at_0204c8 \
+    field_ro_float_at_0204d0 \
+    field_ro_float_at_020958 \
+    field_ro_float_at_02095c \
+    field_ro_float_at_020960 \
+    field_ro_float_at_020968 \
+    field_ro_float_at_02096c \
+    field_ro_float_at_020970 \
+    field_ro_word_at_0225b4 \
+    field_ro_word_at_0225b8 \
+    field_ro_word_at_0225bc \
+    field_ro_word_at_0225c0 \
+    field_ro_word_at_0225c4 \
+    field_ro_word_at_0225c8 \
+    field_ro_word_at_0225cc \
+    field_ro_word_at_0225d0 \
+    field_ro_word_at_022784 \
+    field_ro_word_at_022cb4 \
+    field_ro_word_at_022cb8 \
+    field_ro_float_at_0233dc \
+    field_ro_float_at_0237b8 \
+    field_ro_word_at_023928 \
+    field_ro_word_at_023c40 \
+    field_ro_word_at_023c44 \
+    field_ro_word_at_023c48 \
+    field_ro_word_at_023c4c \
+    field_ro_word_at_023c50 \
+    field_ro_word_at_024c50 \
+    field_ro_word_at_026358 \
+    field_ro_word_at_0273d0 \
+    field_ro_word_at_02a570 \
+    field_ro_word_at_02ab2c \
+    field_ro_word_at_02ac94 \
+    field_ro_word_at_02af34 \
+    field_ro_word_at_02b328 \
+    field_ro_float_at_02b430 \
+    field_ro_word_at_02bd08 \
+    field_ro_float_at_02c18c \
+    field_ro_word_at_02c190 \
+    field_ro_word_at_02c194 \
+    field_ro_word_at_02c198 \
+    field_ro_float_at_02c61c \
+    field_ro_float_at_02c620 \
+    field_ro_float_at_02c624 \
+    field_ro_float_at_02c62c \
+    field_ro_float_at_02c9c0 \
+    field_ro_word_at_02c9d0 \
+    field_ro_float_at_02cc08 \
+    field_ro_word_at_02cc10 \
+    field_ro_float_at_02d620 \
+    field_ro_word_at_02d6d4 \
+    field_ro_float_at_02e608 \
+    field_ro_float_at_02e610 \
+    field_ro_float_at_02e620 \
+    field_ro_float_at_02ee6c \
+    field_ro_float_at_02f014 \
+    field_ro_float_at_02f018 \
+    field_ro_float_at_02f160 \
+    field_ro_float_at_02f164 \
+    field_ro_float_at_02f168 \
+    field_ro_float_at_02f16c \
+    field_ro_float_at_02f170 \
+    field_ro_string_pivot_pos \
+    field_ro_float_at_02ff40 \
+    field_ro_word_at_0311a8 \
+    field_ro_float_at_0314bc \
+    field_ro_float_at_033d34 \
+    field_ro_float_at_034110 \
+    field_ro_float_at_0346f0 \
+    field_ro_float_at_034704 \
+    field_ro_float_at_034964 \
+    field_ro_float_at_034d34 \
+    field_ro_float_at_034d3c \
+    field_ro_float_at_038404 \
+    field_ro_float_at_038f34 \
+    field_ro_word_at_038f3c \
+    field_ro_float_at_039198 \
+    field_ro_float_at_03a7c0 \
+    field_ro_float_at_03ab08 \
+    field_ro_float_at_03ab10 \
+    field_ro_string_loc_head \
+    field_ro_float_at_03c21c \
+    field_ro_float_at_03c220 \
+    field_ro_float_at_03c67c \
+    field_ro_float_at_03d010 \
+    field_ro_word_at_03d174 \
+    field_ro_word_at_03e368 \
+    field_ro_word_at_03e5f8 \
+    field_ro_word_at_03f23c \
+    field_ro_float_at_03f240 \
+    field_ro_float_at_03f594 \
+    field_ro_word_at_044248 \
+    field_ro_word_at_04424c \
+    field_ro_word_at_044250 \
+    field_ro_word_at_044254 \
+    field_ro_string_loc_mouth \
+    field_ro_word_at_046ef4 \
+    field_ro_word_at_0489d4 \
+    field_ro_float_at_04c87c \
+    field_ro_float_at_04cb14 \
+    field_ro_float_at_04d210 \
+    field_ro_word_at_04db24 \
+    field_ro_word_at_04db34 \
+    field_ro_float_at_04dff4 \
+    field_ro_word_at_04e75c \
+    field_ro_word_at_04e760 \
+    field_ro_word_at_04e764 \
+    field_ro_word_at_04e768 \
+    field_ro_word_at_04e76c \
+    field_ro_float_at_04ef20 \
+    field_ro_float_at_04fab8 \
+    field_ro_float_at_04fac4 \
+    field_ro_float_at_04fac8 \
+    field_ro_float_at_04fc68 \
+    field_ro_word_at_0501ec \
+    field_ro_word_at_0501f8 \
+    field_ro_float_at_050e58 \
+    field_ro_word_at_051844 \
+    field_ro_string_field_gimmick_join_festa_cro \
+    field_ro_string_field_gimmick_join_festa_room_cro \
+    field_ro_string_field_gimmick_pokecen_cro \
+    field_ro_string_field_gimmick_lift_cro \
+    field_ro_string_field_gimmick_battle_inst_cro \
+    field_ro_word_at_054544 \
+    field_ro_float_at_054b88 \
+    field_ro_string_head \
+    field_ro_word_at_058278 \
+    field_ro_float_at_05848c \
+    field_ro_word_at_058b68 \
+    field_ro_float_at_059ac0 \
+    field_ro_word_at_05bbf0 \
+    field_ro_word_at_05bbf4 \
+    field_ro_string_env_camera1 \
+    field_ro_float_at_05c3b4 \
+    field_ro_float_at_05c3bc \
+    field_ro_float_at_05d984 \
+    field_ro_float_at_05d988 \
+    field_ro_float_at_05d990 \
+    field_ro_float_at_05d994 \
+    field_ro_word_at_05e9d0 \
+    field_ro_word_at_05ee38 \
+    field_ro_word_at_05ee4c \
+    field_ro_word_at_05facc \
+    field_ro_word_at_05fad0 \
+    field_ro_word_at_05fad4 \
+    field_ro_word_at_05fad8 \
+    field_ro_word_at_05fadc \
+    field_ro_word_at_05fae0 \
+    field_ro_float_at_063a88 \
+    field_ro_word_at_064fd4 \
+    field_ro_float_at_065de4 \
+    field_ro_float_at_066064 \
+    field_ro_float_at_067314 \
+    field_ro_word_at_0692e4 \
+    field_ro_float_at_06a61c \
+    field_ro_float_at_06a624 \
+    field_ro_float_at_06c9c0 \
+    field_ro_float_at_06cd40 \
+    field_ro_word_at_06d17c \
+    field_ro_word_at_06d180 \
+    field_ro_word_at_06d184 \
+    field_ro_word_at_06d188 \
+    field_ro_string_loc_eye \
+    field_ro_string_cam_tgt_bust \
+    field_ro_string_cam_tgt_body \
+    field_ro_string_cam_tgt_foot \
+    field_ro_word_at_06e7f0 \
+    field_ro_float_at_0702a0 \
+    field_ro_float_at_0702a8 \
+    field_ro_float_at_0702ac \
+    field_ro_word_at_070fdc \
+    field_ro_word_at_070fe4 \
+    field_ro_word_at_0713e0 \
+    field_ro_word_at_0713e8 \
+    field_ro_word_at_07150c \
+    field_ro_word_at_072b78 \
+    field_ro_float_at_074d0c \
+    field_ro_float_at_075728 \
+    field_ro_word_at_076eb0 \
+    field_ro_float_at_0779ec \
+    field_ro_float_at_0779f0 \
+    field_ro_float_at_0779f4 \
+    field_ro_word_at_0789a0 \
+    field_ro_word_at_079014 \
+    field_ro_word_at_0794e0 \
+    field_ro_word_at_0794e8 \
+    field_ro_word_at_079d28 \
+    field_ro_float_at_07a6e0 \
+    field_ro_float_at_07a6e4 \
+    field_ro_float_at_07a6e8 \
+    field_ro_word_at_07b6ac \
+    field_ro_word_at_07bac4 \
+    field_ro_word_at_07cb14 \
+    field_ro_word_at_07cb18 \
+    field_ro_word_at_07cb1c \
+    field_ro_word_at_07cb20 \
+    field_ro_word_at_07da18 \
+    field_ro_word_at_07dfd8 \
+    field_ro_word_at_07f1cc \
+    field_ro_float_at_081288 \
+    field_ro_float_at_081b9c \
+    field_ro_float_at_084328 \
+    field_ro_float_at_08432c \
+    field_ro_float_at_084330 \
+    field_ro_float_at_0845ac \
+    field_ro_float_at_0864b0 \
+    field_ro_float_at_0864b8 \
+    field_ro_float_at_0864bc \
+    field_ro_float_at_0873cc \
+    field_ro_float_at_0876c0 \
+    field_ro_float_at_0876c4 \
+    field_ro_float_at_088114 \
+    field_ro_word_at_088198 \
+    field_ro_word_at_088bd0 \
+    field_ro_word_at_088be0 \
+    field_ro_word_at_088dd0 \
+    field_ro_float_at_089124 \
+    field_ro_word_at_0895cc \
+    field_ro_float_at_08a024 \
+    field_ro_float_at_08a028 \
+    field_ro_float_at_08a204 \
+    field_ro_word_at_08a648 \
+    field_ro_word_at_08b380 \
+    field_ro_float_at_08b5f8 \
+    field_ro_word_at_08b6e0 \
+    field_ro_word_at_08b848 \
+    field_ro_float_at_08c7d4 \
+    field_ro_word_at_08cd28 \
+    field_ro_word_at_08cd2c \
+    field_ro_word_at_08d210 \
+    field_ro_word_at_08d2a0 \
+    field_ro_word_at_08d7f4 \
+    field_ro_float_at_08d804 \
+    field_ro_float_at_08d808 \
+    field_ro_word_at_08d990 \
+    field_ro_word_at_08dac8 \
+    field_ro_float_at_08dd5c \
+    field_ro_word_at_08dd60 \
+    field_ro_float_at_08f5bc \
+    field_ro_string_dag_node \
+    field_ro_string_instance_node \
+    field_ro_string_transform_node \
+    field_ro_string_resource_node \
+    field_ro_string_animation_resource_node \
+    field_ro_string_field_node \
+    field_ro_string_field3dobject_node \
+    field_ro_string_field_transform_node \
+    field_ro_string_gf_mdl_resource_node \
+    field_ro_string_culling_object_node \
+    field_ro_string_array_resource_node \
+    field_ro_string_resource_top_node \
+    field_ro_float_at_0abe18 \
+    field_ro_float_at_0bb120 \
+    field_ro_float_at_0bc8e4 \
+    field_ro_float_at_0c45a4 \
+    field_ro_float_at_0c64bc \
+    field_ro_word_at_0c9bcc \
+    field_ro_float_at_0c9bd0 \
+    field_ro_float_at_0c9bd4 \
+    field_ro_word_at_0c9bd8 \
+    field_ro_float_at_0c9bdc \
+    field_ro_float_at_0c9be0 \
+    field_ro_float_at_0c9be4 \
+    field_ro_word_at_0c9be8 \
+    field_ro_float_at_0c9bec \
+    field_ro_float_at_0c9bf0 \
+    field_ro_float_at_0c9bf4 \
+    field_ro_float_at_0c9bf8 \
+    field_ro_float_at_0c9bfc \
+    field_ro_float_at_0c9c00 \
+    field_ro_float_at_0c9ec8
+
+$(BUILD_DIR)/cpp/field_ro_text_constants.o: src/FieldRo/metadata/text_constants.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_text_constants,armcc,$(FIELD_TEXT_CONSTANTS)))
+$(FIELD_TEXT_CONSTANTS:%=$(BUILD_DIR)/cpp/%.bin): private CRO_CPP_SECTION_PREFIX := .rodata.
+
+FIELD_RECORD_SECTIONS := field_ro_read_only_data field_ro_module_records field_ro_import_patches \
+                         field_ro_import_records field_ro_internal_patches field_ro_initialized_data
+FIELD_RECORD_BINS := $(FIELD_RECORD_SECTIONS:%=$(BUILD_DIR)/cpp/%.bin)
+$(BUILD_DIR)/cpp/field_ro_loader_word.o $(FIELD_RECORD_SECTIONS:%=$(BUILD_DIR)/cpp/%.o): $(BUILD_DIR)/cpp/field_ro_%.o: src/FieldRo/metadata/%.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(foreach section,$(FIELD_RECORD_SECTIONS),$(eval $(call register_cpp,FieldRo,$(section),armcc,$(section),FieldRo.cro)))
+$(eval $(call register_cpp,FieldRo,field_ro_loader_word,armcc,field_ro_loader_word))
+$(BUILD_DIR)/cpp/field_ro_loader_word.bin $(FIELD_RECORD_BINS): private CRO_CPP_SECTION_PREFIX := .rodata.
+
+$(BUILD_DIR)/cpp/field_ro_accessors.o: src/FieldRo/core/field_ro_accessors.cpp $(wildcard src/*.hpp) Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_accessors,armcc, \
+    field_ro_write_first \
+    field_ro_write_second \
+    field_ro_read_if_enabled \
+    field_ro_missing_20_30 \
+    field_ro_missing_cc_34 \
+    field_ro_missing_cc_38 \
+    field_ro_missing_20_2c \
+    field_ro_three_values \
+    field_ro_set_mask_e4 \
+    field_ro_set_bit_2f \
+    field_ro_test_10_30 \
+    field_ro_test_ac \
+    field_ro_read_if_clear \
+    field_ro_test_4 \
+    field_ro_read_fc \
+    field_ro_copy_3_floats_via_20 \
+    field_ro_copy_3_floats_via_4c \
+    field_ro_copy_4_floats_via_20 \
+    field_ro_copy_4_floats_via_4c \
+    field_ro_copy_78))
+
+$(eval $(call register_cpp,FieldRo,field_ro_selectors,armcc,field_ro_advance_indexed_member))
+
+$(BUILD_DIR)/cpp/field_ro_records.o: src/FieldRo/core/field_ro_records.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_selectors.o: src/FieldRo/core/field_ro_selectors.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_cleanup,armcc,field_ro_clear_objects_184_32 \
+    field_ro_clear_objects_312_24 \
+    field_ro_clear_objects_800_16 \
+    field_ro_clear_objects_604_24 \
+    field_ro_clear_objects_540_16))
+
+$(BUILD_DIR)/cpp/field_ro_cleanup.o: src/FieldRo/core/field_ro_cleanup.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_models.o: src/FieldRo/core/field_ro_models.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_scene_release.o: src/FieldRo/core/field_ro_scene_release.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_groups,armcc,field_ro_disable_group_1060 \
+    field_ro_disable_group_604))
+
+$(BUILD_DIR)/cpp/field_ro_groups.o: src/FieldRo/core/field_ro_groups.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_model_commands.o: src/FieldRo/core/field_ro_model_commands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_scale_b561,armcc,field_ro_scale_selected_value))
+
+$(eval $(call register_cpp,FieldRo,field_ro_small_queries,armcc,field_ro_background_enabled \
+    field_ro_background_visible \
+    field_ro_notify_owner \
+    field_ro_store_vector_212 \
+    field_ro_script_flag_clear \
+    field_ro_reset_pair \
+    field_ro_bounded_item_16 \
+    field_ro_activate_vector_60 \
+    field_ro_call_with_zero \
+    field_ro_activate_vector_40 \
+    field_ro_relative_field_52 \
+    field_ro_bounded_item_4 \
+    field_ro_select_three \
+    field_ro_flag_or_value \
+    field_ro_is_type_114 \
+    field_ro_relative_field_72 \
+    field_ro_relative_field_76 \
+    field_ro_relative_field_80))
+
+$(BUILD_DIR)/cpp/field_ro_move_work.o: src/FieldRo/core/field_ro_move_work.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+# Only the verified sections in field_ro_profiles.tsv use build 561.
+ARMCC_B561_ROOT ?= ../.tools/armcc/4.1/b561
+FIELD_RO_B561_UNITS := field_ro_selected_slot_b561 field_ro_scale_b561 field_ro_clear_children_b561 field_ro_attach_list_b561 field_ro_scout_query_b561 field_ro_slot_cleanup_b561 field_ro_grid_modes_b561 field_ro_single_object_b561 field_ro_record_owner_b561 field_ro_argument_presence_b561_windows
+FIELD_RO_B561_OBJECTS := $(FIELD_RO_B561_UNITS:%=$(BUILD_DIR)/cpp/%.o)
+$(BUILD_DIR)/cpp/field_ro_scale_b561.o: src/FieldRo/core/field_ro_scale_b561.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_small_queries.o: src/FieldRo/core/field_ro_small_queries.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_stack_calls.o: src/FieldRo/core/field_ro_stack_calls.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_action_commands,armcc,field_ro_dispatch_action))
+
+$(eval $(call register_cpp,FieldRo,field_ro_clear_children_b561,armcc,field_ro_clear_children_28 \
+    field_ro_clear_children_32))
+
+$(BUILD_DIR)/cpp/field_ro_action_commands.o: src/FieldRo/core/field_ro_action_commands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_callbacks.o: src/FieldRo/core/field_ro_callbacks.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_clear_children_b561.o: src/FieldRo/core/field_ro_clear_children_b561.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(FIELD_RO_B561_OBJECTS): private override ARMCC_ROOT := $(ARMCC_B561_ROOT)
+$(FIELD_RO_B561_OBJECTS): private CRO_ARMCC_CXX_FLAGS := $(filter-out --no_allow_fpreg_for_nonfpdata --allow_fpreg_for_nonfpdata,$(CRO_ARMCC_CXX_FLAGS))
+$(FIELD_RO_B561_OBJECTS): cpp_providers.mk $(ARMCC_B561_ROOT)/bin/armcc.exe
+$(FIELD_RO_B561_UNITS:%=$(BUILD_DIR)/cpp/%.compiler): private override CRO_CPP_COMPILER := armcc-b561
+
+$(BUILD_DIR)/cpp/field_ro_type_checks.o: src/FieldRo/core/field_ro_type_checks.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_object_lifetimes.o: src/FieldRo/core/field_ro_object_lifetimes.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_child_links,armcc,field_ro_release_pair_025f24 \
+    field_ro_activate_child_0279f8 \
+    field_ro_activate_child_0285cc \
+    field_ro_deactivate_child_02862c \
+    field_ro_deactivate_child_028d28 \
+    field_ro_release_pair_02b32c))
+
+$(BUILD_DIR)/cpp/field_ro_attach_list_b561.o: src/FieldRo/core/field_ro_attach_list_b561.cpp src/FieldRo/core/field_ro_child_list.hpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_child_links.o: src/FieldRo/core/field_ro_child_links.cpp src/FieldRo/core/field_ro_child_list.hpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_script_queries.o: src/FieldRo/core/field_ro_script_queries.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_slot_visits,armcc,field_ro_deactivate_tail_026c80 \
+    field_ro_deactivate_tail_026e70 \
+    field_ro_visit_group_028eec \
+    field_ro_visit_group_0290f0 \
+    field_ro_visit_list_082528 \
+    field_ro_visit_list_082568))
+
+$(BUILD_DIR)/cpp/field_ro_slot_visits.o: src/FieldRo/core/field_ro_slot_visits.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_record_access.o: src/FieldRo/core/field_ro_record_access.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_scene_forwards,armcc,field_ro_first_or_zero \
+    field_ro_activate_scene \
+    field_ro_deactivate_scene \
+    field_ro_has_nested_flag))
+
+$(BUILD_DIR)/cpp/field_ro_scene_forwards.o: src/FieldRo/core/field_ro_scene_forwards.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_script_services.o: src/FieldRo/core/field_ro_script_services.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_action_tables.o: src/FieldRo/core/field_ro_action_tables.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_scout_query_b561.o: src/FieldRo/core/field_ro_scout_query_b561.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_script_operands.o: src/FieldRo/core/field_ro_script_operands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_indexed_records,armcc,field_ro_get_record_stride_120 \
+    field_ro_get_record_stride_56 \
+    field_ro_get_record_stride_64 \
+    field_ro_get_record_stride_28 \
+    field_ro_get_record_stride_60))
+
+$(eval $(call register_cpp,FieldRo,field_ro_member_operations,armcc,field_ro_notify_enabled_member \
+    field_ro_swap_command_pair \
+    field_ro_advance_pending_state \
+    field_ro_has_both_flags \
+    field_ro_select_active_mode \
+    field_ro_reset_pair_cursor))
+
+$(BUILD_DIR)/cpp/field_ro_indexed_records.o: src/FieldRo/core/field_ro_indexed_records.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_member_operations.o: src/FieldRo/core/field_ro_member_operations.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_model_transforms.o: src/FieldRo/core/field_ro_model_transforms.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_bounded_records,armcc,field_ro_optional_record_stride_20 \
+    field_ro_get_record_stride_84 \
+    field_ro_has_indexed_flag \
+    field_ro_optional_record_stride_24 \
+    field_ro_get_record_stride_76 \
+    field_ro_read_record_word_80 \
+    field_ro_read_record_word_76 \
+    field_ro_get_record_stride_88 \
+    field_ro_optional_record_stride_32 \
+    field_ro_optional_record_stride_120))
+
+$(BUILD_DIR)/cpp/field_ro_bounded_records.o: src/FieldRo/core/field_ro_bounded_records.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_scene_slot_groups,armcc,field_ro_remove_first_slot_match \
+    field_ro_slots_clear \
+    field_ro_find_slot_by_word_36 \
+    field_ro_find_enabled_slot_at_540 \
+    field_ro_find_enabled_slot_at_408 \
+    field_ro_has_slot_key \
+    field_ro_notify_first_enabled_slot \
+    field_ro_find_enabled_slot_at_864 \
+    field_ro_notify_all_enabled_slots \
+    field_ro_notify_enabled_group \
+    field_ro_notify_disabled_slots_by_key \
+    field_ro_notify_enabled_slots_by_key \
+    field_ro_find_slot_by_word_40 \
+    field_ro_notify_attached_slots \
+    field_ro_find_enabled_slot_at_1060 \
+    field_ro_find_enabled_slot_at_312 \
+    field_ro_find_enabled_slot_at_604))
+
+$(BUILD_DIR)/cpp/field_ro_scene_slot_groups.o: src/FieldRo/core/field_ro_scene_slot_groups.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_scene_slot_dispatch,armcc,field_ro_notify_unflagged_pairs))
+
+$(eval $(call register_cpp,FieldRo,field_ro_slot_cleanup_b561,armcc,field_ro_clear_slots_at_1140 \
+    field_ro_clear_paired_slots \
+    field_ro_clear_fixed_1152 \
+    field_ro_clear_fixed_1168 \
+    field_ro_clear_slots_at_1060))
+
+$(BUILD_DIR)/cpp/field_ro_scene_slot_dispatch.o: src/FieldRo/core/field_ro_scene_slot_dispatch.cpp src/FieldRo/core/field_ro_slot_owner.hpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_slot_cleanup_b561.o: src/FieldRo/core/field_ro_slot_cleanup_b561.cpp src/FieldRo/core/field_ro_slot_owner.hpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_field_operations,armcc,field_ro_read_nested_position \
+    field_ro_set_active_pair \
+    field_ro_release_optional_actor \
+    field_ro_move_pending_flag \
+    field_ro_refresh_state_code \
+    field_ro_forward_ready_method_4 \
+    field_ro_reset_mode_fields \
+    field_ro_stop_field_object \
+    field_ro_forward_ready_method_7 \
+    field_ro_get_active_group \
+    field_ro_copy_position_with_height \
+    field_ro_get_nonempty_index))
+
+$(BUILD_DIR)/cpp/field_ro_field_operations.o: src/FieldRo/core/field_ro_field_operations.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_resource_lifetimes,armcc,field_ro_visit_used_effect_slots))
+
+$(BUILD_DIR)/cpp/field_ro_resource_lifetimes.o: src/FieldRo/core/field_ro_resource_lifetimes.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_script_resource_commands.o: src/FieldRo/core/field_ro_script_resource_commands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_object_transitions,armcc,field_ro_release_three_members \
+    field_ro_set_callback_active \
+    field_ro_reset_ui_resource_fields))
+
+$(BUILD_DIR)/cpp/field_ro_object_transitions.o: src/FieldRo/core/field_ro_object_transitions.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_model_service_calls,armcc,field_ro_is_special_model_id))
+
+$(BUILD_DIR)/cpp/field_ro_grid_modes_b561.o: src/FieldRo/core/field_ro_grid_modes_b561.cpp src/FieldRo/core/field_ro_grid_state.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_group_lifetimes.o: src/FieldRo/core/field_ro_group_lifetimes.cpp src/FieldRo/core/field_ro_cleanup.hpp src/FieldRo/core/field_ro_grid_state.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_model_service_calls.o: src/FieldRo/core/field_ro_model_service_calls.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_model_lifetime_tables.o: src/FieldRo/core/field_ro_model_lifetime_tables.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_field_parameter_copies.o: src/FieldRo/core/field_ro_field_parameter_copies.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_member_table_setup.o: src/FieldRo/core/field_ro_member_table_setup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_method_table_members.o: src/FieldRo/core/field_ro_method_table_members.cpp src/FieldRo/core/field_ro_cleanup.hpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_script_wait_commands.o: src/FieldRo/core/field_ro_script_wait_commands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_single_object_b561.o: src/FieldRo/core/field_ro_single_object_b561.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_model_list_insert.o: src/FieldRo/core/field_ro_model_list_insert.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_scene_setup_dispatch.o: src/FieldRo/core/field_ro_scene_setup_dispatch.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_scene_state_machine.o: src/FieldRo/core/field_ro_scene_state_machine.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_script_state_switches.o: src/FieldRo/core/field_ro_script_state_switches.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_scene_operations.o: src/FieldRo/core/field_ro_scene_operations.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_actor_helpers.o: src/FieldRo/core/field_ro_actor_helpers.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_animation_modes.o: src/FieldRo/core/field_ro_animation_modes.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_matrix_core.o: src/FieldRo/core/field_ro_matrix_core.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_matrix_operations.o: src/FieldRo/core/field_ro_matrix_operations.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_matrix_operations,armcc,field_ro_read_position_xz))
+
+$(BUILD_DIR)/cpp/field_ro_resource_initialization.o: src/FieldRo/core/field_ro_resource_initialization.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_script_transitions.o: src/FieldRo/core/field_ro_script_transitions.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_member_completion.o: src/FieldRo/core/field_ro_member_completion.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_member_completion,armcc,field_ro_pending_member_update))
+
+$(BUILD_DIR)/cpp/field_ro_resource_controls.o: src/FieldRo/core/field_ro_resource_controls.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_resource_parameters.o: src/FieldRo/core/field_ro_resource_parameters.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_resource_lifecycle.o: src/FieldRo/core/field_ro_resource_lifecycle.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_resource_lifecycle,armcc,field_ro_resource_is_available))
+
+$(BUILD_DIR)/cpp/field_ro_easing.o: src/FieldRo/core/field_ro_easing.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_resource_queries.o: src/FieldRo/core/field_ro_resource_queries.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_easing,armcc,field_ro_ease_quintic_in_out \
+    field_ro_ease_quartic_out \
+    field_ro_ease_circle_out))
+
+$(eval $(call register_cpp,FieldRo,field_ro_resource_queries,armcc,field_ro_forward_member_request))
+
+$(BUILD_DIR)/cpp/field_ro_record_owner_b561.o: src/FieldRo/core/field_ro_record_owner_b561.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_record_constructors.o: src/FieldRo/core/field_ro_record_constructors.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_record_comparison.o: src/FieldRo/core/field_ro_record_comparison.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_record_comparison,armcc,field_ro_matches_five_values))
+
+$(BUILD_DIR)/cpp/field_ro_scalar_defaults.o: src/FieldRo/core/field_ro_scalar_defaults.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_scalar_defaults,armcc,field_ro_member_or_one))
+
+$(BUILD_DIR)/cpp/field_ro_selected_slot_b561.o: src/FieldRo/core/field_ro_selected_slot_b561.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_state_byte.o: src/FieldRo/core/field_ro_state_byte.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_selected_slot_b561,armcc,field_ro_selected_slot))
+
+$(eval $(call register_cpp,FieldRo,field_ro_state_byte,armcc,field_ro_set_state_byte))
+
+$(BUILD_DIR)/cpp/field_ro_component_defaults.o: src/FieldRo/core/field_ro_component_defaults.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_component_defaults,armcc,field_ro_initialize_counts \
+    field_ro_reset_point \
+    field_ro_reset_components \
+    field_ro_reset_offset_components))
+
+$(BUILD_DIR)/cpp/field_ro_reset_record_point.o: src/FieldRo/core/field_ro_reset_record_point.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_reset_record_point,armcc,field_ro_reset_record_point))
+
+$(BUILD_DIR)/cpp/field_ro_forward_resource_values.o: src/FieldRo/core/field_ro_forward_resource_values.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(BUILD_DIR)/cpp/field_ro_selected_slots.o: src/FieldRo/core/field_ro_selected_slots.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_selected_slots,armcc,field_ro_selection_has_value))
+
+$(BUILD_DIR)/cpp/field_ro_members.o: src/FieldRo/core/field_ro_members.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_members,armcc,field_ro_advance_member))
+
+$(BUILD_DIR)/cpp/field_ro_leaves.o: src/FieldRo/core/field_ro_leaves.cpp $(wildcard src/*.hpp) Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,FieldRo,field_ro_leaves,armcc, \
+    field_ro_store_pair_20 \
+    field_ro_store_pair_4_with_14 \
+    field_ro_copy_pair_24 \
+    field_ro_store_pair_1e0 \
+    field_ro_is_not_ff \
+    field_ro_at_least_eight))
+
 $(eval $(call register_cpp,FieldRo,field_ro,armcc, \
     field_ro_test_byte_ec \
     field_ro_conditionally_set_word_60 \
@@ -547,12 +1320,6 @@ $(eval $(call register_cpp,FieldRo,field_ro,armcc, \
     field_ro_clear_fields_at_021760 \
     field_ro_add_constant_at_0239b4 \
     field_ro_set_word_20_at_024ce4 \
-    field_ro_add_constant_at_02546c \
-    field_ro_add_constant_at_025474 \
-    field_ro_get_word_88_at_02547c \
-    field_ro_add_constant_at_025508 \
-    field_ro_add_constant_at_025510 \
-    field_ro_add_constant_at_025534 \
     field_ro_set_word_0_at_025fb4 \
     field_ro_set_word_0_at_025fcc \
     field_ro_set_word_3c_and_word_40_at_026c70 \
@@ -627,17 +1394,6 @@ $(eval $(call register_cpp,FieldRo,field_ro,armcc, \
     field_ro_get_optional_word_dc_via_24_at_086400 \
     field_ro_test_byte_18_at_086fa4 \
     field_ro_get_word_38_at_08752c \
-    field_ro_return_13_at_0878b4 \
-    field_ro_return_14_at_0878bc \
-    field_ro_return_15_at_0878c4 \
-    field_ro_return_16_at_0878cc \
-    field_ro_return_17_at_0878d4 \
-    field_ro_return_18_at_0878dc \
-    field_ro_return_19_at_0878e4 \
-    field_ro_return_1a_at_0878ec \
-    field_ro_return_1b_at_0878f4 \
-    field_ro_return_1c_at_0878fc \
-    field_ro_return_minus_1_at_087904 \
     field_ro_get_word_1c_at_08e874 \
     field_ro_get_word_18_at_08e884 \
     field_ro_clear_fields_at_0ca1dc))
@@ -2145,7 +2901,6 @@ $(eval $(call register_cpp,FieldRo,field_ro_routines_armcc,armcc, \
     field_ro_field_access_at_01dda4_uint32 \
     field_ro_field_access_at_01edc8_uint32 \
     field_ro_field_access_at_023960_uint32 \
-    field_ro_field_access_at_025484_uint32 \
     field_ro_field_access_at_026d24_uint32 \
     field_ro_field_access_at_032ac4_uint32 \
     field_ro_field_access_at_032bb8_uint32 \

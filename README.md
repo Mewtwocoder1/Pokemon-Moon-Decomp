@@ -8,7 +8,9 @@ The current build reproduces all **5,713,920 bytes** of `dump/content0.game/exef
 
 [Battle.cro](cro/src/Battle/README.md) builds from C++ and metadata with **100% byte coverage**. All 1,273,856 bytes, 1,535 switch destinations and 10,967 patch records match the base game. Some routines combine multiple compiler-generated ranges. The [Battle source tree](cro/src/Battle/) groups providers by subsystem and preserves original offsets in the [symbol map](cro/src/Battle/SYMBOL_MAP.md).
 
-Run `make -C cro verify-Battle` for the image and switch checks or `CRO_VERIFY_JOBS=8 make -C cro verify-cpp-only` for a clean isolated build of all 30 assembly-free overlays. See [RomFS overlays](cro/README.md) for compiler profiles and the full 115-module inventory.
+[FieldRo.cro](cro/src/FieldRo/README.md) builds from C++ and metadata with **100% byte coverage**. All 1,089,536 bytes, 734 switch destinations and 11,065 patch records match the base game. Some entries still use multiple compiler-generated ranges.
+
+Run `make -C cro verify-Battle verify-FieldRo` for the image and switch checks or `CRO_VERIFY_JOBS=8 make -C cro verify-cpp-only` for a clean isolated build of all 31 assembly-free overlays. See [RomFS overlays](cro/README.md) for compiler profiles and the full 115-module inventory.
 
 ## ExeFS translation progress
 

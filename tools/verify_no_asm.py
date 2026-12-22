@@ -57,8 +57,8 @@ def verify(args):
         checkout.mkdir()
         copy_sources(project, checkout)
         shutil.copytree(tools_dir, work / "tools", ignore=shutil.ignore_patterns("__pycache__"))
-        if "Battle.cro" in cpp_modules:
-            # Battle also uses ARMCC 4.1 build 561. Its executable is a Make
+        if {"Battle.cro", "FieldRo.cro"} & cpp_modules:
+            # These modules also use ARMCC 4.1 build 561. Its executable is a Make
             # prerequisite, so keep the path relative even in a checkout with spaces.
             secondary = work / ".tools" / "armcc" / "4.1" / "b561"
             secondary.parent.mkdir(parents=True, exist_ok=True)
@@ -66,7 +66,8 @@ def verify(args):
             secondary.symlink_to(compiler.resolve(), target_is_directory=True)
         images = work / "build"
         command = [
-            args.make, "--no-print-directory", "-j", os.environ.get("CRO_VERIFY_JOBS", "1"), "-C", str(checkout), "all",
+            args.make, "--no-print-directory", "-j", os.environ.get("CRO_VERIFY_JOBS", "1"), "-C", str(checkout),
+            *([str(images / name) for name in sorted(cpp_modules)] if args.selected else ["all"]),
             f"BUILD_DIR={images}", f"ROMFS={work / 'absent-romfs'}",
             f"ARM_PREFIX={Path(args.arm_prefix).absolute()}",
             f"ARMCC_ROOT={args.armcc_root.resolve()}", f"ARMCC_RUNNER={args.armcc_runner.resolve()}",
@@ -84,6 +85,9 @@ def verify(args):
             expected = references[name].read_bytes()
             if actual[name].read_bytes() != expected:
                 raise ValueError(f"{name} differs from the RomFS original")
+            if name == "FieldRo.cro":
+                from field_ro import verify as verify_field_ro
+                verify_field_ro(actual[name], references[name])
             total += len(expected)
     print(f"{len(cpp_modules)} assembly-free overlays match across {total:,} bytes.")
 
@@ -95,6 +99,7 @@ def main():
     parser.add_argument("--arm-prefix", required=True)
     parser.add_argument("--armcc-root", type=Path, required=True)
     parser.add_argument("--armcc-runner", type=Path, required=True)
+    parser.add_argument("--selected", action="store_true", help="build only the requested modules")
     parser.add_argument("--registered-only", action="store_true")
     parser.add_argument("cpp_modules", nargs="*")
     try:
