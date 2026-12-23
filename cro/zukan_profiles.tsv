@@ -1,0 +1,3 @@
+source	profile	evidence
+*	ARMCC 4.1 b1049	Default for new Zukan providers with the project flags
+src/control_legacy_noop.cpp	ARMCC 4.1 b1049 ARM926EJ-S	Existing shared rule supplies 27 zukan_legacy_slot placements

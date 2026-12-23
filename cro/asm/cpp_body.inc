@@ -6,6 +6,8 @@
 .Lcpp_body_\@:
 #ifdef FIELD_RO_LAYOUT
 field_provider_\@_\function:
+#elif defined(CRO_TRACK_LAYOUT)
+cro_provider_\@_\function:
 #endif
     .incbin "\function\().bin"
     .if . - .Lcpp_body_\@ != \size

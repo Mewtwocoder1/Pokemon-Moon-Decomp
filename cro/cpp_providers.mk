@@ -2234,6 +2234,188 @@ $(eval $(call register_cpp,WazaOshie,waza_oshie,armcc, \
     waza_oshie_return_1_at_0047ac \
     waza_oshie_return_0_at_004888))
 
+$(BUILD_DIR)/cpp/zukan_defaults.o: src/Zukan/core/zukan_defaults.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,Zukan,zukan_defaults,armcc,zukan_initialize_defaults))
+
+$(BUILD_DIR)/cpp/zukan_accessors.o: src/Zukan/core/zukan_accessors.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,Zukan,zukan_accessors,armcc, \
+    zukan_previous_index \
+    zukan_optional_word_0c \
+    zukan_state_two_word_18 \
+    zukan_test_index_bit \
+    zukan_lookup_row_word \
+    zukan_has_middle_bits \
+    zukan_state_two_and_clear \
+    zukan_word_at_least_3 \
+    zukan_state_two_word_24 \
+    zukan_word_at_least_63))
+
+ZUKAN_TEXT_CONSTANTS := zukan_loader_word \
+    zukan_literal_00003fff \
+    zukan_zero_word \
+    zukan_literal_3f800000 \
+    zukan_literal_00050006 \
+    zukan_literal_0000ffff \
+    zukan_literal_00000322 \
+    zukan_literal_00000c88 \
+    zukan_literal_00000321 \
+    zukan_literal_fffffe1c \
+    zukan_literal_0000011b \
+    zukan_literal_00000117 \
+    zukan_literal_00000112 \
+    zukan_literal_00000115 \
+    zukan_literal_0000011e \
+    zukan_literal_38e38e39 \
+    zukan_literal_3e2ab368 \
+    zukan_literal_3c23d70a \
+    zukan_literal_3d088889 \
+    zukan_literal_43b40000 \
+    zukan_literal_3eaaaaab \
+    zukan_literal_000001df \
+    zukan_literal_3ecccccd \
+    zukan_literal_cccccccd \
+    zukan_literal_51eb851f \
+    zukan_literal_0005000e \
+    zukan_literal_0005006f \
+    zukan_literal_00050072 \
+    zukan_literal_0000043e \
+    zukan_literal_0000011a \
+    zukan_literal_0000046d \
+    zukan_literal_003ff000 \
+    zukan_literal_00000149 \
+    zukan_literal_0000015d \
+    zukan_literal_40400000 \
+    zukan_literal_00050019 \
+    zukan_literal_00000187 \
+    zukan_literal_00000189 \
+    zukan_literal_0000014a \
+    zukan_literal_00000159 \
+    zukan_literal_00000323 \
+    zukan_literal_00050057 \
+    zukan_literal_55555556 \
+    zukan_literal_41e48f5c \
+    zukan_literal_3dcccccd \
+    zukan_literal_3eab020c \
+    zukan_literal_40000000 \
+    zukan_literal_3f333333 \
+    zukan_literal_3e99999a \
+    zukan_literal_3f000000 \
+    zukan_literal_43700000 \
+    zukan_literal_000017b8 \
+    zukan_literal_0005004f \
+    zukan_literal_00001750 \
+    zukan_literal_000017c4 \
+    zukan_literal_00001748 \
+    zukan_literal_00001758 \
+    zukan_literal_0000175c \
+    zukan_literal_00001760 \
+    zukan_literal_00001764 \
+    zukan_literal_00001768 \
+    zukan_literal_0000015f \
+    zukan_literal_00001754 \
+    zukan_literal_00050005 \
+    zukan_literal_77359400 \
+    zukan_literal_00020300 \
+    zukan_literal_00002710 \
+    zukan_literal_c28c0000 \
+    zukan_literal_000010ec \
+    zukan_literal_0000aaab \
+    zukan_literal_42200000 \
+    zukan_literal_43fa0000 \
+    zukan_literal_0000010d \
+    zukan_literal_00000c54 \
+    zukan_literal_41a7ffcc \
+    zukan_literal_c1a7ffcc \
+    zukan_literal_41a80000 \
+    zukan_literal_88888889 \
+    zukan_literal_00050074 \
+    zukan_literal_00050075 \
+    zukan_literal_40c00000 \
+    zukan_literal_4ec4ec4f \
+    zukan_literal_00000c5f \
+    zukan_literal_00000c61 \
+    zukan_literal_00000c62 \
+    zukan_literal_3f360b61 \
+    zukan_literal_437f0000 \
+    zukan_literal_be000000 \
+    zukan_literal_bd800000 \
+    zukan_literal_00000286 \
+    zukan_literal_000017c8 \
+    zukan_literal_0000013f \
+    zukan_literal_00000954 \
+    zukan_literal_00000d54 \
+    zukan_literal_006eff00 \
+    zukan_literal_0004cf00 \
+    zukan_literal_00828000 \
+    zukan_literal_0001ff00 \
+    zukan_literal_00200f00 \
+    zukan_literal_00992400 \
+    zukan_literal_00047700 \
+    zukan_literal_002f8c00 \
+    zukan_literal_0051cb00 \
+    zukan_literal_00067f00 \
+    zukan_literal_014db700 \
+    zukan_literal_01463600 \
+    zukan_literal_004d0300 \
+    zukan_literal_019b2b00 \
+    zukan_literal_0193aa00 \
+    zukan_literal_00050007 \
+    zukan_literal_3fb33333 \
+    zukan_literal_3b360b61 \
+    zukan_literal_3f32b8c3 \
+    zukan_literal_42100000 \
+    zukan_literal_41500000 \
+    zukan_literal_41e00000 \
+    zukan_literal_41d00000 \
+    zukan_literal_41e80000 \
+    zukan_literal_41600000 \
+    zukan_literal_41880000 \
+    zukan_literal_42180000 \
+    zukan_literal_41980000 \
+    zukan_literal_41c80000 \
+    zukan_literal_41900000 \
+    zukan_literal_42000000 \
+    zukan_literal_41c00000 \
+    zukan_literal_41400000 \
+    zukan_literal_41300000 \
+    zukan_literal_41d80000 \
+    zukan_literal_421c0000 \
+    zukan_literal_420c0000 \
+    zukan_literal_41b00000 \
+    zukan_literal_42340000 \
+    zukan_literal_c1600000 \
+    zukan_literal_42280000 \
+    zukan_literal_c0c00000 \
+    zukan_literal_c1d80000 \
+    zukan_literal_01000193 \
+    zukan_node_dagnode \
+    zukan_node_dagnode_resourcenode \
+    zukan_node_dagnode_resourcenode_animationresourcenode \
+    zukan_literal_c3500000 \
+    zukan_literal_42c00000 \
+    zukan_literal_42800000 \
+    zukan_literal_000010c8 \
+    zukan_literal_00000948
+
+$(BUILD_DIR)/cpp/zukan_text_constants.o: src/Zukan/metadata/text_constants.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(eval $(call register_cpp,Zukan,zukan_text_constants,armcc,$(ZUKAN_TEXT_CONSTANTS)))
+$(ZUKAN_TEXT_CONSTANTS:%=$(BUILD_DIR)/cpp/%.bin): private CRO_CPP_SECTION_PREFIX := .rodata.
+
+ZUKAN_RECORD_SECTIONS := zukan_read_only_data zukan_module_records zukan_import_patches \
+                         zukan_import_records zukan_internal_patches zukan_initialized_data
+ZUKAN_RECORD_BINS := $(ZUKAN_RECORD_SECTIONS:%=$(BUILD_DIR)/cpp/%.bin)
+$(ZUKAN_RECORD_SECTIONS:%=$(BUILD_DIR)/cpp/%.o): $(BUILD_DIR)/cpp/zukan_%.o: src/Zukan/metadata/%.cpp Makefile | $(BUILD_DIR)/cpp
+	$(compile_cpp)
+
+$(foreach section,$(ZUKAN_RECORD_SECTIONS),$(eval $(call register_cpp,Zukan,$(section),armcc,$(section),Zukan.cro)))
+$(ZUKAN_RECORD_BINS): private CRO_CPP_SECTION_PREFIX := .rodata.
+
 $(eval $(call register_cpp,Zukan,zukan,armcc, \
     zukan_set_word_0 \
     zukan_clear_fields_at_000f34 \

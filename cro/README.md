@@ -1,10 +1,12 @@
 # RomFS overlays
 
-The default build matches all **115 overlays across 8,458,240 bytes**. Of these, 31 build entirely from C++ and container metadata. The other 84 combine compiler output and assembly.
+The default build matches all **115 overlays across 8,458,240 bytes**. Of these, 32 build entirely from C++ and container metadata. The other 83 combine compiler output and assembly.
 
 [Battle.cro](src/Battle/README.md) matches all 1,273,856 bytes, 1,535 switch destinations and 10,967 patch records with zero assembled instruction bytes. Some original functions span multiple compiler-generated ranges. See the [symbol map](src/Battle/SYMBOL_MAP.md) and [source inventory](src/Battle/SOURCE_MAP.tsv) for offsets and paths.
 
 [FieldRo.cro](src/FieldRo/README.md) matches all 1,089,536 bytes, 734 switch destinations and 11,065 patch records with zero assembled instruction bytes. Its [layout](field_ro_layout.tsv) covers text and literal pools. The [packer](../tools/field_ro_pack.py) adds the six compiled metadata sections.
+
+[Zukan.cro](src/Zukan/README.md) matches all 299,008 bytes, 321 switch destinations and 2,709 patch records with zero assembled instruction bytes. Its [layout](zukan_layout.tsv) covers text and inline data. The [packer](../tools/zukan_pack.py) adds six compiled metadata sections.
 
 ## Verification
 
@@ -15,6 +17,9 @@ make -C cro -j8 verify-Battle
 make -C cro -j8 verify-FieldRo
 CRO_VERIFY_JOBS=8 make -C cro verify-FieldRo-clean
 make -C cro -j8 verify-assembly-FieldRo field-ro-audit
+make -C cro -j8 verify-Zukan
+CRO_VERIFY_JOBS=8 make -C cro verify-Zukan-clean
+make -C cro -j8 verify-assembly-Zukan zukan-audit
 CRO_VERIFY_JOBS=8 make -C cro verify-cpp-only
 make -C cro -j8 verify
 make -C cro -j8 verify-assembly
@@ -23,12 +28,12 @@ make --no-print-directory -C cro inspect MODULE=AriizumiTest
 ```
 
 - `verify-<module>` compares the full image in `build/cro/` to its RomFS counterpart. `verify` runs this check for every module. `verify-assembly` checks the independent assembly builds.
-- `verify-cpp-only` builds the 31 registered modules in a fresh directory containing source and build rules, without assembly, prior objects or RomFS inputs. The verifier reads the references for comparison. Set `CRO_VERIFY_JOBS` to control parallelism inside the temporary build. The default is one job.
-- `verify-no-asm` requires assembly-free providers for the entire inventory. It reports the 84 outstanding modules. Their 14,061 assembly-backed typed entries exclude untyped ranges and can share bodies.
+- `verify-cpp-only` builds the 32 registered modules in a fresh directory containing source and build rules, without assembly, prior objects or RomFS inputs. The verifier reads the references for comparison. Set `CRO_VERIFY_JOBS` to control parallelism inside the temporary build. The default is one job.
+- `verify-no-asm` requires assembly-free providers for the entire inventory. It reports the 83 outstanding modules. Their 13,289 assembly-backed typed entries exclude untyped ranges and can share bodies.
 
 ## Providers
 
-Each module has a guide at `src/<module>/README.md`. [Battle](src/Battle/) and [FieldRo](src/FieldRo/) group their sources by subsystem. Other modules and shared providers retain their translation units directly under [src/](src/).
+Each module has a guide at `src/<module>/README.md`. [Battle](src/Battle/) and [FieldRo](src/FieldRo/) group their sources by subsystem. New [Zukan](src/Zukan/) sources follow this layout. Other modules and shared providers retain their translation units directly under [src/](src/).
 
 The [Makefile](Makefile) binds stable provider IDs to source files. [Leaf sections](cpp_providers.mk), [branches](cpp_branch_providers.mk), [literals](cpp_literal_providers.mk), [shared pools](cpp_shared_literal_providers.mk) and [scenegraph initializers](cpp_scenegraph_providers.mk) have separate manifests. The corresponding `*_sites.tsv` files describe placements where needed. [cpp_loader.py](../tools/cpp_loader.py) binds calls and loader slots. The [import veneer](src/import_veneer.cpp) uses GNU ld and the original loader relocation.
 

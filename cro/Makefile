@@ -24,6 +24,11 @@ CONTROL_ONLY_MODULES := AnaiTest ArakiTest CharaViewer DebugBattle DebugItemMake
                     MutoTest NakahiroTest ObataTest PeteTest PokeIconView PokeViewer RoTest \
                     SimpleAppTest SoundTest TakedaTest UIUnitTest
 CPP_ONLY_MODULES := $(CONTROL_ONLY_MODULES) AriizumiTest
+ZUKAN_LAYOUT := zukan_layout.tsv
+ZUKAN_COMPLETE := $(shell awk 'NR > 1 && $$3 == "-" { missing = 1 } END { if (NR > 1 && !missing) print "yes" }' $(ZUKAN_LAYOUT))
+ifeq ($(ZUKAN_COMPLETE),yes)
+CPP_ONLY_MODULES += Zukan
+endif
 FIELD_LAYOUT := field_ro_layout.tsv
 FIELD_COMPLETE := $(shell awk 'NR > 1 && $$3 == "-" { missing = 1 } END { if (NR > 1 && !missing) print "yes" }' $(FIELD_LAYOUT))
 ifeq ($(FIELD_COMPLETE),yes)
@@ -61,7 +66,21 @@ $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): $(BUILD_DIR)/cpp/$(2).o
 $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): private CRO_CPP_SECTION_PREFIX := $(if $(filter armcc,$(3)),i.,.text.)
 endef
 
+# A Zukan-only build has no dependencies on other overlays' branch
+# placements. Skip expanding those rules in both the hybrid and isolated trees.
+ZUKAN_GOALS := verify-Zukan verify-assembly-Zukan verify-Zukan-clean verify-Zukan-loader zukan-audit zukan-sync $(BUILD_DIR)/Zukan.cro
+BRANCH_MODULES := %
+ifneq ($(strip $(MAKECMDGOALS)),)
+ifeq ($(filter-out $(ZUKAN_GOALS),$(MAKECMDGOALS)),)
+BRANCH_MODULES := Zukan
+endif
+endif
+
 define register_cpp_branch
+$(if $(filter $(BRANCH_MODULES),$(1)),$(call register_branch_sections,$(1),$(2),$(3),$(4)))
+endef
+
+define register_branch_sections
 CPP_BRANCH_BODIES += $(strip $(4))
 $(call register_cpp,$(1),$(2),$(3),$(4))
 endef
@@ -157,6 +176,34 @@ verify-assembly: $(VERIFY_ASSEMBLY_MODULES)
 $(VERIFY_MODULES): verify-%: $(BUILD_DIR)/%.cro
 	cmp -- "$(ROMFS)/$*.cro" "$<"
 	@printf '%s: %s bytes match\n' "$*" "$$(wc -c < "$<")"
+
+.PHONY: verify-Zukan-clean verify-Zukan-loader zukan-sync zukan-audit
+verify-Zukan: verify-Zukan-loader
+verify-Zukan-loader: $(BUILD_DIR)/Zukan.cro
+	$(PYTHON) $(CRO_TOOLS)/zukan.py verify "$<" --reference "$(ROMFS)/Zukan.cro"
+
+verify-Zukan-clean:
+	@$(PYTHON) $(CRO_TOOLS)/verify_no_asm.py --romfs "$(ROMFS)" --make "$(MAKE)" --arm-prefix "$(ARM_PREFIX)" \
+	    --armcc-root "$(ARMCC_ROOT)" --armcc-runner "$(ARMCC_RUNNER)" --registered-only --selected Zukan
+
+zukan-sync: $(BUILD_DIR)/Zukan.o
+	$(PYTHON) $(CRO_TOOLS)/zukan.py sync "$(BUILD_DIR)/Zukan.cro" --prefix "$(ARM_PREFIX)"
+
+zukan-audit: $(BUILD_DIR)/Zukan.cro $(BUILD_DIR)/Zukan.o $(BUILD_DIR)/assembly/Zukan.o
+	$(PYTHON) $(CRO_TOOLS)/zukan.py audit "$<" --prefix "$(ARM_PREFIX)"
+
+$(BUILD_DIR)/Zukan.cro: $(BUILD_DIR)/Zukan.code.bin $(ZUKAN_RECORD_BINS) $(CRO_TOOLS)/zukan_pack.py $(CRO_TOOLS)/cro_metadata.py
+	$(PYTHON) $(CRO_TOOLS)/zukan_pack.py "$<" $(foreach file,$(ZUKAN_RECORD_BINS),"$(file)") "$@"
+
+ifeq ($(ZUKAN_COMPLETE)$(wildcard asm/Zukan.S),asm/Zukan.S)
+verify-Zukan: zukan-audit
+$(BUILD_DIR)/Zukan.code.bin: $(BUILD_DIR)/Zukan.elf $(ZUKAN_LAYOUT)
+	"$(ARM_PREFIX)objcopy" -O binary --only-section=.cro "$<" "$@"
+else
+ZUKAN_PROVIDERS := $(sort $(shell awk 'NR > 1 && $$3 != "-" {print $$3}' $(ZUKAN_LAYOUT)))
+$(BUILD_DIR)/Zukan.code.bin: $(ZUKAN_LAYOUT) $(ZUKAN_PROVIDERS:%=$(BUILD_DIR)/cpp/%.bin) $(CRO_TOOLS)/zukan.py $(CRO_TOOLS)/battle_code_layout.py
+	$(PYTHON) $(CRO_TOOLS)/zukan.py pack "$@"
+endif
 
 .PHONY: verify-FieldRo-clean field-ro-sync field-ro-audit verify-FieldRo-loader
 verify-FieldRo: verify-FieldRo-loader

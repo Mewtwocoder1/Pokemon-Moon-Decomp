@@ -88,6 +88,9 @@ def verify(args):
             if name == "FieldRo.cro":
                 from field_ro import verify as verify_field_ro
                 verify_field_ro(actual[name], references[name])
+            if name == "Zukan.cro":
+                from zukan import verify as verify_zukan
+                verify_zukan(actual[name], references[name])
             total += len(expected)
     print(f"{len(cpp_modules)} assembly-free overlays match across {total:,} bytes.")
 

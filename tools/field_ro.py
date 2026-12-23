@@ -3,12 +3,10 @@
 import argparse
 from collections import Counter
 from pathlib import Path
-import re
-import struct
-import subprocess
 
 from assembly_coverage import instruction_ranges
-from battle_code_layout import Placement, pack_layout, provider_data, read_layout, write_layout
+from battle_code_layout import pack_layout, provider_data, read_layout, write_layout
+from cro_layout import arm_switches, provider_inventory
 from cro_metadata import Cro, PATCH
 from field_ro_pack import END, SIZE, TEXT
 
@@ -17,54 +15,11 @@ MANIFEST = Path(__file__).resolve().parents[1] / "cro" / "field_ro_layout.tsv"
 
 
 def inventory(prefix, obj, directory):
-    symbols = subprocess.check_output([prefix + "nm", "-n", obj], text=True)
-    rows = []
-    cursor = TEXT
-    for address, name in re.findall(
-            r"^([0-9a-f]+) t field_(?:provider_\d+_(\w+)|veneer_\d+)$", symbols, re.M):
-        offset = int(address, 16)
-        name = name or "cro_import_veneer"
-        size = (directory / (name + ".bin")).stat().st_size
-        if offset < cursor or not size or offset + size > END:
-            raise ValueError(f"bad placement at {offset:#x}")
-        if offset > cursor:
-            rows.append(Placement(cursor, offset - cursor, "-"))
-        rows.append(Placement(offset, size, name))
-        cursor = offset + size
-    if cursor < END:
-        rows.append(Placement(cursor, END - cursor, "-"))
-    return rows
+    return provider_inventory(prefix, obj, directory, TEXT, END, label="field")
 
 
 def switches(cro):
-    destinations = {}
-    for tag, kind, source, _, _, addend in cro.records("internal_patches", PATCH.format):
-        if tag & 15 == 0 and kind == 2 and source == 0:
-            slot = TEXT + (tag >> 4)
-            if slot in destinations:
-                raise ValueError(f"duplicate text slot {slot:#x}")
-            destinations[slot] = TEXT + addend
-
-    tables = {}
-    for pc in range(TEXT, END, 4):
-        word, = struct.unpack_from("<I", cro.data, pc)
-        if word & 0xfffffff0 != 0x379ff100:  # ldrcc pc, [pc, Rm, lsl #2]
-            continue
-        slot = pc + 8
-        cases = []
-        while slot in destinations:
-            target = destinations[slot]
-            if not TEXT <= target < END or target % 4:
-                raise ValueError(f"invalid switch target at {slot:#x}")
-            cases.append(target)
-            slot += 4
-        # All dispatches use an immediate unsigned bound, sometimes before
-        # intervening loads or conditional moves.
-        bound = 0xe3500000 | ((word & 15) << 16) | len(cases)
-        if not any(struct.unpack_from("<I", cro.data, i)[0] == bound
-                   for i in range(pc - 80, pc, 4)):
-            raise ValueError(f"switch bound differs at {pc:#x}")
-        tables[pc] = cases
+    tables = arm_switches(cro)
     if len(tables) != 74 or sum(map(len, tables.values())) != 734 or not all(tables.values()):
         raise ValueError("unexpected FieldRo switch layout")
     return tables

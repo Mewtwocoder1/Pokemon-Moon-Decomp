@@ -1,4 +1,4 @@
-"""Check partial FieldRo switch sections against the compiled CRO loader records."""
+"""Check partial FieldRo and Zukan switch sections against the compiled CRO loader records."""
 
 import argparse
 import csv
@@ -24,7 +24,7 @@ def destinations(patches):
     return result
 
 
-def check_section(prefix, obj, name, pc, targets):
+def check_section(prefix, obj, name, pc, targets, module="FieldRo"):
     section = "i." + name
     data, relocations = extract(prefix, obj, section)
     bases = read_switch_bases(prefix, obj, section)
@@ -45,7 +45,7 @@ def check_section(prefix, obj, name, pc, targets):
             op = instructions.get(offset, [])
             if offset in relocations:
                 kind, symbol = relocations[offset]
-                match = re.fullmatch(r"cro_target_FieldRo_resume_([0-9a-f]{6})", symbol)
+                match = re.fullmatch(rf"cro_target_{module}_resume_([0-9a-f]{{6}})", symbol)
                 if match and kind == "R_ARM_JUMP24" and op[:1] == ["b"]:
                     return int(match[1], 16)
                 break
@@ -78,12 +78,13 @@ def check_section(prefix, obj, name, pc, targets):
     return count
 
 
-def verify(prefix, objects, manifest, patches):
+def verify(prefix, objects, manifest, patches, module="FieldRo"):
+    stem = {"FieldRo": "field_ro", "Zukan": "zukan"}[module] + "_dispatch_at_"
     targets = destinations(patches.read_bytes())
     sections = {}
     for obj in objects:
         names = subprocess.check_output([prefix + "nm", "--defined-only", obj], text=True)
-        for name in re.findall(r"\b(field_ro_dispatch_at_[0-9a-f]{6})$", names, re.M):
+        for name in re.findall(rf"\b({stem}[0-9a-f]{{6}})$", names, re.M):
             if name in sections:
                 raise ValueError(f"duplicate compiler dispatch {name}")
             sections[name] = obj
@@ -94,7 +95,7 @@ def verify(prefix, objects, manifest, patches):
     with manifest.open(newline="") as stream:
         for row in csv.DictReader(stream, delimiter="\t"):
             name = row.get("section") or ""
-            if row["module"] != "FieldRo" or not name.startswith("field_ro_dispatch_at_"):
+            if row["module"] != module or not name.startswith(stem):
                 continue
             offset = int(row["section_offset"], 0)
             size = int(row["size"], 0)
@@ -109,11 +110,11 @@ def verify(prefix, objects, manifest, patches):
             if (name in checked or name not in sections or offset not in (0, 4)
                     or offset + size != 8 or start + size != pc + 4):
                 raise ValueError(f"invalid dispatch placement for {name}")
-            total += check_section(prefix, sections[name], name, pc, targets)
+            total += check_section(prefix, sections[name], name, pc, targets, module)
             checked.add(name)
     if not checked or checked != sections.keys() or not bounds <= checked:
-        raise ValueError("FieldRo dispatch sections and placements differ")
-    print(f"FieldRo: {len(checked)} compiler dispatches and {total} case destinations match loader records")
+        raise ValueError(f"{module} dispatch sections and placements differ")
+    print(f"{module}: {len(checked)} compiler dispatches and {total} case destinations match loader records")
 
 
 if __name__ == "__main__":
@@ -122,5 +123,6 @@ if __name__ == "__main__":
     parser.add_argument("manifest", type=Path)
     parser.add_argument("patches", type=Path)
     parser.add_argument("objects", type=Path, nargs="+")
+    parser.add_argument("--module", choices=("FieldRo", "Zukan"), default="FieldRo")
     args = parser.parse_args()
-    verify(args.prefix, args.objects, args.manifest, args.patches)
+    verify(args.prefix, args.objects, args.manifest, args.patches, args.module)

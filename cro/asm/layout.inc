@@ -9,6 +9,8 @@ cro_start:
 #ifdef CRO_USE_CPP
 #ifdef FIELD_RO_LAYOUT
 field_veneer_\@:
+#elif defined(CRO_TRACK_LAYOUT)
+cro_veneer_\@:
 #endif
     .incbin "cro_import_veneer.bin"
     .set \address_slot, . - 4

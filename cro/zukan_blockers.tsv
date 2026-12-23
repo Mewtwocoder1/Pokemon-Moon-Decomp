@@ -1,0 +1,6 @@
+file_offset	blocker	resume_when
+0x13808	After three b1049 trials the 32-byte float copy advances r0 twice and uses it for the first store.	Keep the first destination in r2 and form the second from the original r0 before either store.
+0x17f8c	After three b1049 trials the 28-byte conditional clear uses r0 for the linked object and r1 for the flags.	Retain the object in r1 and clear bit zero in r0.
+0x199f4	After three b1049 trials the 32-byte reset uses r1 for the initial zero.	Keep the initial zero in r2 and reserve r1 for the flag byte.
+0x1c5fc	After three b1049 trials the closest 24-byte binding stores the last two words separately.	Form record + 4 in r2 before storing the record and use a grouped store at object + 8.
+0x26698	After three b1049 trials the 20-byte copy reuses r1 for the second word.	Keep the input base in r1 and retain both words in r2 and r3 for individual stores.
