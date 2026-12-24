@@ -458,9 +458,12 @@ extern "C" uint32_t gts_forward_at_019698(uint32_t first, uint32_t second, uint3
 }
 
 // CRO file offset 0x1a47c.
-extern "C" uint32_t gts_forward_adjusted_at_01a47c(uint32_t first, uint32_t, uint32_t third, uint32_t fourth)
+extern "C" uint32_t gts_forward_adjusted_at_01a47c(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
-    return cro_target_GTS_words_00f93c((first - 0xa4u), fourth, third, fourth);
+    first -= 0xa4u;
+    __schedule_barrier();
+    second = fourth;
+    return cro_target_GTS_words_00f93c(first, second, third, fourth);
 }
 
 // CRO file offset 0x1a604.

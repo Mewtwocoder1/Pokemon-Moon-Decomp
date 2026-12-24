@@ -1,5 +1,6 @@
 #include "leaf_fields.hpp"
 #include <stddef.h>
+#include "cro_layout_check.hpp"
 #include <stdint.h>
 
 namespace {
@@ -10,8 +11,8 @@ struct StaffrollState {
     uint8_t byte_29;
 };
 
-static_assert(offsetof(StaffrollState, byte_28) == 0x28, "Staffroll byte_28 offset");
-static_assert(offsetof(StaffrollState, byte_29) == 0x29, "Staffroll byte_29 offset");
+CRO_LAYOUT_CHECK(offsetof(StaffrollState, byte_28) == 0x28, "Staffroll byte_28 offset");
+CRO_LAYOUT_CHECK(offsetof(StaffrollState, byte_29) == 0x29, "Staffroll byte_29 offset");
 
 } // namespace
 

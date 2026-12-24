@@ -40,9 +40,11 @@ extern "C" uint32_t egg_hatching_call_and_return_at_000d24_uint32(uint32_t word_
 // CRO file offset 0x163c.
 extern "C" uint32_t egg_hatching_call_sequence_at_00163c_uint32(uint32_t word_0, uint32_t, uint32_t, uint32_t word_3)
 {
-    cro::field<uint32_t>(reinterpret_cast<void *>(word_0 - 0xa0u), 0) = reinterpret_cast<uintptr_t>(&cro_address_EggHatching_001664);
-    cro::field<uint32_t>(reinterpret_cast<void *>(word_0), 0) = (static_cast<uint32_t>(reinterpret_cast<uintptr_t>(&cro_address_EggHatching_001664)) + 0x64u);
-    uint32_t result_5 = cro_target_EggHatching_four_000250((word_0 + 8u), reinterpret_cast<uintptr_t>(&cro_address_EggHatching_001664), (static_cast<uint32_t>(reinterpret_cast<uintptr_t>(&cro_address_EggHatching_001664)) + 0x64u), word_3);
+    uint32_t table = reinterpret_cast<uintptr_t>(&cro_address_EggHatching_001664);
+    uint32_t next = table + 0x64u;
+    cro::field<uint32_t>(reinterpret_cast<void *>(word_0 - 0xa0u), 0) = table;
+    cro::field<uint32_t>(reinterpret_cast<void *>(word_0), 0) = next;
+    uint32_t result_5 = cro_target_EggHatching_four_000250((word_0 + 8u), table, next, word_3);
     uint32_t result_7 = cro_target_EggHatching_one_000258((static_cast<uint32_t>(result_5) - 0xa8u));
     return cro_target_EggHatching_one_000188(result_7);
 }
@@ -50,8 +52,10 @@ extern "C" uint32_t egg_hatching_call_sequence_at_00163c_uint32(uint32_t word_0,
 // CRO file offset 0x1668.
 extern "C" uint32_t egg_hatching_call_and_return_at_001668_uint32(uint32_t word_0, uint32_t, uint32_t, uint32_t word_3)
 {
-    cro::field<uint32_t>(reinterpret_cast<void *>(word_0 - 0xa0u), 0) = reinterpret_cast<uintptr_t>(&cro_address_EggHatching_00168c);
-    cro::field<uint32_t>(reinterpret_cast<void *>(word_0), 0) = (static_cast<uint32_t>(reinterpret_cast<uintptr_t>(&cro_address_EggHatching_00168c)) + 0x64u);
-    uint32_t result_5 = cro_target_EggHatching_four_000250((word_0 + 8u), reinterpret_cast<uintptr_t>(&cro_address_EggHatching_00168c), (static_cast<uint32_t>(reinterpret_cast<uintptr_t>(&cro_address_EggHatching_00168c)) + 0x64u), word_3);
+    uint32_t table = reinterpret_cast<uintptr_t>(&cro_address_EggHatching_00168c);
+    uint32_t next = table + 0x64u;
+    cro::field<uint32_t>(reinterpret_cast<void *>(word_0 - 0xa0u), 0) = table;
+    cro::field<uint32_t>(reinterpret_cast<void *>(word_0), 0) = next;
+    uint32_t result_5 = cro_target_EggHatching_four_000250((word_0 + 8u), table, next, word_3);
     return cro_target_EggHatching_one_000258((static_cast<uint32_t>(result_5) - 0xa8u));
 }

@@ -1,4 +1,5 @@
 #include <stddef.h>
+#include "cro_layout_check.hpp"
 #include <stdint.h>
 
 namespace {
@@ -8,7 +9,7 @@ struct TrainerPassState {
     uint32_t word_20;
 };
 
-static_assert(offsetof(TrainerPassState, word_20) == 0x20, "TrainerPass word_20 offset");
+CRO_LAYOUT_CHECK(offsetof(TrainerPassState, word_20) == 0x20, "TrainerPass word_20 offset");
 
 } // namespace
 

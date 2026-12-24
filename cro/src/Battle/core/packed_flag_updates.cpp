@@ -1,11 +1,10 @@
 template<bool Set, unsigned (*Continue)(unsigned, unsigned, unsigned char *, unsigned)>
-static inline __attribute__((always_inline)) unsigned update_flag(
+static inline unsigned update_flag(
     unsigned index, unsigned shift, unsigned char *bytes)
 {
-    const unsigned value = bytes[index];
-    __atomic_signal_fence(__ATOMIC_SEQ_CST);
-    const unsigned one = 1;
-    const unsigned mask = one << shift;
+    unsigned value = bytes[index];
+    unsigned one = 1;
+    unsigned mask = one << shift;
     return Continue(index, Set ? value | mask : value & ~mask, bytes, one);
 }
 

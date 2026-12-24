@@ -152,7 +152,7 @@ $(eval $(call register_cpp_shared_literals,Battle,battle_packed_flags_armcc,armc
     battle_prepare_flag_read_at_083048 \
     battle_load_flag_byte_at_083054))
 
-$(eval $(call register_cpp_shared_literals,Battle,battle_packed_flag_updates,gcc, \
+$(eval $(call register_cpp_shared_literals,Battle,battle_packed_flag_updates,armcc, \
     battle_clear_packed_flag_at_08bc50 \
     battle_clear_packed_flag_at_08bc74 \
     battle_set_packed_flag_at_08c4c4 \

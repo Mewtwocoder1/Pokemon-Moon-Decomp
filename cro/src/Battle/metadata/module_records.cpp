@@ -1,16 +1,14 @@
 #include <stddef.h>
+#include "../../cro_layout_check.hpp"
 #include <stdint.h>
 
 namespace {
 
-constexpr uint32_t text_start = 0x180;
-constexpr uint32_t module_records_start = 0x107000;
-constexpr uint32_t anonymous_imports_start = 0x1111e8;
+const uint32_t text_start = 0x180;
+const uint32_t module_records_start = 0x107000;
+const uint32_t anonymous_imports_start = 0x1111e8;
 
-constexpr uint32_t text_tag(uint32_t file_offset)
-{
-    return (file_offset - text_start) << 4;
-}
+#define text_tag(file_offset) (((file_offset) - text_start) << 4)
 
 struct SegmentRecord {
     uint32_t file_offset;
@@ -42,17 +40,14 @@ struct BattleModuleRecords {
     ImportModule import_modules[6];
 };
 
-static_assert(offsetof(BattleModuleRecords, segments) == 0x8, "Battle segment table");
-static_assert(offsetof(BattleModuleRecords, exports) == 0x44, "Battle named export table");
-static_assert(offsetof(BattleModuleRecords, export_tree) == 0x5c, "Battle export tree");
-static_assert(offsetof(BattleModuleRecords, control_name) == 0x74, "Battle export strings");
-static_assert(offsetof(BattleModuleRecords, import_modules) == 0xc0, "Battle import module table");
-static_assert(sizeof(BattleModuleRecords) == 0x138, "Battle module record extent");
+CRO_LAYOUT_CHECK(offsetof(BattleModuleRecords, segments) == 0x8, "Battle segment table");
+CRO_LAYOUT_CHECK(offsetof(BattleModuleRecords, exports) == 0x44, "Battle named export table");
+CRO_LAYOUT_CHECK(offsetof(BattleModuleRecords, export_tree) == 0x5c, "Battle export tree");
+CRO_LAYOUT_CHECK(offsetof(BattleModuleRecords, control_name) == 0x74, "Battle export strings");
+CRO_LAYOUT_CHECK(offsetof(BattleModuleRecords, import_modules) == 0xc0, "Battle import module table");
+CRO_LAYOUT_CHECK(sizeof(BattleModuleRecords) == 0x138, "Battle module record extent");
 
-constexpr uint32_t anonymous_import_offset(uint32_t index)
-{
-    return anonymous_imports_start + index * 8;
-}
+#define anonymous_import_offset(index) (anonymous_imports_start + (index) * 8)
 
 }
 

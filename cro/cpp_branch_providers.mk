@@ -61422,7 +61422,7 @@ $(eval $(call register_cpp_branch,FinderMenu,finder_menu_branches_armcc,armcc, \
     finder_menu_forward_present_member_at_006bfc \
     finder_menu_forward_loaded_at_006cf4))
 
-$(eval $(call register_cpp_branch,GTS,gts_branches_gcc,gcc, \
+$(eval $(call register_cpp_branch,GTS,gts_branches_gcc,armcc, \
     gts_forward_at_000de4 \
     gts_forward_at_000e54 \
     gts_forward_at_000ea8 \
@@ -80162,7 +80162,7 @@ $(eval $(call register_cpp_branch,BattleTree,battle_tree_calls_armcc,armcc, \
     battle_tree_call_and_return_value_at_003060 \
     battle_tree_call_sequence_value_at_0031b8))
 
-$(eval $(call register_cpp_branch,BattleTree,battle_tree_calls_gcc,gcc, \
+$(eval $(call register_cpp_branch,BattleTree,battle_tree_calls_gcc,armcc, \
     battle_tree_call_and_return_value_at_0035d4))
 
 $(eval $(call register_cpp_branch,BattleVideoPlayer,battle_video_player_calls_armcc,armcc, \
@@ -80393,7 +80393,7 @@ $(eval $(call register_cpp_branch,GameSync,game_sync_calls_armcc,armcc, \
     game_sync_call_and_return_value_at_003090 \
     game_sync_call_and_return_value_at_003a04))
 
-$(eval $(call register_cpp_branch,GameSync,game_sync_calls_gcc,gcc, \
+$(eval $(call register_cpp_branch,GameSync,game_sync_calls_gcc,armcc, \
     game_sync_call_and_return_value_at_004130 \
     game_sync_call_and_return_value_at_0041f4))
 
@@ -80638,7 +80638,7 @@ $(eval $(call register_cpp_branch,Status,status_calls_armcc,armcc, \
     status_call_sequence_value_at_00a064 \
     status_call_sequence_value_at_00a87c))
 
-$(eval $(call register_cpp_branch,Status,status_calls_gcc,gcc, \
+$(eval $(call register_cpp_branch,Status,status_calls_gcc,armcc, \
     status_call_and_return_value_at_0085d8))
 
 $(eval $(call register_cpp_branch,StrInput,str_input_calls_armcc,armcc, \
@@ -80795,8 +80795,9 @@ $(eval $(call register_cpp_branch,Battle,battle_routines_armcc,armcc, \
     battle_call_and_return_at_0e0c94_uint32 \
     battle_call_and_return_at_0e11b0_uint32))
 
-$(eval $(call register_cpp_branch,Battle,battle_routines_gcc,gcc, \
+$(eval $(call register_cpp_branch,Battle,battle_routines_gcc,armcc, \
     battle_bound_reference_at_076d5c_uint32 \
+    battle_field_access_at_08bfe4_uint32 \
     battle_call_and_return_at_0916ac_uint32))
 
 $(eval $(call register_cpp_branch,BattleRoyalResult,battle_royal_result_routines_armcc,armcc, \
@@ -80900,7 +80901,7 @@ $(eval $(call register_cpp_branch,Box,box_routines_armcc,armcc, \
     box_bound_reference_at_0283ac_uint32 \
     box_call_and_return_at_0283bc_uint32))
 
-$(eval $(call register_cpp_branch,Box,box_routines_gcc,gcc, \
+$(eval $(call register_cpp_branch,Box,box_routines_gcc,armcc, \
     box_call_and_return_at_0276c0_uint32))
 
 $(eval $(call register_cpp_branch,BoxSearch,box_search_routines_armcc,armcc, \
@@ -80927,7 +80928,7 @@ $(eval $(call register_cpp_branch,DendouDemo,dendou_demo_routines_armcc,armcc, \
     dendou_demo_call_and_return_at_001860_uint32 \
     dendou_demo_call_sequence_at_003040_uint32))
 
-$(eval $(call register_cpp_branch,EggHatching,egg_hatching_routines_gcc,gcc, \
+$(eval $(call register_cpp_branch,EggHatching,egg_hatching_routines_gcc,armcc, \
     egg_hatching_call_and_return_at_0008a0_uint32))
 
 $(eval $(call register_cpp_branch,EggHatching,egg_hatching_routines_armcc,armcc, \
@@ -81033,7 +81034,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_routines_armcc,armcc, \
     field_ro_call_and_return_at_084448_uint32 \
     field_ro_call_sequence_at_0898f4_uint32))
 
-$(eval $(call register_cpp_branch,FieldRo,field_ro_routines_gcc,gcc, \
+$(eval $(call register_cpp_branch,FieldRo,field_ro_routines_gcc,armcc, \
     field_ro_call_and_return_at_059420_uint32))
 
 $(eval $(call register_cpp_branch,Finder,finder_routines_armcc,armcc, \
@@ -81240,7 +81241,7 @@ $(eval $(call register_cpp_branch,Live,live_routines_armcc,armcc, \
     live_call_and_return_at_008bb0_uint32 \
     live_call_and_return_at_008c10_uint32))
 
-$(eval $(call register_cpp_branch,Live,live_routines_gcc,gcc, \
+$(eval $(call register_cpp_branch,Live,live_routines_gcc,armcc, \
     live_bound_reference_at_00278c_uint32 \
     live_bound_reference_at_002df8_uint32 \
     live_bound_reference_at_0039d4_uint32))
@@ -81471,7 +81472,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_routines_armcc,armcc, \
     zukan_bound_reference_at_0123c8_uint32 \
     zukan_call_and_return_at_019dbc_uint32))
 
-$(eval $(call register_cpp_branch,Zukan,zukan_routines_gcc,gcc, \
+$(eval $(call register_cpp_branch,Zukan,zukan_routines_gcc,armcc, \
     zukan_bound_reference_at_0123b8_uint32))
 
 
@@ -81874,7 +81875,7 @@ $(eval $(call register_cpp_branch,Box,box_control_flow_armcc,armcc, \
     box_bound_reference_at_01c354_uint32 \
     box_call_and_return_at_0238c0_uint32))
 
-$(eval $(call register_cpp_branch,Box,box_control_flow_gcc,gcc, \
+$(eval $(call register_cpp_branch,Box,box_control_flow_gcc,armcc, \
     box_bound_reference_at_01c404_uint32))
 
 $(eval $(call register_cpp_branch,BoxSearch,box_search_control_flow_armcc,armcc, \
@@ -81902,7 +81903,7 @@ $(eval $(call register_cpp_branch,FieldGimmickBattleInst,field_gimmick_battle_in
 $(eval $(call register_cpp_branch,FieldGimmickJoinFesta,field_gimmick_join_festa_control_flow_armcc,armcc, \
     field_gimmick_join_festa_call_and_return_at_000434_uint32))
 
-$(eval $(call register_cpp_branch,FieldGimmickJoinFesta,field_gimmick_join_festa_control_flow_gcc,gcc, \
+$(eval $(call register_cpp_branch,FieldGimmickJoinFesta,field_gimmick_join_festa_control_flow_gcc,armcc, \
     field_gimmick_join_festa_call_sequence_at_000338_uint32))
 
 $(eval $(call register_cpp_branch,FieldMenu,field_menu_control_flow_armcc,armcc, \
@@ -82218,7 +82219,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_control_flow_armcc,armcc, \
     zukan_bound_reference_at_0238c0_uint32 \
     zukan_bound_reference_at_023ac4_uint32))
 
-$(eval $(call register_cpp_branch,Zukan,zukan_control_flow_gcc,gcc, \
+$(eval $(call register_cpp_branch,Zukan,zukan_control_flow_gcc,armcc, \
     zukan_call_sequence_at_021880_uint32))
 
 $(eval $(call register_cpp_branch,FieldGimmickLift,field_gimmick_lift_routines_armcc,armcc, field_gimmick_lift_advance_ready_state))
@@ -82345,7 +82346,7 @@ $(eval $(call register_cpp_fallthrough,Battle,battle_fallthrough_armcc,armcc, \
     battle_bound_reference_at_0a40c8_uint32 \
     battle_bound_reference_at_0abb3c_uint32))
 
-$(eval $(call register_cpp_fallthrough,Battle,battle_fallthrough_gcc,gcc, \
+$(eval $(call register_cpp_fallthrough,Battle,battle_fallthrough_gcc,armcc, \
     battle_bound_reference_at_05d79c_uint32 \
     battle_bound_reference_at_0894d0_uint32))
 
@@ -82386,7 +82387,7 @@ $(eval $(call register_cpp_fallthrough,Battle,battle_local_fallthrough_armcc,arm
     battle_bound_reference_at_09779c_uint32 \
     battle_bound_reference_at_0c9e6c_uint32))
 
-$(eval $(call register_cpp_fallthrough,Battle,battle_local_fallthrough_gcc,gcc, \
+$(eval $(call register_cpp_fallthrough,Battle,battle_local_fallthrough_gcc,armcc, \
     battle_call_sequence_at_05d978_uint32))
 
 

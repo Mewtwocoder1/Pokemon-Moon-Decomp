@@ -765,7 +765,7 @@ $(eval $(call register_cpp_literal,Battle,battle_literals_armcc,armcc, \
     battle_write_fields_return_at_0d8ccc \
     battle_write_fields_return_at_0daa74))
 
-$(eval $(call register_cpp_literal,Battle,battle_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,Battle,battle_literals_gcc,armcc, \
     battle_initialize_and_forward_write_at_07d208))
 
 $(eval $(call register_cpp_literal,BattleRoyalResult,battle_royal_result_literals_armcc,armcc, \
@@ -775,7 +775,7 @@ $(eval $(call register_cpp_literal,BattleRoyalResult,battle_royal_result_literal
     battle_royal_result_write_fields_return_at_002028 \
     battle_royal_result_write_fields_return_at_0024c0))
 
-$(eval $(call register_cpp_literal,BattleRoyalResult,battle_royal_result_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,BattleRoyalResult,battle_royal_result_literals_gcc,armcc, \
     battle_royal_result_write_fields_return_at_001c8c))
 
 $(eval $(call register_cpp_literal,BattleSpot,battle_spot_literals_armcc,armcc, \
@@ -786,7 +786,7 @@ $(eval $(call register_cpp_literal,BattleTree,battle_tree_literals_armcc,armcc, 
     battle_tree_write_fields_return_at_002780 \
     battle_tree_write_fields_return_at_003084))
 
-$(eval $(call register_cpp_literal,BattleTree,battle_tree_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,BattleTree,battle_tree_literals_gcc,armcc, \
     battle_tree_write_fields_return_at_002aa4))
 
 $(eval $(call register_cpp_literal,BattleVideoPlayer,battle_video_player_literals_armcc,armcc, \
@@ -820,7 +820,7 @@ $(eval $(call register_cpp_literal,EndRoll,end_roll_literals_armcc,armcc, \
     end_roll_write_fields_return_at_0004b0 \
     end_roll_write_fields_return_at_000fa8))
 
-$(eval $(call register_cpp_literal,EndRoll,end_roll_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,EndRoll,end_roll_literals_gcc,armcc, \
     end_roll_write_fields_return_at_000cc4))
 
 $(eval $(call register_cpp_literal,Evolution,evolution_literals_armcc,armcc, \
@@ -1138,7 +1138,7 @@ $(eval $(call register_cpp_literal,FieldRo,field_ro_literals_armcc,armcc, \
     field_ro_read_value_return_at_0ca224 \
     field_ro_read_value_return_at_0ca230))
 
-$(eval $(call register_cpp_literal,FieldRo,field_ro_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,FieldRo,field_ro_literals_gcc,armcc, \
     field_ro_write_fields_return_at_019440 \
     field_ro_write_fields_return_at_0199e0 \
     field_ro_write_fields_write_at_01a318 \
@@ -1221,7 +1221,7 @@ $(eval $(call register_cpp_literal,JoinFestaBeacon,join_festa_beacon_literals_ar
     join_festa_beacon_write_fields_return_at_0007d8 \
     join_festa_beacon_write_fields_return_at_00373c))
 
-$(eval $(call register_cpp_literal,JoinFestaBeacon,join_festa_beacon_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,JoinFestaBeacon,join_festa_beacon_literals_gcc,armcc, \
     join_festa_beacon_write_fields_return_at_0033f4))
 
 $(eval $(call register_cpp_literal,JoinFestaGlobalAttraction,join_festa_global_attraction_literals_armcc,armcc, \
@@ -1288,7 +1288,7 @@ $(eval $(call register_cpp_literal,Live,live_literals_armcc,armcc, \
     live_initialize_and_forward_write_at_000790 \
     live_write_fields_return_at_007f3c))
 
-$(eval $(call register_cpp_literal,MiracleTrade,miracle_trade_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,MiracleTrade,miracle_trade_literals_gcc,armcc, \
     miracle_trade_initialize_and_forward_write_at_004414 \
     miracle_trade_write_fields_return_at_00443c))
 
@@ -1332,7 +1332,7 @@ $(eval $(call register_cpp_literal,QuickMatch,quick_match_literals_armcc,armcc, 
     quick_match_write_fields_return_at_000700 \
     quick_match_write_fields_return_at_003344))
 
-$(eval $(call register_cpp_literal,QuickMatch,quick_match_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,QuickMatch,quick_match_literals_gcc,armcc, \
     quick_match_write_fields_return_at_003180))
 
 $(eval $(call register_cpp_literal,RegulationSelect,regulation_select_literals_armcc,armcc, \
@@ -1365,7 +1365,7 @@ $(eval $(call register_cpp_literal,Staffroll,staffroll_literals_armcc,armcc, \
     staffroll_write_fields_return_at_0005a0 \
     staffroll_write_fields_return_at_0033c8))
 
-$(eval $(call register_cpp_literal,Staffroll,staffroll_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,Staffroll,staffroll_literals_gcc,armcc, \
     staffroll_write_fields_return_at_003054))
 
 $(eval $(call register_cpp_literal,StrInput,str_input_literals_armcc,armcc, \
@@ -1377,7 +1377,7 @@ $(eval $(call register_cpp_literal,SuperTraining,super_training_literals_armcc,a
     super_training_write_fields_return_at_00219c \
     super_training_write_fields_return_at_003028))
 
-$(eval $(call register_cpp_literal,SuperTraining,super_training_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,SuperTraining,super_training_literals_gcc,armcc, \
     super_training_write_fields_return_at_002cb8))
 
 $(eval $(call register_cpp_literal,TrainerPhoto,trainer_photo_literals_armcc,armcc, \
@@ -1395,7 +1395,7 @@ $(eval $(call register_cpp_literal,Zukan,zukan_literals_armcc,armcc, \
     zukan_write_fields_return_at_0212d8 \
     zukan_write_fields_return_at_0233a8))
 
-$(eval $(call register_cpp_literal,Zukan,zukan_literals_gcc,gcc, \
+$(eval $(call register_cpp_literal,Zukan,zukan_literals_gcc,armcc, \
     zukan_write_fields_return_at_02171c))
 
 
@@ -1461,7 +1461,7 @@ $(eval $(call register_cpp_literal,Connection,connection_routines_armcc,armcc, \
 $(eval $(call register_cpp_literal,DendouDemo,dendou_demo_routines_armcc,armcc, \
     dendou_demo_bound_reference_at_0036b8_uint32))
 
-$(eval $(call register_cpp_literal,EggHatching,egg_hatching_routines_gcc,gcc, \
+$(eval $(call register_cpp_literal,EggHatching,egg_hatching_routines_gcc,armcc, \
     egg_hatching_call_sequence_at_000d00_uint32 \
     egg_hatching_call_and_return_at_000d24_uint32 \
     egg_hatching_call_sequence_at_00163c_uint32 \
@@ -1539,7 +1539,7 @@ $(eval $(call register_cpp_literal,FieldRo,field_ro_routines_armcc,armcc, \
     field_ro_call_and_return_at_06afcc_uint32 \
     field_ro_bound_reference_at_074888_uint32))
 
-$(eval $(call register_cpp_literal,FieldRo,field_ro_routines_gcc,gcc, \
+$(eval $(call register_cpp_literal,FieldRo,field_ro_routines_gcc,armcc, \
     field_ro_call_and_return_at_08eaa4_uint32 \
     field_ro_call_and_return_at_08eb08_uint32))
 
@@ -1666,7 +1666,7 @@ $(eval $(call register_cpp_literal,Live,live_routines_armcc,armcc, \
     live_call_sequence_at_003970_uint32 \
     live_call_sequence_at_0039a4_uint32))
 
-$(eval $(call register_cpp_literal,MiracleTrade,miracle_trade_routines_gcc,gcc, \
+$(eval $(call register_cpp_literal,MiracleTrade,miracle_trade_routines_gcc,armcc, \
     miracle_trade_call_sequence_at_004238_uint32 \
     miracle_trade_call_and_return_at_004264_uint32))
 
@@ -1713,7 +1713,7 @@ $(eval $(call register_cpp_literal,QRReader,qr_reader_routines_armcc,armcc, \
     qr_reader_call_and_return_at_008c64_uint32 \
     qr_reader_call_sequence_at_008f38_uint32))
 
-$(eval $(call register_cpp_literal,QRReader,qr_reader_routines_gcc,gcc, \
+$(eval $(call register_cpp_literal,QRReader,qr_reader_routines_gcc,armcc, \
     qr_reader_call_sequence_at_009560_uint32 \
     qr_reader_call_and_return_at_00958c_uint32))
 

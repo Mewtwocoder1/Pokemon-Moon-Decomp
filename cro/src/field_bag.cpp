@@ -1,5 +1,6 @@
 #include "leaf_fields.hpp"
 #include <stddef.h>
+#include "cro_layout_check.hpp"
 #include <stdint.h>
 
 namespace {
@@ -14,10 +15,10 @@ struct FieldBagState {
     uint8_t byte_9d;
 };
 
-static_assert(offsetof(FieldBagState, word_20) == 0x20, "FieldBag word_20 offset");
-static_assert(offsetof(FieldBagState, word_94) == 0x94, "FieldBag word_94 offset");
-static_assert(offsetof(FieldBagState, word_98) == 0x98, "FieldBag word_98 offset");
-static_assert(offsetof(FieldBagState, byte_9d) == 0x9d, "FieldBag byte_9d offset");
+CRO_LAYOUT_CHECK(offsetof(FieldBagState, word_20) == 0x20, "FieldBag word_20 offset");
+CRO_LAYOUT_CHECK(offsetof(FieldBagState, word_94) == 0x94, "FieldBag word_94 offset");
+CRO_LAYOUT_CHECK(offsetof(FieldBagState, word_98) == 0x98, "FieldBag word_98 offset");
+CRO_LAYOUT_CHECK(offsetof(FieldBagState, byte_9d) == 0x9d, "FieldBag byte_9d offset");
 
 } // namespace
 

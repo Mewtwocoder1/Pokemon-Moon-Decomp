@@ -1,8 +1,5 @@
 #include "patch_record.hpp"
 
-using battle_cro::internal_patch;
-using battle_cro::segment_tag;
-using battle_cro::text_tag;
 
 // CRO file offsets 0x11d66c–0x135347. Record order is part of the loader format.
 extern "C" __attribute__((section(".rodata.battle_internal_patches")))
@@ -8134,4 +8131,4 @@ const battle_cro::PatchRecord battle_internal_patches[] = {
     internal_patch(segment_tag(2, 0xc44), 1, 0x5c06),
 };
 
-static_assert(sizeof(battle_internal_patches) == 0x17cdc, "Battle internal patch table extent");
+CRO_LAYOUT_CHECK(sizeof(battle_internal_patches) == 0x17cdc, "Battle internal patch table extent");

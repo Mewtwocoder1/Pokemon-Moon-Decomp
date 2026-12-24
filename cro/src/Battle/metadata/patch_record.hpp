@@ -2,6 +2,7 @@
 #define BATTLE_PATCH_RECORD_HPP
 
 #include <stddef.h>
+#include "../../cro_layout_check.hpp"
 #include <stdint.h>
 
 namespace battle_cro {
@@ -15,29 +16,18 @@ struct PatchRecord {
     uint32_t addend;
 };
 
-static_assert(sizeof(PatchRecord) == 12, "CRO patch record extent");
-static_assert(offsetof(PatchRecord, addend) == 8, "CRO patch record addend");
+CRO_LAYOUT_CHECK(sizeof(PatchRecord) == 12, "CRO patch record extent");
+CRO_LAYOUT_CHECK(offsetof(PatchRecord, addend) == 8, "CRO patch record addend");
 
-constexpr uint32_t segment_tag(uint32_t segment, uint32_t displacement)
-{
-    return (displacement << 4) | segment;
-}
+} // namespace battle_cro
 
-constexpr uint32_t text_tag(uint32_t file_offset)
-{
-    return segment_tag(0, file_offset - 0x180);
-}
-
-constexpr PatchRecord import_patch(uint32_t destination, bool last, uint32_t addend = 0)
-{
-    return {destination, 2, static_cast<uint8_t>(last), 0, 0, addend};
-}
-
-constexpr PatchRecord internal_patch(uint32_t destination, uint8_t source_segment, uint32_t addend)
-{
-    return {destination, 2, source_segment, 0, 0, addend};
-}
-
-}
+// C++03 constant aggregate initializers keep loader records in read-only sections.
+#define segment_tag(segment, displacement) (((displacement) << 4) | (segment))
+#define text_tag(file_offset) segment_tag(0, (file_offset) - 0x180)
+#define import_patch(destination, last) import_patch_with_addend(destination, last, 0)
+#define import_patch_with_addend(destination, last, addend) \
+    { (destination), 2, static_cast<uint8_t>(last), 0, 0, (addend) }
+#define internal_patch(destination, source_segment, addend) \
+    { (destination), 2, (source_segment), 0, 0, (addend) }
 
 #endif

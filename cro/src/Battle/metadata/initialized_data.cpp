@@ -1,4 +1,5 @@
 #include <stddef.h>
+#include "../../cro_layout_check.hpp"
 #include <stdint.h>
 
 // Initialized data at CRO file offsets 0x135348–0x13607b.
@@ -17,18 +18,18 @@ struct BattleInitializedData {
     uint8_t reserved_at_136010[0x6c];
 };
 
-static_assert(offsetof(BattleInitializedData, reserved_at_135348) == 0x0, "Battle data offset");
-static_assert(offsetof(BattleInitializedData, words_at_135350) == 0x8, "Battle data offset");
-static_assert(offsetof(BattleInitializedData, reserved_at_1354e4) == 0x19c, "Battle data offset");
-static_assert(offsetof(BattleInitializedData, words_at_135510) == 0x1c8, "Battle data offset");
-static_assert(offsetof(BattleInitializedData, reserved_at_1356bc) == 0x374, "Battle data offset");
-static_assert(offsetof(BattleInitializedData, words_at_1356f8) == 0x3b0, "Battle data offset");
-static_assert(offsetof(BattleInitializedData, reserved_at_135920) == 0x5d8, "Battle data offset");
-static_assert(offsetof(BattleInitializedData, words_at_135970) == 0x628, "Battle data offset");
-static_assert(offsetof(BattleInitializedData, reserved_at_135ac0) == 0x778, "Battle data offset");
-static_assert(offsetof(BattleInitializedData, words_at_136000) == 0xcb8, "Battle data offset");
-static_assert(offsetof(BattleInitializedData, reserved_at_136010) == 0xcc8, "Battle data offset");
-static_assert(sizeof(BattleInitializedData) == 0xd34, "Battle data extent");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, reserved_at_135348) == 0x0, "Battle data offset");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, words_at_135350) == 0x8, "Battle data offset");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, reserved_at_1354e4) == 0x19c, "Battle data offset");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, words_at_135510) == 0x1c8, "Battle data offset");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, reserved_at_1356bc) == 0x374, "Battle data offset");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, words_at_1356f8) == 0x3b0, "Battle data offset");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, reserved_at_135920) == 0x5d8, "Battle data offset");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, words_at_135970) == 0x628, "Battle data offset");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, reserved_at_135ac0) == 0x778, "Battle data offset");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, words_at_136000) == 0xcb8, "Battle data offset");
+CRO_LAYOUT_CHECK(offsetof(BattleInitializedData, reserved_at_136010) == 0xcc8, "Battle data offset");
+CRO_LAYOUT_CHECK(sizeof(BattleInitializedData) == 0xd34, "Battle data extent");
 
 extern "C" __attribute__((section(".rodata.battle_initialized_data")))
 const BattleInitializedData battle_initialized_data = {

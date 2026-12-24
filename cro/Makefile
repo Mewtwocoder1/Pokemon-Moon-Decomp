@@ -9,9 +9,6 @@ ARMCC_ROOT ?= ../.tools/armcc/4.1/b1049
 ARMCC_RUNNER ?= ../.tools/wibo
 PYTHON ?= python3
 CRO_TOOLS ?= ../tools
-CRO_CXX_FLAGS := -std=c++11 -O2 -march=armv6k -marm -mlittle-endian -mfpu=vfp -mfloat-abi=hard \
-                 -ffreestanding -fno-ipa-icf -fno-exceptions -fno-rtti -fno-unwind-tables \
-                 -fno-asynchronous-unwind-tables -ffunction-sections
 CRO_ARMCC_CPU := MPCore
 CRO_ARMCC_CXX_FLAGS = --gnu --cpu=$(CRO_ARMCC_CPU) --arm --fpmode=fast --apcs=/interwork \
                        -O3 -Otime --split_sections --data_reorder --signed_chars --wchar16 \
@@ -59,13 +56,14 @@ CPP_LOADER_BODIES := field_debug_init_value kisekae_data_lookup kisekae_short_en
 # $(1) is the overlay, $(2) the source basename, $(3) the compiler, and $(4) the sections.
 # $(5) optionally names a packer output that consumes the sections directly.
 define register_cpp
+$(if $(filter armcc,$(3)),,$(error $(2) must use ARMCC 4.1 b1049))
 CPP_BODIES += $(strip $(4))
 $(BUILD_DIR)/$(if $(5),$(5),$(1).o): $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4)))
 $(BUILD_DIR)/cpp/$(2).o: private CRO_CPP_COMPILER := $(3)
-$(BUILD_DIR)/cpp/$(2).o: $(BUILD_DIR)/cpp/$(2).compiler $(if $(filter armcc,$(3)),| check-armcc)
+$(BUILD_DIR)/cpp/$(2).o: $(BUILD_DIR)/cpp/$(2).compiler | check-armcc
 $(BUILD_DIR)/cpp/$(2).compiler: private CRO_CPP_COMPILER := $(3)
 $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): $(BUILD_DIR)/cpp/$(2).o
-$(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): private CRO_CPP_SECTION_PREFIX := $(if $(filter armcc,$(3)),i.,.text.)
+$(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): private CRO_CPP_SECTION_PREFIX := i.
 endef
 
 # A selected build only needs branch providers from the requested module group.
@@ -118,9 +116,8 @@ BATTLE_HEADERS := $(wildcard src/Battle/*/*.hpp)
 vpath %.cpp $(sort $(dir $(BATTLE_SOURCES)))
 
 define compile_cpp
-	$(if $(filter armcc,$(CRO_CPP_COMPILER)),\
-	    "$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(CRO_ARMCC_CXX_FLAGS) -I"$(ARMCC_ROOT)/include",\
-	    "$(ARM_PREFIX)g++" $(CRO_CXX_FLAGS)) -c "$<" -o "$@"
+	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(CRO_ARMCC_CXX_FLAGS) \
+	    -I"$(ARMCC_ROOT)/include" -c "$<" -o "$@"
 endef
 
 $(BATTLE_OBJECTS): $(BUILD_DIR)/cpp/battle_%.o: %.cpp $(wildcard src/*.hpp) $(BATTLE_HEADERS) Makefile | $(BUILD_DIR)/cpp
@@ -348,9 +345,13 @@ $(BUILD_DIR)/cpp/cro_import_veneer.bin: $(BUILD_DIR)/cpp/import_veneer.elf $(CRO
 $(CPP_LOADER_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_loader.py
 	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter %.o,$^)" "$@"
 
+CPP_WINDOW_BODIES := $(sort $(shell awk 'NR > 1 {print $$1}' cpp_windows.tsv))
+$(CPP_WINDOW_BODIES:%=$(BUILD_DIR)/cpp/%.bin): private CRO_WINDOWS := --windows cpp_windows.tsv
+$(CPP_WINDOW_BODIES:%=$(BUILD_DIR)/cpp/%.bin): cpp_windows.tsv $(CRO_TOOLS)/cpp_windows.py $(CRO_TOOLS)/cro_sections.py
+
 $(CPP_BRANCH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): $(BUILD_DIR)/cpp/%.bin: $(CRO_TOOLS)/cpp_loader.py $(CPP_BRANCH_SITE_DIR)/%.tsv
 	$(PYTHON) $(CRO_TOOLS)/cpp_loader.py "$*" "$(ARM_PREFIX)" "$(filter-out $(CRO_LEGACY_NOOP),$(filter %.o,$^))" "$@" \
-	    --branch-sites "$(CPP_BRANCH_SITE_DIR)/$*.tsv" --section-prefix "$(CRO_CPP_SECTION_PREFIX)" \
+	    --branch-sites "$(CPP_BRANCH_SITE_DIR)/$*.tsv" $(CRO_WINDOWS) --section-prefix "$(CRO_CPP_SECTION_PREFIX)" \
 	    $(if $(CRO_LEGACY_NOOP),--legacy-noop "$(CRO_LEGACY_NOOP)")
 
 $(CPP_FALLTHROUGH_BODIES:%=$(BUILD_DIR)/cpp/%.bin): private CRO_LEGACY_NOOP := $(BUILD_DIR)/cpp/control_legacy_noop.o

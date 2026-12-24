@@ -1,20 +1,15 @@
 #include <stddef.h>
+#include "../../cro_layout_check.hpp"
 #include <stdint.h>
 
 namespace {
 
-constexpr uint32_t import_patches_start = 0x107138;
-constexpr uint32_t import_strings_start = 0x111758;
+const uint32_t import_patches_start = 0x107138;
+const uint32_t import_strings_start = 0x111758;
 
-constexpr uint32_t patch_offset(uint32_t index)
-{
-    return import_patches_start + index * 12;
-}
+#define patch_offset(index) (import_patches_start + (index) * 12)
 
-constexpr uint32_t segment_tag(uint32_t segment, uint32_t displacement)
-{
-    return (displacement << 4) | segment;
-}
+#define segment_tag(segment, displacement) (((displacement) << 4) | (segment))
 
 struct NamedImport {
     uint32_t name_offset;
@@ -44,10 +39,10 @@ struct BattleImportRecords {
     ImportStrings strings;
 };
 
-static_assert(offsetof(BattleImportRecords, anonymous) == 0x1b78, "Battle anonymous imports");
-static_assert(offsetof(BattleImportRecords, strings) == 0x20e8, "Battle import strings");
-static_assert(sizeof(ImportStrings) == 0xbf14, "Battle import string extent");
-static_assert(sizeof(BattleImportRecords) == 0xdffc, "Battle import record extent");
+CRO_LAYOUT_CHECK(offsetof(BattleImportRecords, anonymous) == 0x1b78, "Battle anonymous imports");
+CRO_LAYOUT_CHECK(offsetof(BattleImportRecords, strings) == 0x20e8, "Battle import strings");
+CRO_LAYOUT_CHECK(sizeof(ImportStrings) == 0xbf14, "Battle import string extent");
+CRO_LAYOUT_CHECK(sizeof(BattleImportRecords) == 0xdffc, "Battle import record extent");
 
 }
 

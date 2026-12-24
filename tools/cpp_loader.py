@@ -317,6 +317,7 @@ def main():
     parser.add_argument("prefix")
     parser.add_argument("object", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--windows", type=Path)
     parser.add_argument("--legacy-noop", type=Path)
     parser.add_argument("--branch-sites", "--loader-sites", type=Path, dest="sites")
     parser.add_argument("--section-prefix", default="i.")
@@ -332,7 +333,16 @@ def main():
         site, fallthrough, section_offset, section_name, local_branches = read_branch_site(
             args.sites, args.function)
     name = args.section_prefix + section_name
-    section = extract(args.prefix, args.object, name)
+    if args.windows:
+        from cpp_windows import join
+        if (args.sites is None or args.section_prefix != "i." or section_offset not in (None, 0)
+                or local_branches or site[-1]):
+            parser.error("joined sections require direct ARMCC placements")
+        section = join(args.windows, args.function, args.prefix, args.object, extract)
+        if len(section[0]) != site[2]:
+            raise ValueError(f"joined extent differs for {args.function}")
+    else:
+        section = extract(args.prefix, args.object, name)
     if args.sites is not None:
         section_size = len(section[0])
         switch_bases = {}
