@@ -1,0 +1,5 @@
+unit	compiler	scope	evidence
+*	ARMCC 4.1 b1049	MPCore	New overlay translation units use the project flags. Existing compiler providers retain their established profiles.
+control_legacy_noop	ARMCC 4.1 b1049	ARM926EJ-S	Existing control_legacy_noop.cpp rule for legacy no-op slots.
+battle_command_callback_lookup_armcc	ARMCC 4.1 b1049	GTS 0x14800..0x14804	The saturating decrement needs a flag-setting copy. Three direct b1049 forms emitted a separate compare or move. The existing b1049 section supplies the operation with two live register bindings.
+resort_limits	ARMCC 4.1 b1049	Resort 0xc45c, 0xc47c, 0xc488, 0xc65c	Conditional branches target a shared stack return after three direct source variants. The linker folds only branches directly targeting a verified return in the same function.

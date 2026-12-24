@@ -1135,8 +1135,8 @@
 - **Pattern / workaround:** For the full participant care loop, select the manager with `ParticipantCareManager *selected = subject ? care : 0;` and call the loaded-state query only when selected is nonnull.
 - **Verified on:** Battle `0x89134` emits the original `movsne r0,r6`.
 
-- **Pattern / workaround:** ARMCC 4.1 build 561 selects the flag-setting ADD form for the candidate-slot boolean conversion, the explicitly byte-narrowed target count, and the typed AI participant setup. Use its fixed source-specific provider profile without the newer non-floating-point VFP option.
-- **Verified on:** Battle `0x2e198`, `0x8412c`, and `0xde9d0` emit the three original ADD instructions.
+- **Pattern / workaround:** For a flag-setting copy on ARMCC 4.1 b1049, separate the zero path with an early return before normalizing the live value. The branch manifest selects only the four bytes at section offset `+0x8`.
+- **Verified on:** Battle `0x2e198`, `0x8412c`, `0xde9d0` and FieldRo `0xac1c`. These are partial placements.
 
 - **Pattern / workaround:** Keep the Euler off-diagonal terms in their actual row pairs and assign the three-row result as a whole typed aggregate. The default ARMCC profile retains the original high-register accumulator through the fused addition.
 - **Verified on:** Battle `0xdc950` emits `vmla s24,s17,s25` for the upper row Z component.

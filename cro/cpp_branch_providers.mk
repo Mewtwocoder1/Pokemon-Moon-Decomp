@@ -800,10 +800,10 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_arithmetic_windows,arm
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_argument_predicates_windows,armcc,field_ro_test_single_flag_at_072e6c_part_at_072e6c))
 
-$(BUILD_DIR)/cpp/field_ro_argument_presence_b561_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_argument_presence_b561_windows.o: src/FieldRo/core/field_ro_argument_presence_b561.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_argument_presence_b1049_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
+$(BUILD_DIR)/cpp/field_ro_argument_presence_b1049_windows.o: src/FieldRo/core/field_ro_argument_presence_b1049.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
-$(eval $(call register_cpp_branch,FieldRo,field_ro_argument_presence_b561_windows,armcc,field_ro_argument_presence_at_00ac1c_part_at_00ac1c))
+$(eval $(call register_cpp_branch,FieldRo,field_ro_argument_presence_b1049_windows,armcc,field_ro_argument_presence_at_00ac1c_part_at_00ac1c))
 
 $(BUILD_DIR)/cpp/field_ro_checked_member_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
 $(BUILD_DIR)/cpp/field_ro_checked_member_windows.o: src/FieldRo/core/field_ro_checked_member.cpp Makefile | $(BUILD_DIR)/cpp
@@ -33303,7 +33303,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_arguments
     field_ro_compute_members_at_0c9d40_part_at_0c9d40 \
     field_ro_compute_members_at_0ca0b0_part_at_0ca0b0))
 
-$(eval $(call register_cpp_branch,FieldRo,field_ro_record_owner_b561,armcc,field_ro_update_record_owner_at_064140 \
+$(eval $(call register_cpp_branch,FieldRo,field_ro_record_owner_b1049,armcc,field_ro_update_record_owner_at_064140 \
     field_ro_update_record_owner_at_061354))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_10_windows,armcc,field_ro_direct_request_at_00b748_part_at_00b748 \
@@ -60728,7 +60728,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_model_service_calls,armcc,fie
 $(eval $(call register_cpp_branch,FieldRo,field_ro_group_lifetimes,armcc,field_ro_release_scene_resources \
     field_ro_query_selected_model))
 
-$(eval $(call register_cpp_branch,FieldRo,field_ro_grid_modes_b561,armcc,field_ro_activate_object_grid \
+$(eval $(call register_cpp_branch,FieldRo,field_ro_grid_modes_b1049,armcc,field_ro_activate_object_grid \
     field_ro_set_grid_mode))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_object_transitions,armcc,field_ro_terminate_env_members \
@@ -60789,7 +60789,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_field_operations,armcc,field_
     field_ro_apply_saved_animation \
     field_ro_query_daycare_egg))
 
-$(eval $(call register_cpp_branch,FieldRo,field_ro_slot_cleanup_b561,armcc,field_ro_detach_slot_children))
+$(eval $(call register_cpp_branch,FieldRo,field_ro_slot_cleanup_b1049,armcc,field_ro_detach_slot_children))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_slot_groups,armcc,field_ro_update_active_slots \
     field_ro_copy_to_present_slots \
@@ -60821,7 +60821,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_script_operands,armcc,field_r
     field_ro_add_trainer_object \
     field_ro_add_dressup_object))
 
-$(eval $(call register_cpp_branch,FieldRo,field_ro_scout_query_b561,armcc,field_ro_has_scout_trainer))
+$(eval $(call register_cpp_branch,FieldRo,field_ro_scout_query_b1049,armcc,field_ro_has_scout_trainer))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_script_services,armcc,field_ro_pokecen_command_0005ec \
     field_ro_apply_optional_03a38c \
@@ -60915,7 +60915,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_child_links,armcc,field_ro_at
     field_ro_attach_children_031f2c \
     field_ro_detach_children_031f70))
 
-$(eval $(call register_cpp_branch,FieldRo,field_ro_attach_list_b561,armcc,field_ro_attach_list_062a38 \
+$(eval $(call register_cpp_branch,FieldRo,field_ro_attach_list_b1049,armcc,field_ro_attach_list_062a38 \
     field_ro_attach_list_064468))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_heap_release,armcc, \
@@ -199537,27 +199537,14 @@ $(eval $(call register_cpp_branch,Battle,battle_care_live_manager_selection_armc
 $(eval $(call register_cpp_branch,Battle,battle_copy_detail_live_status_setup_armcc,armcc, \
     battle_copy_detail_status_setup_live_at_0a6c5c))
 
-$(eval $(call register_cpp_branch,Battle,battle_query_live_target_count_b561_armcc,armcc, \
+$(eval $(call register_cpp_branch,Battle,battle_query_live_target_count_b1049_armcc,armcc, \
     battle_query_target_count_checked_at_08412c))
 
-$(eval $(call register_cpp_branch,Battle,battle_candidate_display_slot_b561_armcc,armcc, \
+$(eval $(call register_cpp_branch,Battle,battle_candidate_display_slot_b1049_armcc,armcc, \
     battle_candidate_display_slot_presence_at_0de9d0))
 
-$(eval $(call register_cpp_branch,Battle,battle_ai_live_target_type_b561_armcc,armcc, \
+$(eval $(call register_cpp_branch,Battle,battle_ai_live_target_type_b1049_armcc,armcc, \
     battle_ai_target_type_presence_at_02e198))
-
-# ARMCC 4.1 build 561 selects the original flag-setting ADD forms for these routines.
-# This build predates the explicit non-floating-point VFP register option.
-ARMCC_B561_ROOT ?= ../.tools/armcc/4.1/b561
-CRO_ARMCC_B561_BRANCH_UNITS := battle_candidate_display_slot_b561_armcc \
-                              battle_query_live_target_count_b561_armcc \
-                              battle_ai_live_target_type_b561_armcc
-CRO_ARMCC_B561_BRANCH_OBJECTS := $(CRO_ARMCC_B561_BRANCH_UNITS:%=$(BUILD_DIR)/cpp/%.o)
-CRO_ARMCC_B561_BRANCH_STAMPS := $(CRO_ARMCC_B561_BRANCH_UNITS:%=$(BUILD_DIR)/cpp/%.compiler)
-$(CRO_ARMCC_B561_BRANCH_OBJECTS): private override ARMCC_ROOT := $(ARMCC_B561_ROOT)
-$(CRO_ARMCC_B561_BRANCH_OBJECTS): private CRO_ARMCC_CXX_FLAGS := $(filter-out --no_allow_fpreg_for_nonfpdata --allow_fpreg_for_nonfpdata,$(CRO_ARMCC_CXX_FLAGS))
-$(CRO_ARMCC_B561_BRANCH_OBJECTS): cpp_branch_providers.mk $(ARMCC_B561_ROOT)/bin/armcc.exe
-$(CRO_ARMCC_B561_BRANCH_STAMPS): private CRO_CPP_COMPILER := armcc-b561
 
 $(eval $(call register_cpp_branch,Battle,battle_euler_live_paired_rows_armcc,armcc, \
     battle_euler_paired_rows_live_at_0dc950))

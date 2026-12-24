@@ -1,0 +1,162 @@
+file	size	kind	unit	section	offset	targets	registers	address_unit
+0x000080	0x100	header	kisekaedata_records	.rodata.kisekaedata_records_header	0x0	-	-	-
+0x000180	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000188	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000190	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000198	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001a0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001a8	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_003154	0x0	-	-	-
+0x0001ac	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x4	-	-	-
+0x0001b0	0x4	code	kisekaedata_scalar	i.box_bic_02360c	0x0	-	-	-
+0x0001b4	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_00288c	0x0	-	-	-
+0x0001b8	0x4	code	zukan_conditional_tests_windows	i.zukan_test_at_00409c	0x0	-	-	-
+0x0001bc	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_002a20	0xc	-	-	-
+0x0001c0	0x4	code	kisekaedata_scalar	i.kisekaedata_orr_0001c0	0x0	-	-	-
+0x0001c4	0x4	code	zukan_local_records_10_windows	i.zukan_local_record_at_00c214	0x8	-	-	-
+0x0001c8	0x4	code	field_ro_local_records_10_11_windows	i.field_ro_local_record_at_06108c	0x0	-	-	-
+0x0001cc	0x4	code	zukan_comparison_paths_4_0012d8_windows	i.zukan_compare_at_006564	0x4	0x374	-	-
+0x0001d0	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3b0	-	-
+0x0001d4	0x4	code	zukan_member_computes_00bc0c_windows	i.zukan_compute_at_00fefc	0x0	-	-	-
+0x0001d8	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_01d320	0x4	-	-	-
+0x0001dc	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x230	-	-
+0x0001e4	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00f5c4	0x0	-	-	-
+0x0001e8	0x4	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_011104	0x4	0x374	-	-
+0x0001ec	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00d69c	0xc	-	-	-
+0x0001f0	0x4	code	zukan_pool_saved_11_windows	i.zukan_pool_saved_11_at_002fa0	0x0	0x3b4	-	-
+0x0001f4	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001050	0x0	-	-	-
+0x0001f8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0102d8	0x0	-	-	-
+0x0001fc	0x4	code	zukan_local_records_4_windows	i.zukan_local_record_at_0196f8	0x4	-	-	-
+0x000200	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_0074ac	0x0	-	-	-
+0x000204	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_0037a8	0x0	-	-	-
+0x000208	0x4	code	field_ro_conditional_updates_00d158_windows	i.field_ro_conditional_update_at_063fec	0x4	-	-	-
+0x00020c	0x18	code	field_ro_group_lifetimes_windows	i.field_ro_has_model_fields	0x1c	0x24c,0x180	-	-
+0x000224	0xc	code	field_ro_animation_dispatch_windows	i.field_ro_register_animation_dispatch	0x158	0x368	-	-
+0x000230	0x4	code	kisekaedata_scalar	i.kisekaedata_str_000230	0x0	-	-	-
+0x000234	0x4	code	zukan_component_groups_arguments_windows	i.zukan_read_component_group_at_00939c	0x0	-	-	-
+0x000238	0x4	code	field_ro_member_computations_9_windows	i.field_ro_compute_members_at_01ce58	0x0	-	-	-
+0x00023c	0x4	code	zukan_local_records_7_windows	i.zukan_local_record_at_001394	0x0	-	-	-
+0x000240	0x4	code	kisekaedata_scalar	i.gts_str_0108f0	0x0	-	-	-
+0x000244	0x8	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_008830	0x24	-	-	-
+0x00024c	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_0061ec	0x0	-	-	-
+0x000250	0x4	code	kisekaedata_scalar	i.kisekaedata_ldrb_000250	0x0	-	-	-
+0x000254	0x8	code	field_ro_child_links_windows	i.field_ro_activate_child_0279f8	0x30	0x268	-	-
+0x00025c	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_00774c	0x0	-	-	-
+0x000260	0x4	code	field_ro_record_offsets_5_6_7_11_windows	i.field_ro_record_expression_at_06eeec	0x8	-	-	-
+0x000264	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x298	-	-
+0x000268	0x4	code	kisekaedata_scalar	i.kisekaedata_add_000268	0x0	-	-	-
+0x00026c	0x4	code	kisekaedata_scalar	i.gts_ldrb_011100	0x0	-	-	-
+0x000270	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_009e60	0x0	0x288	-	-
+0x000278	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_00774c	0x0	-	-	-
+0x00027c	0x4	code	field_ro_record_offsets_5_6_7_11_windows	i.field_ro_record_expression_at_06eeec	0x8	-	-	-
+0x000280	0x4	code	zukan_frame_exits_windows	i.zukan_snapshot_11_words_0_components	0x1c	-	-	-
+0x000284	0x8	code	field_ro_paired_animation_windows	i.field_ro_play_paired_0808d4	0xac	0x298	-	-
+0x00028c	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00812c	0x0	0x24c	-	-
+0x000294	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x4	-	-	-
+0x000298	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0012d0	0x0	-	-	-
+0x00029c	0x4	code	kisekaedata_scalar	i.gts_ldr_018254	0x0	-	-	-
+0x0002a0	0x8	code	field_ro_object_lists_windows	i.field_ro_clear_used_408	0x14	0x368	-	-
+0x0002a8	0x4	code	field_ro_script_wait_commands_windows	i.field_ro_start_motion_blur_00b4bc	0x44	-	-	-
+0x0002ac	0x4	code	zukan_conditional_tests_windows	i.zukan_test_at_009cec	0x0	-	-	-
+0x0002b0	0x4	code	field_ro_conditional_updates_00d158_windows	i.field_ro_conditional_update_at_063fec	0x4	-	-	-
+0x0002b4	0x4	code	zukan_comparison_paths_4_0012d8_windows	i.zukan_compare_at_006564	0x4	0x310	-	-
+0x0002b8	0x4	code	field_ro_record_offsets_4_6_7_8_windows	i.field_ro_record_expression_at_009258	0x0	-	-	-
+0x0002bc	0x4	code	kisekaedata_scalar	i.kisekaedata_ldrb_0002bc	0x0	-	-	-
+0x0002c0	0x8	code	field_ro_scratch_addresses_windows	i.field_ro_scratch_compare_at_086808	0x4	0x2d4	-	-
+0x0002c8	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_006f14	0x0	-	-	-
+0x0002cc	0x4	code	kisekaedata_scalar	i.kisekaedata_add_0002e8	0x0	-	-	-
+0x0002d0	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x304	-	-
+0x0002d4	0x4	code	field_ro_record_offsets_5_6_7_11_windows	i.field_ro_record_expression_at_06ed60	0x4	-	-	-
+0x0002d8	0x4	code	kisekaedata_scalar	i.kisekaedata_ldrb_0002d8	0x0	-	-	-
+0x0002dc	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00a0b0	0x0	0x2f4	-	-
+0x0002e4	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_006f14	0x0	-	-	-
+0x0002e8	0x4	code	kisekaedata_scalar	i.kisekaedata_add_0002e8	0x0	-	-	-
+0x0002ec	0x4	code	zukan_frame_exits_windows	i.zukan_snapshot_11_words_0_components	0x1c	-	-	-
+0x0002f0	0x8	code	field_ro_paired_animation_windows	i.field_ro_play_paired_0808d4	0xac	0x304	-	-
+0x0002f8	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00812c	0x0	0x2b8	-	-
+0x000300	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x4	-	-	-
+0x000304	0x8	code	field_ro_record_lookup_windows	i.field_ro_find_record_by_range	0x68	-	-	-
+0x00030c	0x18	code	field_ro_record_access_windows	i.field_ro_checked_relative_record_32	0x20	0x330,0x180	-	-
+0x000324	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_013f94	0x0	-	-	-
+0x000328	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_005f1c	0xc	0x33c	-	-
+0x000330	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
+0x000334	0x4	code	kisekaedata_scalar	i.joinfesta_rsb_00cbd4	0x0	-	-	-
+0x000338	0x4	code	kisekaedata_scalar	i.kawaigari_add_01e094	0x0	-	-	-
+0x00033c	0xc	code	field_ro_group_lifetimes_windows	i.field_ro_release_scene_resources	0x5c	0x35c	-	-
+0x000348	0x4	code	zukan_local_records_arguments_windows	i.zukan_local_record_at_0179e8	0x0	-	-	-
+0x00034c	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x188	-	-
+0x000358	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x394	-	-
+0x00035c	0xc	code	field_ro_object_lists_windows	i.field_ro_clear_unused_408	0x54	0x2a8	-	-
+0x000368	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_001650	0x0	-	-	-
+0x00036c	0x8	code	field_ro_comparison_paths_6_0032cc_windows	i.field_ro_compare_at_019900	0x0	0x200	-	-
+0x000374	0x10	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0011a0	0x0	-	-	-
+0x000384	0xc	code	field_ro_animation_case_windows	i.field_ro_animation_case_060478	0x40	0x180	-	-
+0x000390	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x230	-	-
+0x000394	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_0088ec	0x0	-	-	-
+0x000398	0x4	code	kisekaedata_scalar	i.kisekaedata_bic_000398	0x0	-	-	-
+0x00039c	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_0022cc	0x0	-	-	-
+0x0003a0	0x4	code	kisekaedata_scalar	i.kisekaedata_str_0003a0	0x0	-	-	-
+0x0003a4	0x4	code	kisekaedata_groups	i.mysterygift_group_0048b8_0	0x0	-	-	-
+0x0003a8	0x8	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_008830	0x24	-	-	-
+0x0003b0	0x8	synthetic-pool	kisekaedata_records	.rodata.kisekaedata_records_synthetic_pool	0x0	-	-	-
+0x0003b8	0x9c	provider	kisekae_category_entry		0x0	-	-	-
+0x000454	0x88	provider	kisekae_category_count		0x0	-	-	-
+0x0004dc	0x3c	provider	kisekae_short_entry_count		0x0	-	-	-
+0x000518	0x48	provider	kisekae_group_entry		0x0	-	-	-
+0x000560	0x3c	provider	kisekae_group_entry_count		0x0	-	-	-
+0x00059c	0x34	provider	kisekae_data_lookup		0x0	-	-	-
+0x0005d0	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_0037a8	0x0	-	-	-
+0x0005d4	0x4	registers	field_ro_selected_pool_words_windows	i.field_ro_word_from_pool_at_02cd90	0x4	0x6a4	value:r1>r12	-
+0x0005d8	0x8	code	field_ro_script_transitions_windows	i.field_ro_set_script_animation_values	0x0	-	-	-
+0x0005e0	0xc	code	field_ro_group_initializers_windows	i.field_ro_initialize_member_directory	0xd4	0x5fc	-	-
+0x0005ec	0xc	code	field_ro_method_table_members_windows	i.field_ro_read_checked_table_0249b0	0x24	0x180	-	-
+0x0005f8	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x28	-	-	-
+0x0005fc	0x4	code	kisekaedata_scalar	i.kisekaedata_add_0005fc	0x0	-	-	-
+0x000600	0x4	code	kisekaedata_scalar	i.kisekaedata_ldrb_000600	0x4	-	-	-
+0x000604	0x8	code	field_ro_comparison_paths_5_0029cc_windows	i.field_ro_compare_at_03f8f0	0x0	0x618	-	-
+0x00060c	0x4	code	kisekaedata_scalar	i.box_add_024338	0x0	-	-	-
+0x000610	0x4	code	field_ro_retained_indices_windows	i.field_ro_advance_word_3_from_1_by_4	0x8	-	-	-
+0x000614	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x648	-	-
+0x000618	0x4	code	kisekaedata_scalar	i.kisekaedata_add_000618	0x4	-	-	-
+0x00061c	0x4	code	kisekaedata_scalar	i.kisekaedata_ldrb_00061c	0x0	-	-	-
+0x000620	0x8	code	zukan_comparison_paths_4_0012d8_windows	i.zukan_compare_at_013610	0x0	0x638	-	-
+0x000628	0x4	code	kisekaedata_scalar	i.box_add_024338	0x0	-	-	-
+0x00062c	0x4	code	kisekaedata_scalar	i.kisekaedata_add_00062c	0x4	-	-	-
+0x000630	0x4	code	field_ro_member_computations_5_windows	i.field_ro_compute_members_at_06615c	0x8	-	-	-
+0x000634	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x648	-	-
+0x000638	0x4	code	kisekaedata_scalar	i.resort_add_0165a8	0x0	-	-	-
+0x00063c	0x4	code	kisekaedata_scalar	i.box_cmp_00a270	0x0	-	-	-
+0x000640	0x8	code	field_ro_group_lifetimes_windows	i.field_ro_has_model_fields	0x1c	0x5fc	-	-
+0x000648	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x00064c	0x4	code	field_ro_word_copies_windows	i.field_ro_copy_live_words_at_02f124	0x10	-	-	-
+0x000650	0x8	code	field_ro_active_row_search_windows	i.field_ro_find_active_row	0x10	0x69c	-	-
+0x000658	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_023ca0	0x0	-	-	-
+0x00065c	0x4	code	field_ro_scalar_arguments_4_6_windows	i.field_ro_prepare_values_at_0502a0	0x8	-	-	-
+0x000660	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0033fc	0x0	-	-	-
+0x000664	0x4	code	kisekaedata_scalar	i.kisekaedata_rsb_000664	0x0	-	-	-
+0x000668	0x4	code	field_ro_record_offsets_4_5_6_7_windows	i.field_ro_record_expression_at_06886c	0x0	-	-	-
+0x00066c	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_0194b8	0x0	-	-	-
+0x000670	0x4	code	kisekaedata_scalar	i.kisekaedata_ldrsb_000670	0x0	-	-	-
+0x000674	0x4	code	kisekaedata_scalar	i.kisekaedata_ldrsh_000674	0x0	-	-	-
+0x000678	0x4	code	field_ro_comparison_paths_7_002750_windows	i.field_ro_compare_at_00382c	0x0	-	-	-
+0x00067c	0x4	code	zukan_conditional_tests_windows	i.zukan_test_at_0135e8	0x4	-	-	-
+0x000680	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x2c	0x690	-	-
+0x000684	0x4	code	kisekaedata_scalar	i.kisekaedata_rsb_000684	0x0	-	-	-
+0x000688	0x4	code	field_ro_record_offsets_4_6_7_8_windows	i.field_ro_record_expression_at_075d10	0x4	-	-	-
+0x00068c	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x28	-	-	-
+0x000690	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_0013bc	0x0	-	-	-
+0x000694	0x4	code	zukan_extra_word_tests_windows	i.zukan_test_002c50_above_into_word_1	0x4	-	-	-
+0x000698	0x8	code	field_ro_active_row_search_windows	i.field_ro_find_active_row	0x48	0x664	-	-
+0x0006a0	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x28	-	-	-
+0x0006a4	0x4	synthetic-pool	kisekaedata_records	.rodata.kisekaedata_records_synthetic_pool	0x8	-	-	-
+0x0006a8	0x2ac	provider	kisekae_data_initialize_scenegraph_at_0006a8		0x0	-	-	-
+0x000954	0xac	provider	cro_control_dispatch		0x0	-	-	-
+0x000a00	0x4	synthetic-pool	kisekaedata_records	.rodata.kisekaedata_records_synthetic_pool	0xc	-	-	-
+0x000a04	0x5fc	alignment			0x0	-	-	-
+0x001000	0x12ba0	raw-rodata-blob	kisekaedata_records	.rodata.kisekaedata_records_raw_rodata_blob	0x0	-	-	-
+0x013ba0	0x460	alignment			0x0	-	-	-
+0x014000	0x74	module	kisekaedata_records	.rodata.kisekaedata_records_module	0x0	-	-	-
+0x014074	0xcc	import_patches	kisekaedata_records	.rodata.kisekaedata_records_import_patches	0x0	-	-	-
+0x014140	0x5c4	imports	kisekaedata_records	.rodata.kisekaedata_records_imports	0x0	-	-	-
+0x014704	0x73d4	internal_patches	kisekaedata_records	.rodata.kisekaedata_records_internal_patches	0x0	-	-	-
+0x01bad8	0x40	data	kisekaedata_records	.rodata.kisekaedata_records_data	0x0	-	-	-
+0x01bb18	0x4e8	padding			0x0	-	-	-

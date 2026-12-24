@@ -872,7 +872,7 @@ $(eval $(call register_cpp_literal,FieldRo,field_ro_scene_state_machine,armcc,fi
 
 $(eval $(call register_cpp_literal,FieldRo,field_ro_scene_setup_dispatch,armcc,field_ro_update_scene_setup))
 
-$(eval $(call register_cpp_literal,FieldRo,field_ro_single_object_b561,armcc,field_ro_release_single_object_070ffc))
+$(eval $(call register_cpp_literal,FieldRo,field_ro_single_object_b1049,armcc,field_ro_release_single_object_070ffc))
 
 $(eval $(call register_cpp_literal,FieldRo,field_ro_script_wait_commands,armcc,field_ro_check_camera_version_006124 \
     field_ro_check_script_work_slot_012d8c))

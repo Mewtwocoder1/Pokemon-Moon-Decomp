@@ -17,7 +17,7 @@ The [layout manifest](../../battle_code_layout.tsv) covers the entire 1,014,724-
 
 ## Compiler profiles
 
-ARMCC 4.1 b1049 is the default ARM compiler. Only [candidate display slot](participants/candidate_display_slot_b561_armcc.cpp), [live target count](moves/query_live_target_count_b561_armcc.cpp) and [AI target type](moves/ai_live_target_type_b561_armcc.cpp) use b561. The manifests also retain 11 GNU Arm GCC 5.4.1 units for records, data and selected routines. Keep the flags and provider IDs in the [build rules](../../Makefile) and [branch manifest](../../cpp_branch_providers.mk) aligned.
+All ARMCC providers use [4.1 b1049](../../../docs/COMPILER_EVIDENCE.md). The [candidate display slot](participants/candidate_display_slot_b1049_armcc.cpp), [live target count](moves/query_live_target_count_b1049_armcc.cpp) and [AI target type](moves/ai_live_target_type_b1049_armcc.cpp) checks each supply one four-byte placement. The manifests also retain 11 GNU Arm GCC 5.4.1 units for records, data and selected routines. Keep the flags and provider IDs in the [build rules](../../Makefile) and [branch manifest](../../cpp_branch_providers.mk) aligned.
 
 ## Verification
 

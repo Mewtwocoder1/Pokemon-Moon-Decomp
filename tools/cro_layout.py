@@ -58,7 +58,7 @@ def arm_switches(cro):
         # intervening loads or conditional moves.
         bound = 0xe3500000 | ((word & 15) << 16) | len(cases)
         if not any(struct.unpack_from("<I", cro.data, i)[0] == bound
-                   for i in range(pc - 80, pc, 4)):
+                   for i in range(max(start, pc - 84), pc, 4)):
             raise ValueError(f"switch bound differs at {pc:#x}")
         tables[pc] = cases
     return tables

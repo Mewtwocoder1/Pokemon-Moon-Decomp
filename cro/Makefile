@@ -39,6 +39,8 @@ BATTLE_LAYOUT_COMPLETE := $(shell awk -F '\t' 'NR > 1 && $$3 == "-" { missing = 
 ifeq ($(BATTLE_LAYOUT_COMPLETE),yes)
 CPP_ONLY_MODULES += Battle
 endif
+OVERLAY_MODULES := $(basename $(shell awk 'NR > 1 {print $$2}' overlay_queue.tsv))
+CPP_ONLY_MODULES += $(OVERLAY_MODULES)
 ASSEMBLY_MODULES := $(basename $(notdir $(wildcard asm/*.S)))
 MODULES := $(sort $(ASSEMBLY_MODULES) $(CPP_ONLY_MODULES))
 IMAGES := $(MODULES:%=$(BUILD_DIR)/%.cro)
@@ -60,19 +62,21 @@ define register_cpp
 CPP_BODIES += $(strip $(4))
 $(BUILD_DIR)/$(if $(5),$(5),$(1).o): $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4)))
 $(BUILD_DIR)/cpp/$(2).o: private CRO_CPP_COMPILER := $(3)
-$(BUILD_DIR)/cpp/$(2).o: $(BUILD_DIR)/cpp/$(2).compiler
+$(BUILD_DIR)/cpp/$(2).o: $(BUILD_DIR)/cpp/$(2).compiler $(if $(filter armcc,$(3)),| check-armcc)
 $(BUILD_DIR)/cpp/$(2).compiler: private CRO_CPP_COMPILER := $(3)
 $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): $(BUILD_DIR)/cpp/$(2).o
 $(addsuffix .bin,$(addprefix $(BUILD_DIR)/cpp/,$(4))): private CRO_CPP_SECTION_PREFIX := $(if $(filter armcc,$(3)),i.,.text.)
 endef
 
-# A Zukan-only build has no dependencies on other overlays' branch
-# placements. Skip expanding those rules in both the hybrid and isolated trees.
+# A selected build only needs branch providers from the requested module group.
 ZUKAN_GOALS := verify-Zukan verify-assembly-Zukan verify-Zukan-clean verify-Zukan-loader zukan-audit zukan-sync $(BUILD_DIR)/Zukan.cro
+OVERLAY_GOALS := check-armcc verify-overlays-clean overlay-audit verify-overlays $(foreach m,$(OVERLAY_MODULES),verify-$(m) verify-assembly-$(m) verify-$(m)-clean verify-$(m)-loader $(BUILD_DIR)/$(m).cro)
 BRANCH_MODULES := %
 ifneq ($(strip $(MAKECMDGOALS)),)
 ifeq ($(filter-out $(ZUKAN_GOALS),$(MAKECMDGOALS)),)
 BRANCH_MODULES := Zukan
+else ifeq ($(filter-out $(OVERLAY_GOALS),$(MAKECMDGOALS)),)
+BRANCH_MODULES := $(OVERLAY_MODULES)
 endif
 endif
 
@@ -125,11 +129,20 @@ $(BATTLE_OBJECTS): $(BUILD_DIR)/cpp/battle_%.o: %.cpp $(wildcard src/*.hpp) $(BA
 $(BUILD_DIR)/cpp/battle.o: src/Battle/core/battle.cpp $(wildcard src/*.hpp) Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 
+.PHONY: check-armcc
+check-armcc:
+	@version=$$("$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" --vsn 2>&1) && \
+	    printf '%s\n' "$$version" | grep -Fq 'ARM C/C++ Compiler, 4.1 [Build 1049]' || \
+	    { printf 'Expected ARMCC 4.1 build 1049, got %s\n' "$$version" >&2; exit 1; }
+
+$(BUILD_DIR)/cpp/ariizumi_test.o $(BUILD_DIR)/cpp/control_object.o $(BUILD_DIR)/cpp/control_legacy_noop.o $(BUILD_DIR)/cpp/import_veneer.o $(BUILD_DIR)/overlay: | check-armcc
+
 include cpp_providers.mk
 include cpp_branch_providers.mk
 include cpp_literal_providers.mk
 include cpp_shared_literal_providers.mk
 include cpp_scenegraph_providers.mk
+include overlay_rules.mk
 
 CPP_BRANCH_SITE_DIR := $(BUILD_DIR)/cpp/sites/branch
 CPP_LITERAL_SITE_DIR := $(BUILD_DIR)/cpp/sites/literal

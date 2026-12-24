@@ -9,8 +9,7 @@ Some supplementary details are placed inside expandable notes so the main build 
 Run all commands from the workspace root. Make expects the following local toolchains by default, or uses overrides when set in your environment:
 
 * **ARM GCC 5.4.1 and GNU ARM binutils**: Defaults to `.tools/gcc-arm-none-eabi-5_4-2016q3/bin`. Set `ARM_TOOLS` to the directory containing `arm-none-eabi-gcc`, `arm-none-eabi-g++`, `arm-none-eabi-ld`, and `arm-none-eabi-objcopy` if using a different installation.
-* **ARMCC 4.1 build 1049**: Defaults to `.tools/armcc/4.1/b1049`. Download the [compiler archive](https://github.com/decompme/compilers/releases/tag/compilers) and extract the `4.1/b1049` directory into `.tools/armcc`, or set `ARMCC_ROOT` to a directory containing `bin/armcc.exe` and `include/`.
-* **ARMCC 4.1 build 561 for Battle and FieldRo** is needed for selected sources. Extract `4.1/b561` from the same compiler archive into `.tools/armcc`. The Battle flag-setting ADD providers and [selected FieldRo sources](../cro/field_ro_profiles.tsv) select this build through `ARMCC_B561_ROOT` (relative to `cro/` when invoking Make there). Its fixed profile omits the non-floating-point VFP register option, which this build predates.
+* **ARMCC 4.1 build 1049** is the only required [ARMCC build](COMPILER_EVIDENCE.md). Extract `4.1/b1049` from the [compiler archive](https://github.com/decompme/compilers/releases/tag/compilers) into `.tools/armcc`, or set `ARMCC_ROOT` to a directory containing `bin/armcc.exe` and `include/`. Run `make -C cro check-armcc` to verify the version.
 * **Wibo (Linux ARMCC runner)**: On Linux, Make runs ARMCC through Wibo at `.tools/wibo`. Download from [Wibo releases](https://github.com/decompals/wibo/releases), or set `ARMCC_RUNNER` to a compatible local runner when using a different installation.
 
 > Pass `ARM_TOOLS`, `ARMCC_ROOT`, or `ARMCC_RUNNER` either in your shell environment or directly on the `make` command line when your paths differ from the defaults above.
@@ -50,6 +49,10 @@ make -j4 verify verify-assembly non-matching
 * **ARMCC relocation processing**: For ARMCC sources in the relocation-processing groups, the build resolves unconditional ARM and Thumb calls across instruction sets into direct `BLX` immediates and lowers an unconditional ARM tail branch to the immediately following ARM entry into fallthrough. This pass uses compiler relocations and manifest addresses to preserve linked bytes without requiring linker-generated veneers (see [ARM linker behavior](https://github.com/ShiromiyaG/matching-decomp-tools/blob/master/README.md)).
 
 ## Local analysis
+
+To check b1049 independently, run `python3 tools/compare_armcc.py --tsv build/armcc.tsv`.
+This recompiles the ARMCC units and compares complete, relocation-free function
+sections against the ExeFS image. Use the full verification targets for linked code.
 
 Run the helper scripts below with Python 3 to inspect symbols and function counts:
 

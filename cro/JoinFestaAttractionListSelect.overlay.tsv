@@ -1,0 +1,1672 @@
+file	size	kind	unit	section	offset	targets	registers	address_unit
+0x000080	0x100	header	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_header	0x0	-	-	-
+0x000180	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000188	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000190	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000198	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001a0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001a8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001b0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001b8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001c0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001c8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001d0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001d8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001e0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001e8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001f0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0001f8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000200	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000208	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000210	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000218	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000220	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000228	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000230	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000238	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000240	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000248	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000250	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000258	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000260	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000268	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000270	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000278	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000280	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000288	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000290	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000298	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002a0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002a8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002b0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002b8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002c0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002c8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002d0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002d8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002e0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002e8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002f0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0002f8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000300	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000308	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000310	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000318	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000320	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000328	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000330	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000338	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000340	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000348	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000350	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000358	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000360	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000368	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000370	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000378	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000380	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000388	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000390	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000398	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003a0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003a8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003b0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003b8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003c0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003c8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003d0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003d8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003e0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003e8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003f0	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x0003f8	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000400	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000408	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000410	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000418	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000420	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000428	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000430	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000438	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000440	0x8	provider	cro_import_veneer		0x0	-	-	-
+0x000448	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x00044c	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x000450	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x000454	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x000458	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x00045c	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x000460	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x000464	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x000468	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x00046c	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
+0x000474	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x4a0	-	-
+0x000478	0x28	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_00527c	0xc	0x494,0x180,0x188	-	-
+0x0004a0	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x0	-	-	-
+0x0004a4	0xc	code	field_ro_field_operations_windows	i.field_ro_notify_game_and_member	0x0	-	-	-
+0x0004b0	0x20	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_owned_block_07e504	0xc	0x4d4,0x4cc,0x180	-	-
+0x0004d0	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
+0x0004d4	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x4	-	-	-
+0x0004d8	0x20	provider	join_festa_attraction_list_select_indirect_dispatch_value_at_0004d8		0x0	-	-	-
+0x0004f8	0x10	provider	join_festa_attraction_list_select_indirect_dispatch_value_at_0004f8		0x0	-	-	-
+0x000508	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
+0x000510	0x4	code	field_ro_actor_helpers_windows	i.field_ro_switch_effect_03c680	0x18	-	-	-
+0x000514	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001458	0x0	-	-	-
+0x000518	0xc	code	field_ro_field_operations_windows	i.field_ro_stop_base_process	0x2c	-	-	-
+0x000524	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x3c	0x58c	-	-
+0x00052c	0xc	code	field_ro_matrix_operations_windows	i.field_ro_notify_script_member	0x2c	0x550	-	-
+0x000538	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_014a90	0x4	-	-	-
+0x00053c	0x4	code	joinfestaattractionlistselect_scalar	i.gts_ldr_0047d4	0x0	-	-	-
+0x000540	0x8	code	field_ro_direct_requests_arguments_windows	i.field_ro_direct_request_at_0794c4	0x0	-	-	-
+0x000548	0x4	code	joinfestaattractionlistselect_scalar	i.gts_strbne_0091f0	0x4	-	-	-
+0x00054c	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_strbeq_00054c	0x4	-	-	-
+0x000550	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000554	0x14	code	field_ro_actor_helpers_windows	i.field_ro_clear_owned_children	0x38	0x56c	-	-
+0x000568	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_012528	0x0	-	-	-
+0x00056c	0x10	code	field_ro_child_links_windows	i.field_ro_disable_children	0xc	0x588	-	-
+0x00057c	0xc	code	field_ro_method_table_members_windows	i.field_ro_release_node_resource_members_084118	0x2c	-	-	-
+0x000588	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_003414	0x0	-	-	-
+0x00058c	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
+0x000594	0x14	provider	join_festa_attraction_list_select_indirect_dispatch_value_at_000594		0x0	-	-	-
+0x0005a8	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
+0x0005b4	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_011bf0	0x4	-	-	-
+0x0005b8	0xc	code	field_ro_child_links_windows	i.field_ro_release_pair_025f24	0x2c	0x5d0	-	-
+0x0005c4	0xc	code	field_ro_block_conditions_002a9c_windows	i.field_ro_guard_at_008884_exit_0088a8	0x0	0x660,0x648	-	-
+0x0005d0	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0102b0	0x4	-	-	-
+0x0005d4	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060478	0x10	0x190	-	-
+0x0005dc	0x4	code	joinfestaattractionlistselect_scalar	i.gts_mov_00d414	0x0	-	-	-
+0x0005e0	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x198	-	-
+0x0005ec	0x4	code	zukan_predicated_calls_windows	i.zukan_call_if_ne_at_00494c	0x8	0x1aac	-	-
+0x0005f0	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_014a74	0x0	-	-	-
+0x0005f4	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01a56c	0x0	-	-	-
+0x0005f8	0xc	code	field_ro_resource_queries_windows	i.field_ro_read_default_mode	0x2c	0x1bd4	-	-
+0x000604	0x4	code	zukan_direct_requests_5_6_windows	i.zukan_direct_request_at_01c550	0x4	-	-	-
+0x000608	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_003588	0x8	0x198	-	-
+0x000610	0xc	code	field_ro_asset_loader_groups_windows	i.field_ro_initialize_linked_actor_042f10	0x98	0x256c	-	-
+0x00061c	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_012468	0x0	-	-	-
+0x000620	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_014a90	0x4	-	-	-
+0x000624	0x8	code	field_ro_local_addresses_windows	i.field_ro_local_address_at_00cf2c	0x4	0x2324	-	-
+0x00062c	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0059bc	0x0	-	-	-
+0x000630	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00ac2c	0x0	-	-	-
+0x000634	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x10	-	-	-
+0x000638	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
+0x00063c	0xc	code	field_ro_animation_dispatch_windows	i.field_ro_register_animation_dispatch	0x158	0x660	-	-
+0x000648	0x8	code	field_ro_method_lookups_4_windows	i.field_ro_lookup_method_at_01c250	0x4	-	-	-
+0x000650	0xc	code	field_ro_pending_resources_windows	i.field_ro_update_pending_resources_07613c	0xcc	-	-	-
+0x00065c	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_014afc	0x4	-	-	-
+0x000660	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_011bf0	0x14	-	-	-
+0x000664	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
+0x00066c	0xc	code	zukan_record_pair_assignments_windows	i.zukan_assign_pair_other_1_0	0x0	0x1a0	-	-
+0x000678	0xc	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_heap_record_073db8	0x0	0x69c	-	-
+0x000684	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_01c3b0	0x4	-	-	-
+0x000688	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00a460	0x0	-	-	-
+0x00068c	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_010548	0x0	-	-	-
+0x000690	0x8	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0x1c	-	-	-
+0x000698	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
+0x00069c	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x8	-	-	-
+0x0006a0	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
+0x0006a8	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x6d4	-	-
+0x0006ac	0x14	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_00527c	0xc	0x6c8,0x180	-	-
+0x0006c0	0x8	code	field_ro_member_update_constant_destination_r4_windows	i.field_ro_update_member_at_07e524	0x0	-	-	-
+0x0006c8	0xc	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x30	0x188	-	-
+0x0006d4	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0xc	-	-	-
+0x0006d8	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
+0x0006e0	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x708	-	-
+0x0006e4	0x14	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_00527c	0xc	0x700,0x180	-	-
+0x0006f8	0x8	code	field_ro_member_update_constant_destination_r4_windows	i.field_ro_update_member_at_07e524	0x0	-	-	-
+0x000700	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x10	-	-	-
+0x000708	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x10	-	-	-
+0x00070c	0x10	provider	join_festa_attraction_list_select_release_result_at_00070c		0x0	-	-	-
+0x00071c	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
+0x000724	0x4	code	joinfestaattractionlistselect_scalar	i.battlespot_add_0050ec	0x0	-	-	-
+0x000728	0x4	code	zukan_member_computes_00bc0c_windows	i.zukan_compute_at_00c1dc	0x0	-	-	-
+0x00072c	0x4	code	zukan_member_computes_00bc0c_windows	i.zukan_compute_at_01079c	0x0	-	-	-
+0x000730	0x4	code	field_ro_actor_helpers_windows	i.field_ro_switch_effect_03c680	0x18	-	-	-
+0x000734	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	-	-	-
+0x000738	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xf4	-	-	-
+0x00073c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000740	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	-	-	-
+0x000744	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_0138e0	0x0	-	-	-
+0x000748	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x00074c	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x000750	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01cf0c	0x0	-	-	-
+0x000754	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_01e28c	0x0	-	-	-
+0x000758	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x00075c	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x1b0	-	-
+0x000764	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000768	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x00076c	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01cf0c	0x0	-	-	-
+0x000770	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x34	0x1b0	-	-
+0x000778	0x4	code	zukan_direct_requests_6_windows	i.zukan_direct_request_at_003928	0x4	-	-	-
+0x00077c	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x000780	0x4	code	field_ro_live_member_queries_arguments_windows	i.field_ro_read_members_at_017340	0x0	-	-	-
+0x000784	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_str_000784	0x0	-	-	-
+0x000788	0x4	code	zukan_direct_requests_6_windows	i.zukan_direct_request_at_003928	0x4	-	-	-
+0x00078c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_01365c	0x0	-	-	-
+0x000790	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_02cc68	0x0	-	-	-
+0x000794	0x4	code	field_ro_actor_helpers_windows	i.field_ro_switch_effect_03c680	0x18	-	-	-
+0x000798	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01cf0c	0x0	-	-	-
+0x00079c	0x8	code	zukan_member_writes_01059c_windows	i.zukan_write_at_0167e8	0x0	-	-	-
+0x0007a4	0x8	code	zukan_call_frames_5_windows	i.zukan_preserve_forward_at_00d94c	0x0	-	-	-
+0x0007ac	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0024e4	0x0	-	-	-
+0x0007b0	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
+0x0007b4	0x4	code	zukan_pool_saved_5_windows	i.zukan_pool_saved_5_at_003580	0x0	0x9bc	-	-
+0x0007b8	0x4	code	zukan_pool_saved_6_windows	i.zukan_pool_saved_6_at_00171c	0x0	0x9c0	-	-
+0x0007bc	0xc	code	zukan_switch_dispatch_arguments_windows	i.zukan_dispatch_at_00a84c	0x0	0x9a4	-	-
+0x0007c8	0x14	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x14	-	-	-
+0x0007dc	0xc	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0207b0	0x10	0x9c8	-	-
+0x0007e8	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_005f1c	0xc	0x9a4	-	-
+0x0007f0	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x0007f4	0x4	code	field_ro_member_computations_4_windows	i.field_ro_compute_members_at_02afa8	0x0	-	-	-
+0x0007f8	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x1b8	-	-
+0x000804	0x8	code	field_ro_asset_loader_groups_windows	i.field_ro_load_cached_resource_0475e4	0x8c	0x9a4	-	-
+0x00080c	0xc	code	field_ro_direct_requests_5_windows	i.field_ro_direct_request_at_08b648	0x4	-	-	-
+0x000818	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x1c0	-	-
+0x00081c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000820	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_01bbb8	0x8	-	-	-
+0x000824	0x4	code	joinfestaattractionlistselect_scalar	i.box_mov_0195c4	0x0	-	-	-
+0x000828	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	0x1c8	-	-
+0x000830	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x9c4	-	-
+0x000834	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_004ee8	0x4	-	-	-
+0x000838	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x1d0	-	-
+0x00083c	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
+0x000840	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00ac2c	0x0	-	-	-
+0x000844	0xc	code	field_ro_matrix_operations_windows	i.field_ro_start_stop_script_model	0x24	0x9a4,0x1d8	-	-
+0x000850	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x8	-	-	-
+0x000854	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_013e04	0x4	0x1e0	-	-
+0x00085c	0xc	code	field_ro_script_wait_commands_windows	i.field_ro_create_form_event_014834	0x50	0x1e8	-	-
+0x000868	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00c694	0x0	-	-	-
+0x00086c	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00ac2c	0x0	-	-	-
+0x000870	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00bf80	0x10	0x1f0	-	-
+0x000878	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_04e808	0x0	-	-	-
+0x00087c	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x000880	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_004ee8	0x4	-	-	-
+0x000884	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x1f8	-	-
+0x000888	0x4	code	joinfestaattractionlistselect_scalar	i.battlespot_strb_00d6cc	0x0	-	-	-
+0x00088c	0xc	code	zukan_switch_dispatch_arguments_windows	i.zukan_dispatch_at_0033a8	0x38	0x9a4	-	-
+0x000898	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_003608	0xc	0x1d8	-	-
+0x0008a0	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x1f0	-	-
+0x0008a8	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_ldrsb_00110c	0x0	-	-	-
+0x0008ac	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00b880	0x0	0x8c0	-	-
+0x0008b4	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00bf80	0x10	0x1f0	-	-
+0x0008bc	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_04e808	0x0	-	-	-
+0x0008c0	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x0008c4	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_004ee8	0x4	-	-	-
+0x0008c8	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x1f8	-	-
+0x0008cc	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_ldrsb_001130	0x0	-	-	-
+0x0008d0	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00b880	0x0	0x8e8	-	-
+0x0008d8	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x0008dc	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_004ee8	0x4	-	-	-
+0x0008e0	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x1f8	-	-
+0x0008e4	0x4	code	joinfestaattractionlistselect_scalar	i.battlespot_strb_00d6cc	0x0	-	-	-
+0x0008e8	0x14	code	field_ro_groups_windows	i.field_ro_enable_group_1060	0x4c	0x1f0,0x9a4	-	-
+0x0008fc	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x000900	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_004ee8	0x4	-	-	-
+0x000904	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x1f8	-	-
+0x000910	0xc	code	field_ro_event_factories_windows	i.field_ro_create_event_188	0x5c	0x9a4,0x200	-	-
+0x00091c	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe0	0x948	-	-
+0x000928	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x00092c	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x000930	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_00d56c	0x0	-	-	-
+0x000934	0xc	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	0x208	-	-
+0x000940	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_005f1c	0xc	0x9a0	-	-
+0x000948	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x00094c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_012fa0	0x0	-	-	-
+0x000950	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xb8	-	-	-
+0x000954	0x8	code	field_ro_render_setup_windows	i.field_ro_configure_render_target_023a0c	0x38	-	-	-
+0x00095c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x000960	0x8	code	field_ro_object_transitions_windows	i.field_ro_replace_primary_slot	0x44	-	-	-
+0x000968	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x9a4	-	-
+0x00096c	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x000970	0x4	code	field_ro_member_computations_4_windows	i.field_ro_compute_members_at_02afa8	0x0	-	-	-
+0x000974	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x1b8	-	-
+0x000980	0x8	code	field_ro_method_table_members_windows	i.field_ro_release_node_attachments_08e8bc	0x20	0x9a4	-	-
+0x000988	0x8	code	field_ro_model_commands_windows	i.field_ro_model_byte_756	0x6c	0x24d8	-	-
+0x000990	0xc	code	field_ro_direct_requests_5_windows	i.field_ro_direct_request_at_08b648	0x4	-	-	-
+0x00099c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x1c0	-	-
+0x0009a0	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_017df8	0x0	-	-	-
+0x0009a4	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_005910	0x0	-	-	-
+0x0009a8	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_018620	0x0	-	-	-
+0x0009ac	0x4	code	joinfestaattractionlistselect_scalar	i.gts_strb_014388	0x0	-	-	-
+0x0009b0	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_01487c	0x0	-	-	-
+0x0009b4	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0061c8	0x0	-	-	-
+0x0009b8	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x28	-	-	-
+0x0009bc	0xc	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x28	-	-	-
+0x0009c8	0x8	code	zukan_argument_workspace_windows	i.zukan_forward_5_words	0x0	-	-	-
+0x0009d0	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00dd90	0x4	-	-	-
+0x0009d4	0x8	code	field_ro_conditional_words_063f8c_windows	i.field_ro_conditional_word_assign_at_06e08c	0x0	-	-	-
+0x0009dc	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x9f0	-	-
+0x0009e0	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_0057a8	0x0	-	-	-
+0x0009e4	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001458	0x0	-	-	-
+0x0009e8	0x4	code	field_ro_conditional_updates_005cb8_windows	i.field_ro_conditional_update_at_022484	0x4	-	-	-
+0x0009ec	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0xa00	-	-
+0x0009f0	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001530	0x0	-	-	-
+0x0009f4	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001050	0x0	-	-	-
+0x0009f8	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_004fd4	0x4	-	-	-
+0x0009fc	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0xa10	-	-
+0x000a00	0x4	code	zukan_comparison_paths_arguments_012530_windows	i.zukan_compare_at_01da64	0x0	-	-	-
+0x000a04	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0024e4	0x0	-	-	-
+0x000a08	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_01363c	0x4	-	-	-
+0x000a0c	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0xa14	-	-
+0x000a10	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_000fe4	0x0	-	-	-
+0x000a14	0x4	code	joinfestaattractionlistselect_scalar	i.kawaigari_ldrb_01c318	0x0	-	-	-
+0x000a18	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0xa3c	-	-
+0x000a20	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000a24	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x2ac	-	-	-
+0x000a28	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00509c	0x4	0x210	-	-
+0x000a30	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x000a34	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x2ac	-	-	-
+0x000a38	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xc0	-	-	-
+0x000a3c	0x8	code	zukan_comparison_paths_5_001560_windows	i.zukan_compare_at_003758	0x0	0xa5c	-	-
+0x000a44	0x8	code	field_ro_render_setup_windows	i.field_ro_configure_render_target_023a0c	0x38	-	-	-
+0x000a4c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x000a50	0x8	code	field_ro_object_transitions_windows	i.field_ro_replace_primary_slot	0x44	-	-	-
+0x000a58	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0xae8	-	-
+0x000a5c	0x4	code	joinfestaattractionlistselect_guards	i.joinfestaattractionlistselect_guard_000a5c_0	0x0	-	-	-
+0x000a60	0x8	code	field_ro_animation_cleanup_windows	i.field_ro_unregister_cleanup	0x8	0xa7c	-	-
+0x000a68	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x000a6c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x000a70	0x8	code	field_ro_object_transitions_windows	i.field_ro_replace_primary_slot	0x44	-	-	-
+0x000a78	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0xae8	-	-
+0x000a7c	0x8	code	zukan_comparison_paths_8_001538_windows	i.zukan_compare_at_001538	0x0	0xae8	-	-
+0x000a84	0x8	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0x14	0x218	-	-
+0x000a8c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000a90	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01a52c	0x0	-	-	-
+0x000a94	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0120b8	0x4	-	-	-
+0x000a98	0x8	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0x10	0xacc,0x24b0	-	-
+0x000aa0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000aa4	0x4	code	zukan_direct_requests_5_windows	i.zukan_direct_request_at_00cd54	0x0	-	-	-
+0x000aa8	0x4	code	zukan_conditional_frames_windows	i.zukan_select_slot_007518_slot	0x4	-	-	-
+0x000aac	0x4	code	joinfestaattractionlistselect_scalar	i.gts_mov_01859c	0x0	-	-	-
+0x000ab0	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	-	-	-
+0x000ab4	0x4	code	field_ro_continuation_inputs_002e98_windows	i.field_ro_pass_inputs_at_01016c	0x4	-	-	-
+0x000ab8	0x4	code	zukan_direct_requests_9_windows	i.zukan_direct_request_at_003278	0x0	-	-	-
+0x000abc	0xc	code	field_ro_animation_case_windows	i.field_ro_animation_case_060478	0x40	0x220	-	-
+0x000ac8	0xc	code	field_ro_matrix_operations_windows	i.field_ro_start_stop_script_model	0x24	0xae8,0x24b0	-	-
+0x000ad4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000ad8	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x000adc	0x4	code	zukan_direct_requests_9_windows	i.zukan_direct_request_at_003308	0x0	-	-	-
+0x000ae0	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	0x208	-	-
+0x000ae8	0x4	code	field_ro_direct_requests_4_5_windows	i.field_ro_direct_request_at_006740	0x8	-	-	-
+0x000aec	0x4	code	joinfestaattractionlistselect_scalar	i.gts_ldr_00c61c	0x0	-	-	-
+0x000af0	0x4	code	field_ro_convert_components_windows	i.field_ro_unsigned_to_float_before_6	0x14	-	-	-
+0x000af4	0x8	code	field_ro_conditional_updates_021d70_windows	i.field_ro_conditional_update_at_072608	0x0	-	-	-
+0x000afc	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0xb10	-	-
+0x000b00	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_0057a8	0x0	-	-	-
+0x000b04	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x000b08	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_004f9c	0x4	-	-	-
+0x000b0c	0x8	code	field_ro_group_lifetimes_windows	i.field_ro_advance_resource_shutdown	0x14	0xb20	-	-
+0x000b14	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x000b18	0x4	code	zukan_bound_comparisons_windows	i.zukan_compare_bound_at_0029cc	0x4	-	-	-
+0x000b1c	0x8	code	field_ro_mesh_transform_windows	i.field_ro_transform_mesh_pose_047fa4	0x298	0xb30	-	-
+0x000b24	0x4	code	zukan_direct_requests_11_windows	i.zukan_direct_request_at_00b868	0x0	-	-	-
+0x000b28	0xc	code	field_ro_action_commands_windows	i.field_ro_move_ready	0x28	0xb34	-	-
+0x000b34	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_000b34	0x4	-	-	-
+0x000b38	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0x28	0xca0,0xb54	-	-
+0x000b40	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_000b40	0x4	-	-	-
+0x000b44	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0xb68	-	-
+0x000b48	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_000b48	0x4	-	-	-
+0x000b4c	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_01ba30	0x4	0xcbc,0xc08	-	-
+0x000b54	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_000b54	0x4	-	-	-
+0x000b58	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0xcac	-	-
+0x000b5c	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_000b5c	0x4	-	-	-
+0x000b60	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_01ba30	0x4	0xcbc,0xc58	-	-
+0x000b68	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004d20	0x0	0xcbc	-	-
+0x000b70	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_000b70	0x0	-	-	-
+0x000b74	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0xbd8	-	-
+0x000b78	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_000b78	0x0	-	-	-
+0x000b7c	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0xcb4	-	-
+0x000b80	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_000b80	0x0	-	-	-
+0x000b84	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x2c	0xcbc	-	-
+0x000b88	0xc	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_013e04	0x4	0x1e0	-	-
+0x000b94	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x228	-	-
+0x000b9c	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	-	-	-
+0x000ba0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000ba4	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	-	-	-
+0x000ba8	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0xbc0	-	-
+0x000bac	0x4	code	joinfestaattractionlistselect_scalar	i.battlespot_mov_00213c	0x0	-	-	-
+0x000bb0	0xc	code	field_ro_animation_case_windows	i.field_ro_animation_case_060478	0x40	0x230	-	-
+0x000bbc	0x8	code	field_ro_model_transforms_windows	i.field_ro_refresh_saved_position	0x54	0xcbc	-	-
+0x000bc4	0x4	code	joinfestaattractionlistselect_scalar	i.mysterygift_mov_004a44	0x0	-	-	-
+0x000bc8	0xc	code	field_ro_animation_case_windows	i.field_ro_animation_case_060478	0x40	0x208	-	-
+0x000bd4	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0xcbc	-	-
+0x000bd8	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x000bdc	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_012fa0	0x0	-	-	-
+0x000be0	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x000be4	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xbc	-	-	-
+0x000be8	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x000bec	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0xc	-	-	-
+0x000bf0	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_strb_000bf0	0x0	-	-	-
+0x000bf4	0x4	code	zukan_direct_requests_4_9_windows	i.zukan_direct_request_at_0025f4	0x4	-	-	-
+0x000bf8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x000bfc	0x8	code	field_ro_object_transitions_windows	i.field_ro_replace_primary_slot	0x44	-	-	-
+0x000c04	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0xcbc	-	-
+0x000c08	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00fc90	0x0	0xc4c	-	-
+0x000c10	0x8	code	field_ro_field_operations_windows	i.field_ro_query_daycare_egg	0x4	0x238	-	-
+0x000c18	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_01bbb8	0x8	-	-	-
+0x000c1c	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_mov_000e50	0x0	-	-	-
+0x000c20	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
+0x000c24	0x8	code	field_ro_field_operations_windows	i.field_ro_copy_pair_member	0x10	0x240	-	-
+0x000c2c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000c30	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_01bbb8	0x8	-	-	-
+0x000c34	0x4	code	joinfestaattractionlistselect_scalar	i.box_mov_003c7c	0x0	-	-	-
+0x000c38	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	0x1c8	-	-
+0x000c40	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0059bc	0x0	-	-	-
+0x000c44	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_005f1c	0xc	0xc98	-	-
+0x000c4c	0xc	code	field_ro_block_conditions_002a9c_windows	i.field_ro_guard_at_0064b8_exit_0064f4	0x0	0xcb4,0xcbc	-	-
+0x000c58	0xc	code	field_ro_field_operations_windows	i.field_ro_release_slot_resources	0x14	0xcbc,0x238	-	-
+0x000c64	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0x4	-	-	-
+0x000c68	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_007924	0x8	-	-	-
+0x000c70	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_mov_000e50	0x0	-	-	-
+0x000c74	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
+0x000c78	0x8	code	field_ro_field_operations_windows	i.field_ro_copy_pair_member	0x10	0x248	-	-
+0x000c80	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000c84	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_01bbb8	0x8	-	-	-
+0x000c88	0x4	code	joinfestaattractionlistselect_scalar	i.box_mov_003c7c	0x0	-	-	-
+0x000c8c	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	0x1c8	-	-
+0x000c94	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00a588	0x8	-	-	-
+0x000c98	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00ac2c	0x0	-	-	-
+0x000c9c	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0xcbc	-	-
+0x000ca0	0xc	code	field_ro_block_conditions_026bf0_windows	i.field_ro_guard_at_04cae4_exit_04caec	0x0	0xcb4,0xcbc	-	-
+0x000cac	0xc	code	field_ro_method_table_members_windows	i.field_ro_release_node_attachments_08e8bc	0x1c	0xcbc	-	-
+0x000cb8	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x24d8	-	-
+0x000cbc	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_021a70	0x4	-	-	-
+0x000cc0	0x8	code	field_ro_conditional_updates_021d70_windows	i.field_ro_conditional_update_at_072608	0x0	-	-	-
+0x000cc8	0x8	code	field_ro_group_lifetimes_windows	i.field_ro_advance_resource_shutdown	0x14	0xcdc	-	-
+0x000cd0	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x000cd4	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_004f9c	0x4	-	-	-
+0x000cd8	0x8	code	field_ro_mesh_transform_windows	i.field_ro_transform_mesh_pose_047fa4	0x298	0xcec	-	-
+0x000ce0	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x000ce4	0xc	code	field_ro_action_commands_windows	i.field_ro_move_ready	0x28	0xcf0	-	-
+0x000cf0	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001a94	0x0	0xd14	-	-
+0x000cf8	0x8	code	field_ro_render_setup_windows	i.field_ro_configure_render_target_023a0c	0x38	-	-	-
+0x000d00	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x000d04	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_019de4	0x34	-	-	-
+0x000d08	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x14	-	-	-
+0x000d0c	0x4	code	zukan_forward_frames_windows	i.zukan_restore_4_words_1_locals_8_components	0x48	-	-	-
+0x000d10	0x4	code	zukan_component_groups_arguments_windows	i.zukan_read_component_group_at_00dac0	0x4	-	-	-
+0x000d14	0x4	code	joinfestaattractionlistselect_guards	i.joinfestaattractionlistselect_guard_000d14_0	0x0	-	-	-
+0x000d18	0x8	code	field_ro_animation_cleanup_windows	i.field_ro_unregister_cleanup	0x8	0xd38	-	-
+0x000d20	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x000d24	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x000d28	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_019de4	0x34	-	-	-
+0x000d2c	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x14	-	-	-
+0x000d30	0x4	code	zukan_forward_frames_windows	i.zukan_restore_4_words_1_locals_8_components	0x48	-	-	-
+0x000d34	0x4	code	zukan_component_groups_arguments_windows	i.zukan_read_component_group_at_00dac0	0x4	-	-	-
+0x000d38	0x4	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_0036f4	0x20	-	-	-
+0x000d3c	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
+0x000d44	0x4	code	joinfestaattractionlistselect_scalar	i.gts_ldr_00c788	0x0	-	-	-
+0x000d48	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x000d4c	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_add_000d4c	0x0	-	-	-
+0x000d50	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x250	-	-
+0x000d54	0x8	code	field_ro_call_context_4_windows	i.field_ro_call_at_041080	0x4	0x2518	-	-
+0x000d5c	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x2424	-	-
+0x000d64	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000d68	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x000d6c	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x258	-	-
+0x000d74	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000d78	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x000d7c	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x260	-	-
+0x000d84	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000d88	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x000d8c	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x268	-	-
+0x000d94	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000d98	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x000d9c	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x270	-	-
+0x000da4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000da8	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00d69c	0x8	-	-	-
+0x000dac	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x2408	-	-
+0x000db4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000db8	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_001c8c	0x8	-	-	-
+0x000dbc	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x2408	-	-
+0x000dc4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000dc8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_010500	0x0	-	-	-
+0x000dcc	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x23ec	-	-
+0x000dd4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000dd8	0x4	code	field_ro_live_member_queries_5_windows	i.field_ro_read_members_at_022c2c	0x8	-	-	-
+0x000ddc	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x23ec	-	-
+0x000de4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000de8	0x4	code	joinfestaattractionlistselect_scalar	i.qrreader_add_001ad4	0x0	-	-	-
+0x000dec	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0x8	-	-	-
+0x000df0	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x278	-	-
+0x000df8	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x000dfc	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_010d24	0x0	-	-	-
+0x000e00	0x8	code	field_ro_block_conditions_026bf0_windows	i.field_ro_guard_at_04cae4_exit_04caec	0x0	0xe14	-	-
+0x000e08	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0116c0	0x4	-	-	-
+0x000e0c	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
+0x000e10	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_0269a8	0x0	-	-	-
+0x000e14	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000e18	0xc	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00509c	0x4	0x210	-	-
+0x000e24	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x280	-	-
+0x000e2c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x8	-	-	-
+0x000e30	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x288	-	-
+0x000e38	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe0	0xef8	-	-
+0x000e44	0x8	code	field_ro_field_operations_windows	i.field_ro_query_daycare_egg	0x4	0x238	-	-
+0x000e4c	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_01bbb8	0x8	-	-	-
+0x000e50	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_mov_000e50	0x0	-	-	-
+0x000e54	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
+0x000e58	0x8	code	field_ro_field_operations_windows	i.field_ro_copy_pair_member	0x10	0x290	-	-
+0x000e60	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe0	0xec0	-	-
+0x000e6c	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00bf80	0x10	0x298	-	-
+0x000e74	0x4	code	zukan_calculation_flags_windows	i.zukan_test_copy_at_00be50	0x0	-	-	-
+0x000e78	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe4	0xef0	-	-
+0x000e80	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000e84	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x000e88	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x270	-	-
+0x000e90	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000e94	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_004bc0	0x0	-	-	-
+0x000e98	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x24b0	-	-
+0x000ea0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000ea4	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_000ff8	0x4	-	-	-
+0x000ea8	0x4	code	field_ro_continuation_inputs_07437c_windows	i.field_ro_pass_inputs_at_080cfc	0x0	-	-	-
+0x000eac	0xc	code	field_ro_call_context_arguments_windows	i.field_ro_call_at_04702c	0x4	0x2a0	-	-
+0x000eb8	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_005f1c	0xc	0xef0	-	-
+0x000ec0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000ec4	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x000ec8	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x270	-	-
+0x000ed0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000ed4	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_004bc0	0x0	-	-	-
+0x000ed8	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x24b0	-	-
+0x000ee0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000ee4	0x4	code	field_ro_delayed_inputs_080b7c_windows	i.field_ro_delayed_operand_at_080b7c	0x0	-	-	-
+0x000ee8	0x8	code	field_ro_call_context_arguments_windows	i.field_ro_call_at_04702c	0x4	0x2a8	-	-
+0x000ef0	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_frame_counter	0x64	-	-	-
+0x000ef8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000efc	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x000f00	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x270	-	-
+0x000f08	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000f0c	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_004bc0	0x0	-	-	-
+0x000f10	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x23ec	-	-
+0x000f18	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x000f1c	0x4	code	field_ro_continuation_inputs_002e98_windows	i.field_ro_pass_inputs_at_006760	0x0	-	-	-
+0x000f20	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01cf0c	0x0	-	-	-
+0x000f24	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0xeec	-	-
+0x000f28	0xc	code	field_ro_member_table_setup_windows	i.field_ro_initialize_nested_view_03d2b8	0x0	0x23b8,0xf94	-	-
+0x000f34	0x4	code	zukan_selected_pool_words_windows	i.zukan_word_from_pool_at_008668	0x0	0xf98	-	-
+0x000f38	0x4	code	zukan_direct_requests_5_windows	i.zukan_direct_request_at_014868	0x0	-	-	-
+0x000f3c	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0011e4	0x0	-	-	-
+0x000f40	0x4	code	zukan_direct_requests_5_windows	i.zukan_direct_request_at_012954	0x0	-	-	-
+0x000f44	0x4	code	zukan_direct_requests_11_windows	i.zukan_direct_request_at_00b868	0x0	-	-	-
+0x000f48	0x4	code	field_ro_word_copies_windows	i.field_ro_copy_live_words_at_02f950	0xc	-	-	-
+0x000f4c	0x4	code	field_ro_pose_history_windows	i.field_ro_pose_history_08b4a0	0x70	-	-	-
+0x000f50	0x4	code	field_ro_live_field_stores_arguments_windows	i.field_ro_write_live_fields_at_01e0a4	0x0	-	-	-
+0x000f54	0x4	code	joinfestaattractionlistselect_scalar	i.gamesync_strb_001828	0x0	-	-	-
+0x000f58	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001f38	0x4	0xf9c	-	-
+0x000f5c	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_scene_parameters	0x80	-	-	-
+0x000f60	0x4	code	field_ro_member_copy_arguments_windows	i.field_ro_copy_member_fields_at_031a14	0xc	-	-	-
+0x000f64	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001f38	0x4	0xfa0	-	-
+0x000f68	0x8	code	field_ro_extended_initializers_windows	i.field_ro_initialize_scene_parameters	0x84	-	-	-
+0x000f70	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_scene_parameters	0x90	-	-	-
+0x000f74	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_004d6c	0x0	-	-	-
+0x000f78	0x4	code	joinfestaattractionlistselect_fields	i.joinfestaattractionlistselect_fields_000f78	0x0	-	-	-
+0x000f7c	0x8	code	field_ro_group_initializers_windows	i.field_ro_initialize_member_directory	0x68	0x2b0	-	-
+0x000f84	0x8	code	field_ro_extended_initializers_windows	i.field_ro_initialize_matrix_parameters	0x60	0x2b8	-	-
+0x000f8c	0x4	code	field_ro_direct_requests_arguments_windows	i.field_ro_direct_request_at_0259f4	0x0	-	-	-
+0x000f90	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
+0x000f94	0x10	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x34	-	-	-
+0x000fa4	0x2c	provider	join_festa_attraction_list_select_call_sequence_at_000fa4_uint32		0x0	-	-	-
+0x000fd0	0x28	provider	join_festa_attraction_list_select_call_sequence_at_000fd0_uint32		0x0	-	-	-
+0x000ff8	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
+0x001000	0x4	code	field_ro_member_computations_arguments_windows	i.field_ro_compute_members_at_084100	0x0	-	-	-
+0x001004	0x4	code	field_ro_record_offsets_4_6_7_8_windows	i.field_ro_record_expression_at_055e08	0x0	-	-	-
+0x001008	0x4	code	field_ro_actor_helpers_windows	i.field_ro_switch_effect_03c680	0x18	-	-	-
+0x00100c	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	-	-	-
+0x001010	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaglobalattraction_str_001be0	0x0	-	-	-
+0x001014	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001018	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	-	-	-
+0x00101c	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_0138e0	0x0	-	-	-
+0x001020	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001024	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x001028	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x1b0	-	-
+0x001030	0x8	code	field_ro_retained_choices_windows	i.field_ro_select_ls_28_into_0_in_13_keep_12_pass	0x24	0x2d0	-	-
+0x001038	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x34	0x2d8	-	-
+0x001040	0x34	provider	join_festa_attraction_list_select_call_and_return_at_001040_uint32		0x0	-	-	-
+0x001074	0x8	code	zukan_call_frames_5_windows	i.zukan_preserve_forward_at_00d94c	0x0	-	-	-
+0x00107c	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0024e4	0x0	-	-	-
+0x001080	0xc	code	field_ro_animation_unregistration_windows	i.field_ro_unregister_animation_dispatch	0x78	0x10a4	-	-
+0x00108c	0x4	code	zukan_pool_saved_6_windows	i.zukan_pool_saved_6_at_00171c	0x0	0x11dc	-	-
+0x001090	0x14	code	field_ro_mesh_transform_windows	i.field_ro_transform_mesh_pose_047fa4	0x294	0x10b8,0x11a4,0x10f8	-	-
+0x0010a4	0xc	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0207b0	0x10	0x11e0	-	-
+0x0010b0	0xc	code	zukan_switch_dispatch_arguments_windows	i.zukan_dispatch_at_0033a8	0x38	0x11a4	-	-
+0x0010bc	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x1d8	-	-
+0x0010c0	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x2ac	-	-	-
+0x0010c4	0x8	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x10	0x2e8	-	-
+0x0010cc	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
+0x0010d0	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00ac2c	0x0	-	-	-
+0x0010d4	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00bf80	0x10	0x1f0	-	-
+0x0010dc	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_04e808	0x0	-	-	-
+0x0010e0	0x8	code	field_ro_direct_requests_4_windows	i.field_ro_direct_request_at_03d26c	0x4	-	-	-
+0x0010e8	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x1f8	-	-
+0x0010ec	0x4	code	joinfestaattractionlistselect_scalar	i.battlespot_strb_00d6cc	0x0	-	-	-
+0x0010f0	0xc	code	zukan_switch_dispatch_arguments_windows	i.zukan_dispatch_at_0033a8	0x38	0x11a4	-	-
+0x0010fc	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_003608	0xc	0x1d8	-	-
+0x001104	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x1f0	-	-
+0x00110c	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_ldrsb_00110c	0x0	-	-	-
+0x001110	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00b880	0x0	0x1124	-	-
+0x001118	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00bf80	0x10	0x1f0	-	-
+0x001120	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_04e808	0x0	-	-	-
+0x001124	0x8	code	field_ro_direct_requests_4_windows	i.field_ro_direct_request_at_03d26c	0x4	-	-	-
+0x00112c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x1f8	-	-
+0x001130	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_ldrsb_001130	0x0	-	-	-
+0x001134	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00b880	0x0	0x114c	-	-
+0x00113c	0x8	code	field_ro_direct_requests_4_windows	i.field_ro_direct_request_at_03d26c	0x4	-	-	-
+0x001144	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x1f8	-	-
+0x001148	0x4	code	joinfestaattractionlistselect_scalar	i.battlespot_strb_00d6cc	0x0	-	-	-
+0x00114c	0x14	code	field_ro_groups_windows	i.field_ro_enable_group_1060	0x4c	0x1f0,0x11a4	-	-
+0x001160	0x8	code	field_ro_direct_requests_4_windows	i.field_ro_direct_request_at_03d26c	0x4	-	-	-
+0x001168	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x1f8	-	-
+0x001174	0xc	code	field_ro_event_factories_windows	i.field_ro_create_event_188	0x5c	0x11a4,0x200	-	-
+0x001180	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe0	0x11b8	-	-
+0x00118c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001190	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x001194	0x4	code	joinfestaattractionlistselect_scalar	i.battlespot_mov_00215c	0x0	-	-	-
+0x001198	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	0x208	-	-
+0x0011a0	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_017df8	0x0	-	-	-
+0x0011a4	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_005910	0x0	-	-	-
+0x0011a8	0x4	code	joinfestaattractionlistselect_scalar	i.gts_strb_009e80	0x0	-	-	-
+0x0011ac	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_0147d0	0x0	-	-	-
+0x0011b0	0x4	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_078780	0x28	-	-	-
+0x0011b4	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x28	-	-	-
+0x0011b8	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x0011bc	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x2ac	-	-	-
+0x0011c0	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xb8	-	-	-
+0x0011c4	0x8	code	field_ro_render_setup_windows	i.field_ro_configure_render_target_023a0c	0x38	-	-	-
+0x0011cc	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x0011d0	0x8	code	field_ro_object_transitions_windows	i.field_ro_replace_primary_slot	0x44	-	-	-
+0x0011d8	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x11a4	-	-
+0x0011dc	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x44	-	-	-
+0x0011e0	0x8	code	zukan_argument_workspace_windows	i.zukan_forward_5_words	0x0	-	-	-
+0x0011e8	0x8	code	field_ro_cell_bounds_windows	i.field_ro_compare_cell_coordinates	0x4	-	-	-
+0x0011f0	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0x40	0x1208	-	-
+0x0011f8	0x4	code	zukan_bound_comparisons_windows	i.zukan_compare_bound_at_0029cc	0x0	-	-	-
+0x0011fc	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001458	0x0	-	-	-
+0x001200	0x4	code	field_ro_conditional_updates_005cb8_windows	i.field_ro_conditional_update_at_022484	0x4	-	-	-
+0x001204	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1218	-	-
+0x001208	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_0057a8	0x0	-	-	-
+0x00120c	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001050	0x0	-	-	-
+0x001210	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_004fd4	0x4	-	-	-
+0x001214	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1228	-	-
+0x001218	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001530	0x0	-	-	-
+0x00121c	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0024e4	0x0	-	-	-
+0x001220	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_01363c	0x4	-	-	-
+0x001224	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1238	-	-
+0x001228	0x4	code	zukan_comparison_paths_arguments_012530_windows	i.zukan_compare_at_01da64	0x0	-	-	-
+0x00122c	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_000fe4	0x0	-	-	-
+0x001230	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_009c20	0x4	-	-	-
+0x001234	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x123c	-	-
+0x001238	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_004720	0x0	-	-	-
+0x00123c	0x4	code	field_ro_live_member_queries_4_windows	i.field_ro_read_members_at_0335a0	0x0	-	-	-
+0x001240	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x1264	-	-
+0x001248	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x00124c	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x2b4	-	-	-
+0x001250	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00509c	0x4	0x210	-	-
+0x001258	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x00125c	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x2b4	-	-	-
+0x001260	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xc4	-	-	-
+0x001264	0x8	code	zukan_comparison_paths_5_001560_windows	i.zukan_compare_at_003758	0x0	0x1284	-	-
+0x00126c	0x8	code	field_ro_render_setup_windows	i.field_ro_configure_render_target_023a0c	0x38	-	-	-
+0x001274	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x001278	0x8	code	field_ro_object_transitions_windows	i.field_ro_replace_primary_slot	0x44	-	-	-
+0x001280	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x1364	-	-
+0x001284	0x8	code	zukan_comparison_paths_6_0015b0_windows	i.zukan_compare_at_0015b0	0x0	0x12c0	-	-
+0x00128c	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x218	-	-
+0x001298	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1340	-	-
+0x00129c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0012a0	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01a52c	0x0	-	-	-
+0x0012a4	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x24b0	-	-
+0x0012ac	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0012b0	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x0012b4	0x4	code	joinfestaattractionlistselect_scalar	i.status_mov_006188	0x0	-	-	-
+0x0012b8	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	-	-	-
+0x0012bc	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x1360	-	-
+0x0012c0	0x4	code	joinfestaattractionlistselect_guards	i.joinfestaattractionlistselect_guard_0012c0_0	0x0	-	-	-
+0x0012c4	0x8	code	field_ro_animation_cleanup_windows	i.field_ro_unregister_cleanup	0x8	0x12e0	-	-
+0x0012cc	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x0012d0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x0012d4	0x8	code	field_ro_object_transitions_windows	i.field_ro_replace_primary_slot	0x44	-	-	-
+0x0012dc	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x1364	-	-
+0x0012e0	0x8	code	zukan_comparison_paths_9_002954_windows	i.zukan_compare_at_002954	0x0	0x1364	-	-
+0x0012e8	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x218	-	-
+0x0012f4	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1340	-	-
+0x0012f8	0x8	code	field_ro_resource_lifecycle_windows	i.field_ro_start_resource_transition	0x48	-	-	-
+0x001300	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1364	-	-
+0x001304	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001308	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01a52c	0x0	-	-	-
+0x00130c	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x24b0	-	-
+0x001314	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001318	0x4	code	zukan_direct_requests_5_windows	i.zukan_direct_request_at_00cd54	0x0	-	-	-
+0x00131c	0x4	code	zukan_conditional_frames_windows	i.zukan_select_slot_007518_slot	0x4	-	-	-
+0x001320	0x4	code	joinfestaattractionlistselect_scalar	i.gts_mov_01859c	0x0	-	-	-
+0x001324	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	-	-	-
+0x001328	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestasubscreen_mov_002fa8	0x0	-	-	-
+0x00132c	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_01f320	0x0	-	-	-
+0x001330	0xc	code	field_ro_animation_case_windows	i.field_ro_animation_case_060478	0x40	0x220	-	-
+0x00133c	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x1364	-	-
+0x001340	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001344	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01a52c	0x0	-	-	-
+0x001348	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x24b0	-	-
+0x001350	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001354	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x001358	0x4	code	zukan_direct_requests_9_windows	i.zukan_direct_request_at_003308	0x0	-	-	-
+0x00135c	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	0x208	-	-
+0x001364	0x4	code	field_ro_member_computations_4_windows	i.field_ro_compute_members_at_031e94	0x4	-	-	-
+0x001368	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_010074	0x0	-	-	-
+0x00136c	0x4	code	field_ro_record_groups_5_6_7_11_windows	i.field_ro_load_words_at_08e7f4	0x0	-	-	-
+0x001370	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_0057a8	0x0	-	-	-
+0x001374	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_004f9c	0x4	-	-	-
+0x001378	0x8	code	field_ro_matrix_operations_windows	i.field_ro_advance_animation_state	0x10	0x138c	-	-
+0x001380	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x001384	0xc	code	field_ro_action_commands_windows	i.field_ro_move_ready	0x28	0x1390	-	-
+0x001390	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_001390	0x0	-	-	-
+0x001394	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0x28	0x1558,0x13dc	-	-
+0x00139c	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_00139c	0x0	-	-	-
+0x0013a0	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1408	-	-
+0x0013a4	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_0013a4	0x0	-	-	-
+0x0013a8	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1488	-	-
+0x0013ac	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_0013ac	0x0	-	-	-
+0x0013b0	0x8	code	field_ro_npc_limits_windows	i.field_ro_select_npc_limit	0x24	0x14fc	-	-
+0x0013b8	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x14fc	-	-
+0x0013bc	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_0013bc	0x0	-	-	-
+0x0013c0	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_003414	0x0	-	-	-
+0x0013c4	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x14a8	-	-
+0x0013c8	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_0013c8	0x0	-	-	-
+0x0013cc	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1528	-	-
+0x0013d0	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_0013d0	0x0	-	-	-
+0x0013d4	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_01ba30	0x4	0x14fc,0x13fc	-	-
+0x0013dc	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_0013dc	0x0	-	-	-
+0x0013e0	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1564	-	-
+0x0013e4	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_0013e4	0x0	-	-	-
+0x0013e8	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x15e0	-	-
+0x0013ec	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_cmp_0013ec	0x0	-	-	-
+0x0013f0	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x2c	0x14fc	-	-
+0x0013f4	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x14fc	-	-
+0x0013fc	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0120b8	0x4	-	-	-
+0x001400	0x8	code	zukan_argument_workspace_windows	i.zukan_forward_5_words	0x1c	0x24d8	-	-
+0x001408	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x14fc	-	-
+0x001410	0x4	code	field_ro_resources_windows	i.field_ro_load_model_041474	0x2c	-	-	-
+0x001414	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x001418	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_add_00167c	0x0	-	-	-
+0x00141c	0xc	code	field_ro_resource_controls_windows	i.field_ro_select_view_resource	0x10	0x250	-	-
+0x001428	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x2f0	-	-
+0x001430	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001434	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_add_00172c	0x0	-	-	-
+0x001438	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x2f8	-	-
+0x001440	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001444	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0x8	-	-	-
+0x001448	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x300	-	-
+0x001450	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x001454	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x23a4	-	-
+0x00145c	0x4	code	field_ro_live_member_queries_4_windows	i.field_ro_read_members_at_0335a0	0x0	-	-	-
+0x001460	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x15c4	-	-
+0x001468	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x00146c	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x2b4	-	-	-
+0x001470	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00509c	0x4	0x210	-	-
+0x001478	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x00147c	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x2b4	-	-	-
+0x001480	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xc4	-	-	-
+0x001484	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x15c4	-	-
+0x001488	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x14fc	-	-
+0x001490	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001494	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x308	-	-
+0x00149c	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0120b8	0x4	-	-	-
+0x0014a0	0x8	code	zukan_argument_workspace_windows	i.zukan_forward_5_words	0x1c	0x24d8	-	-
+0x0014a8	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00265c	0x4	0x310	-	-
+0x0014b0	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe0	0x1510	-	-
+0x0014bc	0xc	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00265c	0x4	0x1e0	-	-
+0x0014c8	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x228	-	-
+0x0014d0	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	-	-	-
+0x0014d4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0014d8	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	-	-	-
+0x0014dc	0x8	code	field_ro_resource_controls_windows	i.field_ro_start_actor_animation	0x24	0x1500	-	-
+0x0014e4	0x4	code	joinfestaattractionlistselect_scalar	i.box_mov_0195c4	0x0	-	-	-
+0x0014e8	0x8	code	field_ro_actor_setup_windows	i.field_ro_actor_setup_03a0d0	0x58	0x1c8,0x15ec	-	-
+0x0014f0	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_021ba0	0x0	-	-	-
+0x0014f4	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_resource_pair_036404	0x2c	0x1d0	-	-
+0x0014fc	0x4	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_0036f4	0x20	-	-	-
+0x001500	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_5_words	0x1c	-	-	-
+0x001504	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x001508	0x4	code	joinfestaattractionlistselect_scalar	i.mysterygift_mov_004a44	0x0	-	-	-
+0x00150c	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x208	-	-
+0x001510	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001514	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x001518	0x4	code	zukan_direct_requests_9_windows	i.zukan_direct_request_at_0034f4	0x0	-	-	-
+0x00151c	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0053a8	0x4	-	-	-
+0x001520	0x8	code	zukan_argument_workspace_windows	i.zukan_forward_5_words	0x1c	0x208	-	-
+0x001528	0x4	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_021b34	0x8	-	-	-
+0x00152c	0x4	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_0149b4	0x4	-	-	-
+0x001530	0x4	code	joinfestaattractionlistselect_scalar	i.regulationselect_str_0057bc	0x0	-	-	-
+0x001534	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x001538	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0xc	-	-	-
+0x00153c	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_strb_00153c	0x0	-	-	-
+0x001540	0x4	code	zukan_direct_requests_4_9_windows	i.zukan_direct_request_at_0025f4	0x4	-	-	-
+0x001544	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x001548	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_019de4	0x34	-	-	-
+0x00154c	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x14	-	-	-
+0x001550	0x4	code	zukan_forward_frames_windows	i.zukan_restore_4_words_1_locals_8_components	0x48	-	-	-
+0x001554	0x4	code	zukan_component_groups_arguments_windows	i.zukan_read_component_group_at_00dac0	0x4	-	-	-
+0x001558	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x3c	0x13fc	-	-
+0x001560	0x4	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_0036f4	0x20	-	-	-
+0x001564	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x14fc	-	-
+0x00156c	0x4	code	field_ro_resources_windows	i.field_ro_load_model_041474	0x2c	-	-	-
+0x001570	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x001574	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_add_00167c	0x0	-	-	-
+0x001578	0xc	code	field_ro_resource_controls_windows	i.field_ro_select_view_resource	0x10	0x250	-	-
+0x001584	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x2f0	-	-
+0x00158c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001590	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_add_00172c	0x0	-	-	-
+0x001594	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x2f8	-	-
+0x00159c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0015a0	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0x8	-	-	-
+0x0015a4	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x300	-	-
+0x0015ac	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x0015b0	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x23a4	-	-
+0x0015b8	0x4	code	field_ro_live_member_queries_4_windows	i.field_ro_read_members_at_0335a0	0x0	-	-	-
+0x0015bc	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x3c	0x1468	-	-
+0x0015c4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0015c8	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x0015cc	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x258	-	-
+0x0015d4	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0120b8	0x4	-	-	-
+0x0015d8	0x8	code	zukan_argument_workspace_windows	i.zukan_forward_5_words	0x1c	0x24d8	-	-
+0x0015e0	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x3c	0x13fc	-	-
+0x0015e8	0x4	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_0036f4	0x20	-	-	-
+0x0015ec	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x48	-	-	-
+0x0015f0	0x10	provider	join_festa_attraction_list_select_forward_loaded_at_0015f0		0x0	-	-	-
+0x001600	0x24	provider	join_festa_attraction_list_select_call_and_return_at_001600_uint32		0x0	-	-	-
+0x001624	0x24	provider	join_festa_attraction_list_select_call_and_return_at_001624_uint32		0x0	-	-	-
+0x001648	0x24	provider	join_festa_attraction_list_select_call_and_return_at_001648_uint32		0x0	-	-	-
+0x00166c	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
+0x001674	0x4	code	joinfestaattractionlistselect_scalar	i.mysterygift_ldr_008424	0x0	-	-	-
+0x001678	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x00167c	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_add_00167c	0x0	-	-	-
+0x001680	0x10	code	field_ro_resource_controls_windows	i.field_ro_select_view_resource	0x10	0x250,0x2f0	-	-
+0x001690	0x8	code	field_ro_call_context_4_windows	i.field_ro_call_at_041080	0x4	0x2518	-	-
+0x001698	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x2424	-	-
+0x0016a0	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x218	-	-
+0x0016a4	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_0232e4	0xc	-	-	-
+0x0016a8	0x4	code	zukan_call_frames_0_windows	i.zukan_preserve_return_at_013758	0x0	-	-	-
+0x0016ac	0x4	code	field_ro_live_member_queries_arguments_windows	i.field_ro_read_members_at_017340	0x0	-	-	-
+0x0016b0	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_017160	0x8	0x258	-	-
+0x0016b8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0016bc	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x0016c0	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x260	-	-
+0x0016c8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0016cc	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x0016d0	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x268	-	-
+0x0016d8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0016dc	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x0016e0	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x270	-	-
+0x0016e8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0016ec	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00d69c	0x8	-	-	-
+0x0016f0	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x2408	-	-
+0x0016f8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0016fc	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_001c8c	0x8	-	-	-
+0x001700	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x2408	-	-
+0x001708	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x00170c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_010500	0x0	-	-	-
+0x001710	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x23ec	-	-
+0x001718	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x00171c	0x4	code	field_ro_live_member_queries_5_windows	i.field_ro_read_members_at_022c2c	0x8	-	-	-
+0x001720	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x23ec	-	-
+0x001728	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x00172c	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_add_00172c	0x0	-	-	-
+0x001730	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0x8	-	-	-
+0x001734	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00541c	0x4	0x300	-	-
+0x00173c	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x001740	0x8	code	field_ro_group_lifetimes_windows	i.field_ro_has_model_fields	0x4c	-	-	-
+0x001748	0x8	code	field_ro_asset_loader_groups_windows	i.field_ro_load_extra_animations_046778	0x40	0x1760	-	-
+0x001750	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0174cc	0x4	-	-	-
+0x001754	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
+0x001758	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x0	-	-	-
+0x00175c	0x4	code	field_ro_conditional_updates_02c004_windows	i.field_ro_conditional_update_at_07e694	0x4	-	-	-
+0x001760	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001764	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00509c	0x4	0x210	-	-
+0x00176c	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_frame_counter	0x64	-	-	-
+0x001774	0xc	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0x0	0x23b8,0x17d0	-	-
+0x001780	0x4	code	zukan_selected_pool_words_windows	i.zukan_word_from_pool_at_008668	0x0	0x17d4	-	-
+0x001784	0x4	code	zukan_direct_requests_11_windows	i.zukan_direct_request_at_00b868	0x0	-	-	-
+0x001788	0x4	code	joinfestaattractionlistselect_scalar	i.gts_add_01b2f0	0x0	-	-	-
+0x00178c	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00dfe4	0x0	-	-	-
+0x001790	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_006238	0x0	-	-	-
+0x001794	0x4	code	field_ro_member_computations_4_5_windows	i.field_ro_compute_members_at_050390	0x0	-	-	-
+0x001798	0x4	code	zukan_direct_requests_5_windows	i.zukan_direct_request_at_014868	0x0	-	-	-
+0x00179c	0x4	code	field_ro_action_tables_windows	i.field_ro_initialize_actions_080d88	0x6c	-	-	-
+0x0017a0	0x4	code	field_ro_pose_history_windows	i.field_ro_pose_history_08b4a0	0x70	-	-	-
+0x0017a4	0x4	code	field_ro_action_tables_windows	i.field_ro_initialize_actions_080d88	0x84	-	-	-
+0x0017a8	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00ed74	0x0	-	-	-
+0x0017ac	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001f38	0x4	0x17d8	-	-
+0x0017b0	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_004d4c	0x0	-	-	-
+0x0017b4	0x4	code	field_ro_member_copy_arguments_windows	i.field_ro_copy_member_fields_at_031a14	0x14	-	-	-
+0x0017b8	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_scene_parameters	0x88	-	-	-
+0x0017bc	0x4	code	joinfestaattractionlistselect_fields	i.joinfestaattractionlistselect_fields_0017bc	0x0	-	-	-
+0x0017c0	0xc	code	field_ro_member_table_setup_windows	i.field_ro_initialize_nested_view_03d2b8	0x40	0x2b8	-	-
+0x0017cc	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
+0x0017d0	0xc	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x4c	-	-	-
+0x0017dc	0x8	code	field_ro_method_table_members_windows	i.field_ro_destroy_animation_node_0067c8	0x0	0x1804	-	-
+0x0017e4	0x4	code	joinfestaattractionlistselect_fields	i.gts_fields_00180c	0x0	-	-	-
+0x0017e8	0x4	code	joinfestaattractionlistselect_scalar	i.gts_add_01b344	0x0	-	-	-
+0x0017ec	0x8	code	field_ro_method_table_members_windows	i.field_ro_destroy_animation_node_0067c8	0x10	0x2c0	-	-
+0x0017f4	0x4	code	field_ro_member_table_setup_windows	i.field_ro_initialize_nested_view_03d2b8	0x48	-	-	-
+0x0017f8	0xc	code	field_ro_member_table_setup_windows	i.field_ro_destroy_nested_view_03d320	0x48	0x23b4,0x188	-	-
+0x001804	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x58	-	-	-
+0x001808	0x8	code	field_ro_method_table_members_windows	i.field_ro_destroy_animation_node_0067c8	0x0	0x182c	-	-
+0x001810	0x4	code	joinfestaattractionlistselect_fields	i.gts_fields_00180c	0x0	-	-	-
+0x001814	0x4	code	joinfestaattractionlistselect_scalar	i.gts_add_01b344	0x0	-	-	-
+0x001818	0xc	code	field_ro_method_table_members_windows	i.field_ro_destroy_animation_node_0067c8	0x10	0x2c0	-	-
+0x001824	0x4	code	field_ro_member_table_setup_windows	i.field_ro_initialize_nested_view_03d2b8	0x48	-	-	-
+0x001828	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x23b4	-	-
+0x00182c	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x5c	-	-	-
+0x001830	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x001834	0xc	code	field_ro_call_frames_5_windows	i.field_ro_preserve_return_at_00cefc	0x0	-	-	-
+0x001840	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0x4	-	-	-
+0x001844	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_00f6c0	0x0	-	-	-
+0x001848	0x4	code	field_ro_script_transitions_windows	i.field_ro_set_script_position	0x18	-	-	-
+0x00184c	0x8	code	zukan_comparison_paths_5_001560_windows	i.zukan_compare_at_003758	0x0	0x18a0	-	-
+0x001854	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_0835b0	0x8	-	-	-
+0x001858	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0042d8	0xc	0x1d8	-	-
+0x001860	0xc	code	field_ro_resource_initialization_windows	i.field_ro_advance_effect_0185dc	0x98	0x1e0	-	-
+0x00186c	0x8	code	field_ro_scalar_stack_records_8_windows	i.field_ro_prepare_stack_record_at_026bfc	0x0	-	-	-
+0x001874	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x318	-	-
+0x001878	0x4	code	joinfestaattractionlistselect_guards	i.bag_guard_013958_0	0x0	-	-	-
+0x00187c	0x4	code	field_ro_delayed_inputs_0048fc_windows	i.field_ro_delayed_operand_at_059300	0x0	-	-	-
+0x001880	0x8	code	zukan_direct_requests_4_5_6_windows	i.zukan_direct_request_at_001008	0x10	0x320	-	-
+0x001888	0x4	code	joinfestaattractionlistselect_scalar	i.kawaigari_ldr_01c6fc	0x0	-	-	-
+0x00188c	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01b430	0x0	-	-	-
+0x001890	0x4	code	zukan_direct_requests_11_windows	i.zukan_direct_request_at_00b868	0x0	-	-	-
+0x001894	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0042c0	0x0	-	-	-
+0x001898	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0x40	0x328	-	-
+0x0018a0	0x8	code	field_ro_call_frames_5_windows	i.field_ro_preserve_return_at_00cefc	0x24	-	-	-
+0x0018a8	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x0018ac	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x0018b0	0x14	provider	join_festa_attraction_list_select_indirect_dispatch_value_at_0018b0		0x0	-	-	-
+0x0018c4	0x10	provider	join_festa_attraction_list_select_indirect_dispatch_value_at_0018c4		0x0	-	-	-
+0x0018d4	0x8	code	field_ro_call_frames_2_windows	i.field_ro_preserve_return_at_003a98	0x0	-	-	-
+0x0018dc	0x4	code	field_ro_actor_helpers_windows	i.field_ro_switch_effect_03c680	0x18	-	-	-
+0x0018e0	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x4	-	-	-
+0x0018e4	0x8	code	field_ro_child_links_windows	i.field_ro_disable_children	0x8	0x2518	-	-
+0x0018ec	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x2424	-	-
+0x0018f0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x0018f4	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00d69c	0x8	-	-	-
+0x0018f8	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x2408	-	-
+0x001900	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001904	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_001c8c	0x8	-	-	-
+0x001908	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x2408	-	-
+0x001910	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001914	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_010500	0x0	-	-	-
+0x001918	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x23ec	-	-
+0x001920	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_017558	0x4	-	-	-
+0x001924	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_016cd8	0x0	-	-	-
+0x001928	0x4	code	joinfestaattractionlistselect_scalar	i.box_mov_003660	0x0	-	-	-
+0x00192c	0x8	code	zukan_direct_requests_5_6_windows	i.zukan_direct_request_at_019ccc	0xc	0x198	-	-
+0x001934	0xc	code	field_ro_model_service_calls_windows	i.field_ro_draw_scene_layers	0x28	0x330	-	-
+0x001940	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_018620	0x0	-	-	-
+0x001944	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_021b6c	0x8	-	-	-
+0x00194c	0x4	code	zukan_frame_exits_windows	i.zukan_preserve_7_in_0_words_then_forward	0x18	-	-	-
+0x001950	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_01bf24	0x8	-	-	-
+0x001954	0x8	code	field_ro_model_commands_windows	i.field_ro_model_flag_756	0x50	-	-	-
+0x00195c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x338	-	-
+0x001960	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_0108dc	0x0	-	-	-
+0x001964	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00dd9c	0x0	-	-	-
+0x001968	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0xc	0x340	-	-
+0x001970	0x4	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00dec0	0x4	-	-	-
+0x001974	0xc	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_01d534	0x8	0x348	-	-
+0x001980	0x8	code	field_ro_render_setup_windows	i.field_ro_configure_render_target_023a0c	0x38	-	-	-
+0x001988	0x4	code	field_ro_live_member_queries_arguments_windows	i.field_ro_read_members_at_088d88	0x0	-	-	-
+0x00198c	0x8	code	field_ro_object_transitions_windows	i.field_ro_replace_primary_slot	0x44	-	-	-
+0x001994	0x4	code	zukan_pool_components_windows	i.zukan_pool_components_at_0013cc	0x0	0x19c4	-	-
+0x001998	0x4	code	zukan_local_records_arguments_windows	i.zukan_local_record_at_0055e4	0x0	-	-	-
+0x00199c	0xc	code	field_ro_live_float_expressions_arguments_windows	i.field_ro_evaluate_float_fields_at_0031f0	0x0	-	-	-
+0x0019a8	0x8	code	field_ro_call_context_4_windows	i.field_ro_call_at_03bab8	0x8	-	-	-
+0x0019b0	0x8	code	field_ro_call_context_4_windows	i.field_ro_call_at_040d68	0x8	0x350	-	-
+0x0019b8	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x1c	-	-	-
+0x0019bc	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0059bc	0x0	-	-	-
+0x0019c0	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x28	-	-	-
+0x0019c4	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x60	-	-	-
+0x0019c8	0xc	code	field_ro_actor_helpers_windows	i.field_ro_construct_effect_040984	0x0	0x23b8,0x19ec	-	-
+0x0019d4	0x4	code	field_ro_scalar_stack_records_4_5_windows	i.field_ro_prepare_stack_record_at_033e94	0x4	-	-	-
+0x0019d8	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
+0x0019dc	0x4	code	joinfestaattractionlistselect_scalar	i.gamesync_add_00250c	0x0	-	-	-
+0x0019e0	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_model_header_0263dc	0x1c	-	-	-
+0x0019e8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
+0x0019ec	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x64	-	-	-
+0x0019f0	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
+0x0019f4	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x1a50	-	-
+0x0019f8	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_016d24	0x0	-	-	-
+0x0019fc	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x4	-	-	-
+0x001a00	0x4	code	joinfestaattractionlistselect_fields	i.gamesync_fields_002530	0x0	-	-	-
+0x001a04	0x4	code	joinfestaattractionlistselect_scalar	i.gts_add_00879c	0x0	-	-	-
+0x001a08	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x0	-	-	-
+0x001a0c	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_01edac	0x0	-	-	-
+0x001a10	0xc	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x18	0x1a3c,0x358	-	-
+0x001a1c	0x10	code	field_ro_object_transitions_windows	i.field_ro_release_view_heap	0x4c	0x1a3c	-	-
+0x001a2c	0x8	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x8	-	-	-
+0x001a34	0x8	code	field_ro_object_transitions_windows	i.field_ro_release_view_heap	0x64	-	-	-
+0x001a3c	0xc	code	field_ro_member_table_setup_windows	i.field_ro_destroy_nested_view_03d320	0x44	0x23b4	-	-
+0x001a48	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_005f1c	0xc	0x188	-	-
+0x001a50	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x68	-	-	-
+0x001a54	0x8	code	field_ro_method_table_members_windows	i.field_ro_destroy_animation_node_0067c8	0x0	0x1aa8	-	-
+0x001a5c	0x8	code	field_ro_field_operations_windows	i.field_ro_release_script_buffer	0x8	-	-	-
+0x001a64	0x4	code	joinfestaattractionlistselect_scalar	i.resort_add_006a68	0x0	-	-	-
+0x001a68	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_destroy_model_slot_02d9f8	0x14	-	-	-
+0x001a70	0x4	code	field_ro_live_field_stores_4_windows	i.field_ro_write_live_fields_at_0310e4	0x4	-	-	-
+0x001a74	0x8	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0x10	0x1a9c,0x358	-	-
+0x001a7c	0x10	code	field_ro_object_transitions_windows	i.field_ro_release_view_heap	0x4c	0x1a9c	-	-
+0x001a8c	0x8	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x8	-	-	-
+0x001a94	0x8	code	field_ro_object_transitions_windows	i.field_ro_release_view_heap	0x64	-	-	-
+0x001a9c	0xc	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x30	0x23b4	-	-
+0x001aa8	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x6c	-	-	-
+0x001aac	0x4	code	joinfestaattractionlistselect_scalar	i.joinfestaattractionlistselect_mov_001aac	0x0	-	-	-
+0x001ab0	0x4	code	joinfestaattractionlistselect_scalar	i.regulationselect_mov_000f4c	0x0	-	-	-
+0x001ab4	0xc	code	field_ro_member_table_setup_windows	i.field_ro_initialize_nested_view_03d2b8	0x0	0x360,0x1af4	-	-
+0x001ac0	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0011e4	0x0	-	-	-
+0x001ac4	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_001c8c	0x8	-	-	-
+0x001ac8	0x4	code	field_ro_member_computations_4_5_windows	i.field_ro_compute_members_at_078834	0x0	-	-	-
+0x001acc	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0089c0	0x10	0x368	-	-
+0x001ad4	0x4	code	joinfestaattractionlistselect_scalar	i.resort_sub_01c59c	0x0	-	-	-
+0x001ad8	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
+0x001adc	0x10	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xb8	-	-	-
+0x001aec	0x4	code	joinfestaattractionlistselect_scalar	i.gts_strb_0133a8	0x0	-	-	-
+0x001af0	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
+0x001af4	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x70	-	-	-
+0x001af8	0x24	provider	join_festa_attraction_list_select_call_sequence_at_001af8_uint32		0x0	-	-	-
+0x001b1c	0x20	provider	join_festa_attraction_list_select_call_and_return_at_001b1c_uint32		0x0	-	-	-
+0x001b3c	0x8	provider	join_festa_attraction_list_select_get_word_4		0x0	-	-	-
+0x001b44	0x8	provider	join_festa_attraction_list_select_return_constant		0x0	-	-	-
+0x001b4c	0x8	provider	join_festa_attraction_list_select_return_1_at_001b4c		0x0	-	-	-
+0x001b54	0x8	provider	join_festa_attraction_list_select_return_0_at_001b54		0x0	-	-	-
+0x001b5c	0x8	provider	join_festa_attraction_list_select_return_4_at_001b5c		0x0	-	-	-
+0x001b64	0xc	code	field_ro_field_operations_windows	i.field_ro_refresh_state_code	0x0	-	-	-
+0x001b70	0x4	code	zukan_direct_requests_6_windows	i.zukan_direct_request_at_013598	0x4	-	-	-
+0x001b74	0xc	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_001e4c	0x8	0x198	-	-
+0x001b80	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x1b98	-	-
+0x001b88	0x4	code	zukan_convert_components_windows	i.zukan_int_to_float_after_8	0x6c	-	-	-
+0x001b8c	0x4	code	field_ro_record_groups_4_5_8_9_windows	i.field_ro_load_words_at_01f800	0x0	-	-	-
+0x001b90	0xc	code	field_ro_call_transfers_windows	i.field_ro_test_parameter	0x18	0x212c	-	-
+0x001b9c	0x8	provider	join_festa_attraction_list_select_return_1_at_001b4c		0x0	-	-	-
+0x001ba4	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00e16c	0x0	-	-	-
+0x001bac	0x4	code	zukan_direct_requests_6_windows	i.zukan_direct_request_at_013598	0x4	-	-	-
+0x001bb0	0x14	code	field_ro_field_parameter_copies_windows	i.field_ro_allocate_node_record	0x4	0x198,0x1bcc	-	-
+0x001bc4	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_resource_fields_0367cc	0x2c	0x1bd0	-	-
+0x001bcc	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
+0x001bd0	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x74	-	-	-
+0x001bd4	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x1bec	-	-
+0x001bd8	0x4	code	zukan_intermediate_values_windows	i.zukan_intermediate_at_01eda4	0x0	-	-	-
+0x001bdc	0x4	code	zukan_direct_requests_11_windows	i.zukan_direct_request_at_00b868	0x0	-	-	-
+0x001be0	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_006238	0x0	-	-	-
+0x001be4	0x8	code	zukan_record_transfers_windows	i.zukan_store_group_00b238_forward_retain	0x4	-	-	-
+0x001bec	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x78	-	-	-
+0x001bf0	0x4	provider	join_festa_attraction_list_select_forward_at_001bf0		0x0	-	-	-
+0x001bf4	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x001bf8	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_013220	0x4	-	-	-
+0x001bfc	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
+0x001c00	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
+0x001c0c	0x8	code	field_ro_field_operations_windows	i.field_ro_detach_edge_target	0xc	0x380	-	-
+0x001c14	0x8	code	field_ro_call_context_4_5_windows	i.field_ro_call_at_0717c4	0x4	-	-	-
+0x001c1c	0x8	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x20	0x380	-	-
+0x001c24	0x1c	provider	join_festa_attraction_list_select_call_and_return_at_001c24_uint32		0x0	-	-	-
+0x001c40	0x10	code	field_ro_member_table_setup_windows	i.field_ro_set_indexed_actor_view_03c268	0x0	0x1ccc	-	-
+0x001c50	0x18	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_member_array_01cc48	0xc	-	-	-
+0x001c68	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_013b2c	0x4	-	-	-
+0x001c6c	0x4	code	joinfestaattractionlistselect_scalar	i.box_mov_01667c	0x0	-	-	-
+0x001c70	0x8	code	field_ro_static_values_windows	i.field_ro_local_value_address_at_092248	0x34	0x198,0x1cd0	-	-
+0x001c78	0xc	code	field_ro_model_service_calls_windows	i.field_ro_draw_scene_layers	0x44	0x1c8c	-	-
+0x001c84	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x390	-	-
+0x001c88	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_012430	0x0	-	-	-
+0x001c8c	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00ac2c	0x0	-	-	-
+0x001c90	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_013b2c	0x4	-	-	-
+0x001c94	0x4	code	joinfestaattractionlistselect_scalar	i.box_mov_01667c	0x0	-	-	-
+0x001c98	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x198	-	-
+0x001ca4	0x8	code	field_ro_model_service_calls_windows	i.field_ro_draw_scene_layers	0x48	0x1cb4	-	-
+0x001cac	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x390	-	-
+0x001cb0	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_012430	0x0	-	-	-
+0x001cb4	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_01c178	0x4	-	-	-
+0x001cb8	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_005224	0x0	-	-	-
+0x001cbc	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_linked_state_075ff0	0x34	-	-	-
+0x001cc4	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_002f50	0x0	-	-	-
+0x001cc8	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
+0x001ccc	0x8	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x7c	-	-	-
+0x001cd4	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
+0x001cdc	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x1d30	-	-
+0x001ce0	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_001c8c	0x8	-	-	-
+0x001ce4	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001458	0x0	-	-	-
+0x001ce8	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_006238	0x0	-	-	-
+0x001cec	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001a94	0x0	0x1d08	-	-
+0x001cf4	0x8	code	field_ro_nested_member_lookup_argument_windows	i.field_ro_follow_member_at_0176dc	0x0	-	-	-
+0x001cfc	0x8	code	field_ro_resource_controls_windows	i.field_ro_clear_resource_slots	0x34	-	-	-
+0x001d04	0x4	code	field_ro_group_lifetimes_windows	i.field_ro_reset_process_state	0x90	-	-	-
+0x001d08	0xc	code	field_ro_method_table_members_windows	i.field_ro_release_node_array_0369c0	0x58	0x1d24	-	-
+0x001d14	0xc	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x4	-	-	-
+0x001d20	0x4	code	field_ro_group_lifetimes_windows	i.field_ro_reset_process_state	0x8c	-	-	-
+0x001d24	0xc	code	field_ro_event_factories_windows	i.field_ro_create_event_188	0x1d4	0x188	-	-
+0x001d30	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x84	-	-	-
+0x001d34	0x10	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_collision_resources_037cac	0x0	0x1d88	-	-
+0x001d44	0x14	code	field_ro_method_table_members_windows	i.field_ro_release_heap_and_views_033d38	0x10	0x1d64	-	-
+0x001d58	0x8	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x8	-	-	-
+0x001d60	0x4	code	field_ro_group_lifetimes_windows	i.field_ro_reset_process_state	0x90	-	-	-
+0x001d64	0xc	code	field_ro_method_table_members_windows	i.field_ro_release_node_array_0369c0	0x58	0x1d80	-	-
+0x001d70	0xc	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x4	-	-	-
+0x001d7c	0x4	code	field_ro_group_lifetimes_windows	i.field_ro_reset_process_state	0x8c	-	-	-
+0x001d80	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x18	-	-	-
+0x001d88	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x88	-	-	-
+0x001d8c	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_0224fc	0x0	-	-	-
+0x001d90	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ca04	0x0	-	-	-
+0x001d94	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_013ea8	0x0	-	-	-
+0x001d98	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
+0x001d9c	0xc	code	field_ro_object_transitions_windows	i.field_ro_allocate_actor_resources	0x0	-	-	-
+0x001da8	0x4	code	field_ro_leaf_frames_windows	i.field_ro_leaf_frame_at_05890c	0x10	-	-	-
+0x001dac	0x4	code	zukan_gather_components_windows	i.zukan_gather_at_024de0_after_0_and_pass	0x4	-	-	-
+0x001db0	0x4	code	zukan_direct_requests_5_windows	i.zukan_direct_request_at_005498	0xc	-	-	-
+0x001db4	0x8	code	zukan_direct_requests_5_6_windows	i.zukan_direct_request_at_019ccc	0xc	0x198	-	-
+0x001dbc	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x1dd0	-	-
+0x001dc4	0x8	code	zukan_direct_requests_6_windows	i.zukan_direct_request_at_010c90	0x0	-	-	-
+0x001dcc	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x398	-	-
+0x001dd0	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00ac2c	0x0	-	-	-
+0x001dd4	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_013b2c	0x4	-	-	-
+0x001dd8	0x4	code	field_ro_direct_requests_arguments_windows	i.field_ro_direct_request_at_0108f8	0x4	-	-	-
+0x001ddc	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x198	-	-
+0x001de8	0x8	code	field_ro_member_operations_windows	i.field_ro_require_state_five	0x10	0x1df8	-	-
+0x001df0	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0120b8	0xc	0x3a0	-	-
+0x001df8	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_005224	0x0	-	-	-
+0x001dfc	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_013b2c	0x4	-	-	-
+0x001e00	0x8	code	zukan_direct_requests_5_windows	i.zukan_direct_request_at_005498	0xc	0x198	-	-
+0x001e08	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe0	0x1e20	-	-
+0x001e14	0x8	code	zukan_direct_requests_6_windows	i.zukan_direct_request_at_010c90	0x0	-	-	-
+0x001e1c	0x8	code	field_ro_scene_operations_windows	i.field_ro_initialize_resource_table	0x2c	0x3a8	-	-
+0x001e24	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_013b2c	0x4	-	-	-
+0x001e28	0x4	code	field_ro_direct_requests_6_windows	i.field_ro_direct_request_at_01f5a0	0x4	-	-	-
+0x001e2c	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x198	-	-
+0x001e38	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x1e48	-	-
+0x001e3c	0xc	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_017594	0x8	0x3b0	-	-
+0x001e48	0x8	code	field_ro_resource_lifecycle_windows	i.field_ro_initialize_effect_slots	0x34	-	-	-
+0x001e50	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_02fafc	0xc	0x198	-	-
+0x001e58	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe0	0x1e74	-	-
+0x001e64	0x4	code	zukan_direct_requests_4_5_6_windows	i.zukan_direct_request_at_007620	0x8	-	-	-
+0x001e68	0x8	code	zukan_direct_requests_6_windows	i.zukan_direct_request_at_010c90	0x0	-	-	-
+0x001e70	0x8	code	field_ro_member_table_setup_windows	i.field_ro_allocate_resource_array_01c970	0x64	0x3b8	-	-
+0x001e78	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_013b2c	0x4	-	-	-
+0x001e7c	0x4	code	joinfestaattractionlistselect_scalar	i.box_mov_026f90	0x0	-	-	-
+0x001e80	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xa8	0x198	-	-
+0x001e8c	0x8	code	field_ro_member_operations_windows	i.field_ro_require_state_five	0x10	0x1e9c	-	-
+0x001e94	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0120b8	0xc	0x3c0	-	-
+0x001e9c	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_013cc8	0x0	-	-	-
+0x001ea0	0xc	code	field_ro_call_context_4_windows	i.field_ro_call_at_008a74	0x4	0x3c8	-	-
+0x001eac	0xc	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0141b8	0x4	0x3c8	-	-
+0x001eb8	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_010778	0x4	-	-	-
+0x001ebc	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_023a1c	0x10	0x3c8	-	-
+0x001ec4	0xc	code	field_ro_call_context_4_windows	i.field_ro_call_at_05dd98	0x4	0x3c8	-	-
+0x001ed0	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_012060	0x4	-	-	-
+0x001ed4	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_023a1c	0x10	0x3c8	-	-
+0x001edc	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_01eaf0	0x4	-	-	-
+0x001ee0	0xc	code	field_ro_script_transitions_windows	i.field_ro_release_script_motion_tasks	0x6c	0x3c8	-	-
+0x001eec	0xa0	provider	join_festa_attraction_list_select_indirect_dispatch_at_001eec_uint32		0x0	-	-	-
+0x001f8c	0x2c	provider	join_festa_attraction_list_select_write_fields_return_at_001f8c		0x0	-	-	-
+0x001fb8	0x10	provider	join_festa_attraction_list_select_release_result_at_001fb8		0x0	-	-	-
+0x001fc8	0xc	code	field_ro_field_operations_windows	i.field_ro_enable_active_emitter	0x0	-	-	-
+0x001fd4	0x18	code	field_ro_method_table_members_windows	i.field_ro_release_heap_and_views_033d38	0xc	0x208c,0x1ff8	-	-
+0x001fec	0x8	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x8	-	-	-
+0x001ff4	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_022d88	0x0	-	-	-
+0x001ff8	0x10	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_three_owned_models_002d5c	0x4c	0x2014	-	-
+0x002008	0x8	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x8	-	-	-
+0x002010	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_022d84	0x0	-	-	-
+0x002014	0xc	code	field_ro_field_operations_windows	i.field_ro_stop_base_process	0x14	0x2030	-	-
+0x002020	0xc	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x4	-	-	-
+0x00202c	0x14	code	field_ro_method_table_members_windows	i.field_ro_release_two_node_members_07e8fc	0x34	0x204c	-	-
+0x002040	0x8	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x8	-	-	-
+0x002048	0x14	code	field_ro_method_table_members_windows	i.field_ro_release_member_views_0331dc	0x2c	0x2068	-	-
+0x00205c	0x8	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x8	-	-	-
+0x002064	0x4	code	field_ro_group_lifetimes_windows	i.field_ro_reset_process_state	0x90	-	-	-
+0x002068	0xc	code	field_ro_method_table_members_windows	i.field_ro_release_node_array_0369c0	0x58	0x2084	-	-
+0x002074	0xc	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x4	-	-	-
+0x002080	0x4	code	field_ro_group_lifetimes_windows	i.field_ro_reset_process_state	0x8c	-	-	-
+0x002084	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x18	-	-	-
+0x00208c	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x8c	-	-	-
+0x002090	0x4	code	joinfestaattractionlistselect_conditions	i.gts_condition_00902c_0_0	0x0	-	-	-
+0x002094	0x8	code	field_ro_call_context_arguments_windows	i.field_ro_call_at_03a51c	0x0	-	-	-
+0x00209c	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x4	-	-	-
+0x0020a4	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0089c0	0x10	-	-	-
+0x0020a8	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0089c0	0x10	-	-	-
+0x0020ac	0x8	code	field_ro_field_operations_windows	i.field_ro_get_indexed_relative_table	0x14	0x20e0	-	-
+0x0020b4	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x2104	-	-
+0x0020b8	0x8	code	field_ro_guard_exits_arguments_windows	i.field_ro_guard_at_01026c_return_to_0103e0	0x0	0x2128	-	-
+0x0020c0	0x8	code	zukan_direct_requests_6_windows	i.zukan_direct_request_at_01e5a8	0x8	0x198	-	-
+0x0020c8	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x2128	-	-
+0x0020d0	0x4	code	zukan_convert_components_windows	i.zukan_int_to_float_after_8	0x6c	-	-	-
+0x0020d4	0x4	code	field_ro_record_groups_4_5_8_9_windows	i.field_ro_load_words_at_01f800	0x0	-	-	-
+0x0020d8	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x34	0x19c8	-	-
+0x0020e0	0x8	code	field_ro_call_context_4_windows	i.field_ro_call_at_02f598	0x8	0x198	-	-
+0x0020e8	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe0	0x2128	-	-
+0x0020f4	0x4	code	zukan_convert_components_windows	i.zukan_int_to_float_after_8	0x6c	-	-	-
+0x0020f8	0x4	code	field_ro_record_groups_4_5_8_9_windows	i.field_ro_load_words_at_01f800	0x0	-	-	-
+0x0020fc	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x34	0xf28	-	-
+0x002104	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00c014	0xc	0x198	-	-
+0x00210c	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe0	0x2128	-	-
+0x002118	0x4	code	zukan_convert_components_windows	i.zukan_int_to_float_after_8	0x6c	-	-	-
+0x00211c	0x4	code	field_ro_record_groups_4_5_8_9_windows	i.field_ro_load_words_at_01f800	0x0	-	-	-
+0x002120	0xc	code	field_ro_call_transfers_windows	i.field_ro_test_parameter	0x18	0x1774	-	-
+0x00212c	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_actor_fields_035508	0x0	0x2140	-	-
+0x002134	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_actor_fields_035508	0x10	-	-	-
+0x00213c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_001eb4	0x4	-	-	-
+0x002140	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x90	-	-	-
+0x002144	0x4	provider	join_festa_attraction_list_select_forward_at_002144		0x0	-	-	-
+0x002148	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x00214c	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x0	-	-	-
+0x002150	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_005910	0x0	-	-	-
+0x002154	0xc	code	field_ro_object_transitions_windows	i.field_ro_set_effect_config	0x10	0x217c,0x21a8	-	-
+0x002160	0x8	code	field_ro_guard_exits_arguments_windows	i.field_ro_guard_at_0073a8_return_to_0074a4	0x0	0x219c	-	-
+0x002168	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004d20	0x0	0x21c4	-	-
+0x002170	0xc	code	field_ro_block_conditions_017490_windows	i.field_ro_guard_at_03e35c_exit_03e348	0x0	0x219c,0x2198	-	-
+0x00217c	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004d20	0x0	0x219c	-	-
+0x002184	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004dd0	0x0	0x2198	-	-
+0x00218c	0xc	code	field_ro_guard_exits_arguments_windows	i.field_ro_guard_at_01026c_return_to_0103e0	0x0	0x219c,0x21a0	-	-
+0x002198	0x8	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0019cc	0x0	-	-	-
+0x0021a0	0x8	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001124	0x0	-	-	-
+0x0021a8	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004d20	0x0	0x219c	-	-
+0x0021b0	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004dd0	0x0	0x21c4	-	-
+0x0021b8	0xc	code	field_ro_guard_exits_arguments_windows	i.field_ro_guard_at_01026c_return_to_0103e0	0x0	0x219c,0x21a0	-	-
+0x0021c4	0x8	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_00120c	0x0	-	-	-
+0x0021cc	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
+0x0021d0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_013ea8	0x0	-	-	-
+0x0021d4	0xc	code	field_ro_object_transitions_windows	i.field_ro_is_member_ready	0x8	0x21ec	-	-
+0x0021e0	0x8	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0x14	0x1eec	-	-
+0x0021e8	0x4	code	field_ro_conditional_updates_005cb8_windows	i.field_ro_conditional_update_at_0292c4	0x4	-	-	-
+0x0021ec	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x10	-	-	-
+0x0021f4	0x20	provider	join_festa_attraction_list_select_call_and_return_at_0021f4_uint32		0x0	-	-	-
+0x002214	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
+0x00221c	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0xc	-	-	-
+0x002220	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_023a1c	0x10	0x3d8	-	-
+0x002228	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x8c	-	-	-
+0x00222c	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01b430	0x0	-	-	-
+0x002230	0x4	code	field_ro_continuation_inputs_03da8c_windows	i.field_ro_pass_inputs_at_03dcdc	0x0	-	-	-
+0x002234	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f2f4	0x10	0x3e0	-	-
+0x00223c	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_010778	0x4	-	-	-
+0x002240	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_023a30	0x10	0x3d8	-	-
+0x002248	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x8c	-	-	-
+0x00224c	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01b430	0x0	-	-	-
+0x002250	0x4	code	field_ro_delayed_inputs_0048fc_windows	i.field_ro_delayed_operand_at_059300	0x0	-	-	-
+0x002254	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f2f4	0x10	0x3e0	-	-
+0x00225c	0x4	code	field_ro_live_member_queries_4_windows	i.field_ro_read_members_at_03fb00	0x0	-	-	-
+0x002260	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00264c	0x4	-	-	-
+0x002264	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00dfe4	0x0	-	-	-
+0x002268	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
+0x00226c	0xc	code	zukan_frame_exits_windows	i.zukan_preserve_2_in_2_words_then_forward	0x0	-	-	-
+0x002278	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_003414	0x0	-	-	-
+0x00227c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x10	-	-	-
+0x002280	0x4	code	field_ro_member_computations_6_7_windows	i.field_ro_compute_members_at_03d7a0	0x4	-	-	-
+0x002284	0x4	code	zukan_local_records_5_6_windows	i.zukan_local_record_at_01dc38	0x4	-	-	-
+0x002288	0x4	code	field_ro_record_groups_5_6_7_11_windows	i.field_ro_store_words_at_00f380	0x0	-	-	-
+0x00228c	0x4	code	zukan_direct_requests_11_windows	i.zukan_direct_request_at_00b868	0x0	-	-	-
+0x002290	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_010778	0x4	-	-	-
+0x002294	0x4	code	joinfestaattractionlistselect_scalar	i.sequenceplayer_mov_00b828	0x0	-	-	-
+0x002298	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_023a08	0x10	0x3e8	-	-
+0x0022a0	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0061cc	0xc	0x3f0	-	-
+0x0022a8	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0024e4	0x0	-	-	-
+0x0022ac	0x4	code	zukan_local_records_6_windows	i.zukan_local_record_at_01c918	0x0	-	-	-
+0x0022b0	0x4	code	zukan_local_records_4_5_6_7_8_9_10_11_windows	i.zukan_local_record_at_014cb0	0x8	-	-	-
+0x0022b4	0x4	code	joinfestaattractionlistselect_groups	i.box_group_021cf4_0	0x0	-	-	-
+0x0022b8	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01b430	0x0	-	-	-
+0x0022bc	0x4	code	zukan_live_member_updates_windows	i.zukan_member_read_at_00ead8	0x0	-	-	-
+0x0022c0	0x4	code	field_ro_animation_case_windows	i.field_ro_animation_case_060918	0xb0	-	-	-
+0x0022c4	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
+0x0022c8	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0x40	0x3e8	-	-
+0x0022d0	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0061cc	0xc	0x3f0	-	-
+0x0022d8	0x4	code	zukan_local_records_6_windows	i.zukan_local_record_at_01c918	0x0	-	-	-
+0x0022dc	0x4	code	zukan_local_records_4_5_6_7_8_9_10_11_windows	i.zukan_local_record_at_014cb0	0x8	-	-	-
+0x0022e0	0x4	code	joinfestaattractionlistselect_groups	i.box_group_021cf4_0	0x0	-	-	-
+0x0022e4	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01b430	0x0	-	-	-
+0x0022e8	0x4	code	zukan_live_member_updates_windows	i.zukan_member_read_at_00ead8	0x0	-	-	-
+0x0022ec	0x4	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0xb0	-	-	-
+0x0022f0	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0xc	-	-	-
+0x0022f4	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0x40	0x3e8	-	-
+0x0022fc	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x10	-	-	-
+0x002300	0x4	code	zukan_local_records_5_6_windows	i.zukan_local_record_at_01dc38	0x4	-	-	-
+0x002304	0x4	code	field_ro_record_groups_5_6_7_11_windows	i.field_ro_store_words_at_00f380	0x0	-	-	-
+0x002308	0x4	code	zukan_direct_requests_11_windows	i.zukan_direct_request_at_00b868	0x0	-	-	-
+0x00230c	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_010778	0x4	-	-	-
+0x002310	0x4	code	field_ro_direct_requests_5_windows	i.field_ro_direct_request_at_050320	0x4	-	-	-
+0x002314	0xc	code	field_ro_adjacent_words_0034a0_windows	i.field_ro_adjacent_words_at_0158e0	0x10	0x3e8	-	-
+0x002320	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_001028	0x28	-	-	-
+0x002324	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
+0x00232c	0x4	code	field_ro_leaf_frames_windows	i.field_ro_leaf_frame_at_05890c	0x10	-	-	-
+0x002330	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00e008	0x0	-	-	-
+0x002334	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_00cd40	0x0	-	-	-
+0x002338	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_023d54	0x8	-	-	-
+0x00233c	0x8	code	zukan_direct_requests_5_6_windows	i.zukan_direct_request_at_019ccc	0xc	0x198	-	-
+0x002344	0xc	code	field_ro_model_service_calls_windows	i.field_ro_draw_scene_layers	0x28	0x1c40	-	-
+0x002350	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00e7cc	0x0	-	-	-
+0x002354	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_013b2c	0x4	-	-	-
+0x002358	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_005430	0x8	0x198	-	-
+0x002360	0x8	code	field_ro_field_operations_windows	i.field_ro_detach_member_node	0x14	0x1f8c	-	-
+0x002368	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0061c8	0x0	-	-	-
+0x00236c	0xc	code	zukan_direct_requests_5_windows	i.zukan_direct_request_at_016768	0x4	0x198	-	-
+0x002378	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	0x238c	-	-
+0x002380	0x4	code	field_ro_member_computations_4_windows	i.field_ro_compute_members_at_02bc68	0x0	-	-	-
+0x002384	0x4	code	zukan_record_groups_4_5_7_8_windows	i.zukan_load_words_at_001870	0x0	-	-	-
+0x002388	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x26ac	-	-
+0x00238c	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0061e0	0x0	-	-	-
+0x002390	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_0733c0	0x0	-	-	-
+0x002394	0x10	code	field_ro_model_service_calls_windows	i.field_ro_get_zone_resource	0x44	0x3f8	-	-
+0x0023a4	0x10	provider	join_festa_attraction_list_select_set_word_bc_and_word_c0		0x0	-	-	-
+0x0023b4	0x4	provider	join_festa_attraction_list_select_forward_at_0023b4		0x0	-	-	-
+0x0023b8	0x34	provider	join_festa_attraction_list_select_call_and_return_at_0023b8_uint32		0x0	-	-	-
+0x0023ec	0x1c	provider	join_festa_attraction_list_select_call_and_return_value_at_0023ec		0x0	-	-	-
+0x002408	0x1c	provider	join_festa_attraction_list_select_call_and_return_value_at_002408		0x0	-	-	-
+0x002424	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
+0x002430	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00ee44	0x8	-	-	-
+0x002434	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00b880	0x0	0x246c	-	-
+0x00243c	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x1c	0x418	-	-
+0x002444	0x4	code	zukan_calculation_flags_windows	i.zukan_test_copy_at_00be50	0x0	-	-	-
+0x002448	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe4	0x245c	-	-
+0x002450	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_002618	0x8	0x358	-	-
+0x002458	0x8	code	field_ro_method_table_members_windows	i.field_ro_release_two_node_members_07e8fc	0x50	-	-	-
+0x002460	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00ee44	0x8	-	-	-
+0x002464	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_0013c0	0x0	0x243c	-	-
+0x00246c	0x8	code	field_ro_member_computations_4_6_windows	i.field_ro_compute_members_at_0133bc	0xc	-	-	-
+0x002474	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00b880	0x0	0x24ac	-	-
+0x00247c	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x1c	0x418	-	-
+0x002484	0x4	code	zukan_calculation_flags_windows	i.zukan_test_copy_at_00be50	0x0	-	-	-
+0x002488	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe4	0x249c	-	-
+0x002490	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_01835c	0x4	0x358	-	-
+0x002498	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_018380	0x0	-	-	-
+0x00249c	0x8	code	field_ro_member_computations_4_6_windows	i.field_ro_compute_members_at_0133bc	0xc	-	-	-
+0x0024a4	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_0013c0	0x0	0x247c	-	-
+0x0024ac	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
+0x0024b0	0x28	provider	join_festa_attraction_list_select_call_and_return_at_0024b0_uint32		0x0	-	-	-
+0x0024d8	0x28	provider	join_festa_attraction_list_select_call_sequence_at_0024d8_uint32		0x0	-	-	-
+0x002500	0xc	code	field_ro_actor_helpers_windows	i.field_ro_update_resource_02ac58	0x0	0x420	-	-
+0x00250c	0x8	code	field_ro_object_transitions_windows	i.field_ro_disable_model_edges	0x50	-	-	-
+0x002514	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
+0x002518	0x54	provider	join_festa_attraction_list_select_call_sequence_at_002518_uint32		0x0	-	-	-
+0x00256c	0x2c	provider	join_festa_attraction_list_select_write_fields_return_at_00256c		0x0	-	-	-
+0x002598	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
+0x0025a0	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x2624	-	-
+0x0025a4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00fda8	0x0	-	-	-
+0x0025a8	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_006238	0x0	-	-	-
+0x0025ac	0x8	code	field_ro_conditional_updates_00272c_windows	i.field_ro_conditional_update_at_006e80	0x0	-	-	-
+0x0025b4	0x4	code	zukan_predicated_calls_windows	i.zukan_call_if_ne_at_00494c	0x8	0x2424	-	-
+0x0025b8	0x4	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00cf60	0x4	-	-	-
+0x0025bc	0x18	code	field_ro_child_links_windows	i.field_ro_release_pair_025f24	0x2c	0x25d8	-	-
+0x0025d4	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0062a0	0x0	-	-	-
+0x0025d8	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_021a70	0x4	-	-	-
+0x0025dc	0x14	code	field_ro_actor_helpers_windows	i.field_ro_clear_owned_children	0x38	0x25f4	-	-
+0x0025f0	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0062b4	0x0	-	-	-
+0x0025f4	0x4	code	zukan_direct_requests_4_7_windows	i.zukan_direct_request_at_00260c	0x4	-	-	-
+0x0025f8	0x14	code	field_ro_actor_helpers_windows	i.field_ro_clear_owned_children	0x38	0x2610	-	-
+0x00260c	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_022dcc	0x0	-	-	-
+0x002610	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0207b0	0x10	0x408	-	-
+0x002618	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x20	-	-	-
+0x00261c	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_005f1c	0xc	0x188	-	-
+0x002624	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x94	-	-	-
+0x002628	0x10	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_077db4	0x0	0x26a8	-	-
+0x002638	0x8	code	field_ro_method_table_members_windows	i.field_ro_release_heap_and_views_033d38	0x14	-	-	-
+0x002640	0x4	code	zukan_predicated_calls_windows	i.zukan_call_if_ne_at_00494c	0x8	0x2424	-	-
+0x002644	0x4	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00cf60	0x4	-	-	-
+0x002648	0x18	code	field_ro_child_links_windows	i.field_ro_release_pair_025f24	0x2c	0x2664	-	-
+0x002660	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0062a0	0x0	-	-	-
+0x002664	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_021a70	0x4	-	-	-
+0x002668	0x14	code	field_ro_actor_helpers_windows	i.field_ro_clear_owned_children	0x38	0x2680	-	-
+0x00267c	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0062b4	0x0	-	-	-
+0x002680	0x4	code	zukan_direct_requests_4_7_windows	i.zukan_direct_request_at_00260c	0x4	-	-	-
+0x002684	0x14	code	field_ro_actor_helpers_windows	i.field_ro_clear_owned_children	0x38	0x269c	-	-
+0x002698	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_022dcc	0x0	-	-	-
+0x00269c	0xc	code	field_ro_event_factories_windows	i.field_ro_create_event_188	0x1d4	0x408	-	-
+0x0026a8	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x98	-	-	-
+0x0026ac	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_actor_fields_035508	0x0	0x26c0	-	-
+0x0026b4	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_actor_fields_035508	0x10	-	-	-
+0x0026bc	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_001eb4	0x4	-	-	-
+0x0026c0	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x9c	-	-	-
+0x0026c4	0x4	provider	join_festa_attraction_list_select_forward_at_0026c4		0x0	-	-	-
+0x0026c8	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x0026cc	0x8	provider	join_festa_attraction_list_select_return_0_at_001b54		0x0	-	-	-
+0x0026d4	0x4	provider	join_festa_attraction_list_select_forward_at_0026d4		0x0	-	-	-
+0x0026d8	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x0026dc	0x4	provider	join_festa_attraction_list_select_forward_at_0026dc		0x0	-	-	-
+0x0026e0	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x0026e4	0x4	provider	join_festa_attraction_list_select_forward_at_0026e4		0x0	-	-	-
+0x0026e8	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x0026ec	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x0026f0	0x10	provider	join_festa_attraction_list_select_release_result_at_0026f0		0x0	-	-	-
+0x002700	0x4	provider	join_festa_attraction_list_select_forward_at_002700		0x0	-	-	-
+0x002704	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x002708	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x00270c	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x002710	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x002714	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x002718	0x8	provider	join_festa_attraction_list_select_return_1_at_001b4c		0x0	-	-	-
+0x002720	0x8	provider	join_festa_attraction_list_select_return_1_at_001b4c		0x0	-	-	-
+0x002728	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x00272c	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x002730	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x002734	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x002738	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x00273c	0x8	provider	join_festa_attraction_list_select_return_1_at_001b4c		0x0	-	-	-
+0x002744	0x8	provider	join_festa_attraction_list_select_return_1_at_001b4c		0x0	-	-	-
+0x00274c	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x002750	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x002754	0x4	provider	join_festa_attraction_list_select_empty_callback_at_000448		0x0	-	-	-
+0x002758	0x8	provider	join_festa_attraction_list_select_return_0_at_001b54		0x0	-	-	-
+0x002760	0x4	code	zukan_convert_components_windows	i.zukan_float_to_int_direct_5	0x0	-	-	-
+0x002764	0x4	code	field_ro_member_computations_4_5_7_windows	i.field_ro_compute_members_at_083644	0x4	-	-	-
+0x002768	0x4	code	zukan_intermediate_values_windows	i.zukan_intermediate_at_0078c8	0x0	-	-	-
+0x00276c	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027058	0x0	-	-	-
+0x002770	0x4	code	field_ro_actor_setup_windows	i.field_ro_actor_setup_03a0d0	0xe0	-	-	-
+0x002774	0x4	code	field_ro_position_transfer_windows	i.field_ro_position_transfer	0x4	-	-	-
+0x002778	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_01047c	0x0	-	-	-
+0x00277c	0x8	code	zukan_convert_components_windows	i.zukan_float_to_int_direct_5	0x34	-	-	-
+0x002784	0x8	provider	join_festa_attraction_list_select_return_0_at_001b54		0x0	-	-	-
+0x00278c	0x8	provider	join_festa_attraction_list_select_return_1_at_001b4c		0x0	-	-	-
+0x002794	0x8	provider	join_festa_attraction_list_select_return_1_at_001b4c		0x0	-	-	-
+0x00279c	0x8	provider	join_festa_attraction_list_select_return_0_at_001b54		0x0	-	-	-
+0x0027a4	0x8	provider	join_festa_attraction_list_select_return_0_at_001b54		0x0	-	-	-
+0x0027ac	0x8	provider	join_festa_attraction_list_select_return_0_at_001b54		0x0	-	-	-
+0x0027b4	0x8	provider	join_festa_attraction_list_select_return_0_at_001b54		0x0	-	-	-
+0x0027bc	0x8	provider	join_festa_attraction_list_select_return_1_at_001b4c		0x0	-	-	-
+0x0027c4	0x8	provider	join_festa_attraction_list_select_return_0_at_001b54		0x0	-	-	-
+0x0027cc	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
+0x0027d0	0x4	code	field_ro_member_computations_4_6_7_windows	i.field_ro_compute_members_at_017a34	0x4	-	-	-
+0x0027d4	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x218	-	-
+0x0027d8	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_0232e4	0xc	-	-	-
+0x0027dc	0x4	code	zukan_call_frames_0_windows	i.zukan_preserve_return_at_013758	0x0	-	-	-
+0x0027e0	0x8	code	field_ro_model_service_calls_windows	i.field_ro_update_selected_model	0x8c	-	-	-
+0x0027e8	0x8	code	field_ro_call_context_arguments_windows	i.field_ro_call_at_07e3dc	0x8	0x258	-	-
+0x0027f0	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
+0x0027f4	0x4	code	field_ro_member_computations_4_6_7_windows	i.field_ro_compute_members_at_017a34	0x4	-	-	-
+0x0027f8	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x218	-	-
+0x0027fc	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_0232e4	0xc	-	-	-
+0x002800	0x4	code	zukan_call_frames_0_windows	i.zukan_preserve_return_at_013758	0x0	-	-	-
+0x002804	0x8	code	field_ro_model_service_calls_windows	i.field_ro_update_selected_model	0x8c	-	-	-
+0x00280c	0x8	code	field_ro_call_context_arguments_windows	i.field_ro_call_at_07e3dc	0x8	0x258	-	-
+0x002814	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
+0x002818	0x4	code	field_ro_member_computations_4_6_7_windows	i.field_ro_compute_members_at_017a34	0x4	-	-	-
+0x00281c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x218	-	-
+0x002820	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_0232e4	0xc	-	-	-
+0x002824	0x4	code	zukan_call_frames_0_windows	i.zukan_preserve_return_at_013758	0x0	-	-	-
+0x002828	0x8	code	field_ro_model_service_calls_windows	i.field_ro_update_selected_model	0x8c	-	-	-
+0x002830	0x8	code	field_ro_call_context_arguments_windows	i.field_ro_call_at_07e3dc	0x8	0x258	-	-
+0x002838	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_forward_at_00d94c	0x0	-	-	-
+0x00283c	0x4	code	field_ro_member_computations_4_6_7_windows	i.field_ro_compute_members_at_017a34	0x4	-	-	-
+0x002840	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_01475c	0x10	-	-	-
+0x002844	0x4	code	joinfestaattractionlistselect_scalar	i.nbr_ldr_007910	0x0	-	-	-
+0x002848	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0012c0	0x0	-	-	-
+0x00284c	0x4	code	field_ro_script_transitions_windows	i.field_ro_set_script_position	0x18	-	-	-
+0x002850	0x8	code	zukan_comparison_paths_5_001560_windows	i.zukan_compare_at_003758	0x0	0x28a4	-	-
+0x002858	0x4	code	joinfestaattractionlistselect_scalar	i.kisekae_ldr_006460	0x0	-	-	-
+0x00285c	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0042d8	0xc	0x1d8	-	-
+0x002864	0xc	code	field_ro_resource_initialization_windows	i.field_ro_advance_effect_0185dc	0x98	0x1e0	-	-
+0x002870	0x8	code	field_ro_scalar_stack_records_8_windows	i.field_ro_prepare_stack_record_at_026bfc	0x0	-	-	-
+0x002878	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x318	-	-
+0x00287c	0x4	code	joinfestaattractionlistselect_guards	i.bag_guard_013958_0	0x0	-	-	-
+0x002880	0x4	code	field_ro_delayed_inputs_0048fc_windows	i.field_ro_delayed_operand_at_059300	0x0	-	-	-
+0x002884	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006d00	0xc	0x320	-	-
+0x00288c	0x4	code	joinfestaattractionlistselect_scalar	i.kawaigari_ldr_01c6fc	0x0	-	-	-
+0x002890	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01b430	0x0	-	-	-
+0x002894	0x8	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_0168b0	0x8	-	-	-
+0x00289c	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0x40	0x328	-	-
+0x0028a4	0x8	code	field_ro_call_frames_5_windows	i.field_ro_preserve_return_at_00cefc	0x24	-	-	-
+0x0028ac	0x14	provider	join_festa_attraction_list_select_indirect_dispatch_value_at_0028ac		0x0	-	-	-
+0x0028c0	0x8	code	field_ro_method_table_members_windows	i.field_ro_destroy_animation_node_0067c8	0x0	0x291c	-	-
+0x0028c8	0x4	code	field_ro_member_computations_4_6_7_windows	i.field_ro_compute_members_at_017a34	0x4	-	-	-
+0x0028cc	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
+0x0028d0	0x4	code	joinfestaattractionlistselect_scalar	i.resort_add_006a68	0x0	-	-	-
+0x0028d4	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_destroy_model_slot_02d9f8	0x14	-	-	-
+0x0028dc	0x4	code	field_ro_live_field_stores_4_windows	i.field_ro_write_live_fields_at_0310e4	0x4	-	-	-
+0x0028e0	0x8	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0x10	0x2908,0x358	-	-
+0x0028e8	0x10	code	field_ro_object_transitions_windows	i.field_ro_release_view_heap	0x4c	0x2908	-	-
+0x0028f8	0x8	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x8	-	-	-
+0x002900	0x8	code	field_ro_object_transitions_windows	i.field_ro_release_view_heap	0x64	-	-	-
+0x002908	0xc	code	field_ro_member_table_setup_windows	i.field_ro_destroy_nested_view_03d320	0x44	0x23b4	-	-
+0x002914	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_005f1c	0xc	0x188	-	-
+0x00291c	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0xa0	-	-	-
+0x002920	0x8	code	field_ro_method_table_members_windows	i.field_ro_destroy_animation_node_0067c8	0x0	0x2974	-	-
+0x002928	0x4	code	field_ro_member_computations_4_6_7_windows	i.field_ro_compute_members_at_017a34	0x4	-	-	-
+0x00292c	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
+0x002930	0x4	code	joinfestaattractionlistselect_scalar	i.resort_add_006a68	0x0	-	-	-
+0x002934	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_destroy_model_slot_02d9f8	0x14	-	-	-
+0x00293c	0x4	code	field_ro_live_field_stores_4_windows	i.field_ro_write_live_fields_at_0310e4	0x4	-	-	-
+0x002940	0x8	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0x10	0x2968,0x358	-	-
+0x002948	0x10	code	field_ro_object_transitions_windows	i.field_ro_release_view_heap	0x4c	0x2968	-	-
+0x002958	0x8	code	zukan_virtual_dispatch_arguments_windows	i.zukan_invoke_method_at_00a8bc	0x8	-	-	-
+0x002960	0x8	code	field_ro_object_transitions_windows	i.field_ro_release_view_heap	0x64	-	-	-
+0x002968	0xc	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x30	0x23b4	-	-
+0x002974	0x4	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0xa4	-	-	-
+0x002978	0x2c0	provider	join_festa_attraction_list_select_initialize_scenegraph_at_002978		0x0	-	-	-
+0x002c38	0x2c0	provider	join_festa_attraction_list_select_initialize_scenegraph_at_002c38		0x0	-	-	-
+0x002ef8	0x2c0	provider	join_festa_attraction_list_select_initialize_scenegraph_at_002ef8		0x0	-	-	-
+0x0031b8	0x2c0	provider	join_festa_attraction_list_select_initialize_scenegraph_at_0031b8		0x0	-	-	-
+0x003478	0x2c0	provider	join_festa_attraction_list_select_initialize_scenegraph_at_003478		0x0	-	-	-
+0x003738	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3964	-	-
+0x00373c	0x4	code	zukan_pool_components_windows	i.zukan_pool_components_at_0013cc	0x0	0x395c	-	-
+0x003740	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x0	-	-	-
+0x003748	0x4	code	zukan_convert_components_windows	i.zukan_scale_by_int_2	0x20	-	-	-
+0x00374c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3968	-	-
+0x003750	0x4	code	zukan_pool_saved_4_windows	i.zukan_pool_saved_4_at_005400	0x0	0x3960	-	-
+0x003754	0x1c	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0xc	0x37f4,0x3968,0x430,0x37f4	-	-
+0x003770	0x20	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x8	0x396c,0x37cc,0x396c,0x430,0x37cc	-	-
+0x003790	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x3970	-	-
+0x003794	0x4	code	zukan_node_names_windows	i.zukan_animation_resource_node_name	0x0	0x3974	-	-
+0x003798	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027058	0x0	-	-	-
+0x00379c	0x4	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
+0x0037a0	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001f38	0x4	0x3960	-	-
+0x0037a4	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027064	0x0	-	-	-
+0x0037a8	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x0037ac	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_02706c	0x0	-	-	-
+0x0037b0	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027070	0x0	-	-	-
+0x0037b4	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x0037b8	0x4	code	zukan_cursor_updates_windows	i.zukan_advance_cursor_at_027078	0x0	-	-	-
+0x0037bc	0x8	code	field_ro_block_conditions_050acc_windows	i.field_ro_guard_at_0762dc_exit_0762c4	0x0	0x379c	-	-
+0x0037c4	0x8	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x18	0x396c,0x438	-	-
+0x0037cc	0x8	code	field_ro_script_wait_commands_windows	i.field_ro_create_form_event_014834	0x60	0x3970	-	-
+0x0037d4	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f2f4	0xc	-	-	-
+0x0037d8	0x8	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x10	0x440	-	-
+0x0037e0	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3984	-	-
+0x0037e4	0x4	code	zukan_record_groups_4_5_7_8_windows	i.zukan_load_words_at_0270a4	0x0	-	-	-
+0x0037e8	0x4	code	zukan_convert_components_windows	i.zukan_float_to_unsigned_direct_2	0x14	-	-	-
+0x0037ec	0x8	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x18	0x3968,0x438	-	-
+0x0037f4	0x1c	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x8	0x3988,0x38a0,0x3988,0x430	-	-
+0x003810	0xc	code	field_ro_script_transition_models_windows	i.field_ro_apply_model_transition_a	0x70	0x38a0,0x398c	-	-
+0x00381c	0x18	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0xc	0x3878,0x398c,0x430	-	-
+0x003834	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe4	0x3878	-	-
+0x00383c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x3990	-	-
+0x003840	0x4	code	zukan_node_names_windows	i.zukan_animation_resource_node_name	0x0	0x3994	-	-
+0x003844	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027058	0x0	-	-	-
+0x003848	0x4	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
+0x00384c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001f38	0x4	0x3960	-	-
+0x003850	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027064	0x0	-	-	-
+0x003854	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x003858	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_02706c	0x0	-	-	-
+0x00385c	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027070	0x0	-	-	-
+0x003860	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x003864	0x4	code	zukan_cursor_updates_windows	i.zukan_advance_cursor_at_027078	0x0	-	-	-
+0x003868	0x8	code	field_ro_block_conditions_050acc_windows	i.field_ro_guard_at_0762dc_exit_0762c4	0x0	0x3848	-	-
+0x003870	0x8	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x18	0x398c,0x438	-	-
+0x003878	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3990	-	-
+0x00387c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x3984	-	-
+0x003880	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f2f4	0xc	-	-	-
+0x003884	0x8	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x10	0x440	-	-
+0x00388c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x39b0	-	-
+0x003890	0x4	code	zukan_record_groups_4_5_7_8_windows	i.zukan_load_words_at_0270a4	0x0	-	-	-
+0x003894	0x4	code	zukan_convert_components_windows	i.zukan_float_to_unsigned_direct_2	0x14	-	-	-
+0x003898	0x8	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x18	0x3988,0x438	-	-
+0x0038a0	0x1c	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x8	0x39b4,0x3954,0x39b4,0x430	-	-
+0x0038bc	0xc	code	field_ro_script_transition_models_windows	i.field_ro_apply_model_transition_a	0x70	0x3954,0x39b8	-	-
+0x0038c8	0x18	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0xc	0x3924,0x39b8,0x430	-	-
+0x0038e0	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe4	0x3924	-	-
+0x0038e8	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x39bc	-	-
+0x0038ec	0x4	code	zukan_node_names_windows	i.zukan_animation_resource_node_name	0x0	0x39c0	-	-
+0x0038f0	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027058	0x0	-	-	-
+0x0038f4	0x4	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
+0x0038f8	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001f38	0x4	0x3960	-	-
+0x0038fc	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027064	0x0	-	-	-
+0x003900	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x003904	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_02706c	0x0	-	-	-
+0x003908	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027070	0x0	-	-	-
+0x00390c	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x003910	0x4	code	zukan_cursor_updates_windows	i.zukan_advance_cursor_at_027078	0x0	-	-	-
+0x003914	0x8	code	field_ro_block_conditions_050acc_windows	i.field_ro_guard_at_0762dc_exit_0762c4	0x0	0x38f4	-	-
+0x00391c	0x8	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x18	0x39b8,0x438	-	-
+0x003924	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x39bc	-	-
+0x003928	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x39b0	-	-
+0x00392c	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f2f4	0xc	-	-	-
+0x003930	0x8	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x10	0x440	-	-
+0x003938	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x39f4	-	-
+0x00393c	0x4	code	zukan_record_groups_4_5_7_8_windows	i.zukan_load_words_at_0270a4	0x0	-	-	-
+0x003940	0x4	code	zukan_convert_components_windows	i.zukan_float_to_unsigned_direct_2	0x14	-	-	-
+0x003944	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x14	-	-	-
+0x003948	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x39b4	-	-
+0x00394c	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x34	0x438	-	-
+0x003954	0x8	code	field_ro_field_parameter_copies_windows	i.field_ro_visit_view_child	0x30	-	-	-
+0x00395c	0x9c	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0xa8	-	-	-
+0x0039f8	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3c24	-	-
+0x0039fc	0x4	code	zukan_pool_components_windows	i.zukan_pool_components_at_0013cc	0x0	0x3c1c	-	-
+0x003a00	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x0	-	-	-
+0x003a08	0x4	code	zukan_convert_components_windows	i.zukan_scale_by_int_2	0x20	-	-	-
+0x003a0c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3c28	-	-
+0x003a10	0x4	code	zukan_pool_saved_4_windows	i.zukan_pool_saved_4_at_005400	0x0	0x3c20	-	-
+0x003a14	0x1c	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0xc	0x3ab4,0x3c28,0x430,0x3ab4	-	-
+0x003a30	0x20	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x8	0x3c2c,0x3a8c,0x3c2c,0x430,0x3a8c	-	-
+0x003a50	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x3c30	-	-
+0x003a54	0x4	code	zukan_node_names_windows	i.zukan_animation_resource_node_name	0x0	0x3c34	-	-
+0x003a58	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027058	0x0	-	-	-
+0x003a5c	0x4	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
+0x003a60	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001f38	0x4	0x3c20	-	-
+0x003a64	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027064	0x0	-	-	-
+0x003a68	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x003a6c	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_02706c	0x0	-	-	-
+0x003a70	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027070	0x0	-	-	-
+0x003a74	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x003a78	0x4	code	zukan_cursor_updates_windows	i.zukan_advance_cursor_at_027078	0x0	-	-	-
+0x003a7c	0x8	code	field_ro_block_conditions_050acc_windows	i.field_ro_guard_at_0762dc_exit_0762c4	0x0	0x3a5c	-	-
+0x003a84	0x8	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x18	0x3c2c,0x438	-	-
+0x003a8c	0x8	code	field_ro_script_wait_commands_windows	i.field_ro_create_form_event_014834	0x60	0x3c30	-	-
+0x003a94	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f2f4	0xc	-	-	-
+0x003a98	0x8	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x10	0x440	-	-
+0x003aa0	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3c44	-	-
+0x003aa4	0x4	code	zukan_record_groups_4_5_7_8_windows	i.zukan_load_words_at_0270a4	0x0	-	-	-
+0x003aa8	0x4	code	zukan_convert_components_windows	i.zukan_float_to_unsigned_direct_2	0x14	-	-	-
+0x003aac	0x8	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x18	0x3c28,0x438	-	-
+0x003ab4	0x1c	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x8	0x3c48,0x3b60,0x3c48,0x430	-	-
+0x003ad0	0xc	code	field_ro_script_transition_models_windows	i.field_ro_apply_model_transition_a	0x70	0x3b60,0x3c4c	-	-
+0x003adc	0x18	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0xc	0x3b38,0x3c4c,0x430	-	-
+0x003af4	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe4	0x3b38	-	-
+0x003afc	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x3c50	-	-
+0x003b00	0x4	code	zukan_node_names_windows	i.zukan_animation_resource_node_name	0x0	0x3c54	-	-
+0x003b04	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027058	0x0	-	-	-
+0x003b08	0x4	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
+0x003b0c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001f38	0x4	0x3c20	-	-
+0x003b10	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027064	0x0	-	-	-
+0x003b14	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x003b18	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_02706c	0x0	-	-	-
+0x003b1c	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027070	0x0	-	-	-
+0x003b20	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x003b24	0x4	code	zukan_cursor_updates_windows	i.zukan_advance_cursor_at_027078	0x0	-	-	-
+0x003b28	0x8	code	field_ro_block_conditions_050acc_windows	i.field_ro_guard_at_0762dc_exit_0762c4	0x0	0x3b08	-	-
+0x003b30	0x8	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x18	0x3c4c,0x438	-	-
+0x003b38	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3c50	-	-
+0x003b3c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x3c44	-	-
+0x003b40	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f2f4	0xc	-	-	-
+0x003b44	0x8	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x10	0x440	-	-
+0x003b4c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3c70	-	-
+0x003b50	0x4	code	zukan_record_groups_4_5_7_8_windows	i.zukan_load_words_at_0270a4	0x0	-	-	-
+0x003b54	0x4	code	zukan_convert_components_windows	i.zukan_float_to_unsigned_direct_2	0x14	-	-	-
+0x003b58	0x8	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x18	0x3c48,0x438	-	-
+0x003b60	0x1c	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x8	0x3c74,0x3c14,0x3c74,0x430	-	-
+0x003b7c	0xc	code	field_ro_script_transition_models_windows	i.field_ro_apply_model_transition_a	0x70	0x3c14,0x3c78	-	-
+0x003b88	0x18	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0xc	0x3be4,0x3c78,0x430	-	-
+0x003ba0	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe4	0x3be4	-	-
+0x003ba8	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x3c7c	-	-
+0x003bac	0x4	code	zukan_node_names_windows	i.zukan_animation_resource_node_name	0x0	0x3c80	-	-
+0x003bb0	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027058	0x0	-	-	-
+0x003bb4	0x4	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
+0x003bb8	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001f38	0x4	0x3c20	-	-
+0x003bbc	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027064	0x0	-	-	-
+0x003bc0	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x003bc4	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_02706c	0x0	-	-	-
+0x003bc8	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_027070	0x0	-	-	-
+0x003bcc	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_027068	0x0	-	-	-
+0x003bd0	0x4	code	zukan_cursor_updates_windows	i.zukan_advance_cursor_at_027078	0x0	-	-	-
+0x003bd4	0x8	code	field_ro_block_conditions_050acc_windows	i.field_ro_guard_at_0762dc_exit_0762c4	0x0	0x3bb4	-	-
+0x003bdc	0x8	code	field_ro_static_value_input_windows	i.field_ro_post_local_value_at_092260	0x18	0x3c78,0x438	-	-
+0x003be4	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3c7c	-	-
+0x003be8	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x3c70	-	-
+0x003bec	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f2f4	0xc	-	-	-
+0x003bf0	0x8	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x10	0x440	-	-
+0x003bf8	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3cb4	-	-
+0x003bfc	0x4	code	zukan_record_groups_4_5_7_8_windows	i.zukan_load_words_at_0270a4	0x0	-	-	-
+0x003c00	0x4	code	zukan_convert_components_windows	i.zukan_float_to_unsigned_direct_2	0x14	-	-	-
+0x003c04	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x14	-	-	-
+0x003c08	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x3c74	-	-
+0x003c0c	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x34	0x438	-	-
+0x003c14	0x8	code	field_ro_field_parameter_copies_windows	i.field_ro_visit_view_child	0x30	-	-	-
+0x003c1c	0x9c	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x144	-	-	-
+0x003cb8	0x2c0	provider	join_festa_attraction_list_select_initialize_scenegraph_at_003cb8		0x0	-	-	-
+0x003f78	0x2c0	provider	join_festa_attraction_list_select_initialize_scenegraph_at_003f78		0x0	-	-	-
+0x004238	0x2c0	provider	join_festa_attraction_list_select_initialize_scenegraph_at_004238		0x0	-	-	-
+0x0044f8	0x2c0	provider	join_festa_attraction_list_select_initialize_scenegraph_at_0044f8		0x0	-	-	-
+0x0047b8	0xac	provider	cro_control_dispatch		0x0	-	-	-
+0x004864	0x2c	synthetic-pool	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_synthetic_pool	0x1e0	-	-	-
+0x004890	0x770	alignment			0x0	-	-	-
+0x005000	0xbb8	raw-rodata-blob	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_raw_rodata_blob	0x0	-	-	-
+0x005bb8	0x448	alignment			0x0	-	-	-
+0x006000	0x88	module	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_module	0x0	-	-	-
+0x006088	0xdd4	import_patches	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_import_patches	0x0	-	-	-
+0x006e5c	0x2834	imports	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_imports	0x0	-	-	-
+0x009690	0xcf0	internal_patches	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_internal_patches	0x0	-	-	-
+0x00a380	0x74	data	joinfestaattractionlistselect_records	.rodata.joinfestaattractionlistselect_records_data	0x0	-	-	-
+0x00a3f4	0xc0c	padding			0x0	-	-	-

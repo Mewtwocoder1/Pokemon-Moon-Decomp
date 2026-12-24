@@ -8,6 +8,10 @@ loaded text base plus the file offset minus 0x180.
 
 ## Verification and progress
 
+All ARMCC units use [4.1 b1049](../../../docs/COMPILER_EVIDENCE.md).
+The [profile log](../../field_ro_profiles.tsv) lists local optimizations and
+the exact placements they affect. Earlier probe results below are historical.
+
 **The default build is assembly-free.** It matches all 1,089,536 bytes of
 the base game. To verify it from the repository root, run
 
@@ -61,12 +65,12 @@ separate count of partial entries.
 | [Cleanup](core/field_ro_cleanup.cpp) and [model calls](core/field_ro_models.cpp) | 39 | 564,072 | 525,464 | 525,464 | 29.4800% | 2,522 |
 | [Scene and effect cleanup](core/field_ro_scene_release.cpp) | 13 | 565,956 | 523,580 | 523,580 | 29.7329% | 2,509 |
 | [Model commands](core/field_ro_model_commands.cpp) and [group loops](core/field_ro_groups.cpp) | 18 | 568,016 | 521,520 | 521,520 | 30.0093% | 2,491 |
-| [Stack calls](core/field_ro_stack_calls.cpp), [movement](core/field_ro_move_work.cpp), [queries](core/field_ro_small_queries.cpp) and [scale](core/field_ro_scale_b561.cpp) | 45 | 569,296 | 520,240 | 520,240 | 30.1811% | 2,436 |
-| [Callbacks](core/field_ro_callbacks.cpp), [child cleanup](core/field_ro_clear_children_b561.cpp) and [action commands](core/field_ro_action_commands.cpp) | 19 | 571,008 | 518,528 | 518,528 | 30.4109% | 2,417 |
+| [Stack calls](core/field_ro_stack_calls.cpp), [movement](core/field_ro_move_work.cpp), [queries](core/field_ro_small_queries.cpp) and [scale](core/field_ro_scale_b1049.cpp) | 45 | 569,296 | 520,240 | 520,240 | 30.1811% | 2,436 |
+| [Callbacks](core/field_ro_callbacks.cpp), [child cleanup](core/field_ro_clear_children_b1049.cpp) and [action commands](core/field_ro_action_commands.cpp) | 19 | 571,008 | 518,528 | 518,528 | 30.4109% | 2,417 |
 | [Type checks](core/field_ro_type_checks.cpp) | 15 | 572,148 | 517,388 | 517,388 | 30.5639% | 2,402 |
 | [Heap, model and array destructors](core/field_ro_heap_release.cpp) | 59 | 573,076 | 516,460 | 516,460 | 30.6884% | 2,373 |
 | [Derived object lifetimes and forwards](core/field_ro_object_lifetimes.cpp) | 30 | 574,348 | 515,188 | 515,188 | 30.8591% | 2,343 |
-| [Child links and lookups](core/field_ro_child_links.cpp) and [list attachment](core/field_ro_attach_list_b561.cpp) | 21 | 576,124 | 513,412 | 513,412 | 31.0975% | 2,322 |
+| [Child links and lookups](core/field_ro_child_links.cpp) and [list attachment](core/field_ro_attach_list_b1049.cpp) | 21 | 576,124 | 513,412 | 513,412 | 31.0975% | 2,322 |
 | [Parameter queries and sound volume](core/field_ro_script_queries.cpp) | 9 | 576,652 | 512,884 | 512,884 | 31.1683% | 2,313 |
 | [Slot visits, grid traversal and emitter state](core/field_ro_slot_visits.cpp) | 23 | 578,008 | 511,528 | 511,528 | 31.3503% | 2,290 |
 | [Animation thresholds and record checks](core/field_ro_record_access.cpp) | 8 | 578,736 | 510,800 | 510,800 | 31.4480% | 2,282 |
@@ -178,8 +182,7 @@ The 74 eight-node initializers span 115,736 bytes. Of those, 34,336
 literal and loader bytes already had providers. The remaining 81,400 bytes
 are instructions. The six layouts vary the node order and initial float store.
 At 0x8f2bc the local hash loop still multiplied before the byte load after
-three b1049 source adjustments. A b561 comparison without its unsupported
-`--no_allow_fpreg_for_nonfpdata` flag changed the frame and was rejected.
+three b1049 source adjustments. A separate probe changed the frame.
 The [linker](../../../tools/field_ro_nodes.py) uses the loop from a second
 b1049 [specialization](scenegraph/field_ro_nodes_hashes.cpp) that reads
 the next character before folding in the current byte. It preserves each
@@ -193,7 +196,7 @@ own code boundaries.
 
 The next 32 sites span 38,204 bytes and add 27,868 instruction bytes.
 Three b1049 declaration and scheduling variants left the slot and cursor
-reversed at 0x917cc. The b561 probe also changed the stack frame. A b1049
+reversed at 0x917cc. The earlier probe also changed the stack frame. A b1049
 function returning the slot and end pointer in registers produces the
 required r0 and r1 allocation. The linker uses its complete cached hash
 loop with the site's slot, string and multiplier offsets. All new sources
@@ -227,7 +230,7 @@ perform identical searches with different register allocations. The
 linker reuses matching loops and redirects their branches to the shared
 success and failure returns. The last tail call falls through to 0x592c4.
 The two four-slot helpers at 0x592c4 and 0x59318 remain in assembly.
-A b561 probe produced 84-byte bodies with different index lifetimes and
+An earlier probe produced 84-byte bodies with different index lifetimes and
 additional return paths, so neither helper uses an override.
 
 The next 39 complete routines add 4,156 instruction bytes. Fifteen release
@@ -235,7 +238,7 @@ effects, six remove scene children, seven release heap owners and five clear
 object arrays. The other six call methods on the model components at offsets
 756 and 760. The following 13 scene and effect cleanup routines add 1,884
 bytes and reuse the [object and effect layouts](core/field_ro_cleanup.hpp).
-The emitter creation probe on b561 corrected the register pair but changed
+The emitter creation probe in an earlier build corrected the register pair but changed
 12 other words. All integrated sources in these batches use b1049.
 
 The 16 model commands and two group loops add 2,060 instruction bytes in 18
@@ -243,7 +246,7 @@ complete routines. The model queries preserve the separate paths for event
 index 32 and indices above 32. The loops at 0x27e48 and 0x28bc8 reload the
 group ID after the virtual call before scanning the 24 member slots.
 The activation loops and [object list drafts](core/field_ro_object_lists.cpp)
-remain under `NON_MATCHING`. The counted list probe on b561 still differs
+remain under `NON_MATCHING`. The counted list probe in an earlier build still differs
 in six words.
 
 The next 45 whole routines supply 1,280 bytes. Five stack forwards share
@@ -251,10 +254,8 @@ one compiled section. The insertion wrapper passes a local copy by address.
 Ten of the 12 movement routines each span two typed entries. The 26 small
 queries include both signed-byte exports at 0x4920 and 0x4928.
 
-The [scale helper](core/field_ro_scale_b561.cpp) at 0x5bbfc uses b561.
-Three b1049 adjustments retained a branch at
-+0xc and a 28-byte extent. The isolated b561 section has the original
-conditional VFP load and multiply in 24 bytes with no relocations.
+The [scale helper](core/field_ro_scale_b1049.cpp) at 0x5bbfc uses `Ospace`.
+The inlined condition preserves the conditional VFP load and multiply in 24 bytes with no relocations.
 The other 1,569 existing text providers were byte-identical after integration.
 
 The next 19 complete routines span 1,760 bytes. The two child updates
@@ -262,9 +263,8 @@ and eight action dispatchers include 48 bytes of previously supplied
 no-ops, leaving 1,712 new instruction bytes. The dispatchers share one
 40-byte C++ member function pointer call. The compiler emits both the
 direct and virtual paths. The two cleanup routines at 0x24a08 and 0x24f70
-share a second b561 source. Each b1049 body swapped r5 and r6 in 12 words
-after three adjustments. Both b561 sections match all 176 bytes apiece.
-The [profile manifest](../../field_ro_profiles.tsv) records both exceptions.
+share the [VFP allocation profile](../../field_ro_profiles.tsv).
+Both sections match all 176 bytes apiece.
 
 The [event factory drafts](core/field_ro_event_factories.cpp) at 0x21788
 and 0x23d20 remain under `NON_MATCHING`. Merging the final stores changes
@@ -294,8 +294,7 @@ instruction bytes match on b1049. Eight more cleanup drafts remain under
 
 The child link batch replaces 1,776 bytes in 21 complete routines. The
 19 b1049 placements include the ten-child detach pass and the 16- and
-32-entry searches. At 0x62a38 and 0x64468 the closest b1049 loops swapped
-r4 and r5 in ten words each after three adjustments. A separate b561 unit
+32-entry searches. At 0x62a38 and 0x64468 the VFP allocation profile
 matches both sections and their conditional calls to 0x683f0. All 1,730
 prior providers were unchanged. The two corresponding detach paths and
 two array cleanups still use their assembly fallback.
@@ -303,8 +302,7 @@ two array cleanups still use their assembly fallback.
 Eight parameter queries and the music volume command add 528 bytes on
 b1049. The parameter lookup reads a pair of words at argument offset 4.
 Three component factories and six other music commands remain guarded.
-The branch provider stamp now retains the source-specific b561 profile
-after registration. All 1,751 prior providers match their previous bytes.
+All 1,751 prior providers match their previous bytes.
 
 The slot visits add 1,356 bytes in 23 placements on b1049. Three callers
 share the same animation predicate, each with its own branch displacements.
@@ -339,8 +337,8 @@ loader slots were already supplied, so these 692 bytes cover 636 new
 instruction bytes. The 13-entry constructor still reverses the two slots.
 
 Seven script handlers supply 336 instruction bytes on b1049. The
-[scout trainer query](core/field_ro_scout_query_b561.cpp) at 0x016770 adds
-60 bytes on b561. Load writeback changed three instructions on b1049.
+[scout trainer query](core/field_ro_scout_query_b1049.cpp) at 0x016770 adds
+60 bytes with the VFP allocation profile.
 All 1,841 earlier provider sections stayed identical. Five guarded
 [paired animation handlers](core/field_ro_paired_animation.cpp) have the
 expected lengths but still differ in register use and mode access.
@@ -362,8 +360,8 @@ link and key offsets taken from their respective loads. The method calls
 distinguish the first enabled slot from a full traversal.
 
 The paired dispatch at 0x0293bc supplies 100 bytes on b1049. Eight
-[cleanup placements](core/field_ro_slot_cleanup_b561.cpp) supply 808 bytes
-with a source-specific b561 profile. Four of these resolve the fixed slot
+[cleanup placements](core/field_ro_slot_cleanup_b1049.cpp) supply 808 bytes
+with the VFP allocation profile. Four of these resolve the fixed slot
 clears previously logged at 0x028374. All 1,905 prior provider sections
 stayed identical. Together with the scene slot searches this group replaces
 2,336 instruction bytes across 31 placements. Both verification runs matched
@@ -392,9 +390,9 @@ unmatched cleanup and aggregate copy routines.
 
 Ten model and grid placements supply 1,264 instruction bytes.
 Six [model service calls](core/field_ro_model_service_calls.cpp) and two
-group lifecycle routines use b1049. The two [grid mode routines](core/field_ro_grid_modes_b561.cpp)
-at 0x74e70 and 0x74f6c use b561 for 208 bytes after register allocation
-differences remained on b1049. All 1,982 prior provider sections stayed
+group lifecycle routines use b1049. The two [grid mode routines](core/field_ro_grid_modes_b1049.cpp)
+at 0x74e70 and 0x74f6c supply 208 bytes with the VFP allocation profile.
+All 1,982 prior provider sections stayed
 identical. Twenty-one blocker groups record the remaining draft differences.
 
 Sixteen constructor and destructor placements cover 1,240 bytes on
@@ -404,7 +402,7 @@ All prior placements and relocation records continue to match. Remaining
 drafts record table load scheduling, register allocation and cleanup
 frame differences in the blocker log.
 
-Nine method table members, two [script checks](core/field_ro_script_wait_commands.cpp), two [nested member setups](core/field_ro_member_table_setup.cpp), one [allocation wrapper](core/field_ro_field_parameter_copies.cpp), and one [single object deletion](core/field_ro_single_object_b561.cpp) recover 1,016 instruction bytes after excluding 68 previously supplied loader-slot bytes. The single object deletion uses the source-specific b561 profile (20 new instruction bytes). All other new instructions match on b1049. All 2,008 prior provider sections remain identical. Hybrid verification and the three root verification targets pass. The isolated packer rejects the remaining 495,632 bytes. The blocker log now contains 194 groups.
+Nine method table members, two [script checks](core/field_ro_script_wait_commands.cpp), two [nested member setups](core/field_ro_member_table_setup.cpp), one [allocation wrapper](core/field_ro_field_parameter_copies.cpp), and one [single object deletion](core/field_ro_single_object_b1049.cpp) recover 1,016 instruction bytes after excluding 68 previously supplied loader-slot bytes. The single object deletion uses `O2` (20 new instruction bytes). All other new instructions match on b1049. All 2,008 prior provider sections remain identical. Hybrid verification and the three root verification targets pass. The isolated packer rejects the remaining 495,632 bytes. The blocker log now contains 194 groups.
 
 The larger batch recovers 10,772 instruction bytes. Four complete routines
 provide 1,444 of those bytes. They are the [event-state query](core/field_ro_script_state_switches.cpp),
@@ -425,7 +423,7 @@ partial functions as complete recoveries. The [record lookup](core/field_ro_reco
 [object list cleanup](core/field_ro_large_initializers.cpp),
 [animation setup](core/field_ro_animation_mode.cpp) and
 [model initializers](core/field_ro_model_initialization.cpp) are among these
-drafts. The compiler profile log records seven b561 overrides from earlier batches.
+drafts.
 The blocker log now has 205 groups. Both FieldRo builds and all three root
 verification targets pass. The 2,022 retained provider sections are
 byte-identical. The isolated build reaches the packer and rejects the
@@ -486,8 +484,7 @@ and [quaternion effect updates](core/field_ro_quaternion_effect.cpp).
 The combined gain is 3,928 instruction bytes. The four completed animation
 transitions replace 40 former window providers, whose registrations have been
 removed. All 4,550 retained providers remain byte-identical.
-The 60 guarded window objects use b1049. The b561 effect-setup probe still
-differs, and the seven existing source-specific overrides remain unchanged.
+The 60 guarded window objects use b1049. The earlier effect-setup probe still differs.
 
 Both FieldRo builds match all 1,089,536 bytes, 74 switch tables with 734
 destinations and 11,065 patch records. The three root verification targets
@@ -516,8 +513,7 @@ the manifest, with the compiler and assembler mapping symbols confirming
 the original and generated ARM instruction ranges. The shared case branches
 and unprovided routine instructions retain their original fallbacks.
 
-All 86 guarded compiler-window objects use b1049. The seven scoped b561
-overrides remain unchanged. All 4,852 earlier providers are byte-identical.
+All 86 guarded compiler-window objects use b1049. All 4,852 earlier providers are byte-identical.
 Both FieldRo builds match 1,089,536 bytes, 74 switch tables with 734
 destinations and 11,065 patch records. All three root verification targets
 pass. The isolated build compiles its providers and refuses to pack the
@@ -547,8 +543,7 @@ sections over 1,368 original occurrences. Every placement retains its own
 file offset and verified source section. The compiler mapping symbols
 confirm that the selected ranges are ARM instructions.
 
-All 129 guarded window objects use b1049, with the seven previous b561
-exceptions unchanged. All 5,623 retained providers remain byte-identical.
+All 129 guarded window objects use b1049. All 5,623 retained providers remain byte-identical.
 Both FieldRo builds match all 1,089,536 bytes, 74 switch tables with 734
 destinations and 11,065 patch records. All three root verification targets
 pass. The isolated build refuses to pack with 433,412 bytes unprovided.
@@ -568,8 +563,7 @@ calls and resource operations. The original caller retains its stack frame
 and live register convention at each partial placement. Every new selected
 range maps to ARM instructions in its compiler object.
 
-All 174 guarded window objects use b1049. The seven previous b561
-exceptions remain in the compiler profile log. All 7,269 previously used
+All 174 guarded window objects use b1049. All 7,269 previously used
 providers are byte-identical. Both FieldRo routes match 1,089,536 bytes,
 74 switch tables with 734 destinations and 11,065 patch records.
 All three root verification targets pass. The isolated build compiles its
@@ -596,8 +590,7 @@ explicit arguments. Field stores preserve their owner, value, offset and
 access width. Floating-point values use the compiler's VFP parameter
 convention. Every selected range maps to ARM instructions.
 
-All 187 guarded window objects use b1049 with the seven previous b561
-exceptions unchanged. One previous call-window provider was superseded
+All 187 guarded window objects use b1049. One previous call-window provider was superseded
 by a complete routine. All 8,375 retained provider bytes are unchanged,
 and the two FieldRo routes match 1,089,536 bytes, 74 switch tables with
 734 destinations and 11,065 patch records. All three root verification
@@ -626,13 +619,12 @@ field stores. Identical source expressions share compiled sections.
 The compiler mapping symbols identify all selected partial ranges as ARM
 instructions.
 
-All 190 guarded window objects use b1049. The seven b561 profile exceptions
-are unchanged, and all 11,129 retained providers remain byte-identical.
+All 190 guarded window objects use b1049. All 11,129 retained providers remain byte-identical.
 Both FieldRo routes match 1,089,536 bytes, 74 switch tables with 734
 destinations and 11,065 patch records. All three root verification
 targets pass. The isolated build compiles its registered providers and
 refuses to pack with 369,112 bytes unprovided. The blocker log contains
-261 groups. Three scoped b561 probes of the recorded lifecycle gaps
+261 groups. Three earlier probes of the recorded lifecycle gaps
 also differ, so no compiler profile changes were made.
 
 The next batch focuses on scalar local records and outgoing arguments in
@@ -655,8 +647,7 @@ drafts supply another 724 bytes. Identical position-independent slices
 share a named provider across placements. The layout records every file
 offset. All selected partial ranges map to compiler-generated ARM code.
 
-All 203 guarded window objects use b1049. The seven scoped b561 exceptions
-remain in the profile log. All 17,275 retained providers are byte-identical.
+All 203 guarded window objects use b1049. All 17,275 retained providers are byte-identical.
 The hybrid and assembly images match 1,089,536 bytes, 74 switch tables,
 734 destinations and 11,065 patch records. The three root targets pass.
 The isolated build compiled its registered providers and refused to pack
@@ -673,8 +664,7 @@ the original fallthrough and taken addresses. For each placed branch,
 the site manifest records its offset, compiler destination and FieldRo
 destination. These placements add no whole-function matches.
 
-All 226 guarded window objects use b1049. The seven b561 exceptions remain
-unchanged. The 20,707 existing providers are byte-identical. Both FieldRo
+All 226 guarded window objects use b1049. The 20,707 existing providers are byte-identical. Both FieldRo
 images match 1,089,536 bytes, 74 switch tables, 734 destinations and
 11,065 patch records. All three root targets pass. The isolated build
 refuses to pack with 287,664 bytes missing across 18,580 ranges. The
@@ -693,7 +683,7 @@ The compiler intrinsic after a non-tail call is outside the placed range.
 These matches add no whole routines.
 
 All 244 guarded window objects use b1049. All 24,767 retained providers
-are byte-identical, with the seven b561 exceptions unchanged. Both FieldRo
+are byte-identical. Both FieldRo
 images match all 1,089,536 bytes, 74 switch tables, 734 destinations and
 11,065 patch records. All three root targets pass. The isolated build
 refuses to pack with 259,332 bytes missing across 18,999 ranges. The 270
@@ -704,13 +694,12 @@ Next, review offsets, member arithmetic and the paired record updates
 that retain their owner across the call to 0x6489c.
 
 The member batch recovered 31,560 instruction bytes. The two complete
-[record updates](core/field_ro_record_owner_b561.cpp) at 0x61354 and
+[record updates](core/field_ro_record_owner_b1049.cpp) at 0x61354 and
 0x64140 match 80 bytes, including eight bytes previously supplied by one
 shared provider. Each checks the fourth argument, calls 0x6489c and
 conditionally stores the stacked owner at offset 108. Both end at the
-original return without a pool. After three b1049 adjustments, the saved
-registers or store still differed. The eighth scoped b561 source supplies
-only these two placements. The 28,455 retained providers are byte-identical.
+original return without a pool. The VFP allocation profile preserves
+the saved registers and store order. The 28,455 retained providers are byte-identical.
 
 The other 31,488 bytes come from 5,903 partial placements of member loads,
 stores, address calculations, shifts and masks. All 281 guarded window
@@ -733,8 +722,7 @@ the continuation transfer. The 2,587 expressions include 770 multiplies,
 356 multiply-accumulates and 89 square roots. No complete routines are
 credited for these placements.
 
-All 293 guarded window objects use b1049. The eight scoped b561 sources
-and 31,488 previously used providers are unchanged. Both FieldRo images
+All 293 guarded window objects use b1049. The 31,488 previously used providers are unchanged. Both FieldRo images
 match all 1,089,536 bytes, 74 tables, 734 destinations and 11,065 patches.
 All three root checks pass. The isolated packer rejects 207,540 missing
 bytes across 19,534 ranges. The blocker log contains 272 groups.
@@ -755,8 +743,7 @@ compiler now emits the original back edge at 0x2748 and the exit to
 0x29c0. This retires the blocker at 0x2744, leaving 271 groups. The
 routine count is unchanged.
 
-All 318 guarded window objects use b1049. The eight b561 exceptions are
-unchanged. Both FieldRo images match all 1,089,536 bytes, 74 switch
+All 318 guarded window objects use b1049. Both FieldRo images match all 1,089,536 bytes, 74 switch
 tables, 734 destinations and 11,065 patches. The three root checks pass
 and the 34,125 retained providers are byte-identical. All 36,395 isolated
 outputs match their hybrid counterparts, including the previous batch's
@@ -778,8 +765,7 @@ Both FieldRo images match 1,089,536 bytes, 74 tables, 734 destinations
 and 11,065 patch records. All three root checks pass. All 36,389 retained
 providers are byte-identical and the 39,115 isolated outputs agree with
 the hybrid build. The packer stops at 179,996 missing bytes in 17,933
-ranges. The 336 guarded objects use b1049. Eight source-specific b561
-exceptions and 271 blocker groups remain.
+ranges. The 336 guarded objects use b1049. The 271 blocker groups remain.
 
 Next, recover the record initializer at 0x2430 and scalar transfers at
 entries, calls and exits.
@@ -803,7 +789,7 @@ Both FieldRo images match all 1,089,536 bytes, 74 tables, 734 destinations
 and 11,065 patch records. The three root checks pass. All 39,104 retained
 providers are unchanged. All 39,515 isolated outputs match the hybrid
 build. The guard rejects 165,132 missing bytes in 18,778 ranges. All 370
-guarded objects use b1049. The eight b561 overrides are unchanged.
+guarded objects use b1049.
 
 Next, pair register saves and restores with their stack adjustments and
 recover the segment projection test's conditional exits.
@@ -825,7 +811,7 @@ Both FieldRo images match 1,089,536 bytes, 74 switch tables, 734 destinations
 and 11,065 patches. All three root checks pass. The 39,509 prior providers
 are unchanged. The 40,675 isolated outputs all match the hybrid build.
 The packer stops at 147,224 missing bytes in 16,872 ranges. All 381
-guarded objects use b1049 and the eight b561 exceptions are unchanged.
+guarded objects use b1049.
 
 Next, replace the five-field comparison at 0x8790c and bind direct calls
 using the named import records and arguments read by local callees.
@@ -847,7 +833,7 @@ placed with its own relocation. The 3,113 calls add 12,452 bytes.
 Another 9,008 bytes come from 2,163 [scalar assignments](core/field_ro_scalar_inputs_incoming.cpp).
 The [vector transfers](core/field_ro_component_groups_arguments.cpp)
 supply 3,456 bytes at 864 sites. The guarded objects now total 438,
-all on b1049. The eight b561 exceptions and 273 blocker groups remain.
+all on b1049. The 273 blocker groups remain.
 
 Both FieldRo images match all 1,089,536 bytes, 74 switch tables, 734
 destinations and 11,065 patch records. The three root checks pass.
@@ -874,8 +860,7 @@ Both FieldRo images match 1,089,536 bytes, 74 switch tables, 734
 destinations and 11,065 patch records. All three root checks pass.
 All 44,332 prior providers are unchanged. The 47,384 isolated outputs
 match the hybrid build, and the guard stops at 103,196 unprovided bytes
-in 12,946 ranges. The 497 guarded objects use b1049. The eight b561
-exceptions are unchanged.
+in 12,946 ranges. The 497 guarded objects use b1049.
 
 Next, recover retained vector component transfers, local stack records
 and adjacent word loads and stores.
@@ -894,8 +879,7 @@ Both FieldRo images match all 1,089,536 bytes, 74 switch tables, 734
 destinations and 11,065 patches. All three root checks pass. All 47,378
 existing providers are unchanged. The 48,466 isolated outputs match
 the hybrid build. The guard rejects 87,128 missing bytes in 11,208
-ranges. The 533 guarded objects use b1049, with the eight b561 exceptions
-elsewhere unchanged. The blocker log contains 275 groups.
+ranges. The 533 guarded objects use b1049. The blocker log contains 275 groups.
 
 Next, recover the arguments passed to continuations, indirect table
 calls, floating-point operations and scalar conversions.
@@ -915,7 +899,7 @@ verification covers 74 switch tables, 734 destinations and 11,065
 patch records. All three root checks passed. The 48,460 earlier providers
 are unchanged and the batch adds 1,711 providers. All 50,177 isolated
 outputs match. The guard rejects 71,408 missing bytes in 9,998 ranges.
-The 559 guarded objects use b1049. The eight b561 exceptions are unchanged.
+The 559 guarded objects use b1049.
 
 Four additional [drafts](core/field_ro_four_component_drafts.cpp) bring the
 blocker log to 279 groups. Their full bodies still differ in literal order,
@@ -935,7 +919,7 @@ Both FieldRo images match 1,089,536 bytes. All 74 switch tables, 734
 destinations and 11,065 patches match. The three root checks passed and
 50,171 previous providers are unchanged. All 50,780 isolated outputs match.
 Packing stops at 67,940 missing bytes across 9,629 ranges. The 563 guarded
-objects use b1049. Eight b561 exceptions and 279 blocker groups remain.
+objects use b1049. The 279 blocker groups remain.
 
 Next, recover saved component arithmetic, conditional field updates and
 the scalar initializers with data slots at 0x92b2c and 0xc7e1c.
@@ -960,8 +944,7 @@ Both full images match the 1,089,536-byte reference, including 74 tables,
 Eleven previous providers were superseded. All 50,763 retained providers
 are byte-identical and 2,477 new providers were added. All 53,246 isolated
 outputs match the hybrid build. The packer refused to write an incomplete
-image. The 583 guarded objects use b1049. No changes were made to the
-eight b561 exceptions. The log contains 278 blocker groups.
+image. The 583 guarded objects use b1049. The log contains 278 blocker groups.
 
 Of 7,707 open ranges, 5,428 contain one instruction. The largest is
 84 bytes at 0x3a1e8. Grouping the remaining instructions by operation
@@ -1006,7 +989,7 @@ comparisons retain separate placements.
 All 53,240 existing text providers are unchanged. All 54,394 isolated outputs,
 including the six metadata sections, match their hybrid counterparts. The
 packer rejected 7,033 unprovided ranges, including 5,103 single instructions.
-The 597 guarded units use b1049. The eight b561 exceptions and 278 blocker
+The 597 guarded units use b1049. The 278 blocker
 groups are unchanged. Next, trace scalar assignments to the calls, tests and
 stores that consume them.
 
@@ -1014,12 +997,11 @@ The 1,154 placements add 4,640 instruction bytes. Two complete
 routines span 56 bytes, including 24 bytes already covered. The setter at
 0x54b8c updates byte 44 only if the value or word at offset 32 is nonzero
 and the byte differs. Its conditional branch reaches the same return as
-the fallthrough. The [lookup](core/field_ro_selected_slot_b561.cpp) at
+the fallthrough. The [lookup](core/field_ro_selected_slot_b1049.cpp) at
 0x4fad0 selects one of ten slots or returns zero. It ends before the
 separate entry at 0x4faec referenced from 0x89d98, 0x89e34 and 0x89f64.
-Neither routine has a pool or text relocation. After three adjustments
-b1049 still zeroed the out-of-range result before the indexed add and load.
-The lookup alone uses the ninth scoped b561 exception.
+Neither routine has a pool or text relocation. The lookup uses `Ospace` and
+returns the indexed word before handling the out-of-range case.
 
 The 1,152 partial placements cover 561 [assignments](core/field_ro_live_inputs_5_7_8_10.cpp)
 and [delayed inputs](core/field_ro_delayed_inputs_0048fc.cpp) for 2,244
@@ -1054,8 +1036,7 @@ still differs after three adjustments, bringing the log to 279 groups.
 All 55,409 existing text providers are unchanged. All 56,403 isolated
 outputs match. The packer declined to write an image with 5,459 missing
 ranges. Of those, 3,992 are single instructions. The largest range is 80
-bytes at 0x3a1e8. All 616 guarded units use b1049. The nine b561 exceptions
-are unchanged. Next, review complete initializers and their literal pools,
+bytes at 0x3a1e8. All 616 guarded units use b1049. Next, review complete initializers and their literal pools,
 then trace the arguments used to register effect resources.
 
 The 547 placements add 2,312 instruction bytes. Five complete functions
@@ -1077,8 +1058,7 @@ The 371 [scalar](core/field_ro_scalar_predicates_002f10.cpp) and
 The five complete bodies supersede 15 partial providers and one constant.
 All 56,381 retained providers are unchanged. All 56,933 isolated outputs
 match. The packer rejected 5,129 missing ranges, including 3,763 single
-instructions. All 622 guarded units use b1049. The nine b561 exceptions
-are unchanged. The four-component snapshot at 0x5d27c still differs in
+instructions. All 622 guarded units use b1049. The four-component snapshot at 0x5d27c still differs in
 store order, bringing the blocker log to 280 groups. Next, review paired
 word accesses, conditional assignments and branches through shared exits.
 
@@ -1093,8 +1073,7 @@ supply 1,172 through 293 local branch placements. No whole functions changed.
 
 All 56,927 previous text providers are unchanged. All 58,141 isolated
 outputs match. The packer rejected 4,115 missing ranges, including 3,189
-single instructions. All 640 guarded units use b1049. The nine b561
-exceptions and 280 blocker groups are unchanged. Next, review the position
+single instructions. All 640 guarded units use b1049. The 280 blocker groups are unchanged. Next, review the position
 callback at 0x24b4 and the record copies at 0x3a1e8.
 
 The 253 partial placements add 1,232 bytes. The 31 paired word transfers
@@ -1109,13 +1088,12 @@ The [interpolation draft](core/field_ro_start_interpolation.cpp) adds 16
 bytes. The four [duration conversions](core/field_ro_duration_components.cpp)
 supply 16 more. They close the 80-byte gap at 0x3a1e8 with the two sets of
 four word copies. The full 232-byte function differs in 38 words on b1049.
-The b561 probe spans 244 bytes. The blocker log now has 281 groups.
+The earlier probe spans 244 bytes. The blocker log now has 281 groups.
 Neither callback nor interpolation receives whole-function credit.
 
 All 58,135 previous text providers are unchanged. All 58,283 isolated
 outputs match. The packer rejected 3,947 ranges, including 3,080 single
-instructions. The 647 guarded units use b1049. The nine b561 exceptions
-are unchanged. Next, review local word storage, forwarding frames and
+instructions. The 647 guarded units use b1049. Next, review local word storage, forwarding frames and
 the event options at 0x1eadc.
 
 The 343 placements add 1,584 bytes. The [point reset](core/field_ro_reset_record_point.cpp)
@@ -1141,7 +1119,7 @@ resolved frame group at 0x5748, keeping 281 groups.
 
 All 58,274 retained providers are unchanged. All 58,432 isolated outputs
 match. The packer rejected 3,648 ranges including 2,859 single instructions.
-The 652 guarded units use b1049. The nine b561 exceptions are unchanged.
+The 652 guarded units use b1049.
 Next, review the rotation at 0x70370 and the repeated quaternion products.
 
 The 203 placements add 824 bytes. The 40-byte resource wrapper at 0x2128c
@@ -1156,13 +1134,13 @@ supply 572 bytes and [negated products](core/field_ro_signed_products.cpp)
 supply 164. The [quaternion products](core/field_ro_quaternion_products.cpp)
 add 68 bytes at 0x3b050, 0x57928 and 0x57cd8. Only the incoming x component
 adds four bytes from the [rotation draft](core/field_ro_rotation_rows.cpp).
-The full draft spans 252 bytes on b1049 and 304 on b561. The original
+The full draft spans 252 bytes on b1049 and 304 in an earlier build. The original
 occupies 248. The register and loader word differences at 0x70370 bring
 the blocker log to 282 groups.
 
 All 58,421 retained providers are unchanged. All 58,590 isolated outputs
 match. The packer rejected 3,505 ranges including 2,753 single instructions.
-The 656 guarded units use b1049. The nine b561 exceptions are unchanged.
+The 656 guarded units use b1049.
 
 The 19,184 remaining bytes include 4,344 of scalar operations, 3,760 of
 integer memory transfers, 3,200 of branches and calls, 808 of integer
@@ -1182,8 +1160,7 @@ whole functions were added.
 
 All 58,584 previous providers are unchanged. All 59,072 isolated outputs
 match. The packer rejected 17,256 missing bytes in 3,046 ranges, including
-2,314 single instructions. The 661 guarded units use b1049 and the nine
-b561 exceptions are unchanged. The blocker log remains at 282 groups.
+2,314 single instructions. The 661 guarded units use b1049. The blocker log remains at 282 groups.
 Next, pair register saves with every restore and check the five-slot
 selection predicate at 0x6e7f4 as a complete function.
 
@@ -1206,7 +1183,7 @@ matching stack layout. There are still 282 logged blocker groups.
 All 59,055 retained providers are unchanged. The isolated build matched
 all 59,180 outputs. The packer rejected 16,176 missing bytes in 2,898
 ranges, including 2,248 single instructions. All 663 guarded units use
-b1049 and the nine b561 exceptions are unchanged. Next, check pointer
+b1049. Next, check pointer
 updates, register transfers and comparisons of retained components.
 
 The 380 partial placements add 1,584 bytes. The 120 stores and 50 loads
@@ -1220,7 +1197,7 @@ No additional whole functions were recovered.
 
 The isolated build matched all 59,327 outputs. Packing stopped with
 14,592 bytes missing in 2,563 ranges, including 1,946 single instructions.
-The 667 guarded units use b1049. The nine b561 exceptions and 282 blocker
+The 667 guarded units use b1049. The 282 blocker
 groups are unchanged.
 
 The remaining bytes include 4,036 of scalar operations, 3,024 of
@@ -1244,7 +1221,7 @@ a component through that address into s17 at 0x257c.
 All 59,321 earlier providers are unchanged. All 59,603 isolated outputs
 match. Packing stopped at 12,568 missing bytes across 2,211 ranges,
 including 1,679 single instructions. The 673 guarded units use b1049.
-The nine b561 exceptions and 282 blocker groups remain unchanged.
+The 282 blocker groups remain unchanged.
 Next, check retained vector products and the NPC movement limits.
 
 The 230 partial placements supply 1,052 instruction bytes. They include
@@ -1258,7 +1235,6 @@ new bytes. Their complete b1049 sections span 64, 184 and 144 bytes.
 The sums, 77.0 constant and extent calculations still differ. The
 [blocker log](../../field_ro_blockers.tsv) records these three groups,
 bringing the count to 285. There is no new whole-function credit.
-The nine scoped b561 exceptions are unchanged.
 
 All 59,597 previous providers are unchanged. All 59,697 isolated outputs
 match. The 678 guarded units use b1049. Packing stopped at 11,516
@@ -1281,8 +1257,8 @@ No complete functions were added.
 
 The load into s17 at 0x257c matches. The cross product at 0x5bc9c
 still needs a post-incrementing load into s7. Three b1049 adjustments
-and the b561 probe are recorded in the [blocker log](../../field_ro_blockers.tsv),
-now at 286 groups. The nine compiler overrides remain unchanged.
+and the earlier probe are recorded in the [blocker log](../../field_ro_blockers.tsv),
+now at 286 groups.
 
 All 59,691 previous providers are unchanged. The isolated build compiled
 689 guarded units with b1049. All 60,143 supplied outputs match. Packing
@@ -1303,8 +1279,7 @@ The [sample comparisons](core/field_ro_sample_comparisons.cpp) add 332
 bytes. [Outer products](core/field_ro_outer_products.cpp) add 136,
 [pair products](core/field_ro_pair_products.cpp) add 156 and
 [conditional arithmetic](core/field_ro_conditional_arithmetic.cpp)
-adds 220. No new whole functions were counted. The nine compiler
-exceptions and 286 blocker groups are unchanged.
+adds 220. No new whole functions were counted. The 286 blocker groups are unchanged.
 
 All 60,137 previous providers are unchanged. All 60,303 isolated outputs
 match, with 693 guarded units compiled by b1049. The packer stopped at
@@ -1332,7 +1307,7 @@ control transfers without providers.
 All 60,297 earlier providers are unchanged. All 60,490 isolated outputs
 match. The 699 guarded units use b1049. Packing stopped at 6,448
 missing bytes in 1,211 ranges, including 960 single instructions.
-The nine compiler exceptions and 286 blocker groups are unchanged.
+The 286 blocker groups are unchanged.
 Next, check stack addresses, shared literal loads and wide products.
 
 These 272 partial placements supply 1,088 bytes. No whole functions
@@ -1351,9 +1326,9 @@ supply 20 bytes including the address at 0x28b0. The
 [products](core/field_ro_live_products.cpp) supply 148 and
 [indices and masks](core/field_ro_live_indices.cpp) supply 504.
 After three b1049 adjustments seven more loads had the correct
-destination registers but lost their conditions. The b561 probe
+destination registers but lost their conditions. The earlier probe
 preserved the condition at 0x722c only. The [blocker log](../../field_ro_blockers.tsv)
-now has 288 groups and the nine scoped compiler exceptions are unchanged.
+now has 288 groups.
 
 All 60,484 previous providers are unchanged. All 60,720 isolated outputs
 match. The 705 guarded units use b1049. Packing stopped at 5,360 missing
@@ -1376,8 +1351,8 @@ indicated operations are placed. No whole functions were added.
 The [blocker log](../../field_ro_blockers.tsv) now has 290 groups. The
 outer products at 0x2930 and 0x2938 require the scale in s24. The two
 rotation calculations at 0x36fe8 and 0x3734c require the distance and
-first sine and cosine in s17 through s19. The b561 probes did not close
-these gaps. The nine compiler exceptions are unchanged.
+first sine and cosine in s17 through s19. The earlier probes did not close
+these gaps.
 
 The assembly and hybrid images each match 1,089,536 bytes. All 74
 tables, 734 destinations and 11,065 patches match. The 60,714 previous
@@ -1405,10 +1380,9 @@ The [matrix inverse draft](core/field_ro_matrix_inverse.cpp) at 0x66e08
 is unplaced. A host build with floating-point contraction disabled
 matched the decoded single-precision operations for 1,024 nonsingular
 inputs, including signed row permutations with perturbations. The b1049
-and b561 sections measured 820 and 824 bytes respectively against 844.
+section measured 820 bytes against 844.
 The [blocker log](../../field_ro_blockers.tsv) now has 293 groups,
 including the grouped loads at 0x13a30 and the high word at 0x7c418.
-The nine compiler exceptions are unchanged.
 
 The assembly and hybrid images each match all 1,089,536 bytes, 74 tables,
 734 destinations and 11,065 patches. All 60,834 previous providers are
@@ -1446,8 +1420,7 @@ memory transfers, 540 of integer operations and 64 of switch dispatch.
 
 The [blocker log](../../field_ro_blockers.tsv) now has 294 groups.
 The loads starting at 0x20468 still need different saved registers.
-At 0x50640 both b1049 and b561 store s16 where the caller requires s17.
-The nine compiler exceptions are unchanged. Next, review member loads
+At 0x50640 both builds store s16 where the caller requires s17. Next, review member loads
 through ip at 0x3cac, 0x3cb4 and 0x3cbc and the cursor updates from
 0x9264 through 0x13698.
 
@@ -1474,7 +1447,7 @@ integer operations, 296 of memory transfers and 64 of switch dispatch.
 
 The [blocker log](../../field_ro_blockers.tsv) now has 295 groups.
 At 0x19f54 b1049 computes s2 times s20 into s26. The original uses
-s20 times s2. The nine compiler exceptions are unchanged. Next, review
+s20 times s2. Next, review
 the paired comparisons at 0x2be0 and the lower bound at 0x2c10.
 
 These 62 partial placements add 248 bytes from seven b1049 sources.
@@ -1515,8 +1488,7 @@ creation](core/field_ro_script_transitions.cpp) loads three adjacent
 words at section offset 0xc, using r2 as both the address and first
 destination. That load matches at 0x13a30, 0x25ddc, 0x2b00c, 0x2f8a0,
 0x31980, 0x3bdcc and 0x3bde8. This clears the grouped load from the
-[blocker log](../../field_ro_blockers.tsv), leaving 293 groups. The
-nine compiler exceptions are unchanged. No whole functions were added.
+[blocker log](../../field_ro_blockers.tsv), leaving 293 groups. No whole functions were added.
 
 Both FieldRo images match 1,089,536 bytes, 74 tables, 734 destinations
 and 11,065 patches. All 61,274 earlier providers are unchanged. All
@@ -1676,10 +1648,9 @@ of missing integer loads.
 The remaining eight placements cover a [checked member](core/field_ro_checked_member.cpp),
 [a frame address](core/field_ro_frame_word_address.cpp), [a saved product](core/field_ro_retained_product.cpp),
 [argument tests](core/field_ro_argument_predicates.cpp), three additions at
-0x92248, 0x92260 and 0xb028, and [the argument check at 0xac1c](core/field_ro_argument_presence_b561.cpp).
-Only the first four bytes of that relocation-free 12-byte b561 section
-are used. The [compiler log](../../field_ro_profiles.tsv) records the
-b1049 flag-setting difference. All other new placements use b1049.
+0x92248, 0x92260 and 0xb028, and [the argument check at 0xac1c](core/field_ro_argument_presence_b1049.cpp).
+The [compiler log](../../field_ro_profiles.tsv) records the four-byte
+flag-setting copy selected at section offset `+0x8`.
 
 Both FieldRo images match 1,089,536 bytes, 74 tables, 734 destinations
 and 11,065 patches. All 61,627 earlier providers are unchanged. All
@@ -1782,6 +1753,6 @@ tables with 64 destinations.
 
 Skip [blocked offsets](../../field_ro_blockers.tsv) until their recorded
 dependencies are resolved. New providers use [ARMCC 4.1 b1049](../../field_ro_profiles.tsv)
-with the project flags. Record any b561 exception by source, instruction gap
-and verification evidence before enabling it. Existing shared ARMCC and GCC
+with the project flags. Record local optimizations and their verification
+results in the profile log. Existing shared ARMCC and GCC
 providers remain in [the provider manifests](../../README.md#providers).

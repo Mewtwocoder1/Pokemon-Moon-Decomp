@@ -10,7 +10,7 @@ The default build matches all **115 overlays across 8,458,240 bytes**. Of these,
 
 ## Verification
 
-Run these commands from the repository root. Keep references under `dump/content0.game/romfs/`. Use the [pinned toolchains](../docs/BUILD.md) and install ARMCC 4.1 b561 alongside b1049 under `.tools/armcc/4.1/` for Battle's three overrides and [FieldRo's scoped overrides](field_ro_profiles.tsv).
+Run these commands from the repository root. Keep references under `dump/content0.game/romfs/`. Install the [pinned toolchains](../docs/BUILD.md) and run `make -C cro check-armcc` to confirm ARMCC 4.1 build 1049.
 
 ```sh
 make -C cro -j8 verify-Battle

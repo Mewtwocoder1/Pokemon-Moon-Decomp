@@ -84,7 +84,7 @@ cro/src/battle_actor_visibility_tail_fields_armcc.cpp	cro/src/Battle/participant
 cro/src/battle_aggregate_storage_armcc.cpp	cro/src/Battle/core/aggregate_storage_armcc.cpp
 cro/src/battle_ai_conditions_armcc.cpp	cro/src/Battle/core/ai_conditions_armcc.cpp
 cro/src/battle_ai_decisions_armcc.cpp	cro/src/Battle/core/ai_decisions_armcc.cpp
-cro/src/battle_ai_live_target_type_b561_armcc.cpp	cro/src/Battle/moves/ai_live_target_type_b561_armcc.cpp
+cro/src/battle_ai_live_target_type_b1049_armcc.cpp	cro/src/Battle/moves/ai_live_target_type_b1049_armcc.cpp
 cro/src/battle_allowed_transfer_setup_armcc.cpp	cro/src/Battle/core/allowed_transfer_setup_armcc.cpp
 cro/src/battle_alternate_actor_text_fields_armcc.cpp	cro/src/Battle/participants/alternate_actor_text_fields_armcc.cpp
 cro/src/battle_animation_base_choices_armcc.cpp	cro/src/Battle/presentation/animation_base_choices_armcc.cpp
@@ -188,7 +188,7 @@ cro/src/battle_camera_rotation_live_armcc.cpp	cro/src/Battle/camera/camera_rotat
 cro/src/battle_camera_slot_pair_continuation_armcc.cpp	cro/src/Battle/camera/camera_slot_pair_continuation_armcc.cpp
 cro/src/battle_camera_translation_fields_armcc.cpp	cro/src/Battle/camera/camera_translation_fields_armcc.cpp
 cro/src/battle_camera_update_armcc.cpp	cro/src/Battle/camera/camera_update_armcc.cpp
-cro/src/battle_candidate_display_slot_b561_armcc.cpp	cro/src/Battle/participants/candidate_display_slot_b561_armcc.cpp
+cro/src/battle_candidate_display_slot_b1049_armcc.cpp	cro/src/Battle/participants/candidate_display_slot_b1049_armcc.cpp
 cro/src/battle_candidate_live_fallback_slots_armcc.cpp	cro/src/Battle/participants/candidate_live_fallback_slots_armcc.cpp
 cro/src/battle_candidate_live_group_fields_armcc.cpp	cro/src/Battle/participants/candidate_live_group_fields_armcc.cpp
 cro/src/battle_candidate_live_selected_group_armcc.cpp	cro/src/Battle/participants/candidate_live_selected_group_armcc.cpp
@@ -1443,7 +1443,7 @@ cro/src/battle_prologues_armcc.cpp	cro/src/Battle/core/prologues_armcc.cpp
 cro/src/battle_property_amount_reason_continuation_armcc.cpp	cro/src/Battle/core/property_amount_reason_continuation_armcc.cpp
 cro/src/battle_property_amount_reason_selection_armcc.cpp	cro/src/Battle/interface/property_amount_reason_selection_armcc.cpp
 cro/src/battle_query_live_move_data_armcc.cpp	cro/src/Battle/moves/query_live_move_data_armcc.cpp
-cro/src/battle_query_live_target_count_b561_armcc.cpp	cro/src/Battle/moves/query_live_target_count_b561_armcc.cpp
+cro/src/battle_query_live_target_count_b1049_armcc.cpp	cro/src/Battle/moves/query_live_target_count_b1049_armcc.cpp
 cro/src/battle_query_value_refine_armcc.cpp	cro/src/Battle/core/query_value_refine_armcc.cpp
 cro/src/battle_queue_insert_layout_armcc.cpp	cro/src/Battle/moves/queue_insert_layout_armcc.cpp
 cro/src/battle_queue_live_recipient_fields_armcc.cpp	cro/src/Battle/moves/queue_live_recipient_fields_armcc.cpp
