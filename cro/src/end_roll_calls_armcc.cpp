@@ -5,7 +5,7 @@ extern "C" uint32_t cro_target_EndRoll_four_0002c0(uint32_t, uint32_t, uint32_t,
 extern "C" uint32_t cro_target_EndRoll_one_0002c0(uint32_t);
 
 // CRO file offset 0x340.
-extern "C" uint32_t end_roll_indirect_dispatch_value_at_000340(uint32_t word_0, uint32_t, uint32_t, uint32_t)
+extern "C" uint32_t end_roll_update_application_system(uint32_t word_0, uint32_t, uint32_t, uint32_t)
 {
     uint32_t loaded_1 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x28);
     uint32_t loaded_2 = cro::field<uint32_t>(reinterpret_cast<const void *>(loaded_1), 0);
@@ -15,7 +15,7 @@ extern "C" uint32_t end_roll_indirect_dispatch_value_at_000340(uint32_t word_0, 
 }
 
 // CRO file offset 0x360.
-extern "C" uint32_t end_roll_indirect_dispatch_value_at_000360(uint32_t word_0, uint32_t, uint32_t, uint32_t)
+extern "C" uint32_t end_roll_prepare_application_system_for_draw(uint32_t word_0, uint32_t, uint32_t, uint32_t)
 {
     uint32_t loaded_0 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x28);
     uint32_t loaded_1 = cro::field<uint32_t>(reinterpret_cast<const void *>(loaded_0), 0);
@@ -24,7 +24,7 @@ extern "C" uint32_t end_roll_indirect_dispatch_value_at_000360(uint32_t word_0, 
 }
 
 // CRO file offset 0x3d8.
-extern "C" uint32_t end_roll_indirect_dispatch_value_at_0003d8(uint32_t word_0, uint32_t, uint32_t word_2, uint32_t)
+extern "C" uint32_t end_roll_draw_application_system(uint32_t word_0, uint32_t, uint32_t word_2, uint32_t)
 {
     uint32_t loaded_0 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x28);
     uint32_t loaded_2 = cro::field<uint32_t>(reinterpret_cast<const void *>(loaded_0), 0);
@@ -33,7 +33,7 @@ extern "C" uint32_t end_roll_indirect_dispatch_value_at_0003d8(uint32_t word_0, 
 }
 
 // CRO file offset 0xce8.
-extern "C" uint32_t end_roll_call_sequence_value_at_000ce8(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
+extern "C" uint32_t end_roll_reset_both_subview_roots(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
 {
     uint32_t loaded_2 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 4);
     cro_target_EndRoll_four_0002c0(loaded_2, word_1, word_2, word_3);

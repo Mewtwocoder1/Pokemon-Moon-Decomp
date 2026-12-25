@@ -8027,7 +8027,7 @@ sub_0056d8:
 .type sub_0056f4, %function
 sub_0056f4:
 #ifdef CRO_USE_CPP
-    cpp_body str_input_call_sequence_value_at_0056f4, 0x44
+    cpp_body str_input_stop_finished_animation, 0x44
     .set .Lloc_005734, sub_0056f4 + 0x40
 #else
     push {r4, r5, r6, lr}
@@ -8484,7 +8484,7 @@ sub_005ab4:
 .type sub_005afc, %function
 sub_005afc:
 #ifdef CRO_USE_CPP
-    cpp_body str_input_forward_loaded_at_005afc, 0x8
+    cpp_body str_input_check_file_open, 0x8
 #else
     ldr r0, [r0, #36]
     b import_veneer_000270
@@ -8686,7 +8686,7 @@ sub_005c98:
 .type sub_005d08, %function
 sub_005d08:
 #ifdef CRO_USE_CPP
-    cpp_body str_input_forward_loaded_at_005d08, 0x8
+    cpp_body str_input_check_file_closed, 0x8
 #else
     ldr r0, [r0, #36]
     b import_veneer_000280
@@ -8758,7 +8758,7 @@ sub_005d10:
 .type sub_005de0, %function
 sub_005de0:
 #ifdef CRO_USE_CPP
-    cpp_body str_input_indirect_dispatch_value_at_005de0, 0x2c
+    cpp_body str_input_close_file, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -9969,7 +9969,7 @@ sub_006b6c:
 .type sub_006c3c, %function
 sub_006c3c:
 #ifdef CRO_USE_CPP
-    cpp_body str_input_forward_loaded_at_006c3c, 0xc
+    cpp_body str_input_set_notification_timing, 0xc
 #else
     ldr r0, [r0, #540]
     mov r1, #0
@@ -10233,7 +10233,7 @@ sub_006ee4:
 .type sub_006f7c, %function
 sub_006f7c:
 #ifdef CRO_USE_CPP
-    cpp_body str_input_call_sequence_value_at_006f7c, 0x20
+    cpp_body str_input_restore_repeat_settings_and_delete_heap, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -10260,7 +10260,7 @@ sub_006f9c:
 .type sub_006fb8, %function
 sub_006fb8:
 #ifdef CRO_USE_CPP
-    cpp_body str_input_forward_loaded_at_006fb8, 0x8
+    cpp_body str_input_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #40]
     b import_veneer_000578
@@ -10374,7 +10374,7 @@ sub_007008:
 .type sub_0070b8, %function
 sub_0070b8:
 #ifdef CRO_USE_CPP
-    cpp_body str_input_call_sequence_at_0070b8_uint32, 0x30
+    cpp_body str_input_update_renderer_and_draw_frame, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -11366,7 +11366,7 @@ sub_007b98:
 .type sub_007bb4, %function
 sub_007bb4:
 #ifdef CRO_USE_CPP
-    cpp_body str_input_forward_loaded_at_007bb4, 0x8
+    cpp_body str_input_prepare_renderer_for_draw_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #36]
     b import_veneer_000578

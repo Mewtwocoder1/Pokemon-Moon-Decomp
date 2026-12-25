@@ -370,7 +370,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000aa4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00f5c0	0x0	-	-	-
 0x000aa8	0xc	code	field_ro_field_operations_windows	i.field_ro_reset_two_states	0x28	0x1f8	-	-
 0x000ab4	0x4	synthetic-pool	staffroll_records	.rodata.staffroll_records_synthetic_pool	0x14	-	-	-
-0x000ab8	0x8	provider	staffroll_forward_loaded_at_000ab8		0x0	-	-	-
+0x000ab8	0x8	provider	staffroll_check_texture_replacement		0x0	-	-	-
 0x000ac0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_010b60	0x0	-	-	-
 0x000ac4	0x4	code	staffroll_scalar	i.bag_cmp_009dd8	0x0	-	-	-
 0x000ac8	0x4	code	staffroll_scalar	i.staffroll_addcc_000ac8	0x4	-	-	-
@@ -1710,15 +1710,15 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x003054	0x14	provider	staffroll_write_fields_return_at_003054		0x0	-	-	-
 0x003068	0x4	provider	staffroll_forward_at_003068		0x0	-	-	-
 0x00306c	0x4	provider	staffroll_empty_callback_at_000a60		0x0	-	-	-
-0x003070	0x8	provider	staffroll_forward_loaded_at_003070		0x0	-	-	-
-0x003078	0x24	provider	staffroll_call_sequence_value_at_003078		0x0	-	-	-
+0x003070	0x8	provider	staffroll_add_subview_to_first_view		0x0	-	-	-
+0x003078	0x24	provider	staffroll_reset_both_subview_roots		0x0	-	-	-
 0x00309c	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_013220	0x4	-	-	-
 0x0030a0	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
 0x0030a4	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x0030b0	0x8	code	field_ro_field_operations_windows	i.field_ro_detach_edge_target	0xc	0x330	-	-
 0x0030b8	0x8	code	field_ro_call_context_4_5_windows	i.field_ro_call_at_0717c4	0x4	-	-	-
 0x0030c0	0x8	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x20	0x330	-	-
-0x0030c8	0x1c	provider	staffroll_call_and_return_at_0030c8_uint32		0x0	-	-	-
+0x0030c8	0x1c	provider	staffroll_update_both_view_trees		0x0	-	-	-
 0x0030e4	0x10	code	field_ro_member_table_setup_windows	i.field_ro_set_indexed_actor_view_03c268	0x0	0x3170	-	-
 0x0030f4	0x18	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_member_array_01cc48	0xc	-	-	-
 0x00310c	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_013b2c	0x4	-	-	-

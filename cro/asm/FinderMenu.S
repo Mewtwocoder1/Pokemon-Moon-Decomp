@@ -894,7 +894,7 @@ sub_0006cc:
 .type sub_0006f8, %function
 sub_0006f8:
 #ifdef CRO_USE_CPP
-    cpp_body finder_menu_call_and_return_at_0006f8_uint32, 0x2c
+    cpp_body finder_menu_stop_view_animation, 0x2c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -1854,7 +1854,7 @@ sub_000e3c:
 .type sub_0010a4, %function
 sub_0010a4:
 #ifdef CRO_USE_CPP
-    cpp_body finder_menu_forward_present_member_at_0010a4, 0x14
+    cpp_body finder_menu_frame_draw_view_tree, 0x14
     .set .Lloc_0010b4, sub_0010a4 + 0x10
 #else
     ldr r0, [r0, #64]
@@ -2401,7 +2401,7 @@ sub_001714:
 .type sub_00174c, %function
 sub_00174c:
 #ifdef CRO_USE_CPP
-    cpp_body finder_menu_forward_at_00174c, 0x4
+    cpp_body finder_menu_bg_draw_update, 0x4
 #else
     b import_veneer_0002a0
 #endif
@@ -5462,7 +5462,7 @@ sub_003764:
 .type sub_003920, %function
 sub_003920:
 #ifdef CRO_USE_CPP
-    cpp_body finder_menu_forward_present_member_at_003920, 0x14
+    cpp_body finder_menu_update_menu_cursor_if_present, 0x14
     .set .Lloc_003930, sub_003920 + 0x10
 #else
     ldr r0, [r0, #8]
@@ -6022,7 +6022,7 @@ sub_003e78:
 .type sub_003fb0, %function
 sub_003fb0:
 #ifdef CRO_USE_CPP
-    cpp_body finder_menu_forward_loaded_at_003fb0, 0x8
+    cpp_body finder_menu_get_view_button_manager, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_0004d8
@@ -6887,7 +6887,7 @@ sub_0049a4:
 .type sub_0049dc, %function
 sub_0049dc:
 #ifdef CRO_USE_CPP
-    cpp_body finder_menu_call_and_return_at_0049dc_uint32, 0x40
+    cpp_body finder_menu_set_pane_visible, 0x40
     .set .Lloc_004a04, sub_0049dc + 0x28
 #else
     push {r4, r5, r6, lr}
@@ -7060,7 +7060,7 @@ sub_004a94:
 .type sub_004bbc, %function
 sub_004bbc:
 #ifdef CRO_USE_CPP
-    cpp_body finder_menu_call_and_return_at_004bbc_uint32, 0x24
+    cpp_body finder_menu_is_view_animation_finished, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -9061,7 +9061,7 @@ sub_006298:
 .type sub_0062b4, %function
 sub_0062b4:
 #ifdef CRO_USE_CPP
-    cpp_body finder_menu_forward_loaded_at_0062b4, 0x8
+    cpp_body finder_menu_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #40]
     b import_veneer_0005e0
@@ -9167,7 +9167,7 @@ sub_0062e0:
 .type sub_006390, %function
 sub_006390:
 #ifdef CRO_USE_CPP
-    cpp_body finder_menu_call_sequence_at_006390_uint32, 0x30
+    cpp_body finder_menu_update_renderer_and_draw_frame, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -10209,7 +10209,7 @@ sub_006cd8:
 .type sub_006cf4, %function
 sub_006cf4:
 #ifdef CRO_USE_CPP
-    cpp_body finder_menu_forward_loaded_at_006cf4, 0x8
+    cpp_body finder_menu_prepare_renderer_for_draw_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #36]
     b import_veneer_0005e0

@@ -2,8 +2,32 @@
 
 **Title screen**
 
-The default build matches all 28,672 bytes. The C++ providers use ARMCC 4.1 b1049 and GNU Arm GCC 5.4.1. The remaining code and container layout come from [Title.S](../../asm/Title.S). The routine census counts 37 assembly-backed entries.
+In place under [`cro/src/`](../). No subsystem was assigned.
 
-Key C++ sources include [title.cpp](../title.cpp), [title_calls_armcc.cpp](../title_calls_armcc.cpp), [title_branches_armcc.cpp](../title_branches_armcc.cpp). See the [provider manifests](../../README.md#providers) for section placement.
+## Current coverage
 
-Run `make -C cro verify-Title` from the repository root to compare the image with the [RomFS reference](../../README.md#verification).
+The isolated build matches all **28,672 bytes** with **0 assembly bytes**.
+All 202 compilation units use [ARMCC 4.1 b1049](../../../docs/COMPILER_EVIDENCE.md).
+Legacy b902 overrides are retired (0 active). Byte equivalence was verified with this build of ARMCC 4.1.
+
+| Measure | Verified count |
+| --- | ---: |
+| Switch tables / ordered destinations | 1 / 5 |
+| Import / internal patches | 168 / 113 |
+| Total patches | 281 |
+| Entries | 152 |
+| `T1-whole` | 13 |
+| `T2-split` | 58 |
+| `T3-shim` | 81 |
+| `synthetic-pool` ranges | 19 |
+| `raw-rodata-blob` ranges | 1 |
+
+Only T1 entries count as whole functions. Both data tags mark
+[quarantined ranges](../../../docs/CRO_PROVENANCE.md) excluded from naming.
+
+Image SHA-256 `864542ddaeb92b2bfa37f87d57c3a64ab988d4256b84b893f9fe279d7e5926ae`
+
+From the repository root, run `make -C cro verify-Title` to check this image
+or `make -C cro verify-no-asm` for a fresh isolated build of all overlays.
+
+Source examples include [title.cpp](../title.cpp), [title_calls_armcc.cpp](../title_calls_armcc.cpp), [title_branches_armcc.cpp](../title_branches_armcc.cpp).

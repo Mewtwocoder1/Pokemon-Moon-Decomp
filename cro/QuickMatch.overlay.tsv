@@ -171,7 +171,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0006f0	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_014afc	0x4	-	-	-
 0x0006f4	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x14	-	-	-
 0x0006f8	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
-0x000700	0x2c	provider	quick_match_write_fields_return_at_000700		0x0	-	-	-
+0x000700	0x2c	provider	quick_match_initialize_game_process		0x0	-	-	-
 0x00072c	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
 0x000730	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x778	-	-
 0x000734	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_078d10	0x4	-	-	-
@@ -462,7 +462,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000e38	0x8	code	field_ro_continuation_inputs_00c604_windows	i.field_ro_pass_inputs_at_05a0f0	0x0	-	-	-
 0x000e40	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_001dd8	0x8	0x290	-	-
 0x000e48	0x8	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x24	-	-	-
-0x000e50	0x18	provider	quick_match_call_and_return_at_000e50_uint32		0x0	-	-	-
+0x000e50	0x18	provider	quick_match_lower_view_update		0x0	-	-	-
 0x000e68	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_forward_at_00d94c	0x0	-	-	-
 0x000e6c	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_009b40	0x0	-	-	-
 0x000e70	0x4	code	zukan_gather_components_windows	i.zukan_gather_at_024de0_after_0_and_pass	0x4	-	-	-
@@ -701,7 +701,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0013b0	0x4	code	zukan_paired_values_windows	i.zukan_str_pair_sp_0_use_0	0xc	-	-	-
 0x0013b4	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_007640	0xc	0x288	-	-
 0x0013bc	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x0013c4	0x4	provider	quick_match_forward_at_0013c4		0x0	-	-	-
+0x0013c4	0x4	provider	quick_match_upper_view_update		0x0	-	-	-
 0x0013c8	0x8	code	zukan_frame_exits_windows	i.zukan_preserve_7_in_4_words_then_forward	0x0	-	-	-
 0x0013d0	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0012c0	0x0	-	-	-
 0x0013d4	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_025fb0	0x8	-	-	-
@@ -1407,7 +1407,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0023f8	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f3fc	0x4	-	-	-
 0x0023fc	0x4	code	quickmatch_scalar	i.mysterygift_strb_00c51c	0x0	-	-	-
 0x002400	0x8	code	field_ro_call_context_arguments_windows	i.field_ro_call_at_03c6c4	0x4	0x388	-	-
-0x002408	0x20	provider	quick_match_bound_reference_at_002408_uint32		0x0	-	-	-
+0x002408	0x20	provider	quick_match_battle_tree_frame_set_input_enabled		0x0	-	-	-
 0x002428	0xc	code	field_ro_object_transitions_windows	i.field_ro_initialize_free_model	0x0	-	-	-
 0x002434	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_019030	0xc	0x388	-	-
 0x00243c	0x8	code	field_ro_call_context_4_windows	i.field_ro_call_at_041080	0x4	0x390	-	-
@@ -1555,7 +1555,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0027d0	0x4	code	zukan_comparison_paths_4_0012d8_windows	i.zukan_compare_at_00547c	0x0	-	-	-
 0x0027d4	0x4	code	field_ro_scene_allocator_windows	i.field_ro_initialize_scene_allocator	0x94	-	-	-
 0x0027d8	0x8	code	field_ro_group_lifetimes_windows	i.field_ro_release_attached_model_pairs	0x98	0x27b0	-	-
-0x0027e0	0x94	provider	quick_match_call_sequence_at_0027e0_uint32		0x0	-	-	-
+0x0027e0	0x94	provider	quick_match_set_panes_visible		0x0	-	-	-
 0x002874	0x14	provider	quick_match_forward_loaded_at_002874		0x0	-	-	-
 0x002888	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xc0	-	-	-
 0x00288c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_001eb4	0x4	-	-	-
@@ -1974,7 +1974,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x003244	0x8	code	field_ro_method_lookups_arguments_windows	i.field_ro_lookup_method_at_007f38	0x8	-	-	-
 0x00324c	0x8	code	field_ro_conditional_updates_005cb8_windows	i.field_ro_conditional_update_at_0292c4	0x0	-	-	-
 0x003254	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x18	-	-	-
-0x00325c	0x1c	provider	quick_match_call_and_return_at_00325c_uint32		0x0	-	-	-
+0x00325c	0x1c	provider	quick_match_application_system_update_view_tree		0x0	-	-	-
 0x003278	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x003280	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0xc	-	-	-
 0x003284	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_023a1c	0x10	0x228	-	-
@@ -2005,8 +2005,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x003300	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-
 0x003304	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0x40	0x470	-	-
 0x00330c	0x8	code	zukan_frame_exits_windows	i.zukan_preserve_2_in_3_words	0x1c	-	-	-
-0x003314	0xc	provider	quick_match_bound_reference_at_003314_uint32		0x0	-	-	-
-0x003320	0x24	provider	quick_match_call_and_return_at_003320_uint32		0x0	-	-	-
+0x003314	0xc	provider	quick_match_store_context_and_build_application		0x0	-	-	-
+0x003320	0x24	provider	quick_match_application_system_draw_view_tree		0x0	-	-	-
 0x003344	0x28	provider	quick_match_write_fields_return_at_003344		0x0	-	-	-
 0x00336c	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x003374	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x33d0	-	-

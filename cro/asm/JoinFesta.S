@@ -1849,7 +1849,7 @@ sub_000ca8:
 .type sub_000ccc, %function
 sub_000ccc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_and_return_value_at_000ccc, 0x2c
+    cpp_body join_festa_add_festival_coins, 0x2c
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -1868,7 +1868,7 @@ sub_000ccc:
 .type sub_000cf8, %function
 sub_000cf8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_bound_reference_at_000cf8_uint32, 0x1c
+    cpp_body join_festa_get_festival_coins, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -1883,7 +1883,7 @@ sub_000cf8:
 .type sub_000d14, %function
 sub_000d14:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_bound_reference_at_000d14_uint32, 0x1c
+    cpp_body join_festa_get_festival_rank, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -1898,7 +1898,7 @@ sub_000d14:
 .type sub_000d30, %function
 sub_000d30:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_and_return_at_000d30_uint32, 0x30
+    cpp_body join_festa_set_festival_rank, 0x30
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -1918,7 +1918,7 @@ sub_000d30:
 .type sub_000d60, %function
 sub_000d60:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_and_return_value_at_000d60, 0x2c
+    cpp_body join_festa_subtract_festival_coins, 0x2c
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -1958,7 +1958,7 @@ sub_000d8c:
 .type sub_000dd0, %function
 sub_000dd0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_bound_reference_at_000dd0_uint32, 0x1c
+    cpp_body join_festa_get_festival_theme, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -1973,7 +1973,7 @@ sub_000dd0:
 .type sub_000dec, %function
 sub_000dec:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_and_return_value_at_000dec, 0x30
+    cpp_body join_festa_set_festival_theme, 0x30
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -4101,7 +4101,7 @@ sub_00231c:
 .type sub_002364, %function
 sub_002364:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_bound_reference_at_002364_uint32, 0x1c
+    cpp_body join_festa_get_total_festival_coins, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -4875,7 +4875,7 @@ sub_002b34:
 .type sub_002be0, %function
 sub_002be0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_sequence_value_at_002be0, 0x14
+    cpp_body join_festa_add_attraction_score, 0x14
 #else
     push {r4, lr}
     bl import_veneer_000380
@@ -5145,7 +5145,7 @@ sub_002ebc:
 .type sub_002f04, %function
 sub_002f04:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_bound_reference_at_002f04_uint32, 0x24
+    cpp_body join_festa_get_reward_state, 0x24
 #else
     ldr r0, [r0, #68]
     ldr r1, [r1, #4]
@@ -5484,7 +5484,7 @@ sub_003214:
 .type sub_0032c8, %function
 sub_0032c8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_forward_at_0032c8, 0x4
+    cpp_body join_festa_check_wireless_switch, 0x4
 #else
     b import_veneer_000408
 #endif
@@ -5772,7 +5772,7 @@ sub_003550:
 .type sub_003580, %function
 sub_003580:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_bound_reference_at_003580_uint32, 0x1c
+    cpp_body join_festa_get_temporary_theme, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -5915,7 +5915,7 @@ sub_0036bc:
 .type sub_00371c, %function
 sub_00371c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_and_return_value_at_00371c, 0x30
+    cpp_body join_festa_set_temporary_theme, 0x30
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -7188,7 +7188,7 @@ sub_004a54:
 .type sub_004b4c, %function
 sub_004b4c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_bound_reference_at_004b4c_uint32, 0xc
+    cpp_body join_festa_get_record_category_count, 0xc
 #else
     ldr r0, [r1, #4]
     and r0, r0, #255
@@ -9162,7 +9162,7 @@ sub_005cd4:
 .type sub_005d98, %function
 sub_005d98:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_and_return_at_005d98_uint32, 0x10
+    cpp_body join_festa_check_attraction_error_retirement, 0x10
 #else
     push {r4, lr}
     bl import_veneer_000380
@@ -9174,7 +9174,7 @@ sub_005d98:
 .type sub_005da8, %function
 sub_005da8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_and_return_value_at_005da8, 0x28
+    cpp_body join_festa_end_temporary_facility_change, 0x28
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -10010,7 +10010,7 @@ sub_006718:
 .type sub_0067fc, %function
 sub_0067fc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_sequence_at_0067fc_void, 0x2c
+    cpp_body join_festa_check_ride_score_bonus, 0x2c
     .set .Lloc_006824, sub_0067fc + 0x28
 #else
     push {r4, lr}
@@ -10209,7 +10209,7 @@ sub_006934:
 .type sub_0069bc, %function
 sub_0069bc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_sequence_at_0069bc_uint32, 0x2c
+    cpp_body join_festa_get_attraction_appearance_state, 0x2c
     .set .Lloc_0069e0, sub_0069bc + 0x24
     .set .Lloc_0069e4, sub_0069bc + 0x28
 #else
@@ -10426,7 +10426,7 @@ sub_006ba4:
 .type sub_006bc8, %function
 sub_006bc8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_bound_reference_at_006bc8_uint32, 0x24
+    cpp_body join_festa_check_fortune_result_for_action, 0x24
 #else
     ldr r0, [r0, #68]
     ldr r1, [r1, #4]
@@ -10538,7 +10538,7 @@ sub_006c08:
 .type sub_006d24, %function
 sub_006d24:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_sequence_value_at_006d24, 0x14
+    cpp_body join_festa_start_attraction_countdown, 0x14
 #else
     push {r4, lr}
     bl import_veneer_000380
@@ -16011,7 +16011,7 @@ sub_00a644:
 .type sub_00a688, %function
 sub_00a688:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_forward_loaded_at_00a688, 0xc
+    cpp_body join_festa_get_character_model_id, 0xc
 #else
     ldr r0, [r0, #12]
     ldr r0, [r0, #48]
@@ -17474,7 +17474,7 @@ sub_00b720:
 .type sub_00b734, %function
 sub_00b734:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_forward_loaded_at_00b734, 0xc
+    cpp_body join_festa_get_character_sex, 0xc
 #else
     ldr r0, [r0, #12]
     ldr r0, [r0, #48]
@@ -21102,7 +21102,7 @@ sub_00dc70:
 .type sub_00dc74, %function
 sub_00dc74:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_forward_adjusted_at_00dc74, 0x8
+    cpp_body join_festa_get_current_date_into_member, 0x8
 #else
     add r0, r0, #8
     b import_veneer_0005e0
@@ -21625,7 +21625,7 @@ sub_00e144:
 .type sub_00e170, %function
 sub_00e170:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_call_and_return_value_at_00e170, 0x1c
+    cpp_body join_festa_roll_one_to_seven, 0x1c
 #else
     mov r0, r1
     mov r1, #7
@@ -21864,7 +21864,7 @@ sub_00e3f0:
 .type sub_00e3f8, %function
 sub_00e3f8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_forward_adjusted_at_00e3f8, 0x8
+    cpp_body join_festa_get_date_millisecond, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000c80
@@ -21874,7 +21874,7 @@ sub_00e3f8:
 .type sub_00e400, %function
 sub_00e400:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_forward_adjusted_at_00e400, 0x8
+    cpp_body join_festa_get_date_hour, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000c88
@@ -21884,7 +21884,7 @@ sub_00e400:
 .type sub_00e408, %function
 sub_00e408:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_forward_adjusted_at_00e408, 0x8
+    cpp_body join_festa_get_date_minute, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000c90
@@ -21894,7 +21894,7 @@ sub_00e408:
 .type sub_00e410, %function
 sub_00e410:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_forward_adjusted_at_00e410, 0x8
+    cpp_body join_festa_get_date_second, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000c98

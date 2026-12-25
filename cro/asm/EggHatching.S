@@ -1011,7 +1011,7 @@ sub_000868:
 .type sub_0008a0, %function
 sub_0008a0:
 #ifdef CRO_USE_CPP
-    cpp_body egg_hatching_call_and_return_at_0008a0_uint32, 0x18
+    cpp_body egg_hatching_upper_view_demo_update_window, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -1310,7 +1310,7 @@ sub_000b54:
 .type sub_000c20, %function
 sub_000c20:
 #ifdef CRO_USE_CPP
-    cpp_body egg_hatching_write_fields_return_at_000c20, 0x2c
+    cpp_body egg_hatching_initialize_game_process, 0x2c
     .set .Lloc_000c48, sub_000c20 + 0x28
 #else
     push {r4, lr}
@@ -1494,7 +1494,7 @@ sub_000d7c:
 .type sub_000dd8, %function
 sub_000dd8:
 #ifdef CRO_USE_CPP
-    cpp_body egg_hatching_call_and_return_at_000dd8_uint32, 0x30
+    cpp_body egg_hatching_application_system_load_from_resource_buffer, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -1777,7 +1777,7 @@ sub_00101c:
 .type sub_001070, %function
 sub_001070:
 #ifdef CRO_USE_CPP
-    cpp_body egg_hatching_forward_loaded_at_001070, 0xc
+    cpp_body egg_hatching_lower_view_selection_get_resource_buffer, 0xc
 #else
     ldr r0, [r0, #168]
     ldr r0, [r0, #40]
@@ -2651,7 +2651,7 @@ sub_001750:
 .type sub_0017b0, %function
 sub_0017b0:
 #ifdef CRO_USE_CPP
-    cpp_body egg_hatching_forward_loaded_at_0017b0, 0xc
+    cpp_body egg_hatching_get_network_resource_buffer, 0xc
 #else
     ldr r0, [r0, #4]
     ldr r0, [r0, #40]

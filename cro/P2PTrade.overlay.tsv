@@ -326,7 +326,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000a20	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_00e75c	0x28	-	-	-
 0x000a24	0x4	code	zukan_direct_requests_8_windows	i.zukan_direct_request_at_019adc	0x0	-	-	-
 0x000a28	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
-0x000a2c	0x38	provider	p2_p_trade_call_sequence_value_at_000a2c		0x0	-	-	-
+0x000a2c	0x38	provider	p2_p_trade_get_parts_pane		0x0	-	-	-
 0x000a64	0x8	code	field_ro_mesh_transform_windows	i.field_ro_transform_mesh_pose_047fa4	0x0	-	-	-
 0x000a6c	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_00e75c	0x8	-	-	-
 0x000a70	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0xac4	-	-
@@ -1050,7 +1050,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001d58	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0061e0	0x0	-	-	-
 0x001d5c	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_0733c0	0x0	-	-	-
 0x001d60	0x10	code	field_ro_model_service_calls_windows	i.field_ro_get_zone_resource	0x44	0x368	-	-
-0x001d70	0x2c	provider	p2_p_trade_write_fields_return_at_001d70		0x0	-	-	-
+0x001d70	0x2c	provider	p2_p_trade_initialize_network_application_system		0x0	-	-	-
 0x001d9c	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x001da4	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x1e28	-	-
 0x001da8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00fda8	0x0	-	-	-
@@ -1271,7 +1271,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0022ec	0x2c0	provider	p2_p_trade_initialize_scenegraph_at_0022ec		0x0	-	-	-
 0x0025ac	0x2c0	provider	p2_p_trade_initialize_scenegraph_at_0025ac		0x0	-	-	-
 0x00286c	0x4	provider	p2_p_trade_forward_at_00286c		0x0	-	-	-
-0x002870	0x34	provider	p2_p_trade_call_and_return_at_002870_uint32		0x0	-	-	-
+0x002870	0x34	provider	p2_p_trade_initialize_network_frame_from_work		0x0	-	-	-
 0x0028a4	0x8	code	zukan_argument_workspace_windows	i.zukan_forward_5_words	0x0	-	-	-
 0x0028ac	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_00f6c0	0x0	-	-	-
 0x0028b0	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_004720	0x0	-	-	-
@@ -1292,8 +1292,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0028fc	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0x40	0x218	-	-
 0x002904	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_01e204	0x0	-	-	-
 0x002908	0x4	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_0036f4	0x20	-	-	-
-0x00290c	0x1c	provider	p2_p_trade_call_and_return_value_at_00290c		0x0	-	-	-
-0x002928	0x1c	provider	p2_p_trade_call_and_return_value_at_002928		0x0	-	-	-
+0x00290c	0x1c	provider	p2_p_trade_push_second_subview		0x0	-	-	-
+0x002928	0x1c	provider	p2_p_trade_push_first_subview		0x0	-	-	-
 0x002944	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x002950	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00ee44	0x8	-	-	-
 0x002954	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00b880	0x0	0x298c	-	-

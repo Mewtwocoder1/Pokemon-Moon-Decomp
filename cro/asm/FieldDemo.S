@@ -210,7 +210,7 @@ sub_00027c:
 .type sub_000298, %function
 sub_000298:
 #ifdef CRO_USE_CPP
-    cpp_body field_demo_set_word_c0, 16
+    cpp_body field_demo_reset_render_path_iteration, 16
 #else
     mov r1, #0
     str r1, [r0, #192]
@@ -389,7 +389,7 @@ sub_000360:
 .type sub_000408, %function
 sub_000408:
 #ifdef CRO_USE_CPP
-    cpp_body field_demo_bound_reference_at_000408_uint32, 0x18
+    cpp_body field_demo_prepare_sequence_for_draw, 0x18
     .set .Lloc_00041c, sub_000408 + 0x14
 #else
     ldr r1, [r0, #32]
@@ -562,7 +562,7 @@ sub_000524:
 .type sub_0005c4, %function
 sub_0005c4:
 #ifdef CRO_USE_CPP
-    cpp_body field_demo_bound_reference_at_0005c4_uint32, 0x1c
+    cpp_body field_demo_draw_sequence, 0x1c
     .set .Lloc_0005dc, sub_0005c4 + 0x18
 #else
     ldr r3, [r0, #32]

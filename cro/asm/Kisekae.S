@@ -1284,7 +1284,7 @@ sub_000904:
 .type sub_0009d0, %function
 sub_0009d0:
 #ifdef CRO_USE_CPP
-    cpp_body kisekae_write_fields_return_at_0009d0, 0x2c
+    cpp_body kisekae_initialize_game_process, 0x2c
     .set .Lloc_0009f8, sub_0009d0 + 0x28
 #else
     push {r4, lr}
@@ -2697,7 +2697,7 @@ sub_0017f4:
 .type sub_001acc, %function
 sub_001acc:
 #ifdef CRO_USE_CPP
-    cpp_body kisekae_call_sequence_at_001acc_uint32, 0x3c
+    cpp_body kisekae_hide_message_and_set_button_visibility, 0x3c
 #else
     push {r4, lr}
     mov r4, r0
@@ -6888,7 +6888,7 @@ sub_004cc8:
 .type sub_004d1c, %function
 sub_004d1c:
 #ifdef CRO_USE_CPP
-    cpp_body kisekae_forward_loaded_at_004d1c, 0x8
+    cpp_body kisekae_get_dress_up_resource_manager_core, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_0004d0
@@ -8225,7 +8225,7 @@ sub_0058c0:
 .type sub_005e68, %function
 sub_005e68:
 #ifdef CRO_USE_CPP
-    cpp_body kisekae_forward_loaded_at_005e68, 0x8
+    cpp_body kisekae_add_subview_to_second_view, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_000338
@@ -8235,7 +8235,7 @@ sub_005e68:
 .type sub_005e70, %function
 sub_005e70:
 #ifdef CRO_USE_CPP
-    cpp_body kisekae_forward_loaded_at_005e70, 0x8
+    cpp_body kisekae_add_subview_to_first_view, 0x8
 #else
     ldr r0, [r0, #12]
     b import_veneer_000338
@@ -8245,7 +8245,7 @@ sub_005e70:
 .type sub_005e78, %function
 sub_005e78:
 #ifdef CRO_USE_CPP
-    cpp_body kisekae_call_sequence_value_at_005e78, 0x24
+    cpp_body kisekae_reset_both_subview_roots, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -8309,7 +8309,7 @@ sub_005ecc:
 .type sub_005f1c, %function
 sub_005f1c:
 #ifdef CRO_USE_CPP
-    cpp_body kisekae_forward_loaded_at_005f1c, 0x8
+    cpp_body kisekae_check_dress_up_combination, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000598
@@ -8850,7 +8850,7 @@ sub_00643c:
 .type sub_006554, %function
 sub_006554:
 #ifdef CRO_USE_CPP
-    cpp_body kisekae_call_and_return_at_006554_uint32, 0x20
+    cpp_body kisekae_attach_subview_and_enable_input, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #16]
@@ -11746,7 +11746,7 @@ sub_008580:
 .type sub_0085a8, %function
 sub_0085a8:
 #ifdef CRO_USE_CPP
-    cpp_body kisekae_forward_loaded_at_0085a8, 0x14
+    cpp_body kisekae_application_system_set_camera, 0x14
 #else
     ldr r2, [r0, #104]
     mov r3, #0
@@ -13054,7 +13054,7 @@ sub_009294:
 .type sub_0092b8, %function
 sub_0092b8:
 #ifdef CRO_USE_CPP
-    cpp_body kisekae_call_and_return_at_0092b8_uint32, 0x1c
+    cpp_body kisekae_update_both_view_trees, 0x1c
 #else
     push {r4, lr}
     mov r4, r0

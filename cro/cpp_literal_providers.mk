@@ -1,14 +1,14 @@
 # C++ bodies with CRO loader-bound literal pools.
 
 $(eval $(call register_cpp_literal,AppDemo,app_demo_literals_armcc,armcc, \
-    app_demo_write_fields_return_at_000920))
+    app_demo_initialize_utility))
 
 $(eval $(call register_cpp_literal,Battle,battle_literals_armcc,armcc, \
     battle_write_fields_return_at_028128 \
     battle_write_fields_return_at_02d044 \
     battle_write_fields_return_at_02d054 \
     battle_initialize_and_forward_write_at_03c448 \
-    battle_write_fields_return_at_03c468 \
+    battle_destroy_view_system_bin_linker \
     battle_write_fields_return_at_0414f8 \
     battle_write_fields_return_at_0432ac \
     battle_write_fields_return_at_045c78 \
@@ -29,8 +29,8 @@ $(eval $(call register_cpp_literal,Battle,battle_literals_armcc,armcc, \
     battle_write_fields_return_at_07849c \
     battle_write_fields_return_at_079734 \
     battle_initialize_and_forward_write_at_07d990 \
-    battle_initialize_and_forward_write_at_082c00 \
-    battle_initialize_and_forward_write_at_089bf0 \
+    battle_next_bounded_sfmt_value \
+    battle_initialize_sfmt_generator \
     battle_initialize_and_forward_write_at_08c338 \
     battle_write_fields_return_at_09e65c \
     battle_initialize_and_forward_write_at_0a9264 \
@@ -766,10 +766,10 @@ $(eval $(call register_cpp_literal,Battle,battle_literals_armcc,armcc, \
     battle_write_fields_return_at_0daa74))
 
 $(eval $(call register_cpp_literal,Battle,battle_literals_gcc,armcc, \
-    battle_initialize_and_forward_write_at_07d208))
+    battle_calculate_type_affinity))
 
 $(eval $(call register_cpp_literal,BattleRoyalResult,battle_royal_result_literals_armcc,armcc, \
-    battle_royal_result_write_fields_return_at_000538 \
+    battle_royal_result_initialize_game_process \
     battle_royal_result_initialize_and_forward_write_at_000c0c \
     battle_royal_result_write_fields_return_at_000c2c \
     battle_royal_result_write_fields_return_at_002028 \
@@ -779,10 +779,10 @@ $(eval $(call register_cpp_literal,BattleRoyalResult,battle_royal_result_literal
     battle_royal_result_write_fields_return_at_001c8c))
 
 $(eval $(call register_cpp_literal,BattleSpot,battle_spot_literals_armcc,armcc, \
-    battle_spot_write_fields_return_at_001600))
+    battle_spot_initialize_game_process))
 
 $(eval $(call register_cpp_literal,BattleTree,battle_tree_literals_armcc,armcc, \
-    battle_tree_write_fields_return_at_000658 \
+    battle_tree_initialize_game_process \
     battle_tree_write_fields_return_at_002780 \
     battle_tree_write_fields_return_at_003084))
 
@@ -811,20 +811,20 @@ $(eval $(call register_cpp_literal,Connection,connection_literals_armcc,armcc, \
     connection_initialize_and_forward_write_at_001754 \
     connection_initialize_and_forward_write_at_001770 \
     connection_write_fields_return_at_0027a4 \
-    connection_write_fields_return_at_002a7c))
+    connection_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,EggHatching,egg_hatching_literals_armcc,armcc, \
-    egg_hatching_write_fields_return_at_000c20))
+    egg_hatching_initialize_game_process))
 
 $(eval $(call register_cpp_literal,EndRoll,end_roll_literals_armcc,armcc, \
-    end_roll_write_fields_return_at_0004b0 \
-    end_roll_write_fields_return_at_000fa8))
+    end_roll_initialize_game_process \
+    end_roll_initialize_view_objects))
 
 $(eval $(call register_cpp_literal,EndRoll,end_roll_literals_gcc,armcc, \
-    end_roll_write_fields_return_at_000cc4))
+    end_roll_initialize_builder_with_work))
 
 $(eval $(call register_cpp_literal,Evolution,evolution_literals_armcc,armcc, \
-    evolution_write_fields_return_at_00079c))
+    evolution_initialize_game_process))
 
 $(eval $(call register_cpp_literal,FieldGimmickBattleInst,field_gimmick_battle_inst_literals_armcc,armcc, \
     field_gimmick_battle_inst_initialize_and_forward_write_at_000c6c \
@@ -854,7 +854,7 @@ $(eval $(call register_cpp_literal,FieldMenu,field_menu_literals_armcc,armcc, \
     field_menu_initialize_and_forward_write_at_00f71c \
     field_menu_write_fields_return_at_00f73c))
 
-$(BUILD_DIR)/cpp/field_ro_slot_search.o: src/FieldRo/core/field_ro_slot_search.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_slot_search.o: src/field_and_navigation/FieldRo/core/field_ro_slot_search.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 
 CPP_FALLTHROUGH_BODIES += field_ro_slot_search_at_0592bc
@@ -1106,7 +1106,7 @@ $(eval $(call register_cpp_literal,FieldRo,field_ro_literals_armcc,armcc, \
     field_ro_write_fields_return_at_05a048 \
     field_ro_write_fields_return_at_05c3c4 \
     field_ro_write_fields_return_at_05c8ec \
-    field_ro_write_fields_return_at_062170 \
+    field_ro_initialize_move_model_accessor \
     field_ro_initialize_and_forward_write_at_062700 \
     field_ro_initialize_and_forward_write_at_063d5c \
     field_ro_write_fields_return_at_066b74 \
@@ -1145,7 +1145,7 @@ $(eval $(call register_cpp_literal,FieldRo,field_ro_literals_gcc,armcc, \
     field_ro_write_fields_return_at_01b0f0 \
     field_ro_write_fields_return_at_058b1c \
     field_ro_write_fields_return_at_06155c \
-    field_ro_write_fields_return_at_062760))
+    field_ro_initialize_stop_event_animation_handler))
 
 $(eval $(call register_cpp_literal,Finder,finder_literals_armcc,armcc, \
     finder_initialize_and_forward_write_at_008c80 \
@@ -1183,7 +1183,7 @@ $(eval $(call register_cpp_literal,GTS,gts_literals_armcc,armcc, \
     gts_read_value_return_at_001b9c \
     gts_read_value_return_at_013760 \
     gts_write_fields_return_at_017ff4 \
-    gts_write_fields_return_at_018abc \
+    gts_initialize_game_process \
     gts_initialize_and_forward_write_at_018d80 \
     gts_initialize_and_forward_write_at_018d9c))
 
@@ -1192,12 +1192,12 @@ $(eval $(call register_cpp_literal,GameClearSave,game_clear_save_literals_armcc,
     game_clear_save_write_fields_return_at_0014d8))
 
 $(eval $(call register_cpp_literal,GameOver,game_over_literals_armcc,armcc, \
-    game_over_write_fields_return_at_0014c4))
+    game_over_initialize_frame_listener))
 
 $(eval $(call register_cpp_literal,GameSync,game_sync_literals_armcc,armcc, \
     game_sync_write_fields_return_at_0025dc \
     game_sync_write_fields_return_at_002bac \
-    game_sync_write_fields_return_at_002f18))
+    game_sync_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFesta,join_festa_literals_armcc,armcc, \
     join_festa_read_value_return_at_00739c \
@@ -1211,14 +1211,14 @@ $(eval $(call register_cpp_literal,JoinFesta,join_festa_literals_armcc,armcc, \
 
 $(eval $(call register_cpp_literal,JoinFestaAttractionListSelect,join_festa_attraction_list_select_literals_armcc,armcc, \
     join_festa_attraction_list_select_write_fields_return_at_001f8c \
-    join_festa_attraction_list_select_write_fields_return_at_00256c))
+    join_festa_attraction_list_select_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFestaAttractionResult,join_festa_attraction_result_literals_armcc,armcc, \
     join_festa_attraction_result_write_fields_return_at_001e90 \
-    join_festa_attraction_result_write_fields_return_at_0023c8))
+    join_festa_attraction_result_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFestaBeacon,join_festa_beacon_literals_armcc,armcc, \
-    join_festa_beacon_write_fields_return_at_0007d8 \
+    join_festa_beacon_initialize_game_process \
     join_festa_beacon_write_fields_return_at_00373c))
 
 $(eval $(call register_cpp_literal,JoinFestaBeacon,join_festa_beacon_literals_gcc,armcc, \
@@ -1226,21 +1226,21 @@ $(eval $(call register_cpp_literal,JoinFestaBeacon,join_festa_beacon_literals_gc
 
 $(eval $(call register_cpp_literal,JoinFestaGlobalAttraction,join_festa_global_attraction_literals_armcc,armcc, \
     join_festa_global_attraction_write_fields_return_at_003f5c \
-    join_festa_global_attraction_write_fields_return_at_004230))
+    join_festa_global_attraction_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFestaOpenList,join_festa_open_list_literals_armcc,armcc, \
     join_festa_open_list_write_fields_return_at_0017d0 \
-    join_festa_open_list_write_fields_return_at_001b90))
+    join_festa_open_list_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFestaPlayerDetail,join_festa_player_detail_literals_armcc,armcc, \
     join_festa_player_detail_initialize_and_forward_write_at_000cf4 \
     join_festa_player_detail_initialize_and_forward_write_at_000d10 \
     join_festa_player_detail_write_fields_return_at_001374 \
-    join_festa_player_detail_write_fields_return_at_00169c))
+    join_festa_player_detail_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFestaPlayerListSelect,join_festa_player_list_select_literals_armcc,armcc, \
     join_festa_player_list_select_write_fields_return_at_001298 \
-    join_festa_player_list_select_write_fields_return_at_00154c))
+    join_festa_player_list_select_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFestaPlayerListSelectForScript,join_festa_player_list_select_for_script_literals_armcc,armcc, \
     join_festa_player_list_select_for_script_initialize_and_forward_write_at_000a74 \
@@ -1248,29 +1248,29 @@ $(eval $(call register_cpp_literal,JoinFestaPlayerListSelectForScript,join_festa
     join_festa_player_list_select_for_script_initialize_and_forward_write_at_001014 \
     join_festa_player_list_select_for_script_initialize_and_forward_write_at_001030 \
     join_festa_player_list_select_for_script_write_fields_return_at_001770 \
-    join_festa_player_list_select_for_script_write_fields_return_at_001b38))
+    join_festa_player_list_select_for_script_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFestaPlayerListSelectMulti,join_festa_player_list_select_multi_literals_armcc,armcc, \
     join_festa_player_list_select_multi_write_fields_return_at_001aa4 \
-    join_festa_player_list_select_multi_write_fields_return_at_00223c))
+    join_festa_player_list_select_multi_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFestaPlayerListShow,join_festa_player_list_show_literals_armcc,armcc, \
     join_festa_player_list_show_initialize_and_forward_write_at_000af4 \
     join_festa_player_list_show_initialize_and_forward_write_at_000b10 \
     join_festa_player_list_show_write_fields_return_at_001e4c \
-    join_festa_player_list_show_write_fields_return_at_0026b8))
+    join_festa_player_list_show_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFestaProfile,join_festa_profile_literals_armcc,armcc, \
     join_festa_profile_initialize_and_forward_write_at_002a90 \
     join_festa_profile_initialize_and_forward_write_at_002aac \
     join_festa_profile_write_fields_return_at_002f34 \
-    join_festa_profile_write_fields_return_at_003508))
+    join_festa_profile_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,JoinFestaSelectWord,join_festa_select_word_literals_armcc,armcc, \
     join_festa_select_word_initialize_and_forward_write_at_001b80 \
     join_festa_select_word_initialize_and_forward_write_at_001b9c \
     join_festa_select_word_write_fields_return_at_002310 \
-    join_festa_select_word_write_fields_return_at_0026b0))
+    join_festa_select_word_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,Kawaigari,kawaigari_literals_armcc,armcc, \
     kawaigari_write_fields_return_at_016630 \
@@ -1281,7 +1281,7 @@ $(eval $(call register_cpp_literal,Kawaigari,kawaigari_literals_armcc,armcc, \
     kawaigari_write_fields_return_at_01f044))
 
 $(eval $(call register_cpp_literal,Kisekae,kisekae_literals_armcc,armcc, \
-    kisekae_write_fields_return_at_0009d0 \
+    kisekae_initialize_game_process \
     kisekae_write_fields_return_at_0075f4))
 
 $(eval $(call register_cpp_literal,Live,live_literals_armcc,armcc, \
@@ -1301,7 +1301,7 @@ $(eval $(call register_cpp_literal,MovieLib,movie_lib_literals_armcc,armcc, \
     movie_lib_write_fields_return_at_005858 \
     movie_lib_write_fields_return_at_0058ec \
     movie_lib_write_fields_return_at_005960 \
-    movie_lib_initialize_and_forward_write_at_007854 \
+    movie_lib_allocate_heap_block \
     movie_lib_initialize_and_forward_write_at_008d20 \
     movie_lib_initialize_and_forward_write_at_008d70))
 
@@ -1312,7 +1312,7 @@ $(eval $(call register_cpp_literal,MysteryGift,mystery_gift_literals_armcc,armcc
 
 $(eval $(call register_cpp_literal,NBR,nbr_literals_armcc,armcc, \
     nbr_write_fields_return_at_000e50 \
-    nbr_write_fields_return_at_009888))
+    nbr_initialize_game_process))
 
 $(eval $(call register_cpp_literal,NumberInput,number_input_literals_armcc,armcc, \
     number_input_initialize_and_forward_write_at_0018f8 \
@@ -1320,16 +1320,16 @@ $(eval $(call register_cpp_literal,NumberInput,number_input_literals_armcc,armcc
 
 $(eval $(call register_cpp_literal,P2PTrade,p2_p_trade_literals_armcc,armcc, \
     p2_p_trade_write_fields_return_at_001a20 \
-    p2_p_trade_write_fields_return_at_001d70))
+    p2_p_trade_initialize_network_application_system))
 
 $(eval $(call register_cpp_literal,QRReader,qr_reader_literals_armcc,armcc, \
-    qr_reader_write_fields_return_at_002118 \
+    qr_reader_initialize_game_process \
     qr_reader_write_fields_return_at_008bec \
     qr_reader_initialize_and_forward_write_at_008f74 \
     qr_reader_write_fields_return_at_008f94))
 
 $(eval $(call register_cpp_literal,QuickMatch,quick_match_literals_armcc,armcc, \
-    quick_match_write_fields_return_at_000700 \
+    quick_match_initialize_game_process \
     quick_match_write_fields_return_at_003344))
 
 $(eval $(call register_cpp_literal,QuickMatch,quick_match_literals_gcc,armcc, \
@@ -1337,7 +1337,7 @@ $(eval $(call register_cpp_literal,QuickMatch,quick_match_literals_gcc,armcc, \
 
 $(eval $(call register_cpp_literal,RegulationSelect,regulation_select_literals_armcc,armcc, \
     regulation_select_write_fields_return_at_001550 \
-    regulation_select_write_fields_return_at_001b40 \
+    regulation_select_initialize_network_application_system \
     regulation_select_write_fields_return_at_001f14 \
     regulation_select_initialize_and_forward_write_at_003550 \
     regulation_select_initialize_and_forward_write_at_00356c \
@@ -1373,7 +1373,7 @@ $(eval $(call register_cpp_literal,StrInput,str_input_literals_armcc,armcc, \
     str_input_write_fields_return_at_0050ec))
 
 $(eval $(call register_cpp_literal,SuperTraining,super_training_literals_armcc,armcc, \
-    super_training_write_fields_return_at_000620 \
+    super_training_initialize_game_process \
     super_training_write_fields_return_at_00219c \
     super_training_write_fields_return_at_003028))
 
@@ -1456,7 +1456,7 @@ $(eval $(call register_cpp_literal,Config,config_routines_armcc,armcc, \
 $(eval $(call register_cpp_literal,Connection,connection_routines_armcc,armcc, \
     connection_call_sequence_at_00127c_uint32 \
     connection_call_and_return_at_0012a8_uint32 \
-    connection_call_and_return_at_00336c_uint32))
+    connection_initialize_network_frame_from_work))
 
 $(eval $(call register_cpp_literal,DendouDemo,dendou_demo_routines_armcc,armcc, \
     dendou_demo_bound_reference_at_0036b8_uint32))
@@ -1468,7 +1468,7 @@ $(eval $(call register_cpp_literal,EggHatching,egg_hatching_routines_gcc,armcc, 
     egg_hatching_call_and_return_at_001668_uint32))
 
 $(eval $(call register_cpp_literal,EndRoll,end_roll_routines_armcc,armcc, \
-    end_roll_call_sequence_at_00197c_uint32))
+    end_roll_is_layout_animation_running))
 
 $(eval $(call register_cpp_literal,Evolution,evolution_routines_armcc,armcc, \
     evolution_call_sequence_at_00087c_uint32 \
@@ -1535,7 +1535,7 @@ $(eval $(call register_cpp_literal,FieldRo,field_ro_routines_armcc,armcc, \
     field_ro_call_and_return_at_0584ac_uint32 \
     field_ro_call_and_return_at_05944c_uint32 \
     field_ro_call_and_return_at_05dabc_uint32 \
-    field_ro_call_and_return_at_062100_uint32 \
+    field_ro_initialize_move_model_actor \
     field_ro_call_and_return_at_06afcc_uint32 \
     field_ro_bound_reference_at_074888_uint32))
 
@@ -1575,7 +1575,7 @@ $(eval $(call register_cpp_literal,GameClearSave,game_clear_save_routines_armcc,
 $(eval $(call register_cpp_literal,GameSync,game_sync_routines_armcc,armcc, \
     game_sync_call_sequence_at_0009fc_uint32 \
     game_sync_call_and_return_at_000a20_uint32 \
-    game_sync_call_and_return_at_00305c_uint32))
+    game_sync_initialize_network_frame_from_work))
 
 $(eval $(call register_cpp_literal,HeroSelect,hero_select_routines_armcc,armcc, \
     hero_select_call_and_return_at_001398_uint32))
@@ -1589,12 +1589,12 @@ $(eval $(call register_cpp_literal,JoinFestaAttractionListSelect,join_festa_attr
     join_festa_attraction_list_select_call_sequence_at_000fd0_uint32 \
     join_festa_attraction_list_select_call_sequence_at_001af8_uint32 \
     join_festa_attraction_list_select_call_and_return_at_001b1c_uint32 \
-    join_festa_attraction_list_select_call_and_return_at_0023b8_uint32))
+    join_festa_attraction_list_select_initialize_network_frame_from_work))
 
 $(eval $(call register_cpp_literal,JoinFestaAttractionResult,join_festa_attraction_result_routines_armcc,armcc, \
     join_festa_attraction_result_call_sequence_at_001934_uint32 \
     join_festa_attraction_result_call_and_return_at_001958_uint32 \
-    join_festa_attraction_result_call_and_return_at_001978_uint32 \
+    join_festa_attraction_result_initialize_network_frame_from_work \
     join_festa_attraction_result_call_sequence_at_0019f8_uint32 \
     join_festa_attraction_result_call_sequence_at_001a24_uint32))
 
@@ -1605,47 +1605,47 @@ $(eval $(call register_cpp_literal,JoinFestaBeacon,join_festa_beacon_routines_ar
     join_festa_beacon_call_and_return_at_0031f4_uint32))
 
 $(eval $(call register_cpp_literal,JoinFestaGlobalAttraction,join_festa_global_attraction_routines_armcc,armcc, \
-    join_festa_global_attraction_call_and_return_at_0021cc_uint32 \
+    join_festa_global_attraction_initialize_network_frame_from_work \
     join_festa_global_attraction_call_sequence_at_002de0_uint32 \
     join_festa_global_attraction_call_and_return_at_002e04_uint32))
 
 $(eval $(call register_cpp_literal,JoinFestaOpenList,join_festa_open_list_routines_armcc,armcc, \
     join_festa_open_list_call_sequence_at_0011f4_uint32 \
     join_festa_open_list_call_and_return_at_001218_uint32 \
-    join_festa_open_list_call_and_return_at_001dac_uint32))
+    join_festa_open_list_initialize_network_frame_from_work))
 
 $(eval $(call register_cpp_literal,JoinFestaPlayerDetail,join_festa_player_detail_routines_armcc,armcc, \
-    join_festa_player_detail_call_and_return_at_000d20_uint32 \
+    join_festa_player_detail_initialize_network_frame_from_work \
     join_festa_player_detail_call_sequence_at_000dc0_uint32 \
     join_festa_player_detail_call_sequence_at_000df4_uint32))
 
 $(eval $(call register_cpp_literal,JoinFestaPlayerListSelect,join_festa_player_list_select_routines_armcc,armcc, \
-    join_festa_player_list_select_call_and_return_at_000c68_uint32 \
+    join_festa_player_list_select_initialize_network_frame_from_work \
     join_festa_player_list_select_call_sequence_at_000d28_uint32 \
     join_festa_player_list_select_call_and_return_at_000d4c_uint32))
 
 $(eval $(call register_cpp_literal,JoinFestaPlayerListSelectForScript,join_festa_player_list_select_for_script_routines_armcc,armcc, \
     join_festa_player_list_select_for_script_call_sequence_at_0010fc_uint32 \
     join_festa_player_list_select_for_script_call_sequence_at_00113c_uint32 \
-    join_festa_player_list_select_for_script_call_and_return_at_001da8_uint32))
+    join_festa_player_list_select_for_script_initialize_network_frame_from_work))
 
 $(eval $(call register_cpp_literal,JoinFestaPlayerListSelectMulti,join_festa_player_list_select_multi_routines_armcc,armcc, \
-    join_festa_player_list_select_multi_call_and_return_at_001318_uint32))
+    join_festa_player_list_select_multi_initialize_network_frame_from_work))
 
 $(eval $(call register_cpp_literal,JoinFestaPlayerListShow,join_festa_player_list_show_routines_armcc,armcc, \
     join_festa_player_list_show_call_sequence_at_001790_uint32 \
     join_festa_player_list_show_call_sequence_at_0017d8_uint32 \
-    join_festa_player_list_show_call_and_return_at_00246c_uint32))
+    join_festa_player_list_show_initialize_network_frame_from_work))
 
 $(eval $(call register_cpp_literal,JoinFestaProfile,join_festa_profile_routines_armcc,armcc, \
     join_festa_profile_call_sequence_at_001d8c_uint32 \
     join_festa_profile_call_and_return_at_001db0_uint32 \
-    join_festa_profile_call_and_return_at_0031d0_uint32))
+    join_festa_profile_initialize_network_frame_from_work))
 
 $(eval $(call register_cpp_literal,JoinFestaSelectWord,join_festa_select_word_routines_armcc,armcc, \
     join_festa_select_word_call_sequence_at_001e7c_uint32 \
     join_festa_select_word_call_and_return_at_001ea0_uint32 \
-    join_festa_select_word_call_and_return_at_002a58_uint32))
+    join_festa_select_word_initialize_network_frame_from_work))
 
 $(eval $(call register_cpp_literal,JoinFestaSubScreen,join_festa_sub_screen_routines_armcc,armcc, \
     join_festa_sub_screen_call_sequence_at_003e64_uint32 \
@@ -1694,7 +1694,7 @@ $(eval $(call register_cpp_literal,NBR,nbr_routines_armcc,armcc, \
     nbr_call_and_return_at_003758_uint32))
 
 $(eval $(call register_cpp_literal,Object,object_routines_armcc,armcc, \
-    object_call_sequence_at_00772c_uint32))
+    object_destroy_gfmdl_animation_controllers))
 
 $(eval $(call register_cpp_literal,P2PTrade,p2_p_trade_routines_armcc,armcc, \
     p2_p_trade_call_sequence_at_0010dc_uint32 \
@@ -1703,10 +1703,10 @@ $(eval $(call register_cpp_literal,P2PTrade,p2_p_trade_routines_armcc,armcc, \
     p2_p_trade_call_and_return_at_001254_uint32 \
     p2_p_trade_call_sequence_at_0015d4_uint32 \
     p2_p_trade_call_and_return_at_0015f8_uint32 \
-    p2_p_trade_call_and_return_at_002870_uint32))
+    p2_p_trade_initialize_network_frame_from_work))
 
 $(eval $(call register_cpp_literal,ParurePokeList,parure_poke_list_routines_armcc,armcc, \
-    parure_poke_list_bound_reference_at_00211c_uint32))
+    parure_poke_list_initialize_frame))
 
 $(eval $(call register_cpp_literal,QRReader,qr_reader_routines_armcc,armcc, \
     qr_reader_call_and_return_at_008c1c_uint32 \
@@ -1749,7 +1749,7 @@ $(eval $(call register_cpp_literal,TitleMenu,title_menu_routines_armcc,armcc, \
 $(eval $(call register_cpp_literal,TrainerPhoto,trainer_photo_routines_armcc,armcc, \
     trainer_photo_call_sequence_at_002574_uint32 \
     trainer_photo_call_sequence_at_0025a8_uint32 \
-    trainer_photo_call_sequence_at_002b48_uint32 \
+    trainer_photo_check_animation_end \
     trainer_photo_call_sequence_at_003e28_uint32 \
     trainer_photo_call_sequence_at_003e5c_uint32))
 
@@ -1769,13 +1769,13 @@ $(eval $(call register_cpp_literal,Zukan,zukan_routines_armcc,armcc, \
 # Conditional paths and shared returns.
 
 $(eval $(call register_cpp_literal,Background,background_control_flow_armcc,armcc, \
-    background_call_and_return_at_001a84_uint32))
+    background_check_material_slot_flag))
 
 $(eval $(call register_cpp_literal,Battle,battle_control_flow_armcc,armcc, \
-    battle_call_sequence_at_08997c_uint32 \
-    battle_call_sequence_at_08fa48_uint32 \
+    battle_check_session_error_or_departure \
+    battle_check_touch_or_button_trigger \
     battle_bound_reference_at_0a9c04_uint32 \
-    battle_bound_reference_at_0aa1a0_uint32 \
+    battle_send_peer_data_command \
     battle_call_and_return_at_0b2a68_uint32 \
     battle_call_and_return_at_0b2aa8_uint32 \
     battle_call_and_return_at_0b2af8_uint32 \
@@ -1793,7 +1793,7 @@ $(eval $(call register_cpp_literal,FieldRo,field_ro_control_flow_armcc,armcc, \
     field_ro_indirect_dispatch_at_02480c_uint32 \
     field_ro_call_sequence_at_024960_uint32 \
     field_ro_call_sequence_at_024ec8_uint32 \
-    field_ro_indirect_dispatch_at_025e48_uint32 \
+    field_ro_dispatch_berry_point_event \
     field_ro_bound_reference_at_072fe0_uint32 \
     field_ro_bound_reference_at_075b80_uint32))
 
@@ -1822,7 +1822,7 @@ $(eval $(call register_cpp_literal,Battle,battle_prologues_armcc,armcc, \
 
 $(eval $(call register_cpp_literal,Battle,battle_predicates_armcc,armcc, \
     battle_call_and_return_at_05f29c_uint32 \
-    battle_call_and_return_at_07f718_uint32))
+    battle_random_percent_below_threshold))
 
 
 $(eval $(call register_cpp_literal,Battle,battle_local_records_armcc,armcc, \
@@ -1854,7 +1854,7 @@ $(eval $(call register_cpp_literal,Battle,battle_import_calls_armcc,armcc, \
 
 $(eval $(call register_cpp_literal,Battle,battle_conditions_armcc,armcc, \
     battle_indirect_dispatch_at_02a97c_uint32 \
-    battle_call_sequence_at_0aa2f4_uint32))
+    battle_register_network_migration_listeners))
 
 
 $(eval $(call register_cpp_literal,Battle,battle_packed_slots_armcc,armcc,battle_append_packed_slot_at_01e388))
@@ -1919,7 +1919,7 @@ $(eval $(call register_cpp_literal,Battle,battle_command_context_armcc,armcc, \
     battle_apply_participant_context_at_0d59e0))
 
 $(eval $(call register_cpp_literal,Battle,battle_initialization_armcc,armcc, \
-    battle_initialize_choice_byte_at_045a4c \
+    battle_initialize_zenryoku_waza_status \
     battle_initialize_slot_table_at_049f04 \
     battle_initialize_method_bytes_at_050448))
 

@@ -1,13 +1,13 @@
 # CRO semantic pass · Phase 0
 
-**The b1049-only gate is blocked.** The existing 115 CRO images match the
-RomFS references. Their historical build used two compilers. No symbol
-changes, file moves or metadata edits have been made.
+This records the historical two-compiler preflight. The 74 remaining units
+were subsequently migrated to b1049. See the [Phase 1 audit](CRO_PROVENANCE.md)
+for the current checkpoint and provenance rules.
 
 ## Proposed checkpoint
 
 The checkout was clean at `c05a0290e3526d19e3e1bb4e185d0e75577d1684`
-(tree `b2aeb6af532f47328115ef1219c62344787aae26`). This is the proposed
+(tree `b2aeb6af532f47328115ef1219c62344787aae26`). This was the initial
 target of `cro-115-byte-exact-base` for the byte-exact baseline. No tag was
 created. A later b1049-only build needs its own verification result.
 

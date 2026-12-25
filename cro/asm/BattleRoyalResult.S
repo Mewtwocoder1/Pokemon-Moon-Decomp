@@ -552,7 +552,7 @@ sub_000474:
 .type sub_000538, %function
 sub_000538:
 #ifdef CRO_USE_CPP
-    cpp_body battle_royal_result_write_fields_return_at_000538, 0x2c
+    cpp_body battle_royal_result_initialize_game_process, 0x2c
     .set .Lloc_000560, sub_000538 + 0x28
 #else
     push {r4, lr}
@@ -2744,7 +2744,7 @@ sub_001ca4:
 .type sub_001ca8, %function
 sub_001ca8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_royal_result_forward_loaded_at_001ca8, 0x8
+    cpp_body battle_royal_result_add_subview_to_second_view, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_000330
@@ -2754,7 +2754,7 @@ sub_001ca8:
 .type sub_001cb0, %function
 sub_001cb0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_royal_result_forward_loaded_at_001cb0, 0x8
+    cpp_body battle_royal_result_add_subview_to_first_view, 0x8
 #else
     ldr r0, [r0, #12]
     b import_veneer_000330
@@ -2764,7 +2764,7 @@ sub_001cb0:
 .type sub_001cb8, %function
 sub_001cb8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_royal_result_call_sequence_value_at_001cb8, 0x24
+    cpp_body battle_royal_result_reset_both_subview_roots, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -2948,7 +2948,7 @@ sub_001e3c:
 .type sub_001eb0, %function
 sub_001eb0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_royal_result_call_and_return_at_001eb0_uint32, 0x24
+    cpp_body battle_royal_result_set_view_inputs_enabled, 0x24
 #else
     push {r4, lr}
     mov r4, r0

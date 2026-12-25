@@ -17,7 +17,7 @@ extern "C" uint32_t number_input_call_and_return_value_at_0004bc(uint32_t word_0
 }
 
 // CRO file offset 0x1614.
-extern "C" uint32_t number_input_call_sequence_value_at_001614(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
+extern "C" uint32_t number_input_get_digit_character(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
 {
     uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0xc);
     uint32_t result_5 = cro_target_NumberInput_four_000298(loaded_3, 0u, word_2, word_3);

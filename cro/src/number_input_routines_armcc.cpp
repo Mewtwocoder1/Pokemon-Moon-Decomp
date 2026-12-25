@@ -4,7 +4,7 @@
 
 
 // CRO file offset 0x940.
-extern "C" uint32_t number_input_field_access_at_000940_uint32(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
+extern "C" uint32_t number_input_initialize_layout_context(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
 {
     cro::field<uint32_t>(reinterpret_cast<void *>(word_0), 0) = word_1;
     cro::field<uint8_t>(reinterpret_cast<void *>(word_0), 0x10) = 0u;

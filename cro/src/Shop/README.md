@@ -2,8 +2,32 @@
 
 **Shop transactions**
 
-The default build matches all 40,960 bytes. The C++ providers use ARMCC 4.1 b1049 and GNU Arm GCC 5.4.1. The remaining code and container layout come from [Shop.S](../../asm/Shop.S). The routine census counts 86 assembly-backed entries.
+Encyclopedia and party · [`cro/src/encyclopedia_and_party/Shop/`](../encyclopedia_and_party/Shop/)
 
-Key C++ sources include [shop.cpp](../shop.cpp), [shop_calls_armcc.cpp](../shop_calls_armcc.cpp), [shop_branches_armcc.cpp](../shop_branches_armcc.cpp). See the [provider manifests](../../README.md#providers) for section placement.
+## Current coverage
 
-Run `make -C cro verify-Shop` from the repository root to compare the image with the [RomFS reference](../../README.md#verification).
+The isolated build matches all **40,960 bytes** with **0 assembly bytes**.
+All 242 compilation units use [ARMCC 4.1 b1049](../../../docs/COMPILER_EVIDENCE.md).
+Legacy b902 overrides are retired (0 active). Byte equivalence was verified with this build of ARMCC 4.1.
+
+| Measure | Verified count |
+| --- | ---: |
+| Switch tables / ordered destinations | 7 / 49 |
+| Import / internal patches | 189 / 141 |
+| Total patches | 330 |
+| Entries | 257 |
+| `T1-whole` | 10 |
+| `T2-split` | 102 |
+| `T3-shim` | 145 |
+| `synthetic-pool` ranges | 22 |
+| `raw-rodata-blob` ranges | 1 |
+
+Only T1 entries count as whole functions. Both data tags mark
+[quarantined ranges](../../../docs/CRO_PROVENANCE.md) excluded from naming.
+
+Image SHA-256 `aa931902e88baa9a2e03b406ab7daaa5b3a003c39db181c7850cc1be83a577f0`
+
+From the repository root, run `make -C cro verify-Shop` to check this image
+or `make -C cro verify-no-asm` for a fresh isolated build of all overlays.
+
+Source examples include [shop.cpp](../encyclopedia_and_party/Shop/shop.cpp), [shop_calls_armcc.cpp](../encyclopedia_and_party/Shop/shop_calls_armcc.cpp), [shop_branches_armcc.cpp](../encyclopedia_and_party/Shop/shop_branches_armcc.cpp).

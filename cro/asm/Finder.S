@@ -1166,7 +1166,7 @@ sub_000868:
 .type sub_00089c, %function
 sub_00089c:
 #ifdef CRO_USE_CPP
-    cpp_body finder_call_and_return_at_00089c_uint32, 0x24
+    cpp_body finder_get_animation_max_frame, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -2551,7 +2551,7 @@ sub_001560:
 .type sub_001708, %function
 sub_001708:
 #ifdef CRO_USE_CPP
-    cpp_body finder_forward_present_member_at_001708, 0x14
+    cpp_body finder_frame_draw_view_tree, 0x14
     .set .Lloc_001718, sub_001708 + 0x10
 #else
     ldr r0, [r0, #112]
@@ -3680,7 +3680,7 @@ sub_0021b0:
 .type sub_0023a8, %function
 sub_0023a8:
 #ifdef CRO_USE_CPP
-    cpp_body finder_indirect_dispatch_at_0023a8_uint32, 0x3c
+    cpp_body finder_lower_draw_set_input_enabled, 0x3c
     .set .Lloc_0023e0, sub_0023a8 + 0x38
 #else
     push {r4, lr}
@@ -4231,7 +4231,7 @@ sub_0029a4:
 .type sub_0029f8, %function
 sub_0029f8:
 #ifdef CRO_USE_CPP
-    cpp_body finder_call_sequence_value_at_0029f8, 0x40
+    cpp_body finder_create_graphics_system, 0x40
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -8690,7 +8690,7 @@ sub_005ebc:
 .type sub_005efc, %function
 sub_005efc:
 #ifdef CRO_USE_CPP
-    cpp_body finder_call_and_return_at_005efc_uint32, 0x24
+    cpp_body finder_is_view_animation_finished, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -8920,7 +8920,7 @@ sub_00614c:
 .type sub_0061b0, %function
 sub_0061b0:
 #ifdef CRO_USE_CPP
-    cpp_body finder_forward_loaded_at_0061b0, 0x8
+    cpp_body finder_get_view_button_manager, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_000628
@@ -12670,7 +12670,7 @@ sub_008c70:
 .type sub_008c78, %function
 sub_008c78:
 #ifdef CRO_USE_CPP
-    cpp_body finder_forward_adjusted_at_008c78, 0x8
+    cpp_body finder_get_current_date_into_member, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000518
@@ -12828,7 +12828,7 @@ sub_008d7c:
 .type sub_008d84, %function
 sub_008d84:
 #ifdef CRO_USE_CPP
-    cpp_body finder_forward_adjusted_at_008d84, 0x8
+    cpp_body finder_get_date_millisecond, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000848
@@ -12838,7 +12838,7 @@ sub_008d84:
 .type sub_008d8c, %function
 sub_008d8c:
 #ifdef CRO_USE_CPP
-    cpp_body finder_forward_adjusted_at_008d8c, 0x8
+    cpp_body finder_get_date_hour, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000538
@@ -12848,7 +12848,7 @@ sub_008d8c:
 .type sub_008d94, %function
 sub_008d94:
 #ifdef CRO_USE_CPP
-    cpp_body finder_forward_adjusted_at_008d94, 0x8
+    cpp_body finder_get_date_minute, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000540
@@ -12858,7 +12858,7 @@ sub_008d94:
 .type sub_008d9c, %function
 sub_008d9c:
 #ifdef CRO_USE_CPP
-    cpp_body finder_forward_adjusted_at_008d9c, 0x8
+    cpp_body finder_get_date_second, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000548

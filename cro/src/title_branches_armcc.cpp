@@ -18,7 +18,7 @@ extern "C" uint32_t title_forward_at_000d30(uint32_t first, uint32_t second, uin
 }
 
 // CRO file offset 0x1be4.
-extern "C" uint32_t title_forward_loaded_at_001be4(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
+extern "C" uint32_t title_prepare_renderer_for_draw(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
     return cro_target_Title_words_000368(cro::field<uint32_t>(reinterpret_cast<const void *>(first), 0x30), second, third, fourth);
 }

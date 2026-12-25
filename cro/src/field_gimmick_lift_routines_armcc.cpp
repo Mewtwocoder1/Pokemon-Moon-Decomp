@@ -1,3 +1,5 @@
+#include "field_gimmick_lift_imports.hpp"
+
 #include "leaf_fields.hpp"
 
 extern "C" void cro_target_FieldGimmickLift_assert_000188(uint32_t, uint32_t, uint32_t, uint32_t);
@@ -15,7 +17,7 @@ extern "C" uint32_t field_gimmick_lift_float_fields_at_000208_uint32(uint32_t wo
 }
 
 // CRO file offset 0x0964.
-extern "C" void field_gimmick_lift_advance_ready_state(void *lift)
+extern "C" void field_gimmick_lift_advance_ready_state_or_assert(void *lift)
 {
     if (cro::field<uint8_t>(lift, 0x18) == 1) {
         cro::field<uint8_t>(lift, 0x18) = 2;

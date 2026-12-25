@@ -607,7 +607,7 @@ sub_0006c4:
 .type sub_0006cc, %function
 sub_0006cc:
 #ifdef CRO_USE_CPP
-    cpp_body field_battle_inst_event_indirect_dispatch_value_at_0006cc, 0x2c
+    cpp_body field_battle_inst_event_release_connect_event_member, 0x2c
     .set .Lloc_0006f4, sub_0006cc + 0x28
 #else
     push {r4, lr}
@@ -1020,7 +1020,7 @@ sub_000b1c:
 .type sub_000b20, %function
 sub_000b20:
 #ifdef CRO_USE_CPP
-    cpp_body field_battle_inst_event_field_access_at_000b20_uint32, 0x10
+    cpp_body field_battle_inst_event_bind_disconnect_context, 0x10
 #else
     ldr r1, [r1, #64]
     ldr r1, [r1]

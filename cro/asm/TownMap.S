@@ -1371,7 +1371,7 @@ sub_000e60:
 .type sub_000ec0, %function
 sub_000ec0:
 #ifdef CRO_USE_CPP
-    cpp_body town_map_call_and_return_at_000ec0_uint32, 0x28
+    cpp_body town_map_bind_embedded_input_listener, 0x28
 #else
     push {r3, r4, r5, lr}
     mov r4, r0
@@ -1446,7 +1446,7 @@ sub_000ee8:
 .type sub_000f8c, %function
 sub_000f8c:
 #ifdef CRO_USE_CPP
-    cpp_body town_map_forward_at_000f8c, 0x4
+    cpp_body town_map_update_view, 0x4
 #else
     b import_veneer_0002b0
 #endif
@@ -1565,7 +1565,7 @@ sub_0010b4:
 .type sub_0010b8, %function
 sub_0010b8:
 #ifdef CRO_USE_CPP
-    cpp_body town_map_call_sequence_value_at_0010b8, 0x2c
+    cpp_body town_map_run_frame_and_update_renderer, 0x2c
     .set .Lloc_0010e0, sub_0010b8 + 0x28
 #else
     push {r4, lr}
@@ -1588,7 +1588,7 @@ sub_0010b8:
 .type sub_0010e4, %function
 sub_0010e4:
 #ifdef CRO_USE_CPP
-    cpp_body town_map_forward_loaded_at_0010e4, 0x8
+    cpp_body town_map_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #76]
     b import_veneer_0002f0
@@ -1735,7 +1735,7 @@ sub_0011e4:
 .type sub_00129c, %function
 sub_00129c:
 #ifdef CRO_USE_CPP
-    cpp_body town_map_call_and_return_at_00129c_uint32, 0x28
+    cpp_body town_map_draw_frame_then_renderer, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -2982,7 +2982,7 @@ sub_001f0c:
 .type sub_001ff8, %function
 sub_001ff8:
 #ifdef CRO_USE_CPP
-    cpp_body town_map_forward_loaded_at_001ff8, 0x8
+    cpp_body town_map_draw_member_view_tree, 0x8
 #else
     ldr r0, [r0, #60]
     b import_veneer_000490

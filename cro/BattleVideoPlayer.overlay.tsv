@@ -267,7 +267,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0009c0	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
 0x0009c4	0x4	synthetic-pool	battlevideoplayer_records	.rodata.battlevideoplayer_records_synthetic_pool	0x4	-	-	-
 0x0009c8	0x8	provider	battle_video_player_set_byte_54		0x0	-	-	-
-0x0009d0	0xc	provider	battle_video_player_forward_loaded_at_0009d0		0x0	-	-	-
+0x0009d0	0xc	provider	battle_video_player_check_subview_exists		0x0	-	-	-
 0x0009dc	0x4	code	zukan_call_frames_7_windows	i.zukan_preserve_forward_at_00b5c4	0x0	-	-	-
 0x0009e0	0x4	code	zukan_calculation_flags_windows	i.zukan_test_copy_at_021038	0x0	-	-	-
 0x0009e4	0x8	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_01750c	0x4	-	-	-
@@ -933,7 +933,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001ae0	0x4	code	battlevideoplayer_scalar	i.bag_ldr_012ed8	0x0	-	-	-
 0x001ae4	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0095a0	0xc	0x278	-	-
 0x001aec	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x001af4	0x2c	provider	battle_video_player_call_sequence_at_001af4_uint32		0x0	-	-	-
+0x001af4	0x2c	provider	battle_video_player_upp_root_view_update		0x0	-	-	-
 0x001b20	0xc	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_two_model_views_038600	0x0	-	-	-
 0x001b2c	0x10	code	field_ro_model_service_calls_windows	i.field_ro_draw_view_for_frame	0x14	0x1b44,0x298	-	-
 0x001b3c	0x4	code	field_ro_member_computations_arguments_windows	i.field_ro_compute_members_at_0051fc	0x0	-	-	-
@@ -3003,7 +3003,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x004bb4	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_0012f0	0x0	-	-	-
 0x004bb8	0x8	code	zukan_comparison_paths_4_6_002a54_windows	i.zukan_compare_at_002a54	0x0	0x4b9c	-	-
 0x004bc0	0x8	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x24	-	-	-
-0x004bc8	0x4	provider	battle_video_player_forward_at_004bc8		0x0	-	-	-
+0x004bc8	0x4	provider	battle_video_player_upp_game_info_view_update		0x0	-	-	-
 0x004bcc	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x004bd4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_013bec	0x0	-	-	-
 0x004bd8	0xc	code	field_ro_field_operations_windows	i.field_ro_is_model_animation_finished	0x2c	0x4c04	-	-
@@ -4371,7 +4371,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x006d00	0x4	code	zukan_record_groups_4_5_7_8_windows	i.zukan_load_words_at_001870	0x0	-	-	-
 0x006d04	0x4	registers	field_ro_field_operations_windows	i.field_ro_initialize_slot_state	0x0	-	members:r1+r3>r1+r2	-
 0x006d08	0x8	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0019cc	0x0	-	-	-
-0x006d10	0x2c	provider	battle_video_player_call_sequence_at_006d10_uint32		0x0	-	-	-
+0x006d10	0x2c	provider	battle_video_player_attach_subviews		0x0	-	-	-
 0x006d3c	0x14	provider	battle_video_player_call_and_return_value_at_006d3c		0x0	-	-	-
 0x006d50	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x8	-	-	-
 0x006d54	0x4	code	zukan_calculation_flags_windows	i.zukan_test_copy_at_021038	0x0	-	-	-
@@ -5713,7 +5713,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x008bdc	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_0012f0	0x0	-	-	-
 0x008be0	0x8	code	zukan_comparison_paths_4_6_002a54_windows	i.zukan_compare_at_002a54	0x0	0x8bc8	-	-
 0x008be8	0x8	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x24	-	-	-
-0x008bf0	0x4	provider	battle_video_player_forward_at_008bf0		0x0	-	-	-
+0x008bf0	0x4	provider	battle_video_player_upp_game_result_view_update		0x0	-	-	-
 0x008bf4	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
 0x008bf8	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_00454c	0x0	-	-	-
 0x008bfc	0x8	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0x14	0x298	-	-
@@ -6518,7 +6518,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x009fbc	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
 0x009fc0	0x4	synthetic-pool	battlevideoplayer_records	.rodata.battlevideoplayer_records_synthetic_pool	0x1c4	-	-	-
 0x009fc4	0x10	provider	battle_video_player_release_result_at_009fc4		0x0	-	-	-
-0x009fd4	0x8	provider	battle_video_player_forward_loaded_at_009fd4		0x0	-	-	-
+0x009fd4	0x8	provider	battle_video_player_prepare_renderer_for_draw		0x0	-	-	-
 0x009fdc	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
 0x009fe0	0x8	code	field_ro_actor_helpers_windows	i.field_ro_create_owned_05c180	0x0	-	-	-
 0x009fe8	0x8	code	field_ro_action_commands_windows	i.field_ro_set_action_position	0x4	-	-	-

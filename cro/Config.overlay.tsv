@@ -158,7 +158,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000630	0xc	code	field_ro_group_lifetimes_windows	i.field_ro_release_actor_model	0x24	0x188,0x188	-	-
 0x00063c	0x8	code	field_ro_call_context_4_windows	i.field_ro_call_at_041080	0x4	0x190	-	-
 0x000644	0x8	code	field_ro_model_commands_windows	i.field_ro_model_byte_756	0x84	-	-	-
-0x00064c	0x8	provider	config_forward_loaded_at_00064c		0x0	-	-	-
+0x00064c	0x8	provider	config_proc_prepare_draw		0x0	-	-	-
 0x000654	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x00065c	0x4	code	field_ro_live_member_queries_5_windows	i.field_ro_read_members_at_03e700	0x0	-	-	-
 0x000660	0x8	code	zukan_comparison_paths_5_001560_windows	i.zukan_compare_at_003758	0x0	0x684	-	-
@@ -1751,7 +1751,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002ed8	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0059bc	0x0	-	-	-
 0x002edc	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x28	-	-	-
 0x002ee0	0x4	synthetic-pool	config_records	.rodata.config_records_synthetic_pool	0x5c	-	-	-
-0x002ee4	0x1c	provider	config_call_sequence_value_at_002ee4		0x0	-	-	-
+0x002ee4	0x1c	provider	config_start_selected_button_action		0x0	-	-	-
 0x002f00	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_003154	0x0	-	-	-
 0x002f04	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x4	-	-	-
 0x002f08	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0024e4	0x0	-	-	-
@@ -1984,7 +1984,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00353c	0x8	code	field_ro_block_conditions_026bf0_windows	i.field_ro_loop_at_027534_exit_02757c	0x14	0x29e4	-	-
 0x003544	0x8	code	zukan_comparison_paths_4_6_002a54_windows	i.zukan_compare_at_002a54	0x0	0x3530	-	-
 0x00354c	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x28	-	-	-
-0x003550	0x5c	provider	config_call_sequence_at_003550_uint32		0x0	-	-	-
+0x003550	0x5c	provider	config_set_button_input_and_visibility		0x0	-	-	-
 0x0035ac	0x8	code	zukan_direct_requests_5_windows	i.zukan_direct_request_at_003d0c	0x0	-	-	-
 0x0035b4	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_015664	0x0	-	-	-
 0x0035b8	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00aa20	0x0	-	-	-

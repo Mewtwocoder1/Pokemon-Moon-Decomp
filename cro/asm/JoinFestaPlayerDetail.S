@@ -1252,7 +1252,7 @@ sub_000d10:
 .type sub_000d20, %function
 sub_000d20:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_detail_call_and_return_at_000d20_uint32, 0x34
+    cpp_body join_festa_player_detail_initialize_network_frame_from_work, 0x34
     .set .Lloc_000d50, sub_000d20 + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -2235,7 +2235,7 @@ sub_00161c:
 .type sub_00169c, %function
 sub_00169c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_detail_write_fields_return_at_00169c, 0x2c
+    cpp_body join_festa_player_detail_initialize_network_application_system, 0x2c
     .set .Lloc_0016c4, sub_00169c + 0x28
 #else
     push {r4, lr}
@@ -2999,7 +2999,7 @@ sub_001b94:
 .type sub_001b98, %function
 sub_001b98:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_detail_call_and_return_value_at_001b98, 0x1c
+    cpp_body join_festa_player_detail_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3014,7 +3014,7 @@ sub_001b98:
 .type sub_001bb4, %function
 sub_001bb4:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_detail_call_and_return_value_at_001bb4, 0x1c
+    cpp_body join_festa_player_detail_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3096,7 +3096,7 @@ sub_001c5c:
 .type sub_001c74, %function
 sub_001c74:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_detail_call_sequence_at_001c74_uint32, 0x54
+    cpp_body join_festa_player_detail_set_view_inputs_enabled, 0x54
 #else
     push {r4, lr}
     mov r4, r0
@@ -3125,7 +3125,7 @@ sub_001c74:
 .type sub_001cc8, %function
 sub_001cc8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_detail_call_and_return_at_001cc8_uint32, 0x28
+    cpp_body join_festa_player_detail_push_and_enable_second_subview, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3143,7 +3143,7 @@ sub_001cc8:
 .type sub_001cf0, %function
 sub_001cf0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_detail_call_sequence_at_001cf0_uint32, 0x28
+    cpp_body join_festa_player_detail_pop_second_subview_if_parent_present, 0x28
     .set .Lloc_001d14, sub_001cf0 + 0x24
 #else
     push {r4, r5, r6, lr}

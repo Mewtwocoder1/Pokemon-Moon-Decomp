@@ -5,7 +5,7 @@ include overlay_sources.mk
 $(BUILD_DIR)/overlay:
 	mkdir -p "$@"
 
-$(BUILD_DIR)/overlay/%.o: Makefile overlay_rules.mk overlay_sources.mk $(wildcard src/*.hpp src/*/*.hpp src/*/*/*.hpp) | $(BUILD_DIR)/overlay
+$(BUILD_DIR)/overlay/%.o: Makefile overlay_rules.mk overlay_sources.mk $(wildcard src/*.hpp src/*/*.hpp src/*/*/*.hpp src/*/*/*/*.hpp) | $(BUILD_DIR)/overlay
 	"$(ARMCC_RUNNER)" "$(ARMCC_ROOT)/bin/armcc.exe" $(CRO_ARMCC_CXX_FLAGS) $(OVERLAY_FLAGS) \
 	    -I"$(ARMCC_ROOT)/include" -c "$(filter %.cpp,$^)" -o "$@"
 

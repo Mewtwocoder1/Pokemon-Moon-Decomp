@@ -4723,19 +4723,19 @@ $(eval $(call register_cpp_shared_literals,Battle,battle_presentation_live_ortho
 # FieldRo code with separately placed literal pools.
 
 $(BUILD_DIR)/cpp/field_ro_pool_addresses_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_addresses_windows.o: src/FieldRo/core/field_ro_pool_addresses.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_addresses_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_addresses.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_pool_retained_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_retained_windows.o: src/FieldRo/core/field_ro_pool_retained.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_retained_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_retained.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_selected_pool_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_selected_pool_components_windows.o: src/FieldRo/core/field_ro_selected_pool_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_selected_pool_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_selected_pool_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_embedded_names_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_embedded_names_windows.o: src/FieldRo/core/field_ro_embedded_names.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_embedded_names_windows.o: src/field_and_navigation/FieldRo/core/field_ro_embedded_names.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_saved_pool_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_pool_values_windows.o: src/FieldRo/core/field_ro_saved_pool_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_pool_values_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_pool_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_saved_pool_values_windows,armcc,field_ro_pool_value_at_00722c_cs_18_into_18_in_3_keep_0_history_early_1_part_at_00722c \
     field_ro_pool_value_at_035e9c_ne_20_into_20_in_5_keep_0_history_part_at_035e9c \
@@ -4821,7 +4821,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_selected_pool_compon
     field_ro_component_from_pool_at_085570_part_at_085570))
 
 $(BUILD_DIR)/cpp/field_ro_selected_pool_words_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_selected_pool_words_windows.o: src/FieldRo/core/field_ro_selected_pool_words.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_selected_pool_words_windows.o: src/field_and_navigation/FieldRo/core/field_ro_selected_pool_words.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_selected_pool_words_windows,armcc,field_ro_word_from_pool_at_002f14_part_at_002f14 \
     field_ro_word_from_pool_at_004548_part_at_004548 \
@@ -6061,7 +6061,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_addresses_windo
     field_ro_pool_addresses_at_0ca164_part_at_0ca164))
 
 $(BUILD_DIR)/cpp/field_ro_pool_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_components_windows.o: src/FieldRo/core/field_ro_pool_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_components_windows,armcc,field_ro_pool_components_at_002550_part_at_002550 \
     field_ro_pool_components_at_002650_part_at_002650 \
@@ -6963,7 +6963,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_components_wind
     field_ro_pool_components_at_002434_part_at_0ca1a4))
 
 $(BUILD_DIR)/cpp/field_ro_pool_preserved_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_preserved_windows.o: src/FieldRo/core/field_ro_pool_preserved.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_preserved_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_preserved.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_preserved_windows,armcc,field_ro_pool_preserved_at_0026f4_part_at_0026f4 \
     field_ro_pool_preserved_at_0026f4_part_at_0049ac \
@@ -7182,7 +7182,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_preserved_windo
     field_ro_pool_preserved_at_01aa98_part_at_0c9f4c))
 
 $(BUILD_DIR)/cpp/field_ro_pool_saved_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_saved_10_windows.o: src/FieldRo/core/field_ro_pool_saved_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_saved_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_saved_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_10_windows,armcc,field_ro_pool_saved_10_at_005374_part_at_005374 \
     field_ro_pool_saved_10_at_00ef28_part_at_00ef28 \
@@ -7209,7 +7209,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_10_window
     field_ro_pool_saved_10_at_07e7e4_part_at_07e7e4))
 
 $(BUILD_DIR)/cpp/field_ro_pool_saved_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_saved_11_windows.o: src/FieldRo/core/field_ro_pool_saved_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_saved_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_saved_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_11_windows,armcc,field_ro_pool_saved_11_at_002a08_part_at_002a08 \
     field_ro_pool_saved_11_at_01ca0c_part_at_01ca0c \
@@ -7230,7 +7230,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_11_window
     field_ro_pool_saved_11_at_088738_part_at_088738))
 
 $(BUILD_DIR)/cpp/field_ro_pool_saved_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_saved_4_windows.o: src/FieldRo/core/field_ro_pool_saved_4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_saved_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_saved_4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_4_windows,armcc,field_ro_pool_saved_4_at_02e4b4_part_at_02e4b4 \
     field_ro_pool_saved_4_at_04ff5c_part_at_04ff5c \
@@ -7242,7 +7242,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_4_windows
     field_ro_pool_saved_4_at_091ef8_part_at_0bc54c))
 
 $(BUILD_DIR)/cpp/field_ro_pool_saved_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_saved_5_windows.o: src/FieldRo/core/field_ro_pool_saved_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_saved_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_saved_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_5_windows,armcc,field_ro_pool_saved_5_at_002c60_part_at_002c60 \
     field_ro_pool_saved_5_at_017658_part_at_017658 \
@@ -7275,7 +7275,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_5_windows
     field_ro_pool_saved_5_at_092218_part_at_092218))
 
 $(BUILD_DIR)/cpp/field_ro_pool_saved_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_saved_6_windows.o: src/FieldRo/core/field_ro_pool_saved_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_saved_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_saved_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_6_windows,armcc,field_ro_pool_saved_6_at_01c264_part_at_01c264 \
     field_ro_pool_saved_6_at_01e79c_part_at_01e79c \
@@ -7298,7 +7298,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_6_windows
     field_ro_pool_saved_6_at_092214_part_at_092214))
 
 $(BUILD_DIR)/cpp/field_ro_pool_saved_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_saved_7_windows.o: src/FieldRo/core/field_ro_pool_saved_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_saved_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_saved_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_7_windows,armcc,field_ro_pool_saved_7_at_00d850_part_at_00d850 \
     field_ro_pool_saved_7_at_0149b8_part_at_0149b8 \
@@ -7354,7 +7354,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_7_windows
     field_ro_pool_saved_7_at_07ea14_part_at_07ea14))
 
 $(BUILD_DIR)/cpp/field_ro_pool_saved_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_saved_8_windows.o: src/FieldRo/core/field_ro_pool_saved_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_saved_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_saved_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_8_windows,armcc,field_ro_pool_saved_8_at_0026e4_part_at_0026e4 \
     field_ro_pool_saved_8_at_002acc_part_at_002acc \
@@ -7435,7 +7435,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_8_windows
     field_ro_pool_saved_8_at_08ddb0_part_at_08ddb0))
 
 $(BUILD_DIR)/cpp/field_ro_pool_saved_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_saved_9_windows.o: src/FieldRo/core/field_ro_pool_saved_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_saved_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_saved_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_9_windows,armcc,field_ro_pool_saved_9_at_0053d4_part_at_0053d4 \
     field_ro_pool_saved_9_at_00d640_part_at_00d640 \
@@ -7471,7 +7471,7 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_saved_9_windows
     field_ro_pool_saved_9_at_07d1b4_part_at_07d1b4))
 
 $(BUILD_DIR)/cpp/field_ro_pool_words_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pool_words_windows.o: src/FieldRo/core/field_ro_pool_words.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pool_words_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pool_words.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_words_windows,armcc,field_ro_pool_words_at_005f0c_part_at_005f0c \
     field_ro_pool_words_at_00669c_part_at_00669c \
@@ -7698,10 +7698,10 @@ $(eval $(call register_cpp_shared_literals,FieldRo,field_ro_pool_words_windows,a
 # Zukan code with separately placed literal pools.
 
 $(BUILD_DIR)/cpp/zukan_pool_addresses_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_addresses_windows.o: src/Zukan/core/zukan_pool_addresses.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_addresses_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_addresses.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/zukan_node_names_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_node_names_windows.o: src/Zukan/core/zukan_node_names.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_node_names_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_node_names.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_node_names_windows,armcc,zukan_dag_node_name_part_at_027054 \
     zukan_resource_node_name_part_at_027100 \
@@ -7732,7 +7732,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_node_names_windows,armcc,
     zukan_animation_resource_node_name_part_at_02e460))
 
 $(BUILD_DIR)/cpp/zukan_selected_pool_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_selected_pool_components_windows.o: src/Zukan/core/zukan_selected_pool_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_selected_pool_components_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_selected_pool_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_selected_pool_components_windows,armcc,zukan_component_from_pool_at_005788_part_at_005788 \
     zukan_component_from_pool_at_00ed00_part_at_00ed00 \
@@ -7743,7 +7743,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_selected_pool_components_
     zukan_component_from_pool_at_01acd8_part_at_01acd8))
 
 $(BUILD_DIR)/cpp/zukan_selected_pool_words_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_selected_pool_words_windows.o: src/Zukan/core/zukan_selected_pool_words.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_selected_pool_words_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_selected_pool_words.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_selected_pool_words_windows,armcc,zukan_word_from_pool_at_001378_part_at_001378 \
     zukan_word_from_pool_at_008668_part_at_008668 \
@@ -8341,7 +8341,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_addresses_windows,ar
     zukan_pool_addresses_at_02f06c_part_at_02f06c))
 
 $(BUILD_DIR)/cpp/zukan_pool_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_components_windows.o: src/Zukan/core/zukan_pool_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_components_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_components_windows,armcc,zukan_pool_components_at_0013cc_part_at_0013cc \
     zukan_pool_components_at_00156c_part_at_00156c \
@@ -8459,7 +8459,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_components_windows,a
     zukan_pool_components_at_026970_part_at_02f070))
 
 $(BUILD_DIR)/cpp/zukan_pool_preserved_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_preserved_windows.o: src/Zukan/core/zukan_pool_preserved.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_preserved_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_preserved.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_preserved_windows,armcc,zukan_pool_preserved_at_0067f8_part_at_0067f8 \
     zukan_pool_preserved_at_0067f8_part_at_006ac0 \
@@ -8473,7 +8473,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_preserved_windows,ar
     zukan_pool_preserved_at_0067f8_part_at_01ac54))
 
 $(BUILD_DIR)/cpp/zukan_pool_saved_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_saved_10_windows.o: src/Zukan/core/zukan_pool_saved_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_saved_10_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_saved_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_10_windows,armcc,zukan_pool_saved_10_at_003358_part_at_003358 \
     zukan_pool_saved_10_at_004284_part_at_004284 \
@@ -8484,7 +8484,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_10_windows,arm
     zukan_pool_saved_10_at_01f094_part_at_01f094))
 
 $(BUILD_DIR)/cpp/zukan_pool_saved_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_saved_11_windows.o: src/Zukan/core/zukan_pool_saved_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_saved_11_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_saved_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_11_windows,armcc,zukan_pool_saved_11_at_002fa0_part_at_002fa0 \
     zukan_pool_saved_11_at_00335c_part_at_00335c \
@@ -8495,7 +8495,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_11_windows,arm
     zukan_pool_saved_11_at_01b2ec_part_at_01b2ec))
 
 $(BUILD_DIR)/cpp/zukan_pool_saved_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_saved_4_windows.o: src/Zukan/core/zukan_pool_saved_4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_saved_4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_saved_4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_4_windows,armcc,zukan_pool_saved_4_at_005400_part_at_005400 \
     zukan_pool_saved_4_at_00b854_part_at_00b854 \
@@ -8519,7 +8519,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_4_windows,armc
     zukan_pool_saved_4_at_026f10_part_at_02e268))
 
 $(BUILD_DIR)/cpp/zukan_pool_saved_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_saved_5_windows.o: src/Zukan/core/zukan_pool_saved_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_saved_5_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_saved_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_5_windows,armcc,zukan_pool_saved_5_at_003580_part_at_003580 \
     zukan_pool_saved_5_at_0086ac_part_at_0086ac \
@@ -8528,7 +8528,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_5_windows,armc
     zukan_pool_saved_5_at_0227c4_part_at_0227c4))
 
 $(BUILD_DIR)/cpp/zukan_pool_saved_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_saved_6_windows.o: src/Zukan/core/zukan_pool_saved_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_saved_6_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_saved_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_6_windows,armcc,zukan_pool_saved_6_at_00171c_part_at_00171c \
     zukan_pool_saved_6_at_0053d0_part_at_0053d0 \
@@ -8542,7 +8542,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_6_windows,armc
     zukan_pool_saved_6_at_0231f4_part_at_0231f4))
 
 $(BUILD_DIR)/cpp/zukan_pool_saved_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_saved_7_windows.o: src/Zukan/core/zukan_pool_saved_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_saved_7_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_saved_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_7_windows,armcc,zukan_pool_saved_7_at_002324_part_at_002324 \
     zukan_pool_saved_7_at_003744_part_at_003744 \
@@ -8555,7 +8555,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_7_windows,armc
     zukan_pool_saved_7_at_01f18c_part_at_01f18c))
 
 $(BUILD_DIR)/cpp/zukan_pool_saved_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_saved_8_windows.o: src/Zukan/core/zukan_pool_saved_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_saved_8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_saved_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_8_windows,armcc,zukan_pool_saved_8_at_0026b8_part_at_0026b8 \
     zukan_pool_saved_8_at_00361c_part_at_00361c \
@@ -8570,7 +8570,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_8_windows,armc
     zukan_pool_saved_8_at_02415c_part_at_02415c))
 
 $(BUILD_DIR)/cpp/zukan_pool_saved_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_saved_9_windows.o: src/Zukan/core/zukan_pool_saved_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_saved_9_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_saved_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_9_windows,armcc,zukan_pool_saved_9_at_00224c_part_at_00224c \
     zukan_pool_saved_9_at_003934_part_at_003934 \
@@ -8585,7 +8585,7 @@ $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_saved_9_windows,armc
     zukan_pool_saved_9_at_01f350_part_at_01f350))
 
 $(BUILD_DIR)/cpp/zukan_pool_words_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_pool_words_windows.o: src/Zukan/core/zukan_pool_words.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_pool_words_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_pool_words.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_shared_literals,Zukan,zukan_pool_words_windows,armcc,zukan_pool_words_at_001414_part_at_001414 \
     zukan_pool_words_at_001928_part_at_001928 \

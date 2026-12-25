@@ -372,7 +372,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000b54	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_0138e0	0x0	-	-	-
 0x000b58	0x8	code	field_ro_retained_choices_windows	i.field_ro_select_ls_28_into_0_in_13_keep_12_pass	0x24	0x200	-	-
 0x000b60	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x34	0x208	-	-
-0x000b68	0x34	provider	join_festa_player_list_show_call_and_return_at_000b68_uint32		0x0	-	-	-
+0x000b68	0x34	provider	join_festa_player_list_show_remove_personal_packet_listener		0x0	-	-	-
 0x000b9c	0xc	code	field_ro_call_frames_7_windows	i.field_ro_preserve_return_at_00f340	0x0	-	-	-
 0x000ba8	0x8	code	field_ro_cell_bounds_windows	i.field_ro_compare_cell_coordinates	0x4	-	-	-
 0x000bb0	0x8	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0x40	0xbc8	-	-
@@ -660,7 +660,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001244	0x4	code	joinfestaplayerlistshow_scalar	i.battlespot_str_007914	0x0	-	-	-
 0x001248	0x8	code	field_ro_argument_frames_windows	i.field_ro_argument_frame_at_0204d8	0x6c	-	-	-
 0x001250	0x4	synthetic-pool	joinfestaplayerlistshow_records	.rodata.joinfestaplayerlistshow_records_synthetic_pool	0x28	-	-	-
-0x001254	0x10	provider	join_festa_player_list_show_forward_loaded_at_001254		0x0	-	-	-
+0x001254	0x10	provider	join_festa_player_list_show_hide_player_list_update_button		0x0	-	-	-
 0x001264	0x30	provider	join_festa_player_list_show_call_and_return_at_001264_uint32		0x0	-	-	-
 0x001294	0x30	provider	join_festa_player_list_show_call_and_return_at_001294_uint32		0x0	-	-	-
 0x0012c4	0xc	code	field_ro_resource_lifetimes_windows	i.field_ro_notify_required_member	0x0	-	-	-
@@ -1373,9 +1373,9 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002460	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x22d0	-	-
 0x002464	0x4	synthetic-pool	joinfestaplayerlistshow_records	.rodata.joinfestaplayerlistshow_records_synthetic_pool	0x84	-	-	-
 0x002468	0x4	provider	join_festa_player_list_show_forward_at_002468		0x0	-	-	-
-0x00246c	0x34	provider	join_festa_player_list_show_call_and_return_at_00246c_uint32		0x0	-	-	-
-0x0024a0	0x1c	provider	join_festa_player_list_show_call_and_return_value_at_0024a0		0x0	-	-	-
-0x0024bc	0x1c	provider	join_festa_player_list_show_call_and_return_value_at_0024bc		0x0	-	-	-
+0x00246c	0x34	provider	join_festa_player_list_show_initialize_network_frame_from_work		0x0	-	-	-
+0x0024a0	0x1c	provider	join_festa_player_list_show_push_second_subview		0x0	-	-	-
+0x0024bc	0x1c	provider	join_festa_player_list_show_push_first_subview		0x0	-	-	-
 0x0024d8	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x0024e4	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00ee44	0x8	-	-	-
 0x0024e8	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00b880	0x0	0x2520	-	-
@@ -1396,12 +1396,12 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002550	0x8	code	field_ro_member_computations_4_6_windows	i.field_ro_compute_members_at_0133bc	0xc	-	-	-
 0x002558	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_0013c0	0x0	0x2530	-	-
 0x002560	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
-0x002564	0x28	provider	join_festa_player_list_show_call_and_return_at_002564_uint32		0x0	-	-	-
-0x00258c	0x28	provider	join_festa_player_list_show_call_sequence_at_00258c_uint32		0x0	-	-	-
+0x002564	0x28	provider	join_festa_player_list_show_push_and_enable_second_subview		0x0	-	-	-
+0x00258c	0x28	provider	join_festa_player_list_show_pop_second_subview_if_parent_present		0x0	-	-	-
 0x0025b4	0xc	code	field_ro_actor_helpers_windows	i.field_ro_update_resource_02ac58	0x0	0x458	-	-
 0x0025c0	0x8	code	field_ro_object_transitions_windows	i.field_ro_disable_model_edges	0x50	-	-	-
 0x0025c8	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
-0x0025cc	0x6c	provider	join_festa_player_list_show_call_sequence_at_0025cc_uint32		0x0	-	-	-
+0x0025cc	0x6c	provider	join_festa_player_list_show_set_view_inputs_enabled		0x0	-	-	-
 0x002638	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x002640	0x4	code	field_ro_leaf_frames_windows	i.field_ro_leaf_frame_at_05890c	0x10	-	-	-
 0x002644	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00e008	0x0	-	-	-
@@ -1422,7 +1422,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0026a0	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0061e0	0x0	-	-	-
 0x0026a4	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_0733c0	0x0	-	-	-
 0x0026a8	0x10	code	field_ro_model_service_calls_windows	i.field_ro_get_zone_resource	0x44	0x428	-	-
-0x0026b8	0x2c	provider	join_festa_player_list_show_write_fields_return_at_0026b8		0x0	-	-	-
+0x0026b8	0x2c	provider	join_festa_player_list_show_initialize_network_application_system		0x0	-	-	-
 0x0026e4	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x0026ec	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x2770	-	-
 0x0026f0	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00fda8	0x0	-	-	-

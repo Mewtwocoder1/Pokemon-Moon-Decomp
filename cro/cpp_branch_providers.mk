@@ -4,11 +4,11 @@ $(eval $(call register_cpp_branch,AppDemo,app_demo_branches_armcc,armcc, \
     app_demo_forward_at_000954))
 
 $(eval $(call register_cpp_branch,Bag,bag_branches_armcc,armcc, \
-    bag_forward_loaded_at_012084))
+    bag_frame_draw_view_tree))
 
 $(eval $(call register_cpp_branch,Battle,battle_branches_armcc,armcc, \
     battle_forward_arguments_at_012854 \
-    battle_forward_adjusted_at_0197bc \
+    battle_is_mega_evolution_item \
     battle_forward_loaded_at_027f3c \
     battle_forward_at_028144 \
     battle_forward_at_028d64 \
@@ -22,8 +22,8 @@ $(eval $(call register_cpp_branch,Battle,battle_branches_armcc,armcc, \
     battle_forward_at_0311c8 \
     battle_forward_at_031524 \
     battle_forward_present_member_at_0369c4 \
-    battle_forward_arguments_at_03b430 \
-    battle_forward_loaded_at_03cd24 \
+    battle_stop_sound_effect \
+    battle_set_animation_step_frame \
     battle_forward_arguments_at_03d364 \
     battle_forward_adjusted_at_03d3bc \
     battle_forward_at_03ebf8 \
@@ -101,16 +101,16 @@ $(eval $(call register_cpp_branch,Battle,battle_branches_armcc,armcc, \
     battle_forward_loaded_at_066f50 \
     battle_forward_loaded_at_066f60 \
     battle_forward_loaded_at_06998c \
-    battle_forward_loaded_at_0797d0 \
+    battle_check_mega_evolved_status \
     battle_forward_at_079874 \
     battle_forward_loaded_at_07990c \
     battle_forward_at_07c668 \
-    battle_forward_at_07d204 \
-    battle_forward_loaded_at_08201c \
+    battle_multiply_type_affinities \
+    battle_get_setup_debug_flag \
     battle_forward_at_0880c8 \
     battle_forward_loaded_at_08a280 \
-    battle_forward_at_08b5cc \
-    battle_forward_loaded_at_08bbec \
+    battle_convert_type_affinity_category \
+    battle_check_mega_evolution_available \
     battle_forward_loaded_at_090850 \
     battle_forward_loaded_at_0911a0 \
     battle_release_result_at_09a65c \
@@ -121,11 +121,11 @@ $(eval $(call register_cpp_branch,Battle,battle_branches_armcc,armcc, \
     battle_release_result_at_0a5168 \
     battle_release_result_at_0a5228 \
     battle_forward_at_0a5238 \
-    battle_forward_arguments_at_0a523c \
+    battle_ui_poke_list_lower_sub_view_base_set_visible \
     battle_forward_at_0a55f0 \
     battle_forward_at_0a64d8 \
-    battle_forward_arguments_at_0a726c \
-    battle_forward_arguments_at_0a7c90 \
+    battle_ui_poke_list_lower_detail_status_sub_view_set_visible \
+    battle_ui_poke_list_lower_simple_status_sub_view_set_visible \
     battle_forward_loaded_at_0a9284 \
     battle_forward_loaded_at_0a9714 \
     battle_forward_loaded_at_0a971c \
@@ -145,12 +145,12 @@ $(eval $(call register_cpp_branch,Battle,battle_branches_armcc,armcc, \
     battle_release_result_at_0db094 \
     battle_release_result_at_0db8e4 \
     battle_forward_arguments_at_0dbcb0 \
-    battle_forward_arguments_at_0dbcc4 \
-    battle_forward_at_0dbcd4 \
+    battle_request_bgm_end_with_fade_10 \
+    battle_stop_all_sound_effects \
     battle_forward_at_0dbd9c \
     battle_forward_at_0dca80 \
     battle_forward_at_0dcafc \
-    battle_forward_loaded_at_0dcb14 \
+    battle_allocate_aligned_heap_block \
     battle_forward_at_0dcb1c \
     battle_forward_loaded_at_0dd4f4 \
     battle_forward_loaded_at_0ddc78 \
@@ -185,8 +185,8 @@ $(eval $(call register_cpp_branch,BattleRoyalResult,battle_royal_result_branches
     battle_royal_result_release_result_at_000910 \
     battle_royal_result_forward_at_000920 \
     battle_royal_result_forward_at_001ca0 \
-    battle_royal_result_forward_loaded_at_001ca8 \
-    battle_royal_result_forward_loaded_at_001cb0 \
+    battle_royal_result_add_subview_to_second_view \
+    battle_royal_result_add_subview_to_first_view \
     battle_royal_result_forward_at_00265c \
     battle_royal_result_release_result_at_002800 \
     battle_royal_result_forward_at_002810))
@@ -203,7 +203,7 @@ $(eval $(call register_cpp_branch,BattleSpot,battle_spot_branches_armcc,armcc, \
     battle_spot_forward_at_001464 \
     battle_spot_release_result_at_003658 \
     battle_spot_forward_at_003b84 \
-    battle_spot_forward_loaded_at_003e9c \
+    battle_spot_lower_view_selection_get_resource_buffer \
     battle_spot_release_result_at_003fac \
     battle_spot_release_result_at_00421c \
     battle_spot_forward_at_00422c \
@@ -219,10 +219,10 @@ $(eval $(call register_cpp_branch,BattleSpot,battle_spot_branches_armcc,armcc, \
     battle_spot_release_result_at_0140b8 \
     battle_spot_release_result_at_0143dc \
     battle_spot_forward_at_0143ec \
-    battle_spot_forward_at_014568 \
+    battle_spot_lower_view_qr_check_drawing \
     battle_spot_forward_adjusted_at_0147ac \
     battle_spot_forward_adjusted_at_014b34 \
-    battle_spot_forward_loaded_at_014b3c \
+    battle_spot_get_network_resource_buffer \
     battle_spot_forward_adjusted_at_014b5c \
     battle_spot_forward_adjusted_at_014b78 \
     battle_spot_forward_adjusted_at_014b94 \
@@ -253,27 +253,27 @@ $(eval $(call register_cpp_branch,BattleTree,battle_tree_branches_armcc,armcc, \
     battle_tree_forward_at_002940 \
     battle_tree_forward_at_002ab8 \
     battle_tree_forward_at_002b20 \
-    battle_tree_forward_loaded_at_002c90 \
-    battle_tree_forward_loaded_at_0031b0 \
+    battle_tree_add_subview_to_second_view \
+    battle_tree_add_subview_to_first_view \
     battle_tree_release_result_at_0034c0 \
     battle_tree_forward_at_0034d0))
 
 $(eval $(call register_cpp_branch,BattleVideoPlayer,battle_video_player_branches_armcc,armcc, \
-    battle_video_player_forward_loaded_at_0009d0 \
+    battle_video_player_check_subview_exists \
     battle_video_player_release_result_at_001258 \
     battle_video_player_forward_at_00147c \
     battle_video_player_forward_at_0029a0 \
     battle_video_player_forward_at_002d48 \
     battle_video_player_release_result_at_0043f0 \
-    battle_video_player_forward_at_004bc8 \
+    battle_video_player_upp_game_info_view_update \
     battle_video_player_release_result_at_005c50 \
     battle_video_player_forward_loaded_at_007928 \
     battle_video_player_forward_at_008530 \
-    battle_video_player_forward_at_008bf0 \
+    battle_video_player_upp_game_result_view_update \
     battle_video_player_release_result_at_009538 \
     battle_video_player_forward_at_009548 \
     battle_video_player_release_result_at_009fc4 \
-    battle_video_player_forward_loaded_at_009fd4 \
+    battle_video_player_prepare_renderer_for_draw \
     battle_video_player_release_result_at_00aee4 \
     battle_video_player_forward_at_00aef4 \
     battle_video_player_forward_adjusted_at_00b3d4 \
@@ -281,42 +281,42 @@ $(eval $(call register_cpp_branch,BattleVideoPlayer,battle_video_player_branches
 
 $(eval $(call register_cpp_branch,BattleVideoRecording,battle_video_recording_branches_armcc,armcc, \
     battle_video_recording_release_result_at_000908 \
-    battle_video_recording_forward_at_000f08 \
+    battle_video_recording_upp_root_view_update \
     battle_video_recording_forward_at_0012e8 \
     battle_video_recording_forward_at_00197c \
-    battle_video_recording_forward_loaded_at_001b28 \
+    battle_video_recording_prepare_renderer_for_draw \
     battle_video_recording_forward_adjusted_at_002624))
 
 $(eval $(call register_cpp_branch,Box,box_branches_armcc,armcc, \
-    box_forward_loaded_at_0010e8 \
+    box_exit_state_draw_view_tree \
     box_release_result_at_0012d4 \
-    box_forward_loaded_at_002264 \
+    box_item_state_draw_view_tree \
     box_release_result_at_002a78 \
     box_forward_at_002a88 \
     box_release_result_at_0071bc \
     box_forward_at_0071cc \
-    box_forward_loaded_at_007574 \
+    box_mark_state_draw_view_tree \
     box_release_result_at_007750 \
     box_forward_at_007760 \
-    box_forward_at_00779c \
+    box_upp_bg_draw_update \
     box_release_result_at_007860 \
     box_forward_at_007870 \
     box_forward_at_009d18 \
-    box_forward_loaded_at_009f94 \
+    box_low_bg_frame_draw_view_tree \
     box_release_result_at_00ad84 \
     box_forward_at_00ad94 \
-    box_forward_loaded_at_00bea0 \
+    box_all_box_state_draw_view_tree \
     box_release_result_at_00c378 \
     box_forward_at_00c388 \
-    box_forward_loaded_at_00c68c \
+    box_escape_state_draw_view_tree \
     box_release_result_at_00cb88 \
     box_forward_at_00cb98 \
     box_forward_loaded_at_00d6c0 \
-    box_forward_loaded_at_00da54 \
+    box_normal_state_draw_view_tree \
     box_release_result_at_00e3dc \
     box_forward_at_00e3ec \
     box_forward_loaded_at_00f018 \
-    box_forward_loaded_at_00f460 \
+    box_resort_state_draw_view_tree \
     box_release_result_at_00fdc4 \
     box_forward_at_00fdd4 \
     box_release_result_at_010d08 \
@@ -326,24 +326,24 @@ $(eval $(call register_cpp_branch,Box,box_branches_armcc,armcc, \
     box_forward_at_01b778 \
     box_release_result_at_01cc78 \
     box_forward_at_01cc88 \
-    box_forward_loaded_at_01cd58 \
+    box_team_name_state_draw_view_tree \
     box_release_result_at_01cf18 \
     box_forward_at_01cf28 \
     box_release_result_at_01d69c \
     box_forward_at_01d6ac \
-    box_forward_loaded_at_01f0ac \
+    box_wallpaper_state_draw_view_tree \
     box_release_result_at_01f228 \
     box_forward_at_01f238 \
     box_forward_loaded_at_01fcb8 \
-    box_forward_loaded_at_0205ec \
+    box_battle_team_state_draw_view_tree \
     box_release_result_at_020b84 \
     box_forward_at_020b94 \
     box_forward_at_023f58 \
     box_forward_at_025d64 \
-    box_forward_loaded_at_025e94 \
+    box_warrning_message_state_draw_view_tree \
     box_release_result_at_025f0c \
     box_forward_at_025f1c \
-    box_forward_loaded_at_02614c \
+    box_prepare_renderer_for_draw \
     box_forward_at_02649c \
     box_forward_arguments_at_0274bc \
     box_forward_arguments_at_0274d0 \
@@ -353,7 +353,7 @@ $(eval $(call register_cpp_branch,Box,box_branches_armcc,armcc, \
     box_forward_adjusted_at_0278d4 \
     box_forward_adjusted_at_027a00 \
     box_forward_adjusted_at_027ad8 \
-    box_forward_loaded_at_027b70 \
+    box_draw_member_view_tree \
     box_forward_adjusted_at_027be8 \
     box_forward_adjusted_at_027d04 \
     box_forward_adjusted_at_027e20 \
@@ -365,20 +365,20 @@ $(eval $(call register_cpp_branch,Box,box_branches_armcc,armcc, \
     box_forward_adjusted_at_0283d0))
 
 $(eval $(call register_cpp_branch,BoxSearch,box_search_branches_armcc,armcc, \
-    box_search_forward_present_member_at_002a30 \
+    box_search_frame_draw_view_tree \
     box_search_forward_at_002eac \
-    box_search_forward_at_002eec \
+    box_search_bg_draw_update \
     box_search_release_result_at_002ef0 \
     box_search_forward_at_002f00 \
     box_search_release_result_at_003b68 \
     box_search_forward_at_003b78 \
-    box_search_forward_at_003d84 \
+    box_search_upper_draw_update \
     box_search_release_result_at_003dc8 \
     box_search_forward_at_003dd8 \
-    box_search_forward_present_member_at_003f58 \
-    box_search_forward_loaded_at_004210 \
+    box_search_update_menu_cursor_if_present \
+    box_search_get_view_button_manager \
     box_search_forward_arguments_at_0043e8 \
-    box_search_forward_loaded_at_00451c \
+    box_search_get_view_g2d_util \
     box_search_forward_present_member_at_004b8c))
 
 $(eval $(call register_cpp_branch,CaptureTutorial,capture_tutorial_branches_armcc,armcc, \
@@ -394,11 +394,11 @@ $(eval $(call register_cpp_branch,CaptureTutorial,capture_tutorial_branches_armc
     capture_tutorial_forward_at_002578 \
     capture_tutorial_forward_at_0026f0 \
     capture_tutorial_forward_at_00291c \
-    capture_tutorial_forward_loaded_at_003ca0 \
+    capture_tutorial_register_pokemon_name_number \
     capture_tutorial_forward_at_003cc4))
 
 $(eval $(call register_cpp_branch,Config,config_branches_armcc,armcc, \
-    config_forward_loaded_at_00064c \
+    config_proc_prepare_draw \
     config_forward_at_00194c \
     config_release_result_at_00214c \
     config_forward_at_004134 \
@@ -435,18 +435,18 @@ $(eval $(call register_cpp_branch,EggHatching,egg_hatching_branches_armcc,armcc,
     egg_hatching_forward_at_0007d8 \
     egg_hatching_forward_at_0007f4 \
     egg_hatching_forward_at_001000 \
-    egg_hatching_forward_loaded_at_001070 \
-    egg_hatching_forward_loaded_at_0017b0 \
+    egg_hatching_lower_view_selection_get_resource_buffer \
+    egg_hatching_get_network_resource_buffer \
     egg_hatching_forward_loaded_at_001dd0))
 
 $(eval $(call register_cpp_branch,EndRoll,end_roll_branches_armcc,armcc, \
-    end_roll_forward_at_0007d8 \
+    end_roll_update_the_end_view \
     end_roll_release_result_at_00089c \
     end_roll_forward_at_0008ac \
     end_roll_release_result_at_000c34 \
     end_roll_forward_at_000c44 \
     end_roll_forward_at_000cd8 \
-    end_roll_forward_loaded_at_000ce0 \
+    end_roll_add_subview_to_first_view \
     end_roll_forward_at_001528 \
     end_roll_release_result_at_0015ec \
     end_roll_forward_at_0015fc))
@@ -466,18 +466,18 @@ $(eval $(call register_cpp_branch,Evolution,evolution_branches_armcc,armcc, \
     evolution_release_result_at_0022dc \
     evolution_forward_adjusted_at_002780 \
     evolution_forward_adjusted_at_002804 \
-    evolution_forward_loaded_at_002934 \
+    evolution_check_alola_species \
     evolution_forward_adjusted_at_002b58 \
     evolution_forward_adjusted_at_002c5c \
     evolution_forward_adjusted_at_002da4))
 
 $(eval $(call register_cpp_branch,FieldBag,field_bag_branches_armcc,armcc, \
-    field_bag_forward_at_0008d4 \
+    field_bag_bag_info_field_update \
     field_bag_release_result_at_000f84 \
     field_bag_forward_at_000f94 \
     field_bag_release_result_at_002018 \
     field_bag_forward_at_002028 \
-    field_bag_forward_loaded_at_002058))
+    field_bag_prepare_renderer_for_draw))
 
 $(eval $(call register_cpp_branch,FieldBattleInstEvent,field_battle_inst_event_branches_armcc,armcc, \
     field_battle_inst_event_release_result_at_000bec \
@@ -488,7 +488,7 @@ $(eval $(call register_cpp_branch,FieldGimmickBattleInst,field_gimmick_battle_in
     field_gimmick_battle_inst_forward_at_000c24))
 
 $(eval $(call register_cpp_branch,FieldGimmickJoinFestaRoom,field_gimmick_join_festa_room_branches_armcc,armcc, \
-    field_gimmick_join_festa_room_forward_loaded_at_0004d0))
+    field_gimmick_join_festa_room_suspend_component_update))
 
 $(eval $(call register_cpp_branch,FieldGimmickPokecen,field_gimmick_pokecen_branches_armcc,armcc, \
     field_gimmick_pokecen_forward_at_002af4))
@@ -496,213 +496,213 @@ $(eval $(call register_cpp_branch,FieldGimmickPokecen,field_gimmick_pokecen_bran
 $(eval $(call register_cpp_branch,FieldMenu,field_menu_branches_armcc,armcc, \
     field_menu_release_result_at_002170 \
     field_menu_forward_at_002180 \
-    field_menu_forward_loaded_at_004164 \
-    field_menu_forward_loaded_at_005464 \
-    field_menu_forward_arguments_at_005df0 \
+    field_menu_frame_draw_view_tree \
+    field_menu_sub_window_proc_prepare_draw \
+    field_menu_check_menu_file_open \
     field_menu_release_result_at_0064b0 \
     field_menu_forward_at_0064c0 \
     field_menu_forward_loaded_at_00a1d4 \
     field_menu_forward_loaded_at_00bd54 \
     field_menu_release_result_at_00d460 \
     field_menu_forward_at_00d470 \
-    field_menu_forward_adjusted_at_00f714 \
-    field_menu_forward_adjusted_at_00f760 \
-    field_menu_forward_adjusted_at_00f768 \
-    field_menu_forward_adjusted_at_00f770 \
-    field_menu_forward_adjusted_at_00f778))
+    field_menu_get_current_date_into_member \
+    field_menu_get_date_millisecond \
+    field_menu_get_date_hour \
+    field_menu_get_date_minute \
+    field_menu_get_date_second))
 
-$(BUILD_DIR)/cpp/field_ro_forwards.o: src/FieldRo/core/field_ro_forwards.cpp $(wildcard src/*.hpp) Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_forwards.o: src/field_and_navigation/FieldRo/core/field_ro_forwards.cpp $(wildcard src/*.hpp) Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 
-$(BUILD_DIR)/cpp/field_ro_heap_release.o: src/FieldRo/core/field_ro_heap_release.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_heap_release.o: src/field_and_navigation/FieldRo/core/field_ro_heap_release.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 
 # FieldRo partial recovery retains the draft guards. Separate b1049 objects
 # activate those drafts only to provide the verified section ranges in
 # cpp_branch_sites.tsv. Ordinary translation units retain their usual flags.
 $(BUILD_DIR)/cpp/field_ro_action_commands_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_action_commands_windows.o: src/FieldRo/core/field_ro_action_commands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_action_commands_windows.o: src/field_and_navigation/FieldRo/core/field_ro_action_commands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_actor_helpers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_actor_helpers_windows.o: src/FieldRo/core/field_ro_actor_helpers.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_actor_helpers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_actor_helpers.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_animation_case_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_animation_case_windows.o: src/FieldRo/core/field_ro_animation_case.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_animation_case_windows.o: src/field_and_navigation/FieldRo/core/field_ro_animation_case.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_animation_cleanup_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_animation_cleanup_windows.o: src/FieldRo/core/field_ro_animation_cleanup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_animation_cleanup_windows.o: src/field_and_navigation/FieldRo/core/field_ro_animation_cleanup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_call_context_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_11_windows.o: src/FieldRo/core/field_ro_call_context_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_live_field_stores_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_field_stores_4_windows.o: src/FieldRo/core/field_ro_live_field_stores_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_field_stores_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_field_stores_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_live_float_expressions_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_float_expressions_arguments_windows.o: src/FieldRo/core/field_ro_live_float_expressions_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_float_expressions_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_float_expressions_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_easing_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_easing_windows.o: src/FieldRo/core/field_ro_easing.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_easing_windows.o: src/field_and_navigation/FieldRo/core/field_ro_easing.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_10_020764_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_10_020764_windows.o: src/FieldRo/core/field_ro_comparison_paths_10_020764.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_10_020764_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_10_020764.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_direct_requests_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_10_windows.o: src/FieldRo/core/field_ro_direct_requests_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_member_computations_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_10_windows.o: src/FieldRo/core/field_ro_member_computations_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_float_member_math_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_float_member_math_4_windows.o: src/FieldRo/core/field_ro_float_member_math_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_float_member_math_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_float_member_math_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_block_exits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_block_exits_windows.o: src/FieldRo/core/field_ro_block_exits.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_block_exits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_block_exits.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_saved_float_local_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_float_local_windows.o: src/FieldRo/core/field_ro_saved_float_local.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_float_local_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_float_local.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_10_windows.o: src/FieldRo/core/field_ro_scalar_arguments_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_call_frames_0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_frames_0_windows.o: src/FieldRo/core/field_ro_call_frames_0.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_frames_0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_frames_0.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_import_calls_00019c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_import_calls_00019c_windows.o: src/FieldRo/core/field_ro_import_calls_00019c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_import_calls_00019c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_import_calls_00019c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_component_groups_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_groups_10_windows.o: src/FieldRo/core/field_ro_component_groups_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_groups_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_groups_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_compound_guard_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_10_windows.o: src/FieldRo/core/field_ro_compound_guard_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_local_records_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_10_windows.o: src/FieldRo/core/field_ro_local_records_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_002a88_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_002a88_windows.o: src/FieldRo/core/field_ro_continuation_inputs_002a88.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_002a88_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_002a88.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_float_exits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_float_exits_windows.o: src/FieldRo/core/field_ro_float_exits.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_float_exits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_float_exits.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_combine_components_0025e8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_combine_components_0025e8_windows.o: src/FieldRo/core/field_ro_combine_components_0025e8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_combine_components_0025e8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_combine_components_0025e8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_block_conditions_002a9c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_block_conditions_002a9c_windows.o: src/FieldRo/core/field_ro_block_conditions_002a9c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_block_conditions_002a9c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_block_conditions_002a9c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_delayed_inputs_0048fc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_delayed_inputs_0048fc_windows.o: src/FieldRo/core/field_ro_delayed_inputs_0048fc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_delayed_inputs_0048fc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_delayed_inputs_0048fc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_component_access_inputs_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_access_inputs_windows.o: src/FieldRo/core/field_ro_component_access_inputs.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_access_inputs_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_access_inputs.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_adjacent_words_0034a0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_adjacent_words_0034a0_windows.o: src/FieldRo/core/field_ro_adjacent_words_0034a0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_adjacent_words_0034a0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_adjacent_words_0034a0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_component_conversions_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_conversions_windows.o: src/FieldRo/core/field_ro_component_conversions.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_conversions_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_conversions.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_direct_exit_frames_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_exit_frames_windows.o: src/FieldRo/core/field_ro_direct_exit_frames.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_exit_frames_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_exit_frames.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_component_results_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_results_windows.o: src/FieldRo/core/field_ro_component_results.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_results_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_results.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_dispatch_requests_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_dispatch_requests_windows.o: src/FieldRo/core/field_ro_dispatch_requests.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_dispatch_requests_windows.o: src/field_and_navigation/FieldRo/core/field_ro_dispatch_requests.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_argument_frames_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_argument_frames_windows.o: src/FieldRo/core/field_ro_argument_frames.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_argument_frames_windows.o: src/field_and_navigation/FieldRo/core/field_ro_argument_frames.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_advance_cursor_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_advance_cursor_windows.o: src/FieldRo/core/field_ro_advance_cursor.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_advance_cursor_windows.o: src/field_and_navigation/FieldRo/core/field_ro_advance_cursor.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_indexed_record_words_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_indexed_record_words_windows.o: src/FieldRo/core/field_ro_indexed_record_words.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_indexed_record_words_windows.o: src/field_and_navigation/FieldRo/core/field_ro_indexed_record_words.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_adjust_vectors_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_adjust_vectors_windows.o: src/FieldRo/core/field_ro_adjust_vectors.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_adjust_vectors_windows.o: src/field_and_navigation/FieldRo/core/field_ro_adjust_vectors.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_bound_comparisons_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_bound_comparisons_windows.o: src/FieldRo/core/field_ro_bound_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_bound_comparisons_windows.o: src/field_and_navigation/FieldRo/core/field_ro_bound_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_callback_exits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_callback_exits_windows.o: src/FieldRo/core/field_ro_callback_exits.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_callback_exits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_callback_exits.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_live_indices_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_indices_windows.o: src/FieldRo/core/field_ro_live_indices.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_indices_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_indices.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_component_streams_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_streams_windows.o: src/FieldRo/core/field_ro_component_streams.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_streams_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_streams.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_eight_word_transfer_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_eight_word_transfer_windows.o: src/FieldRo/core/field_ro_eight_word_transfer.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_eight_word_transfer_windows.o: src/field_and_navigation/FieldRo/core/field_ro_eight_word_transfer.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_component_cursors_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_cursors_windows.o: src/FieldRo/core/field_ro_component_cursors.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_cursors_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_cursors.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_live_member_updates_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_member_updates_windows.o: src/FieldRo/core/field_ro_live_member_updates.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_member_updates_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_member_updates.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_active_sample_tests_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_active_sample_tests_windows.o: src/FieldRo/core/field_ro_active_sample_tests.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_active_sample_tests_windows.o: src/field_and_navigation/FieldRo/core/field_ro_active_sample_tests.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_component_spans_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_spans_windows.o: src/FieldRo/core/field_ro_component_spans.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_spans_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_spans.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_block_copy_offsets_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_block_copy_offsets_windows.o: src/FieldRo/core/field_ro_block_copy_offsets.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_block_copy_offsets_windows.o: src/field_and_navigation/FieldRo/core/field_ro_block_copy_offsets.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_component_representation_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_representation_windows.o: src/FieldRo/core/field_ro_component_representation.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_representation_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_representation.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_active_row_search_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_active_row_search_windows.o: src/FieldRo/core/field_ro_active_row_search.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_active_row_search_windows.o: src/field_and_navigation/FieldRo/core/field_ro_active_row_search.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_accumulated_samples_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_accumulated_samples_windows.o: src/FieldRo/core/field_ro_accumulated_samples.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_accumulated_samples_windows.o: src/field_and_navigation/FieldRo/core/field_ro_accumulated_samples.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_argument_predicates_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_argument_predicates_windows.o: src/FieldRo/core/field_ro_argument_predicates.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_argument_predicates_windows.o: src/field_and_navigation/FieldRo/core/field_ro_argument_predicates.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_component_limits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_limits_windows.o: src/FieldRo/core/field_ro_component_limits.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_limits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_limits.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/field_ro_aligned_component_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_aligned_component_windows.o: src/FieldRo/core/field_ro_aligned_component.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_aligned_component_windows.o: src/field_and_navigation/FieldRo/core/field_ro_aligned_component.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_aligned_component_windows,armcc,field_ro_subtract_aligned_component_at_0232fc_part_at_0232fc))
 
 $(BUILD_DIR)/cpp/field_ro_appended_triple_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_appended_triple_windows.o: src/FieldRo/core/field_ro_appended_triple.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_appended_triple_windows.o: src/field_and_navigation/FieldRo/core/field_ro_appended_triple.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_appended_triple_windows,armcc,field_ro_append_component_triple_at_06f018_part_at_06f018))
 
 $(BUILD_DIR)/cpp/field_ro_component_ratios_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_ratios_windows.o: src/FieldRo/core/field_ro_component_ratios.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_ratios_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_ratios.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_ratios_windows,armcc,field_ro_divide_components_at_038e04_part_at_038e04 \
     field_ro_divide_components_at_059a54_part_at_059a54))
 
 $(BUILD_DIR)/cpp/field_ro_indexed_heights_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_indexed_heights_windows.o: src/FieldRo/core/field_ro_indexed_heights.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_indexed_heights_windows.o: src/field_and_navigation/FieldRo/core/field_ro_indexed_heights.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_indexed_heights_windows,armcc,field_ro_read_third_component_at_072528_part_at_072528))
 
 $(BUILD_DIR)/cpp/field_ro_live_unsigned_conversion_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_unsigned_conversion_windows.o: src/FieldRo/core/field_ro_live_unsigned_conversion.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_unsigned_conversion_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_unsigned_conversion.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_unsigned_conversion_windows,armcc,field_ro_truncate_first_component_at_04e8a0_part_at_04e8a0))
 
 $(BUILD_DIR)/cpp/field_ro_quantized_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_quantized_values_windows.o: src/FieldRo/core/field_ro_quantized_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_quantized_values_windows.o: src/field_and_navigation/FieldRo/core/field_ro_quantized_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_quantized_values_windows,armcc,field_ro_convert_signed_component_at_069ce8_part_at_069ce8))
 
 $(BUILD_DIR)/cpp/field_ro_retained_vector_terms_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_vector_terms_windows.o: src/FieldRo/core/field_ro_retained_vector_terms.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_vector_terms_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_vector_terms.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_vector_terms_windows,armcc,field_ro_multiply_saved_components_at_019f7c_part_at_019f7c \
     field_ro_subtract_saved_components_at_02c7b8_part_at_02c7b8 \
@@ -710,13 +710,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_vector_terms_windows
     field_ro_multiply_saved_components_at_04fd5c_part_at_04fd5c))
 
 $(BUILD_DIR)/cpp/field_ro_row_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_row_components_windows.o: src/FieldRo/core/field_ro_row_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_row_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_row_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_row_components_windows,armcc,field_ro_read_first_component_at_07243c_part_at_07243c \
     field_ro_read_indexed_component_at_07253c_part_at_07253c))
 
 $(BUILD_DIR)/cpp/field_ro_saved_accumulators_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_accumulators_windows.o: src/FieldRo/core/field_ro_saved_accumulators.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_accumulators_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_accumulators.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_accumulators_windows,armcc,field_ro_accumulate_scaled_term_at_034814_part_at_034814 \
     field_ro_add_cofactor_product_at_066f1c_part_at_066f1c \
@@ -725,19 +725,19 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_accumulators_windows,ar
     field_ro_subtract_cofactor_product_at_066fcc_part_at_066fcc))
 
 $(BUILD_DIR)/cpp/field_ro_saved_component_tests_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_component_tests_windows.o: src/FieldRo/core/field_ro_saved_component_tests.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_component_tests_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_component_tests.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_component_tests_windows,armcc,field_ro_within_component_interval_at_0210e8_part_at_0210e8 \
     field_ro_above_component_minimum_at_0234fc_part_at_0234fc \
     field_ro_active_component_above_limit_at_037f4c_part_at_037f4c))
 
 $(BUILD_DIR)/cpp/field_ro_saved_pair_stores_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_pair_stores_windows.o: src/FieldRo/core/field_ro_saved_pair_stores.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_pair_stores_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_pair_stores.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_pair_stores_windows,armcc,field_ro_store_saved_pair_at_0702e4_part_at_0702e4))
 
 $(BUILD_DIR)/cpp/field_ro_signed_offsets_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_signed_offsets_windows.o: src/FieldRo/core/field_ro_signed_offsets.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_signed_offsets_windows.o: src/field_and_navigation/FieldRo/core/field_ro_signed_offsets.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_signed_offsets_windows,armcc,field_ro_select_signed_offset_at_08c1e8_part_at_08c1e8))
 
@@ -745,88 +745,88 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_limits_windows,armc
     field_ro_both_at_least_limit_at_070930_part_at_070930))
 
 $(BUILD_DIR)/cpp/field_ro_component_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_products_windows.o: src/FieldRo/core/field_ro_component_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_products_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_products_windows,armcc,field_ro_multiply_adjacent_pairs_at_0347e8_part_at_0347e8 \
     field_ro_multiply_row_halves_at_04cd00_part_at_04cd00))
 
 $(BUILD_DIR)/cpp/field_ro_endpoint_vectors_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_endpoint_vectors_windows.o: src/FieldRo/core/field_ro_endpoint_vectors.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_endpoint_vectors_windows.o: src/field_and_navigation/FieldRo/core/field_ro_endpoint_vectors.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_endpoint_vectors_windows,armcc,field_ro_subtract_first_endpoint_at_021174_part_at_021174 \
     field_ro_subtract_second_endpoint_at_021178_part_at_021178))
 
 $(BUILD_DIR)/cpp/field_ro_integral_sample_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_integral_sample_values_windows.o: src/FieldRo/core/field_ro_integral_sample_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_integral_sample_values_windows.o: src/field_and_navigation/FieldRo/core/field_ro_integral_sample_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_integral_sample_values_windows,armcc,field_ro_convert_unsigned_component_at_086e64_part_at_086e64))
 
 $(BUILD_DIR)/cpp/field_ro_optional_component_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_optional_component_windows.o: src/FieldRo/core/field_ro_optional_component.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_optional_component_windows.o: src/field_and_navigation/FieldRo/core/field_ro_optional_component.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_optional_component_windows,armcc,field_ro_load_optional_stack_component_at_0216d4_part_at_0216d4))
 
 $(BUILD_DIR)/cpp/field_ro_optional_member_scale_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_optional_member_scale_windows.o: src/FieldRo/core/field_ro_optional_member_scale.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_optional_member_scale_windows.o: src/field_and_navigation/FieldRo/core/field_ro_optional_member_scale.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_optional_member_scale_windows,armcc,field_ro_select_record_scale_at_055464_part_at_055464))
 
 $(BUILD_DIR)/cpp/field_ro_sample_product_differences_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_sample_product_differences_windows.o: src/FieldRo/core/field_ro_sample_product_differences.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_sample_product_differences_windows.o: src/field_and_navigation/FieldRo/core/field_ro_sample_product_differences.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_sample_product_differences_windows,armcc,field_ro_subtract_sample_from_product_at_0203f8_part_at_0203f8 \
     field_ro_send_product_difference_at_0c9f94_part_at_0c9f94))
 
 $(BUILD_DIR)/cpp/field_ro_saved_component_pair_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_component_pair_windows.o: src/FieldRo/core/field_ro_saved_component_pair.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_component_pair_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_component_pair.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_component_pair_windows,armcc,field_ro_save_last_component_pair_at_021098_part_at_021098))
 
 $(BUILD_DIR)/cpp/field_ro_scaled_component_rows_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scaled_component_rows_windows.o: src/FieldRo/core/field_ro_scaled_component_rows.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scaled_component_rows_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scaled_component_rows.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scaled_component_rows_windows,armcc,field_ro_scale_four_saved_components_at_066ec4_part_at_066ec4 \
     field_ro_scale_two_saved_components_at_066f9c_part_at_066f9c))
 
 $(BUILD_DIR)/cpp/field_ro_stored_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_stored_components_windows.o: src/FieldRo/core/field_ro_stored_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_stored_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_stored_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_stored_components_windows,armcc,field_ro_store_saved_component_and_pair_at_06978c_part_at_06978c))
 
 $(BUILD_DIR)/cpp/field_ro_vector_arithmetic_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_vector_arithmetic_windows.o: src/FieldRo/core/field_ro_vector_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_vector_arithmetic_windows.o: src/field_and_navigation/FieldRo/core/field_ro_vector_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_arithmetic_windows,armcc,field_ro_multiply_component_pairs_at_04fd98_part_at_04fd98))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_argument_predicates_windows,armcc,field_ro_test_single_flag_at_072e6c_part_at_072e6c))
 
 $(BUILD_DIR)/cpp/field_ro_argument_presence_b1049_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_argument_presence_b1049_windows.o: src/FieldRo/core/field_ro_argument_presence_b1049.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_argument_presence_b1049_windows.o: src/field_and_navigation/FieldRo/core/field_ro_argument_presence_b1049.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_argument_presence_b1049_windows,armcc,field_ro_argument_presence_at_00ac1c_part_at_00ac1c))
 
 $(BUILD_DIR)/cpp/field_ro_checked_member_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_checked_member_windows.o: src/FieldRo/core/field_ro_checked_member.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_checked_member_windows.o: src/field_and_navigation/FieldRo/core/field_ro_checked_member.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_checked_member_windows,armcc,field_ro_check_optional_address_at_0526e8_part_at_0526e8))
 
 $(BUILD_DIR)/cpp/field_ro_frame_word_address_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_frame_word_address_windows.o: src/FieldRo/core/field_ro_frame_word_address.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_frame_word_address_windows.o: src/field_and_navigation/FieldRo/core/field_ro_frame_word_address.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_word_address_windows,armcc,field_ro_frame_word_address_at_07b504_part_at_07b504))
 
 $(BUILD_DIR)/cpp/field_ro_indexed_result_offsets_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_indexed_result_offsets_windows.o: src/FieldRo/core/field_ro_indexed_result_offsets.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_indexed_result_offsets_windows.o: src/field_and_navigation/FieldRo/core/field_ro_indexed_result_offsets.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_indexed_result_offsets_windows,armcc,field_ro_index_sample_steps_at_06ef00_part_at_06ef00))
 
 $(BUILD_DIR)/cpp/field_ro_indexed_word_load_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_indexed_word_load_windows.o: src/FieldRo/core/field_ro_indexed_word_load.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_indexed_word_load_windows.o: src/field_and_navigation/FieldRo/core/field_ro_indexed_word_load.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_indexed_word_load_windows,armcc,field_ro_load_indexed_word_at_009264_part_at_009264))
 
 $(BUILD_DIR)/cpp/field_ro_live_partial_words_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_partial_words_windows.o: src/FieldRo/core/field_ro_live_partial_words.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_partial_words_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_partial_words.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_partial_words_windows,armcc,field_ro_negate_word_at_00ea28_part_at_00ea28 \
     field_ro_multiply_by_five_at_00ea30_part_at_00ea30 \
@@ -835,28 +835,28 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_partial_words_windows,ar
     field_ro_shift_across_words_at_07cb3c_part_at_07cb3c))
 
 $(BUILD_DIR)/cpp/field_ro_live_result_loads_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_result_loads_windows.o: src/FieldRo/core/field_ro_live_result_loads.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_result_loads_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_result_loads.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_result_loads_windows,armcc,field_ro_load_result_group_at_020d2c_part_at_020d2c))
 
 $(BUILD_DIR)/cpp/field_ro_live_word_groups_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_word_groups_windows.o: src/FieldRo/core/field_ro_live_word_groups.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_word_groups_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_word_groups.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_word_groups_windows,armcc,field_ro_load_offset_pair_at_050d04_part_at_050d04 \
     field_ro_load_initial_pair_at_05ccd0_part_at_05ccd0))
 
 $(BUILD_DIR)/cpp/field_ro_retained_product_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_product_windows.o: src/FieldRo/core/field_ro_retained_product.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_product_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_product.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_product_windows,armcc,field_ro_multiply_retained_at_06ef2c_part_at_06ef2c))
 
 $(BUILD_DIR)/cpp/field_ro_retained_request_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_request_windows.o: src/FieldRo/core/field_ro_retained_request.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_request_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_request.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_request_windows,armcc,field_ro_post_retained_request_at_00b028_part_at_00b028))
 
 $(BUILD_DIR)/cpp/field_ro_saved_offsets_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_offsets_windows.o: src/FieldRo/core/field_ro_saved_offsets.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_offsets_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_offsets.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_offsets_windows,armcc,field_ro_select_row_address_at_0085c8_part_at_0085c8 \
     field_ro_step_byte_offset_at_008628_part_at_008628 \
@@ -865,12 +865,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_offsets_windows,armcc,f
     field_ro_swap_saved_words_at_0723c0_part_at_0723c0))
 
 $(BUILD_DIR)/cpp/field_ro_saved_triple_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_triple_windows.o: src/FieldRo/core/field_ro_saved_triple.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_triple_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_triple.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_triple_windows,armcc,field_ro_load_adjacent_words_at_0376cc_part_at_0376cc))
 
 $(BUILD_DIR)/cpp/field_ro_split_word_shifts_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_split_word_shifts_windows.o: src/FieldRo/core/field_ro_split_word_shifts.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_split_word_shifts_windows.o: src/field_and_navigation/FieldRo/core/field_ro_split_word_shifts.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_split_word_shifts_windows,armcc,field_ro_index_point_address_at_008630_part_at_008630 \
     field_ro_member_address_at_072484_part_at_072484 \
@@ -882,12 +882,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_split_word_shifts_windows,arm
     field_ro_combine_high_bits_at_07d214_part_at_07d214))
 
 $(BUILD_DIR)/cpp/field_ro_static_value_input_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_static_value_input_windows.o: src/FieldRo/core/field_ro_static_value_input.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_static_value_input_windows.o: src/field_and_navigation/FieldRo/core/field_ro_static_value_input.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_static_value_input_windows,armcc,field_ro_post_local_value_at_092260_part_at_092260))
 
 $(BUILD_DIR)/cpp/field_ro_static_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_static_values_windows.o: src/FieldRo/core/field_ro_static_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_static_values_windows.o: src/field_and_navigation/FieldRo/core/field_ro_static_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_static_values_windows,armcc,field_ro_local_value_address_at_092248_part_at_092248))
 
@@ -895,7 +895,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_accumulated_samples_windows,a
     field_ro_accumulate_sample_at_087f20_part_at_087f20))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_samples_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_samples_windows.o: src/FieldRo/core/field_ro_conditional_samples.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_samples_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_samples.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_samples_windows,armcc,field_ro_negate_if_lower_at_02fefc_part_at_02fefc \
     field_ro_choose_greater_or_equal_at_0753f0_part_at_0753f0 \
@@ -903,7 +903,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_samples_windows,a
     field_ro_add_if_lower_or_same_at_08d798_part_at_08d798))
 
 $(BUILD_DIR)/cpp/field_ro_current_component_math_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_current_component_math_windows.o: src/FieldRo/core/field_ro_current_component_math.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_current_component_math_windows.o: src/field_and_navigation/FieldRo/core/field_ro_current_component_math.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_current_component_math_windows,armcc,field_ro_subtract_incoming_component_at_008768_part_at_008768 \
     field_ro_add_incoming_component_at_009f70_part_at_009f70 \
@@ -917,7 +917,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_current_component_math_window
     field_ro_add_incoming_component_at_08ae58_part_at_08ae58))
 
 $(BUILD_DIR)/cpp/field_ro_endpoint_differences_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_endpoint_differences_windows.o: src/FieldRo/core/field_ro_endpoint_differences.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_endpoint_differences_windows.o: src/field_and_navigation/FieldRo/core/field_ro_endpoint_differences.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_endpoint_differences_windows,armcc,field_ro_endpoint_difference_at_020bb4_part_at_020bb4 \
     field_ro_endpoint_difference_at_020bb4_part_at_020bb8 \
@@ -925,29 +925,29 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_endpoint_differences_windows,
     field_ro_endpoint_difference_at_021168_part_at_021168))
 
 $(BUILD_DIR)/cpp/field_ro_five_word_template_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_five_word_template_windows.o: src/FieldRo/core/field_ro_five_word_template.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_five_word_template_windows.o: src/field_and_navigation/FieldRo/core/field_ro_five_word_template.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_five_word_template_windows,armcc,field_ro_copy_five_word_template_at_043ae0_part_at_043ae0))
 
 $(BUILD_DIR)/cpp/field_ro_positive_pair_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_positive_pair_windows.o: src/FieldRo/core/field_ro_positive_pair.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_positive_pair_windows.o: src/field_and_navigation/FieldRo/core/field_ro_positive_pair.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_positive_pair_windows,armcc,field_ro_move_positive_component_at_0788c8_part_at_0788c8))
 
 $(BUILD_DIR)/cpp/field_ro_retained_sample_scales_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_sample_scales_windows.o: src/FieldRo/core/field_ro_retained_sample_scales.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_sample_scales_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_sample_scales.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_sample_scales_windows,armcc,field_ro_scale_sample_component_at_059a84_part_at_059a84))
 
 $(BUILD_DIR)/cpp/field_ro_retained_stack_rows_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_stack_rows_windows.o: src/FieldRo/core/field_ro_retained_stack_rows.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_stack_rows_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_stack_rows.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_stack_rows_windows,armcc,field_ro_append_stack_components_at_03620c_part_at_03620c \
     field_ro_append_stack_components_at_038d0c_part_at_038d0c \
     field_ro_append_stack_components_at_088fcc_part_at_088fcc))
 
 $(BUILD_DIR)/cpp/field_ro_sampled_factors_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_sampled_factors_windows.o: src/FieldRo/core/field_ro_sampled_factors.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_sampled_factors_windows.o: src/field_and_navigation/FieldRo/core/field_ro_sampled_factors.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_sampled_factors_windows,armcc,field_ro_scale_current_component_at_03cdc0_part_at_03cdc0 \
     field_ro_scale_current_component_at_03e85c_part_at_03e85c \
@@ -956,7 +956,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_sampled_factors_windows,armcc
     field_ro_scale_current_component_at_056adc_part_at_056adc))
 
 $(BUILD_DIR)/cpp/field_ro_saved_sample_arithmetic_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_sample_arithmetic_windows.o: src/FieldRo/core/field_ro_saved_sample_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_sample_arithmetic_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_sample_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_sample_arithmetic_windows,armcc,field_ro_scale_sample_component_at_007714_part_at_007714 \
     field_ro_scale_sample_component_at_007758_part_at_007758 \
@@ -981,37 +981,37 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_sample_arithmetic_windo
     field_ro_subtract_sample_component_at_0873ec_part_at_0873ec))
 
 $(BUILD_DIR)/cpp/field_ro_stored_row_arithmetic_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_stored_row_arithmetic_windows.o: src/FieldRo/core/field_ro_stored_row_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_stored_row_arithmetic_windows.o: src/field_and_navigation/FieldRo/core/field_ro_stored_row_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_stored_row_arithmetic_windows,armcc,field_ro_negate_saved_component_at_0075ec_part_at_0075ec \
     field_ro_negate_saved_component_at_019f84_part_at_019f84))
 
 $(BUILD_DIR)/cpp/field_ro_weighted_steps_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_weighted_steps_windows.o: src/FieldRo/core/field_ro_weighted_steps.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_weighted_steps_windows.o: src/field_and_navigation/FieldRo/core/field_ro_weighted_steps.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_weighted_steps_windows,armcc,field_ro_locate_weighted_step_at_0085cc_part_at_0085cc))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_active_row_search_windows,armcc,field_ro_find_active_row_part_at_055830))
 
 $(BUILD_DIR)/cpp/field_ro_cell_bounds_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_cell_bounds_windows.o: src/FieldRo/core/field_ro_cell_bounds.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_cell_bounds_windows.o: src/field_and_navigation/FieldRo/core/field_ro_cell_bounds.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_cell_bounds_windows,armcc,field_ro_compare_cell_coordinates_part_at_054b20 \
     field_ro_compare_cell_coordinates_part_at_054b48 \
     field_ro_compare_cell_coordinates_part_at_054b5c))
 
 $(BUILD_DIR)/cpp/field_ro_default_word_pair_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_default_word_pair_windows.o: src/FieldRo/core/field_ro_default_word_pair.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_default_word_pair_windows.o: src/field_and_navigation/FieldRo/core/field_ro_default_word_pair.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_default_word_pair_windows,armcc,field_ro_select_default_pair_part_at_018040))
 
 $(BUILD_DIR)/cpp/field_ro_detach_links_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_detach_links_windows.o: src/FieldRo/core/field_ro_detach_links.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_detach_links_windows.o: src/field_and_navigation/FieldRo/core/field_ro_detach_links.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_detach_links_windows,armcc,field_ro_detach_chain_nodes_part_at_053e4c))
 
 $(BUILD_DIR)/cpp/field_ro_distant_word_pairs_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_distant_word_pairs_windows.o: src/FieldRo/core/field_ro_distant_word_pairs.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_distant_word_pairs_windows.o: src/field_and_navigation/FieldRo/core/field_ro_distant_word_pairs.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_distant_word_pairs_windows,armcc,field_ro_copy_distant_pair_part_at_0184dc \
     field_ro_send_distant_pair_part_at_01854c \
@@ -1019,29 +1019,29 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_distant_word_pairs_windows,ar
     field_ro_copy_distant_pair_part_at_07b1bc))
 
 $(BUILD_DIR)/cpp/field_ro_inclusive_word_limit_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_inclusive_word_limit_windows.o: src/FieldRo/core/field_ro_inclusive_word_limit.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_inclusive_word_limit_windows.o: src/field_and_navigation/FieldRo/core/field_ro_inclusive_word_limit.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_inclusive_word_limit_windows,armcc,field_ro_increment_through_limit_part_at_04f768))
 
 $(BUILD_DIR)/cpp/field_ro_negative_sentinel_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_negative_sentinel_windows.o: src/FieldRo/core/field_ro_negative_sentinel.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_negative_sentinel_windows.o: src/field_and_navigation/FieldRo/core/field_ro_negative_sentinel.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_negative_sentinel_windows,armcc,field_ro_update_if_nonnegative_part_at_0165ac \
     field_ro_next_or_fallback_part_at_04f6ac))
 
 $(BUILD_DIR)/cpp/field_ro_nonnegative_samples_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nonnegative_samples_windows.o: src/FieldRo/core/field_ro_nonnegative_samples.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nonnegative_samples_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nonnegative_samples.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nonnegative_samples_windows,armcc,field_ro_nonnegative_or_fallback_part_at_01a694))
 
 $(BUILD_DIR)/cpp/field_ro_reserved_indices_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_reserved_indices_windows.o: src/FieldRo/core/field_ro_reserved_indices.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_reserved_indices_windows.o: src/field_and_navigation/FieldRo/core/field_ro_reserved_indices.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_reserved_indices_windows,armcc,field_ro_has_usable_index_part_at_05b150 \
     field_ro_keep_indexed_value_part_at_0864ec))
 
 $(BUILD_DIR)/cpp/field_ro_retained_conversions_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_conversions_windows.o: src/FieldRo/core/field_ro_retained_conversions.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_conversions_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_conversions.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_conversions_windows,armcc,field_ro_unsigned_row_3_convert_1_to_2_scale_part_at_0203f0 \
     field_ro_int_row_6_convert_1_to_3_divide_part_at_03c150 \
@@ -1050,19 +1050,19 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_conversions_windows,
     field_ro_int_row_6_convert_1_to_3_divide_part_at_077908))
 
 $(BUILD_DIR)/cpp/field_ro_retained_row_key_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_row_key_windows.o: src/FieldRo/core/field_ro_retained_row_key.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_row_key_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_row_key.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_row_key_windows,armcc,field_ro_select_matching_row_key_part_at_03ebe0))
 
 $(BUILD_DIR)/cpp/field_ro_saved_word_output_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_word_output_windows.o: src/FieldRo/core/field_ro_saved_word_output.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_word_output_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_word_output.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_word_output_windows,armcc,field_ro_store_saved_pair_part_at_067e04))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_representation_windows,armcc,field_ro_after_component_bits_3_keep_0_part_at_007294))
 
 $(BUILD_DIR)/cpp/field_ro_directional_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_directional_components_windows.o: src/FieldRo/core/field_ro_directional_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_directional_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_directional_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_directional_components_windows,armcc,field_ro_combine_lt_17_into_1_in_2_keep_1_pass_with_2_in_3_part_at_013044 \
     field_ro_combine_ls_17_into_0_in_5_keep_0_pass_with_0_in_2_part_at_021170 \
@@ -1076,13 +1076,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_directional_components_window
     field_ro_combine_ge_16_into_0_in_5_keep_3_before_with_19_in_1_part_at_08c124))
 
 $(BUILD_DIR)/cpp/field_ro_live_component_access_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_component_access_windows.o: src/FieldRo/core/field_ro_live_component_access.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_component_access_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_component_access.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_component_access_windows,armcc,field_ro_load_optional_group_5_keep_2_part_at_02a438 \
     field_ro_write_optional_group_2_keep_1_part_at_050640))
 
 $(BUILD_DIR)/cpp/field_ro_offset_rows_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_offset_rows_windows.o: src/FieldRo/core/field_ro_offset_rows.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_offset_rows_windows.o: src/field_and_navigation/FieldRo/core/field_ro_offset_rows.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_offset_rows_windows,armcc,field_ro_subtract_offset_10_shift_4_2_keep_part_at_00c9ec \
     field_ro_subtract_offset_7_shift_0_5_keep_part_at_02c7bc \
@@ -1091,7 +1091,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_offset_rows_windows,armcc,fie
     field_ro_subtract_offset_14_shift_6_10_keep_part_at_0873e8))
 
 $(BUILD_DIR)/cpp/field_ro_retained_choices_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_choices_windows.o: src/FieldRo/core/field_ro_retained_choices.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_choices_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_choices.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_choices_windows,armcc,field_ro_select_ge_2_into_17_in_3_keep_1_after_part_at_02037c \
     field_ro_select_eq_19_into_0_in_5_keep_0_after_part_at_0203d4 \
@@ -1115,7 +1115,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_choices_windows,armc
     field_ro_select_hi_3_into_27_in_13_keep_11_history_part_at_086ea4))
 
 $(BUILD_DIR)/cpp/field_ro_saved_limits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_limits_windows.o: src/FieldRo/core/field_ro_saved_limits.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_limits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_limits.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_limits_windows,armcc,field_ro_retain_ge_28_into_18_in_13_keep_2_history_save_12_part_at_007200 \
     field_ro_retain_le_20_into_17_in_5_keep_4_history_save_1_part_at_0234b0 \
@@ -1123,7 +1123,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_limits_windows,armcc,fi
     field_ro_retain_ls_24_into_25_in_10_keep_8_history_save_9_part_at_086ea0))
 
 $(BUILD_DIR)/cpp/field_ro_selected_member_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_selected_member_components_windows.o: src/FieldRo/core/field_ro_selected_member_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_selected_member_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_selected_member_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_selected_member_components_windows,armcc,field_ro_load_member_at_020468_in_7_keep_0_advance_part_at_020468 \
     field_ro_load_member_at_0213bc_in_2_keep_0_advance_part_at_0213bc \
@@ -1132,7 +1132,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_selected_member_components_wi
     field_ro_load_member_at_038144_in_2_keep_0_advance_part_at_038144))
 
 $(BUILD_DIR)/cpp/field_ro_shifted_sample_rows_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_shifted_sample_rows_windows.o: src/FieldRo/core/field_ro_shifted_sample_rows.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_shifted_sample_rows_windows.o: src/field_and_navigation/FieldRo/core/field_ro_shifted_sample_rows.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_shifted_sample_rows_windows,armcc,field_ro_shifted_scale_15_shift_0_with_6_4_save_part_at_02a84c))
 
@@ -1140,13 +1140,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_block_copy_offsets_windows,ar
     field_ro_move_block_return_part_at_05038c))
 
 $(BUILD_DIR)/cpp/field_ro_checked_product_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_checked_product_windows.o: src/FieldRo/core/field_ro_checked_product.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_checked_product_windows.o: src/field_and_navigation/FieldRo/core/field_ro_checked_product.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_checked_product_windows,armcc,field_ro_pair_checked_return_0_keep_0_part_at_005e74 \
     field_ro_pair_checked_return_0_keep_2_part_at_0060c0))
 
 $(BUILD_DIR)/cpp/field_ro_cross_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_cross_components_windows.o: src/FieldRo/core/field_ro_cross_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_cross_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_cross_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_cross_components_windows,armcc,field_ro_scale_across_10_shift_4_0_keep_part_at_0075e4 \
     field_ro_subtract_across_8_shift_6_3_keep_part_at_00c9f0 \
@@ -1170,14 +1170,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_cross_components_windows,armc
     field_ro_accumulate_across_3_shift_2_2_keep_part_at_0886f8))
 
 $(BUILD_DIR)/cpp/field_ro_eight_word_members_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_eight_word_members_windows.o: src/FieldRo/core/field_ro_eight_word_members.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_eight_word_members_windows.o: src/field_and_navigation/FieldRo/core/field_ro_eight_word_members.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_eight_word_members_windows,armcc,field_ro_copy_eight_words_write_part_at_08662c \
     field_ro_copy_eight_words_write_part_at_08663c \
     field_ro_copy_eight_words_write_part_at_086694))
 
 $(BUILD_DIR)/cpp/field_ro_group_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_group_products_windows.o: src/FieldRo/core/field_ro_group_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_group_products_windows.o: src/field_and_navigation/FieldRo/core/field_ro_group_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_group_products_windows,armcc,field_ro_split_product_at_005e60_retain_part_at_005e60 \
     field_ro_split_product_at_00e91c_retain_part_at_00e91c \
@@ -1188,21 +1188,21 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_group_products_windows,armcc,
     field_ro_split_product_at_07d1c0_retain_part_at_07d1c0))
 
 $(BUILD_DIR)/cpp/field_ro_iterated_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_iterated_components_windows.o: src/FieldRo/core/field_ro_iterated_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_iterated_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_iterated_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_iterated_components_windows,armcc,field_ro_repeat_scale_at_051020_forward_part_at_051020 \
     field_ro_repeat_scale_at_066efc_forward_part_at_066efc \
     field_ro_repeat_scale_at_087f18_forward_part_at_087f18))
 
 $(BUILD_DIR)/cpp/field_ro_live_grid_bounds_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_grid_bounds_windows.o: src/FieldRo/core/field_ro_live_grid_bounds.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_grid_bounds_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_grid_bounds.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_grid_bounds_windows,armcc,field_ro_check_width_of_0_index_1_accept_part_at_053870 \
     field_ro_check_height_of_4_index_2_mask_part_at_0582b0 \
     field_ro_check_width_of_2_index_0_accept_part_at_075098))
 
 $(BUILD_DIR)/cpp/field_ro_live_record_stores_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_record_stores_windows.o: src/FieldRo/core/field_ro_live_record_stores.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_record_stores_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_record_stores.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_record_stores_windows,armcc,field_ro_write_record_at_01083c_part_at_01083c \
     field_ro_write_record_at_022310_part_at_022310 \
@@ -1215,12 +1215,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_record_stores_windows,ar
     field_ro_write_record_at_08eebc_part_at_08eebc))
 
 $(BUILD_DIR)/cpp/field_ro_local_word_cursor_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_word_cursor_windows.o: src/FieldRo/core/field_ro_local_word_cursor.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_word_cursor_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_word_cursor.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_word_cursor_windows,armcc,field_ro_first_local_words_4_part_at_05578c))
 
 $(BUILD_DIR)/cpp/field_ro_mixed_row_updates_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_mixed_row_updates_windows.o: src/FieldRo/core/field_ro_mixed_row_updates.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_mixed_row_updates_windows.o: src/field_and_navigation/FieldRo/core/field_ro_mixed_row_updates.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_mixed_row_updates_windows,armcc,field_ro_accumulate_row_at_0072e0_pair_part_at_0072e0 \
     field_ro_accumulate_row_at_0072f4_direct_part_at_0072f4 \
@@ -1250,14 +1250,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_mixed_row_updates_windows,arm
     field_ro_subtract_product_row_at_007870_direct_part_at_08ada0))
 
 $(BUILD_DIR)/cpp/field_ro_optional_frame_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_optional_frame_values_windows.o: src/FieldRo/core/field_ro_optional_frame_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_optional_frame_values_windows.o: src/field_and_navigation/FieldRo/core/field_ro_optional_frame_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_optional_frame_values_windows,armcc,field_ro_use_frame_word_2_with_owner_part_at_017388 \
     field_ro_use_frame_word_12_with_owner_part_at_01d69c \
     field_ro_use_frame_word_5_with_owner_part_at_07b7f8))
 
 $(BUILD_DIR)/cpp/field_ro_outgoing_word_groups_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_outgoing_word_groups_windows.o: src/FieldRo/core/field_ro_outgoing_word_groups.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_outgoing_word_groups_windows.o: src/field_and_navigation/FieldRo/core/field_ro_outgoing_word_groups.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_outgoing_word_groups_windows,armcc,field_ro_pass_group_at_005d2c_part_at_005d2c \
     field_ro_pass_group_at_0143a0_part_at_0143a0 \
@@ -1265,7 +1265,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_outgoing_word_groups_windows,
     field_ro_pass_group_at_01d5a0_part_at_01d5a0))
 
 $(BUILD_DIR)/cpp/field_ro_paired_scales_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_paired_scales_windows.o: src/FieldRo/core/field_ro_paired_scales.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_paired_scales_windows.o: src/field_and_navigation/FieldRo/core/field_ro_paired_scales.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_paired_scales_windows,armcc,field_ro_pair_scale_at_019f54_span_6_fold_pass_part_at_019f54 \
     field_ro_pair_scale_at_019f5c_span_6_fold_save_part_at_019f5c \
@@ -1285,7 +1285,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_paired_scales_windows,armcc,f
     field_ro_pair_scale_at_0703f4_span_3_fold_save_part_at_0703f4))
 
 $(BUILD_DIR)/cpp/field_ro_rotated_row_math_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_rotated_row_math_windows.o: src/FieldRo/core/field_ro_rotated_row_math.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_rotated_row_math_windows.o: src/field_and_navigation/FieldRo/core/field_ro_rotated_row_math.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_rotated_row_math_windows,armcc,field_ro_subtract_product_rotated_12_shift_2_4_keep_part_at_019f74 \
     field_ro_accumulate_rotated_12_shift_11_1_keep_part_at_019f78 \
@@ -1299,12 +1299,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_rotated_row_math_windows,armc
     field_ro_scale_rotated_12_shift_0_7_keep_part_at_070410))
 
 $(BUILD_DIR)/cpp/field_ro_row_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_row_products_windows.o: src/FieldRo/core/field_ro_row_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_row_products_windows.o: src/field_and_navigation/FieldRo/core/field_ro_row_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_row_products_windows,armcc,field_ro_scale_result_at_0703f0_direct_late_part_at_0703f0))
 
 $(BUILD_DIR)/cpp/field_ro_row_samples_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_row_samples_windows.o: src/FieldRo/core/field_ro_row_samples.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_row_samples_windows.o: src/field_and_navigation/FieldRo/core/field_ro_row_samples.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_row_samples_windows,armcc,field_ro_combine_subtract_product_16_shift_14_with_4_3_reverse_keep_part_at_0072d0 \
     field_ro_combine_scale_16_shift_6_with_6_3_save_part_at_00772c \
@@ -1344,19 +1344,19 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_row_samples_windows,armcc,fie
     field_ro_combine_scale_16_shift_2_with_4_2_reverse_keep_part_at_08c78c))
 
 $(BUILD_DIR)/cpp/field_ro_saved_record_output_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_record_output_windows.o: src/FieldRo/core/field_ro_saved_record_output.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_record_output_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_record_output.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_record_output_windows,armcc,field_ro_copy_four_words_return_part_at_04e878 \
     field_ro_copy_four_words_return_part_at_04e888))
 
 $(BUILD_DIR)/cpp/field_ro_saved_row_math_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_row_math_windows.o: src/FieldRo/core/field_ro_saved_row_math.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_row_math_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_row_math.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_row_math_windows,armcc,field_ro_negate_retained_row_8_by_6_keep_part_at_03482c \
     field_ro_scale_retained_row_13_by_1_carry_reverse_part_at_059844))
 
 $(BUILD_DIR)/cpp/field_ro_scaled_rows_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scaled_rows_windows.o: src/FieldRo/core/field_ro_scaled_rows.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scaled_rows_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scaled_rows.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scaled_rows_windows,armcc,field_ro_subtract_product_row_4_scale_14_start_10_keep_part_at_00f57c \
     field_ro_accumulate_row_3_scale_5_start_1_keep_part_at_023684 \
@@ -1391,23 +1391,23 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scaled_rows_windows,armcc,fie
     field_ro_accumulate_row_8_scale_0_start_1_reverse_keep_part_at_088890))
 
 $(BUILD_DIR)/cpp/field_ro_selected_frame_addresses_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_selected_frame_addresses_windows.o: src/FieldRo/core/field_ro_selected_frame_addresses.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_selected_frame_addresses_windows.o: src/field_and_navigation/FieldRo/core/field_ro_selected_frame_addresses.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_selected_frame_addresses_windows,armcc,field_ro_keep_address_at_059598_in_17_part_at_059598 \
     field_ro_keep_address_at_0869c0_in_5_part_at_0869c0))
 
 $(BUILD_DIR)/cpp/field_ro_selected_frame_copy_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_selected_frame_copy_windows.o: src/FieldRo/core/field_ro_selected_frame_copy.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_selected_frame_copy_windows.o: src/field_and_navigation/FieldRo/core/field_ro_selected_frame_copy.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_selected_frame_copy_windows,armcc,field_ro_copy_frame_if_positive_part_at_082ee8))
 
 $(BUILD_DIR)/cpp/field_ro_selected_word_records_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_selected_word_records_windows.o: src/FieldRo/core/field_ro_selected_word_records.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_selected_word_records_windows.o: src/field_and_navigation/FieldRo/core/field_ro_selected_word_records.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_selected_word_records_windows,armcc,field_ro_copy_saved_if_positive_part_at_05c5ac))
 
 $(BUILD_DIR)/cpp/field_ro_sign_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_sign_products_windows.o: src/FieldRo/core/field_ro_sign_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_sign_products_windows.o: src/field_and_navigation/FieldRo/core/field_ro_sign_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_sign_products_windows,armcc,field_ro_extend_product_sign_before_saved_check_part_at_07c2b0))
 
@@ -1415,7 +1415,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_spans_windows,armcc
     field_ro_store_xy_if_clear_part_at_0390bc))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_frame_addresses_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_frame_addresses_windows.o: src/FieldRo/core/field_ro_conditional_frame_addresses.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_frame_addresses_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_frame_addresses.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_frame_addresses_windows,armcc,field_ro_keep_address_at_003218_in_8_part_at_003218 \
     field_ro_keep_address_at_02888c_in_5_part_at_02888c \
@@ -1425,7 +1425,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_frame_addresses_w
     field_ro_keep_address_at_053300_in_10_part_at_053300))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_pair_stores_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_pair_stores_windows.o: src/FieldRo/core/field_ro_conditional_pair_stores.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_pair_stores_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_pair_stores.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_pair_stores_windows,armcc,field_ro_store_pair_if_active_saved_part_at_005cfc))
 
@@ -1435,7 +1435,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_duration_components_windows,a
     field_ro_first_duration_part_at_0783b8))
 
 $(BUILD_DIR)/cpp/field_ro_forwarded_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_forwarded_components_windows.o: src/FieldRo/core/field_ro_forwarded_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_forwarded_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_forwarded_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_forwarded_components_windows,armcc,field_ro_append_2_from_0_after_6_with_4_words_part_at_0044ac \
     field_ro_append_4_from_0_after_0_with_4_words_part_at_084f18))
@@ -1448,7 +1448,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_arguments_windows,ar
     field_ro_internal_arguments_record_01726c_part_at_05a13c))
 
 $(BUILD_DIR)/cpp/field_ro_member_groups_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_groups_windows.o: src/FieldRo/core/field_ro_member_groups.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_groups_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_groups.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_groups_windows,armcc,field_ro_copy_3_words_1_to_3_member_keep_next_part_at_00a55c \
     field_ro_copy_4_words_1_to_0_member_keep_source_part_at_017cdc \
@@ -1475,24 +1475,24 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_active_sample_tests_windows,a
     field_ro_equal_components_part_at_0c9784))
 
 $(BUILD_DIR)/cpp/field_ro_incoming_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_incoming_components_windows.o: src/FieldRo/core/field_ro_incoming_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_incoming_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_incoming_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_incoming_components_windows,armcc,field_ro_subtract_product_incoming_at_066f2c_both_part_at_066f2c))
 
 $(BUILD_DIR)/cpp/field_ro_live_limits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_limits_windows.o: src/FieldRo/core/field_ro_live_limits.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_limits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_limits.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_limits_windows,armcc,field_ro_both_past_saved_record_both_part_at_01c014))
 
 $(BUILD_DIR)/cpp/field_ro_retained_limits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_limits_windows.o: src/FieldRo/core/field_ro_retained_limits.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_limits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_limits.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_limits_windows,armcc,field_ro_sample_outside_7_shift_part_at_002be0 \
     field_ro_sample_past_6_shift_part_at_0725d4 \
     field_ro_sample_below_3_shift_part_at_072e4c))
 
 $(BUILD_DIR)/cpp/field_ro_retained_sample_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_sample_values_windows.o: src/FieldRo/core/field_ro_retained_sample_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_sample_values_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_sample_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_sample_values_windows,armcc,field_ro_saved_magnitude_at_020b0c_keep_4_send_part_at_020b0c \
     field_ro_saved_magnitude_at_0210a0_keep_6_send_part_at_0210a0 \
@@ -1532,12 +1532,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_sample_values_window
     field_ro_saved_subtract_at_0c95e4_keep_2_write_part_at_0c95e4))
 
 $(BUILD_DIR)/cpp/field_ro_sample_bounds_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_sample_bounds_windows.o: src/FieldRo/core/field_ro_sample_bounds.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_sample_bounds_windows.o: src/field_and_navigation/FieldRo/core/field_ro_sample_bounds.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_sample_bounds_windows,armcc,field_ro_sample_limit_2_keep_1_part_at_034a6c))
 
 $(BUILD_DIR)/cpp/field_ro_saved_distances_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_distances_windows.o: src/FieldRo/core/field_ro_saved_distances.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_distances_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_distances.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_distances_windows,armcc,field_ro_saved_distance_at_002c10_keep_6_send_after_7_part_at_002c10))
 
@@ -1560,7 +1560,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_member_updates_windows,a
     field_ro_member_read_at_08a7d4_part_at_08a7d4))
 
 $(BUILD_DIR)/cpp/field_ro_local_record_updates_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_record_updates_windows.o: src/FieldRo/core/field_ro_local_record_updates.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_record_updates_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_record_updates.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_record_updates_windows,armcc,field_ro_assign_slot_2_in_8_part_at_005e90 \
     field_ro_assign_slot_20_in_24_part_at_007080 \
@@ -1575,7 +1575,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_record_updates_windows,
     field_ro_assign_slot_12_in_16_part_at_08a794))
 
 $(BUILD_DIR)/cpp/field_ro_member_bounds_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_bounds_windows.o: src/FieldRo/core/field_ro_member_bounds.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_bounds_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_bounds.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_bounds_windows,armcc,field_ro_replace_member_0_part_at_007e50 \
     field_ro_replace_member_1_part_at_007e7c \
@@ -1587,7 +1587,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_bounds_windows,armcc,f
     field_ro_check_pair_bounds_part_at_085990))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_windows.o: src/FieldRo/core/field_ro_retained_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_windows,armcc,field_ro_scale_retained_at_00f714_3_1_forwarded_when_nonzero_part_at_00f714 \
     field_ro_scale_retained_at_01fc7c_3_1_forwarded_when_nonzero_part_at_01fc7c \
@@ -1597,7 +1597,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_windows,a
     field_ro_add_retained_at_08ae54_2_16_forwarded_when_nonzero_part_at_08ae54))
 
 $(BUILD_DIR)/cpp/field_ro_retained_indices_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_indices_windows.o: src/FieldRo/core/field_ro_retained_indices.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_indices_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_indices.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_indices_windows,armcc,field_ro_advance_word_1_from_0_by_4_part_at_008600 \
     field_ro_merge_upper_byte_part_at_0107c8 \
@@ -1615,7 +1615,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_indices_windows,armc
     field_ro_add_product_8_part_at_07d1d0))
 
 $(BUILD_DIR)/cpp/field_ro_saved_record_copies_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_record_copies_windows.o: src/FieldRo/core/field_ro_saved_record_copies.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_record_copies_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_record_copies.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_record_copies_windows,armcc,field_ro_copy_word_from_0_at_12_to_snapshot_part_at_0085b4 \
     field_ro_copy_word_from_1_at_44_to_snapshot_part_at_018394 \
@@ -1624,7 +1624,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_record_copies_windows,a
     field_ro_copy_vector_members_part_at_08af38))
 
 $(BUILD_DIR)/cpp/field_ro_vector_samples_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_vector_samples_windows.o: src/FieldRo/core/field_ro_vector_samples.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_vector_samples_windows.o: src/field_and_navigation/FieldRo/core/field_ro_vector_samples.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_samples_windows,armcc,field_ro_accumulate_9_component_4_with_0_adjust_reversed_into_7_part_at_011668 \
     field_ro_accumulate_7_component_2_with_0_keep_reversed_into_5_part_at_01bee4 \
@@ -1642,7 +1642,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_samples_windows,armcc,
     field_ro_subtract_3_component_2_with_2_append_part_at_08ae48))
 
 $(BUILD_DIR)/cpp/field_ro_word_cursors_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_word_cursors_windows.o: src/FieldRo/core/field_ro_word_cursors.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_word_cursors_windows.o: src/field_and_navigation/FieldRo/core/field_ro_word_cursors.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_word_cursors_windows,armcc,field_ro_load_after_next_part_at_00d0cc \
     field_ro_take_half_from_6_part_at_01024c \
@@ -1657,7 +1657,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_word_cursors_windows,armcc,fi
     field_ro_write_next_field_part_at_0861d0))
 
 $(BUILD_DIR)/cpp/field_ro_word_permutations_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_word_permutations_windows.o: src/FieldRo/core/field_ro_word_permutations.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_word_permutations_windows.o: src/field_and_navigation/FieldRo/core/field_ro_word_permutations.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_word_permutations_windows,armcc,field_ro_reorder_0231_part_at_003aa0 \
     field_ro_reorder_0312_part_at_00e95c \
@@ -1674,7 +1674,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_cursors_windows,arm
     field_ro_collect_from_5_part_at_03efb4))
 
 $(BUILD_DIR)/cpp/field_ro_component_reads_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_reads_windows.o: src/FieldRo/core/field_ro_component_reads.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_reads_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_reads.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_reads_windows,armcc,field_ro_read_component_at_038084_part_at_038084 \
     field_ro_read_component_at_03ef90_part_at_03ef90 \
@@ -1695,7 +1695,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_reads_windows,armcc
     field_ro_read_component_at_0894ac_part_at_0894ac))
 
 $(BUILD_DIR)/cpp/field_ro_component_word_conversions_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_word_conversions_windows.o: src/FieldRo/core/field_ro_component_word_conversions.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_word_conversions_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_word_conversions.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_word_conversions_windows,armcc,field_ro_convert_at_01a698_and_pass_part_at_01a698 \
     field_ro_convert_at_039a6c_and_record_part_at_039a6c \
@@ -1705,7 +1705,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_word_conversions_wi
     field_ro_convert_at_069ce4_and_pass_part_at_069ce4))
 
 $(BUILD_DIR)/cpp/field_ro_component_words_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_words_windows.o: src/FieldRo/core/field_ro_component_words.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_words_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_words.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_words_windows,armcc,field_ro_read_saved_component_5_part_at_00b3ac \
     field_ro_keep_component_6_part_at_00d388 \
@@ -1722,7 +1722,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_words_windows,armcc
     field_ro_keep_component_5_part_at_08a6a4))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_positions_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_positions_windows.o: src/FieldRo/core/field_ro_conditional_positions.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_positions_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_positions.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_positions_windows,armcc,field_ro_store_undivided_pair_part_at_005634 \
     field_ro_initialize_pair_0_1_part_at_012004 \
@@ -1737,7 +1737,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_positions_windows
     field_ro_store_second_upper_limit_part_at_01d198))
 
 $(BUILD_DIR)/cpp/field_ro_coordinate_groups_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_coordinate_groups_windows.o: src/FieldRo/core/field_ro_coordinate_groups.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_coordinate_groups_windows.o: src/field_and_navigation/FieldRo/core/field_ro_coordinate_groups.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_coordinate_groups_windows,armcc,field_ro_retain_and_send_coordinates_5_and_3_from_2_part_at_002adc \
     field_ro_send_coordinates_1_and_3_from_2_part_at_003c34 \
@@ -1748,7 +1748,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_coordinate_groups_windows,arm
     field_ro_send_coordinates_4_and_4_from_2_part_at_05bc9c))
 
 $(BUILD_DIR)/cpp/field_ro_endpoint_stores_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_endpoint_stores_windows.o: src/FieldRo/core/field_ro_endpoint_stores.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_endpoint_stores_windows.o: src/field_and_navigation/FieldRo/core/field_ro_endpoint_stores.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_endpoint_stores_windows,armcc,field_ro_write_endpoint_eq_7_0_after_4_live_16_and_save_part_at_020cac \
     field_ro_write_endpoint_eq_8_0_after_4_live_16_and_save_part_at_020cb0 \
@@ -1777,7 +1777,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_endpoint_stores_windows,armcc
     field_ro_write_endpoint_always_8_2_after_15_live_16_and_forward_part_at_0874cc))
 
 $(BUILD_DIR)/cpp/field_ro_frame_limits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_frame_limits_windows.o: src/FieldRo/core/field_ro_frame_limits.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_frame_limits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_frame_limits.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_limits_windows,armcc,field_ro_record_limit_at_0074ec_with_9_at_0_and_forward_part_at_0074ec \
     field_ro_record_limit_at_020c64_with_8_at_0_and_forward_part_at_020c64 \
@@ -1788,7 +1788,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_limits_windows,armcc,fi
     field_ro_record_limit_at_0211e8_with_2_at_0_and_forward_part_at_0211e8))
 
 $(BUILD_DIR)/cpp/field_ro_frame_sample_stores_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_frame_sample_stores_windows.o: src/FieldRo/core/field_ro_frame_sample_stores.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_frame_sample_stores_windows.o: src/field_and_navigation/FieldRo/core/field_ro_frame_sample_stores.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_sample_stores_windows,armcc,field_ro_save_components_at_01bdfc_16_0_part_at_01bdfc \
     field_ro_save_components_at_01bdfc_16_0_part_at_01be50 \
@@ -1800,7 +1800,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_sample_stores_windows,a
     field_ro_save_components_at_02c7cc_16_0_part_at_02c7cc))
 
 $(BUILD_DIR)/cpp/field_ro_gather_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_gather_components_windows.o: src/FieldRo/core/field_ro_gather_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_gather_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_gather_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_gather_components_windows,armcc,field_ro_gather_at_00c004_after_0_and_pass_part_at_00c004 \
     field_ro_gather_at_04fa60_after_7_and_pass_part_at_04fa60 \
@@ -1810,7 +1810,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_gather_components_windows,arm
     field_ro_gather_at_06efe4_after_4_and_pass_part_at_06efe4))
 
 $(BUILD_DIR)/cpp/field_ro_output_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_output_components_windows.o: src/FieldRo/core/field_ro_output_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_output_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_output_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_output_components_windows,armcc,field_ro_write_three_from_7_part_at_036ed4 \
     field_ro_write_three_from_7_part_at_036edc \
@@ -1822,7 +1822,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_output_components_windows,arm
     field_ro_store_below_limit_part_at_054378))
 
 $(BUILD_DIR)/cpp/field_ro_sample_arithmetic_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_sample_arithmetic_windows.o: src/FieldRo/core/field_ro_sample_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_sample_arithmetic_windows.o: src/field_and_navigation/FieldRo/core/field_ro_sample_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_sample_arithmetic_windows,armcc,field_ro_scale_component_at_002930_part_at_002930 \
     field_ro_scale_component_at_002938_part_at_002938 \
@@ -1906,7 +1906,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_sample_arithmetic_windows,arm
     field_ro_accumulate_component_at_08adc0_part_at_08adc0))
 
 $(BUILD_DIR)/cpp/field_ro_sample_choices_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_sample_choices_windows.o: src/FieldRo/core/field_ro_sample_choices.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_sample_choices_windows.o: src/field_and_navigation/FieldRo/core/field_ro_sample_choices.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_sample_choices_windows,armcc,field_ro_select_at_03467c_forward_part_at_03467c \
     field_ro_select_at_034b38_forward_part_at_034b38 \
@@ -1924,7 +1924,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_eight_word_transfer_windows,a
     field_ro_copy_record_block_part_at_064cb0))
 
 $(BUILD_DIR)/cpp/field_ro_pair_accumulators_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pair_accumulators_windows.o: src/FieldRo/core/field_ro_pair_accumulators.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pair_accumulators_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pair_accumulators.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_pair_accumulators_windows,armcc,field_ro_accumulate_signed_at_0581bc_part_at_0581bc \
     field_ro_accumulate_signed_at_0581cc_part_at_0581cc \
@@ -1936,7 +1936,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_pair_accumulators_windows,arm
     field_ro_accumulate_unsigned_at_07d184_part_at_07d184))
 
 $(BUILD_DIR)/cpp/field_ro_paired_word_arithmetic_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_paired_word_arithmetic_windows.o: src/FieldRo/core/field_ro_paired_word_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_paired_word_arithmetic_windows.o: src/field_and_navigation/FieldRo/core/field_ro_paired_word_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_paired_word_arithmetic_windows,armcc,field_ro_add_pair_at_051cb0_part_at_051cb0 \
     field_ro_add_pair_at_051cd4_part_at_051cd4 \
@@ -1968,12 +1968,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_paired_word_arithmetic_window
     field_ro_compare_pair_at_07d2d4_part_at_07d2d4))
 
 $(BUILD_DIR)/cpp/field_ro_record_groups_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_groups_windows.o: src/FieldRo/core/field_ro_record_groups.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_groups_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_groups.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_windows,armcc,field_ro_copy_record_prefix_part_at_050318))
 
 $(BUILD_DIR)/cpp/field_ro_retained_factor_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_factor_windows.o: src/FieldRo/core/field_ro_retained_factor.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_factor_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_factor.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_factor_windows,armcc,field_ro_retained_sign_mask_at_051c94_part_at_051c94 \
     field_ro_retained_product_at_051c9c_part_at_051c9c \
@@ -2012,7 +2012,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_streams_windows,arm
     field_ro_write_component_0_cursor_0_part_at_088168))
 
 $(BUILD_DIR)/cpp/field_ro_record_transfers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_transfers_windows.o: src/FieldRo/core/field_ro_record_transfers.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_transfers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_transfers.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_transfers_windows,armcc,field_ro_copy_5_from_1_to_5_part_at_025df4 \
     field_ro_copy_8_from_3_to_1_part_at_063740 \
@@ -2023,7 +2023,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_transfers_windows,armc
     field_ro_copy_2_from_4_to_1_keeping_2_part_at_0ca0fc))
 
 $(BUILD_DIR)/cpp/field_ro_sample_history_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_sample_history_windows.o: src/FieldRo/core/field_ro_sample_history.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_sample_history_windows.o: src/field_and_navigation/FieldRo/core/field_ro_sample_history.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_sample_history_windows,armcc,field_ro_prepend_3_of_8_and_save_part_at_006f18 \
     field_ro_prepend_1_of_6_while_ready_part_at_007068 \
@@ -2103,7 +2103,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_sample_history_windows,armcc,
     field_ro_append_5_of_14_and_save_part_at_08ae4c))
 
 $(BUILD_DIR)/cpp/field_ro_sample_updates_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_sample_updates_windows.o: src/FieldRo/core/field_ro_sample_updates.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_sample_updates_windows.o: src/field_and_navigation/FieldRo/core/field_ro_sample_updates.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_sample_updates_windows,armcc,field_ro_multiply_add_5_by_4_reversed_part_at_007754 \
     field_ro_multiply_add_13_by_4_part_at_007774 \
@@ -2123,12 +2123,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_sample_updates_windows,armcc,
     field_ro_multiply_subtract_10_by_4_part_at_0c9fbc))
 
 $(BUILD_DIR)/cpp/field_ro_segment_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_segment_arguments_windows.o: src/FieldRo/core/field_ro_segment_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_segment_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_segment_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_segment_arguments_windows,armcc,field_ro_pass_segment_arguments_part_at_00298c))
 
 $(BUILD_DIR)/cpp/field_ro_weighted_samples_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_weighted_samples_windows.o: src/FieldRo/core/field_ro_weighted_samples.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_weighted_samples_windows.o: src/field_and_navigation/FieldRo/core/field_ro_weighted_samples.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_weighted_samples_windows,armcc,field_ro_weight_8_sample_10_from_9_to_9_in_place_part_at_002934 \
     field_ro_weight_6_sample_10_from_9_to_9_reversed_part_at_01bf40 \
@@ -2236,7 +2236,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_indices_windows,armcc,fi
     field_ro_index_bic_at_089494_part_at_089494))
 
 $(BUILD_DIR)/cpp/field_ro_live_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_products_windows.o: src/FieldRo/core/field_ro_live_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_products_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_products_windows,armcc,field_ro_multiply_words_at_005e4c_part_at_005e4c \
     field_ro_accumulate_words_at_005e70_part_at_005e70 \
@@ -2267,7 +2267,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_products_windows,armcc,f
     field_ro_accumulate_words_at_07d1b0_part_at_07d1b0))
 
 $(BUILD_DIR)/cpp/field_ro_live_word_access_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_word_access_windows.o: src/FieldRo/core/field_ro_live_word_access.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_word_access_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_word_access.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_word_access_windows,armcc,field_ro_live_load_at_00b72c_part_at_00b72c \
     field_ro_live_load_at_00b730_part_at_00b730 \
@@ -2297,7 +2297,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_word_access_windows,armc
     field_ro_live_load_at_08cf60_part_at_08cf60))
 
 $(BUILD_DIR)/cpp/field_ro_workspace_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_workspace_arguments_windows.o: src/FieldRo/core/field_ro_workspace_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_workspace_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_workspace_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_workspace_arguments_windows,armcc,field_ro_pass_7_records_at_1_stride_1_object_last_part_at_0028b0 \
     field_ro_pass_7_records_at_0_stride_1_object_first_part_at_003064 \
@@ -2311,7 +2311,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_callback_exits_windows,armcc,
     field_ro_invoke_method_in_6_part_at_07f360))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_edges_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_edges_windows.o: src/FieldRo/core/field_ro_conditional_edges.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_edges_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_edges.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_edges_windows,armcc,field_ro_resume_005aa4_from_005a94_part_at_005a94 \
     field_ro_resume_01a428_from_01a410_part_at_01a410 \
@@ -2361,17 +2361,17 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_edges_windows,arm
     field_ro_resume_088d80_from_088cf8_part_at_088cf8))
 
 $(BUILD_DIR)/cpp/field_ro_distance_test_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_distance_test_windows.o: src/FieldRo/core/field_ro_distance_test.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_distance_test_windows.o: src/field_and_navigation/FieldRo/core/field_ro_distance_test.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_distance_test_windows,armcc,field_ro_set_flag_in_range_part_at_06a988))
 
 $(BUILD_DIR)/cpp/field_ro_entry_callback_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_entry_callback_windows.o: src/FieldRo/core/field_ro_entry_callback.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_entry_callback_windows.o: src/field_and_navigation/FieldRo/core/field_ro_entry_callback.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_entry_callback_windows,armcc,field_ro_test_callback_result_part_at_00f3b8))
 
 $(BUILD_DIR)/cpp/field_ro_internal_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_internal_arguments_windows.o: src/FieldRo/core/field_ro_internal_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_internal_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_internal_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_arguments_windows,armcc,field_ro_internal_arguments_segment_box_002524_part_at_0029a0 \
     field_ro_internal_arguments_vector_inputs_003c2c_part_at_00307c \
@@ -2445,7 +2445,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_arguments_windows,ar
     field_ro_internal_arguments_record_08bc5c_part_at_08c53c))
 
 $(BUILD_DIR)/cpp/field_ro_terminal_transfers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_terminal_transfers_windows.o: src/FieldRo/core/field_ro_terminal_transfers.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_terminal_transfers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_terminal_transfers.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_terminal_transfers_windows,armcc,field_ro_tail_animation_loop_000274_part_at_005754 \
     field_ro_tail_forward_pair_06e40c_part_at_008f7c \
@@ -2514,7 +2514,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_terminal_transfers_windows,ar
 $(eval $(call register_cpp_branch,FieldRo,field_ro_argument_frames_windows,armcc,field_ro_argument_frame_at_04fc6c_part_at_003194))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_arithmetic_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_arithmetic_windows.o: src/FieldRo/core/field_ro_conditional_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_arithmetic_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_arithmetic_windows,armcc,field_ro_choose_nmul_at_0039f4_part_at_0039f4 \
     field_ro_choose_mul_at_0039f8_part_at_0039f8 \
@@ -2570,7 +2570,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_mesh_transform_windows,armcc,
     field_ro_transform_mesh_pose_047fa4_part_at_02a790))
 
 $(BUILD_DIR)/cpp/field_ro_outer_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_outer_products_windows.o: src/FieldRo/core/field_ro_outer_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_outer_products_windows.o: src/field_and_navigation/FieldRo/core/field_ro_outer_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_outer_products_windows,armcc,field_ro_add_outer_3_by_2_before_step_part_at_0071e8 \
     field_ro_add_outer_6_by_1_part_at_0071f0 \
@@ -2596,7 +2596,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_outer_products_windows,armcc,
     field_ro_subtract_outer_1_by_7_part_at_070134))
 
 $(BUILD_DIR)/cpp/field_ro_pair_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pair_products_windows.o: src/FieldRo/core/field_ro_pair_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pair_products_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pair_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_pair_products_windows,armcc,field_ro_negative_products_13_by_1_sampled_reversed_part_at_00f5e0 \
     field_ro_positive_products_7_by_2_across_steps_part_at_02bafc \
@@ -2639,7 +2639,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_sp_window
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_0622d4_windows,armcc,field_ro_retained_math_at_06efc8_part_at_06f040))
 
 $(BUILD_DIR)/cpp/field_ro_sample_comparisons_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_sample_comparisons_windows.o: src/FieldRo/core/field_ro_sample_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_sample_comparisons_windows.o: src/field_and_navigation/FieldRo/core/field_ro_sample_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_sample_comparisons_windows,armcc,field_ro_compare_p6_above_v5_in_7_6_part_at_002c08 \
     field_ro_compare_p1_above_p2_in_3_0_part_at_003550 \
@@ -2725,7 +2725,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_bound_comparisons_windows,arm
     field_ro_compare_bound_at_0c9d9c_part_at_0c9d9c))
 
 $(BUILD_DIR)/cpp/field_ro_calculation_flags_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_calculation_flags_windows.o: src/FieldRo/core/field_ro_calculation_flags.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_calculation_flags_windows.o: src/field_and_navigation/FieldRo/core/field_ro_calculation_flags.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_calculation_flags_windows,armcc,field_ro_test_difference_at_0031c8_part_at_0031c8 \
     field_ro_test_copy_at_0032f8_part_at_0032f8 \
@@ -2812,7 +2812,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_calculation_flags_windows,arm
     field_ro_test_union_at_08e840_part_at_08e840))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_assignments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_assignments_windows.o: src/FieldRo/core/field_ro_conditional_assignments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_assignments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_assignments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_assignments_windows,armcc,field_ro_conditional_assignment_at_0030d4_part_at_0030d4 \
     field_ro_conditional_assignment_at_0030d8_part_at_0030d8 \
@@ -2894,7 +2894,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_assignments_windo
     field_ro_conditional_assignment_at_08bde0_part_at_08bde0))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_comparisons_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_comparisons_windows.o: src/FieldRo/core/field_ro_conditional_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_comparisons_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_comparisons_windows,armcc,field_ro_conditional_comparison_at_01af3c_part_at_01af3c \
     field_ro_conditional_comparison_at_022894_part_at_022894 \
@@ -2922,7 +2922,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_comparisons_windo
     field_ro_conditional_comparison_at_087c70_part_at_087c70))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_transfers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_transfers_windows.o: src/FieldRo/core/field_ro_conditional_transfers.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_transfers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_transfers.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_transfers_windows,armcc,field_ro_conditional_transfer_at_007b64_part_at_007b64 \
     field_ro_conditional_transfer_at_008580_part_at_008580 \
@@ -2996,7 +2996,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_transfers_windows
     field_ro_conditional_transfer_at_08d038_part_at_08d038))
 
 $(BUILD_DIR)/cpp/field_ro_convert_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_convert_components_windows.o: src/FieldRo/core/field_ro_convert_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_convert_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_convert_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_convert_components_windows,armcc,field_ro_scale_by_int_4_part_at_005644 \
     field_ro_scale_by_int_5_part_at_005a84 \
@@ -3033,7 +3033,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_convert_components_windows,ar
     field_ro_unsigned_to_float_direct_7_part_at_086e60))
 
 $(BUILD_DIR)/cpp/field_ro_frame_addresses_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_frame_addresses_windows.o: src/FieldRo/core/field_ro_frame_addresses.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_frame_addresses_windows.o: src/field_and_navigation/FieldRo/core/field_ro_frame_addresses.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_addresses_windows,armcc,field_ro_address_in_frame_at_0033fc_part_at_0033fc \
     field_ro_address_in_frame_at_010168_part_at_010168 \
@@ -3079,7 +3079,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_addresses_windows,armcc
     field_ro_address_in_frame_at_088ee8_part_at_088ee8))
 
 $(BUILD_DIR)/cpp/field_ro_frame_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_frame_components_windows.o: src/FieldRo/core/field_ro_frame_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_frame_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_frame_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_components_windows,armcc,field_ro_store_3_components_from_3_part_at_004fe0 \
     field_ro_store_2_components_from_1_part_at_0051a0 \
@@ -3100,7 +3100,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_components_windows,armc
     field_ro_load_3_components_from_5_part_at_08dfb4))
 
 $(BUILD_DIR)/cpp/field_ro_frame_transfers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_frame_transfers_windows.o: src/FieldRo/core/field_ro_frame_transfers.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_frame_transfers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_frame_transfers.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_transfers_windows,armcc,field_ro_frame_write_at_003380_part_at_003380 \
     field_ro_frame_read_at_00591c_part_at_00591c \
@@ -3169,7 +3169,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_frame_transfers_windows,armcc
     field_ro_frame_read_at_08d190_part_at_08d190))
 
 $(BUILD_DIR)/cpp/field_ro_numeric_lanes_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_numeric_lanes_windows.o: src/FieldRo/core/field_ro_numeric_lanes.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_numeric_lanes_windows.o: src/field_and_navigation/FieldRo/core/field_ro_numeric_lanes.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_numeric_lanes_windows,armcc,field_ro_retained_int_to_float_1_from_0_part_at_00ba90 \
     field_ro_retained_unsigned_to_float_3_from_0_part_at_00d4e0 \
@@ -3184,7 +3184,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_numeric_lanes_windows,armcc,f
     field_ro_divide_4_components_by_int_part_at_069ce0))
 
 $(BUILD_DIR)/cpp/field_ro_parameter_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_parameter_components_windows.o: src/FieldRo/core/field_ro_parameter_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_parameter_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_parameter_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_parameter_components_windows,armcc,field_ro_accumulate_13_with_3_extra_4_part_at_00257c \
     field_ro_accumulate_13_with_3_extra_4_part_at_070850))
@@ -3218,7 +3218,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_adjust_vectors_windows,armcc,
     field_ro_negate_16_when_set_part_at_07fd3c))
 
 $(BUILD_DIR)/cpp/field_ro_component_flags_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_flags_windows.o: src/FieldRo/core/field_ro_component_flags.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_flags_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_flags.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_flags_windows,armcc,field_ro_test_both_above_part_at_002be4 \
     field_ro_test_both_above_part_at_002c0c \
@@ -3229,7 +3229,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_flags_windows,armcc
     field_ro_test_either_below_part_at_072e50))
 
 $(BUILD_DIR)/cpp/field_ro_component_selection_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_selection_windows.o: src/FieldRo/core/field_ro_component_selection.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_selection_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_selection.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_selection_windows,armcc,field_ro_select_component_at_00393c_part_at_00393c \
     field_ro_select_component_at_00399c_part_at_00399c \
@@ -3265,7 +3265,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_selection_windows,a
     field_ro_select_component_at_08dfe8_part_at_08dfe8))
 
 $(BUILD_DIR)/cpp/field_ro_npc_limits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_npc_limits_windows.o: src/FieldRo/core/field_ro_npc_limits.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_npc_limits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_npc_limits.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_npc_limits_windows,armcc,field_ro_outside_npc_extent_part_at_089100 \
     field_ro_select_npc_limit_part_at_089154 \
@@ -3282,7 +3282,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_npc_limits_windows,armcc,fiel
     field_ro_check_npc_limits_part_at_089264))
 
 $(BUILD_DIR)/cpp/field_ro_scaled_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scaled_components_windows.o: src/FieldRo/core/field_ro_scaled_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scaled_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scaled_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scaled_components_windows,armcc,field_ro_accumulate_5_components_part_at_007764 \
     field_ro_subtract_15_components_part_at_007770 \
@@ -3319,7 +3319,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_indexed_record_words_windows,
     field_ro_index_saved_record_part_at_075cc0))
 
 $(BUILD_DIR)/cpp/field_ro_indirect_fields_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_indirect_fields_windows.o: src/FieldRo/core/field_ro_indirect_fields.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_indirect_fields_windows.o: src/field_and_navigation/FieldRo/core/field_ro_indirect_fields.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_indirect_fields_windows,armcc,field_ro_indirect_component_at_002580_part_at_002580 \
     field_ro_indirect_component_at_0025b0_part_at_0025b0 \
@@ -3389,7 +3389,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_indirect_fields_windows,armcc
     field_ro_indirect_store_at_08b50c_part_at_08b50c))
 
 $(BUILD_DIR)/cpp/field_ro_live_record_copies_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_record_copies_windows.o: src/FieldRo/core/field_ro_live_record_copies.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_record_copies_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_record_copies.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_record_copies_windows,armcc,field_ro_copy_4_words_at_00d25c_part_at_00d25c \
     field_ro_copy_3_words_at_016818_part_at_016818 \
@@ -3418,7 +3418,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_record_copies_windows,ar
     field_ro_copy_2_words_at_055fa4_part_at_0ca18c))
 
 $(BUILD_DIR)/cpp/field_ro_scratch_addresses_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scratch_addresses_windows.o: src/FieldRo/core/field_ro_scratch_addresses.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scratch_addresses_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scratch_addresses.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scratch_addresses_windows,armcc,field_ro_scratch_stack_at_002560_part_at_002560 \
     field_ro_scratch_member_at_003008_part_at_003008 \
@@ -3495,7 +3495,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scratch_addresses_windows,arm
     field_ro_scratch_scaled_at_08b8ac_part_at_08b8ac))
 
 $(BUILD_DIR)/cpp/field_ro_scratch_words_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scratch_words_windows.o: src/FieldRo/core/field_ro_scratch_words.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scratch_words_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scratch_words.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scratch_words_windows,armcc,field_ro_test_scratch_at_00a560_part_at_00a560 \
     field_ro_read_scratch_at_00ac28_part_at_00ac28 \
@@ -3566,7 +3566,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scratch_words_windows,armcc,f
     field_ro_store_scratch_at_0ca108_part_at_0ca108))
 
 $(BUILD_DIR)/cpp/field_ro_stack_record_addresses_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_stack_record_addresses_windows.o: src/FieldRo/core/field_ro_stack_record_addresses.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_stack_record_addresses_windows.o: src/field_and_navigation/FieldRo/core/field_ro_stack_record_addresses.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_stack_record_addresses_windows,armcc,field_ro_stack_records_at_0028ac_part_at_0028ac \
     field_ro_stack_records_at_00385c_part_at_00385c \
@@ -3703,7 +3703,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_advance_cursor_windows,armcc,
     field_ro_read_and_advance_at_08bf64_part_at_08bf64))
 
 $(BUILD_DIR)/cpp/field_ro_call_transfers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_transfers_windows.o: src/FieldRo/core/field_ro_call_transfers.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_transfers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_transfers.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_transfers_windows,armcc,field_ro_forward_receiver_part_at_007a64 \
     field_ro_test_parameter_part_at_009100 \
@@ -3711,7 +3711,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_transfers_windows,armcc,
     field_ro_load_operation_part_at_02c054))
 
 $(BUILD_DIR)/cpp/field_ro_component_transfers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_transfers_windows.o: src/FieldRo/core/field_ro_component_transfers.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_transfers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_transfers.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_transfers_windows,armcc,field_ro_transfer_to_core_12_part_at_003fa0 \
     field_ro_transfer_to_core_12_part_at_0071f8 \
@@ -3726,7 +3726,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_transfers_windows,a
     field_ro_transfer_to_core_12_part_at_06dac4))
 
 $(BUILD_DIR)/cpp/field_ro_threshold_tests_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_threshold_tests_windows.o: src/FieldRo/core/field_ro_threshold_tests.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_threshold_tests_windows.o: src/field_and_navigation/FieldRo/core/field_ro_threshold_tests.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_threshold_tests_windows,armcc,field_ro_current_thresholds_12_part_at_002bd8 \
     field_ro_current_thresholds_12_part_at_002bf0 \
@@ -3846,7 +3846,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_field_operations_windows,armc
 $(eval $(call register_cpp_branch,FieldRo,field_ro_field_parameter_copies_windows,armcc,field_ro_copy_available_matrix_part_at_006634))
 
 $(BUILD_DIR)/cpp/field_ro_leaf_frames_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_leaf_frames_windows.o: src/FieldRo/core/field_ro_leaf_frames.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_leaf_frames_windows.o: src/field_and_navigation/FieldRo/core/field_ro_leaf_frames.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_leaf_frames_windows,armcc,field_ro_leaf_frame_at_002524_part_at_002524 \
     field_ro_leaf_frame_at_002524_part_at_0026c4 \
@@ -3937,7 +3937,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_dispatch_requests_windows,arm
     field_ro_dispatch_requests_query_0898f4_part_at_08d3a4))
 
 $(BUILD_DIR)/cpp/field_ro_forwarded_inputs_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_forwarded_inputs_windows.o: src/FieldRo/core/field_ro_forwarded_inputs.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_forwarded_inputs_windows.o: src/field_and_navigation/FieldRo/core/field_ro_forwarded_inputs.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_forwarded_inputs_windows,armcc,field_ro_forwarded_inputs_test_points_070a00_part_at_0032b4 \
     field_ro_forwarded_inputs_test_points_070a00_part_at_00348c \
@@ -4048,7 +4048,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_forwarded_inputs_windows,armc
     field_ro_forwarded_inputs_apply_mode_04c5dc_part_at_08e018))
 
 $(BUILD_DIR)/cpp/field_ro_guarded_calls_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_guarded_calls_windows.o: src/FieldRo/core/field_ro_guarded_calls.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_guarded_calls_windows.o: src/field_and_navigation/FieldRo/core/field_ro_guarded_calls.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_guarded_calls_windows,armcc,field_ro_guarded_calls_update_bloom_00029c_part_at_005900 \
     field_ro_guarded_calls_update_bloom_00029c_part_at_005b50 \
@@ -4116,7 +4116,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_guarded_calls_windows,armcc,f
     field_ro_guarded_calls_invoke_0511b0_part_at_088db0))
 
 $(BUILD_DIR)/cpp/field_ro_initializer_calls_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_initializer_calls_windows.o: src/FieldRo/core/field_ro_initializer_calls.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_initializer_calls_windows.o: src/field_and_navigation/FieldRo/core/field_ro_initializer_calls.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_initializer_calls_windows,armcc,field_ro_initializer_calls_initialize_instance_06feb0_part_at_006664 \
     field_ro_initializer_calls_initialize_instance_06feb0_part_at_007aa0 \
@@ -4183,7 +4183,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_initializer_calls_windows,arm
     field_ro_initializer_calls_initialize_03eb48_part_at_06fb8c))
 
 $(BUILD_DIR)/cpp/field_ro_named_requests_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_named_requests_windows.o: src/FieldRo/core/field_ro_named_requests.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_named_requests_windows.o: src/field_and_navigation/FieldRo/core/field_ro_named_requests.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_named_requests_windows,armcc,field_ro_named_requests_change_animation_smooth_000264_part_at_00569c \
     field_ro_named_requests_change_animation_smooth_000264_part_at_0056e0 \
@@ -4511,7 +4511,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_results_windows,arm
     field_ro_component_result_at_08aeec_part_at_08aeec))
 
 $(BUILD_DIR)/cpp/field_ro_quaternion_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_quaternion_products_windows.o: src/FieldRo/core/field_ro_quaternion_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_quaternion_products_windows.o: src/field_and_navigation/FieldRo/core/field_ro_quaternion_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_quaternion_products_windows,armcc,field_ro_product_yzx_part_at_03b064 \
     field_ro_product_yzx_part_at_03b06c \
@@ -4526,12 +4526,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_quaternion_products_windows,a
     field_ro_product_zyx_part_at_057950))
 
 $(BUILD_DIR)/cpp/field_ro_rotation_rows_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_rotation_rows_windows.o: src/FieldRo/core/field_ro_rotation_rows.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_rotation_rows_windows.o: src/field_and_navigation/FieldRo/core/field_ro_rotation_rows.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_rotation_rows_windows,armcc,field_ro_rotation_rows_part_at_07037c))
 
 $(BUILD_DIR)/cpp/field_ro_signed_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_signed_products_windows.o: src/FieldRo/core/field_ro_signed_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_signed_products_windows.o: src/field_and_navigation/FieldRo/core/field_ro_signed_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_signed_products_windows,armcc,field_ro_signed_product_at_002bec_part_at_002bec \
     field_ro_signed_product_at_003584_part_at_003584 \
@@ -4589,7 +4589,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_exit_frames_windows,ar
     field_ro_pass_state_at_08b83c_part_at_08b83c))
 
 $(BUILD_DIR)/cpp/field_ro_forwarding_frames_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_forwarding_frames_windows.o: src/FieldRo/core/field_ro_forwarding_frames.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_forwarding_frames_windows.o: src/field_and_navigation/FieldRo/core/field_ro_forwarding_frames.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_forwarding_frames_windows,armcc,field_ro_tail_values_forward_at_005748_part_at_005674 \
     field_ro_tail_values_forward_at_005748_part_at_005680 \
@@ -4690,7 +4690,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_forwarding_frames_windows,arm
     field_ro_tail_values_forward_at_08bed8_part_at_08bed8))
 
 $(BUILD_DIR)/cpp/field_ro_indexed_reads_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_indexed_reads_windows.o: src/FieldRo/core/field_ro_indexed_reads.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_indexed_reads_windows.o: src/field_and_navigation/FieldRo/core/field_ro_indexed_reads.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_indexed_reads_windows,armcc,field_ro_read_slot_at_00a700_part_at_00a700 \
     field_ro_read_slot_at_00aed0_part_at_00aed0 \
@@ -4714,7 +4714,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_indexed_reads_windows,armcc,f
     field_ro_read_slot_at_0852f8_part_at_0852f8))
 
 $(BUILD_DIR)/cpp/field_ro_option_flags_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_option_flags_windows.o: src/FieldRo/core/field_ro_option_flags.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_option_flags_windows.o: src/field_and_navigation/FieldRo/core/field_ro_option_flags.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_option_flags_windows,armcc,field_ro_enable_event_options_part_at_01eaec \
     field_ro_assign_event_methods_part_at_01eaf0 \
@@ -4722,7 +4722,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_option_flags_windows,armcc,fi
     field_ro_enable_event_options_part_at_01eb3c))
 
 $(BUILD_DIR)/cpp/field_ro_single_word_frames_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_single_word_frames_windows.o: src/FieldRo/core/field_ro_single_word_frames.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_single_word_frames_windows.o: src/field_and_navigation/FieldRo/core/field_ro_single_word_frames.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_single_word_frames_windows,armcc,field_ro_frame_values_return_at_007bc8_part_at_007bc8 \
     field_ro_frame_values_return_at_007bc8_part_at_007cd4 \
@@ -4754,7 +4754,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_conversions_windows
     field_ro_convert_component_at_058454_part_at_06ef7c))
 
 $(BUILD_DIR)/cpp/field_ro_component_tests_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_tests_windows.o: src/FieldRo/core/field_ro_component_tests.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_tests_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_tests.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_tests_windows,armcc,field_ro_compare_components_at_00397c_part_at_00397c \
     field_ro_compare_components_at_00397c_part_at_003980 \
@@ -4810,7 +4810,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_tests_windows,armcc
     field_ro_compare_components_at_08bdc0_part_at_08bdd4))
 
 $(BUILD_DIR)/cpp/field_ro_duration_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_duration_components_windows.o: src/FieldRo/core/field_ro_duration_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_duration_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_duration_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_duration_components_windows,armcc,field_ro_first_duration_part_at_03a1f4 \
     field_ro_duration_components_part_at_03a1f8 \
@@ -4818,12 +4818,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_duration_components_windows,a
     field_ro_duration_components_part_at_03a208))
 
 $(BUILD_DIR)/cpp/field_ro_position_transfer_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_position_transfer_windows.o: src/FieldRo/core/field_ro_position_transfer.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_position_transfer_windows.o: src/field_and_navigation/FieldRo/core/field_ro_position_transfer.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_position_transfer_windows,armcc,field_ro_position_transfer_part_at_0024ec))
 
 $(BUILD_DIR)/cpp/field_ro_secondary_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_secondary_values_windows.o: src/FieldRo/core/field_ro_secondary_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_secondary_values_windows.o: src/field_and_navigation/FieldRo/core/field_ro_secondary_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_secondary_values_windows,armcc,field_ro_secondary_value_at_004904_part_at_004904 \
     field_ro_secondary_value_at_004904_part_at_00490c \
@@ -4867,13 +4867,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_secondary_values_windows,armc
     field_ro_secondary_value_at_089134_part_at_089134))
 
 $(BUILD_DIR)/cpp/field_ro_start_interpolation_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_start_interpolation_windows.o: src/FieldRo/core/field_ro_start_interpolation.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_start_interpolation_windows.o: src/field_and_navigation/FieldRo/core/field_ro_start_interpolation.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_start_interpolation_windows,armcc,field_ro_start_interpolation_part_at_03a1d0 \
     field_ro_start_interpolation_part_at_03a1dc))
 
 $(BUILD_DIR)/cpp/field_ro_word_copies_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_word_copies_windows.o: src/FieldRo/core/field_ro_word_copies.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_word_copies_windows.o: src/field_and_navigation/FieldRo/core/field_ro_word_copies.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_word_copies_windows,armcc,field_ro_copy_live_words_at_0024cc_part_at_0024cc \
     field_ro_copy_live_words_at_0024cc_part_at_0024d4 \
@@ -5013,7 +5013,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_adjacent_words_0034a0_windows
     field_ro_adjacent_words_at_087c20_part_at_087c20))
 
 $(BUILD_DIR)/cpp/field_ro_adjacent_words_016bd4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_adjacent_words_016bd4_windows.o: src/FieldRo/core/field_ro_adjacent_words_016bd4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_adjacent_words_016bd4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_adjacent_words_016bd4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_adjacent_words_016bd4_windows,armcc,field_ro_adjacent_words_at_016bd4_part_at_016bd4 \
     field_ro_adjacent_words_at_01894c_part_at_01894c \
@@ -5032,7 +5032,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_adjacent_words_016bd4_windows
     field_ro_adjacent_words_at_07b1d8_part_at_07b1d8))
 
 $(BUILD_DIR)/cpp/field_ro_adjacent_words_050908_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_adjacent_words_050908_windows.o: src/FieldRo/core/field_ro_adjacent_words_050908.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_adjacent_words_050908_windows.o: src/field_and_navigation/FieldRo/core/field_ro_adjacent_words_050908.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_adjacent_words_050908_windows,armcc,field_ro_adjacent_words_at_050908_part_at_050908 \
     field_ro_adjacent_words_at_059624_part_at_059624 \
@@ -5040,7 +5040,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_adjacent_words_050908_windows
     field_ro_adjacent_words_at_07dad8_part_at_07dad8))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_words_002a78_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_words_002a78_windows.o: src/FieldRo/core/field_ro_conditional_words_002a78.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_words_002a78_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_words_002a78.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_words_002a78_windows,armcc,field_ro_conditional_word_test_at_002a78_part_at_002a78 \
     field_ro_conditional_word_read_at_002a7c_part_at_002a7c \
@@ -5161,7 +5161,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_words_002a78_wind
     field_ro_conditional_word_write_at_03df74_part_at_03df74))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_words_00cc8c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_words_00cc8c_windows.o: src/FieldRo/core/field_ro_conditional_words_00cc8c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_words_00cc8c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_words_00cc8c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_words_00cc8c_windows,armcc,field_ro_conditional_word_assign_at_00cc8c_part_at_00cc8c \
     field_ro_conditional_word_assign_at_00d470_part_at_00d470 \
@@ -5270,7 +5270,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_words_00cc8c_wind
     field_ro_conditional_word_test_at_0635ac_part_at_0635ac))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_words_03ca30_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_words_03ca30_windows.o: src/FieldRo/core/field_ro_conditional_words_03ca30.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_words_03ca30_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_words_03ca30.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_words_03ca30_windows,armcc,field_ro_conditional_word_write_at_03ca30_part_at_03ca30 \
     field_ro_conditional_word_write_at_03ca38_part_at_03ca38 \
@@ -5380,7 +5380,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_words_03ca30_wind
     field_ro_conditional_word_assign_at_08d3e4_part_at_08d3e4))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_words_063f8c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_words_063f8c_windows.o: src/FieldRo/core/field_ro_conditional_words_063f8c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_words_063f8c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_words_063f8c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_words_063f8c_windows,armcc,field_ro_conditional_word_assign_at_063f8c_part_at_063f8c \
     field_ro_conditional_word_read_at_064440_part_at_064440 \
@@ -5408,7 +5408,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_words_063f8c_wind
     field_ro_conditional_word_assign_at_091fbc_part_at_091fbc))
 
 $(BUILD_DIR)/cpp/field_ro_exit_conditions_002a84_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_exit_conditions_002a84_windows.o: src/FieldRo/core/field_ro_exit_conditions_002a84.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_exit_conditions_002a84_windows.o: src/field_and_navigation/FieldRo/core/field_ro_exit_conditions_002a84.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_exit_conditions_002a84_windows,armcc,field_ro_exit_at_002a84_return_to_002aa0_part_at_002a84 \
     field_ro_exit_at_002be8_return_to_002c2c_part_at_002be8 \
@@ -5551,7 +5551,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_exit_conditions_002a84_window
     field_ro_exit_at_04ead4_return_to_04eaec_part_at_04ead4))
 
 $(BUILD_DIR)/cpp/field_ro_exit_conditions_04eae8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_exit_conditions_04eae8_windows.o: src/FieldRo/core/field_ro_exit_conditions_04eae8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_exit_conditions_04eae8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_exit_conditions_04eae8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_exit_conditions_04eae8_windows,armcc,field_ro_exit_at_04eae8_return_to_04ea60_part_at_04eae8 \
     field_ro_exit_at_04eba0_return_to_04ebb0_part_at_04eba0 \
@@ -5701,7 +5701,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_exit_conditions_04eae8_window
     field_ro_exit_at_087c84_return_to_087cb8_part_at_087c84))
 
 $(BUILD_DIR)/cpp/field_ro_exit_conditions_087cb4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_exit_conditions_087cb4_windows.o: src/FieldRo/core/field_ro_exit_conditions_087cb4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_exit_conditions_087cb4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_exit_conditions_087cb4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_exit_conditions_087cb4_windows,armcc,field_ro_exit_at_087cb4_return_to_087cc0_part_at_087cb4 \
     field_ro_exit_at_087d24_return_to_087d88_part_at_087d24 \
@@ -5713,7 +5713,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_exit_conditions_087cb4_window
     field_ro_exit_at_08e844_return_to_08e85c_part_at_08e844))
 
 $(BUILD_DIR)/cpp/field_ro_live_scalars_0029f8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_scalars_0029f8_windows.o: src/FieldRo/core/field_ro_live_scalars_0029f8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_scalars_0029f8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_scalars_0029f8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_scalars_0029f8_windows,armcc,field_ro_live_assign_at_0029f8_part_at_0029f8 \
     field_ro_live_assign_at_002a00_part_at_002a00 \
@@ -5858,7 +5858,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_scalars_0029f8_windows,a
     field_ro_live_assign_at_05a5b4_part_at_05a5b4))
 
 $(BUILD_DIR)/cpp/field_ro_live_scalars_00363c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_scalars_00363c_windows.o: src/FieldRo/core/field_ro_live_scalars_00363c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_scalars_00363c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_scalars_00363c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_scalars_00363c_windows,armcc,field_ro_live_assign_at_00363c_part_at_00363c \
     field_ro_live_assign_at_004530_part_at_004530 \
@@ -5989,7 +5989,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_scalars_00363c_windows,a
     field_ro_live_product_at_0bc770_part_at_0bc770))
 
 $(BUILD_DIR)/cpp/field_ro_live_scalars_056108_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_scalars_056108_windows.o: src/FieldRo/core/field_ro_live_scalars_056108.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_scalars_056108_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_scalars_056108.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_scalars_056108_windows,armcc,field_ro_live_assign_at_056108_part_at_056108 \
     field_ro_live_assign_at_05b244_part_at_05b244 \
@@ -6026,13 +6026,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_scalars_056108_windows,a
     field_ro_live_assign_at_08bb30_part_at_08bb30))
 
 $(BUILD_DIR)/cpp/field_ro_live_scalars_07c3b0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_scalars_07c3b0_windows.o: src/FieldRo/core/field_ro_live_scalars_07c3b0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_scalars_07c3b0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_scalars_07c3b0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_scalars_07c3b0_windows,armcc,field_ro_live_multiply_add_at_07c3b0_part_at_07c3b0 \
     field_ro_live_sum_at_086898_part_at_086898))
 
 $(BUILD_DIR)/cpp/field_ro_local_addresses_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_addresses_windows.o: src/FieldRo/core/field_ro_local_addresses.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_addresses_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_addresses.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_addresses_windows,armcc,field_ro_local_address_at_0033f8_part_at_0033f8 \
     field_ro_local_address_at_0034a4_part_at_0034a4 \
@@ -6071,7 +6071,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_addresses_windows,armcc
     field_ro_local_address_at_08dbf4_part_at_08dbf4))
 
 $(BUILD_DIR)/cpp/field_ro_saved_calculations_0071e8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_calculations_0071e8_windows.o: src/FieldRo/core/field_ro_saved_calculations_0071e8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_calculations_0071e8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_calculations_0071e8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_calculations_0071e8_windows,armcc,field_ro_saved_calculations_0071e8_at_0072c0_part_at_0072c0 \
     field_ro_saved_calculations_0071e8_at_0073f8_part_at_0073f8 \
@@ -6118,7 +6118,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_calculations_0071e8_win
     field_ro_saved_calculations_0071e8_at_08bd94_part_at_08bd94))
 
 $(BUILD_DIR)/cpp/field_ro_saved_calculations_00736c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_calculations_00736c_windows.o: src/FieldRo/core/field_ro_saved_calculations_00736c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_calculations_00736c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_calculations_00736c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_calculations_00736c_windows,armcc,field_ro_saved_calculations_00736c_at_00736c_part_at_00736c \
     field_ro_saved_calculations_00736c_at_00a32c_part_at_00a32c \
@@ -6167,7 +6167,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_calculations_00736c_win
     field_ro_saved_calculations_00736c_at_08c1dc_part_at_08c1dc))
 
 $(BUILD_DIR)/cpp/field_ro_saved_calculations_0075e4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_calculations_0075e4_windows.o: src/FieldRo/core/field_ro_saved_calculations_0075e4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_calculations_0075e4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_calculations_0075e4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_calculations_0075e4_windows,armcc,field_ro_saved_calculations_0075e4_at_01d8f8_part_at_01d8f8 \
     field_ro_saved_calculations_0075e4_at_03b068_part_at_03b068 \
@@ -6182,7 +6182,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_6_windows,armcc,f
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_8_windows,armcc,field_ro_preserve_return_at_06f1bc_part_at_06f1c0))
 
 $(BUILD_DIR)/cpp/field_ro_chained_predicates_00e968_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_chained_predicates_00e968_windows.o: src/FieldRo/core/field_ro_chained_predicates_00e968.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_chained_predicates_00e968_windows.o: src/field_and_navigation/FieldRo/core/field_ro_chained_predicates_00e968.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_chained_predicates_00e968_windows,armcc,field_ro_chained_predicate_at_00e968_part_at_00e968 \
     field_ro_chained_predicate_at_00e968_part_at_00ea64 \
@@ -6210,7 +6210,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_chained_predicates_00e968_win
     field_ro_chained_predicate_at_08d3ec_part_at_08d3ec))
 
 $(BUILD_DIR)/cpp/field_ro_chained_predicates_04def4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_chained_predicates_04def4_windows.o: src/FieldRo/core/field_ro_chained_predicates_04def4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_chained_predicates_04def4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_chained_predicates_04def4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_chained_predicates_04def4_windows,armcc,field_ro_chained_predicate_at_04dfa0_part_at_04dfa0 \
     field_ro_chained_predicate_at_04e090_part_at_04e090))
@@ -6234,7 +6234,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_00b6f4_wi
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_021d70_windows,armcc,field_ro_conditional_update_at_076f98_part_at_076f9c))
 
 $(BUILD_DIR)/cpp/field_ro_effect_inputs_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_effect_inputs_windows.o: src/FieldRo/core/field_ro_effect_inputs.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_effect_inputs_windows.o: src/field_and_navigation/FieldRo/core/field_ro_effect_inputs.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_effect_inputs_windows,armcc,field_ro_effect_inputs_at_03d908_part_at_03d908 \
     field_ro_effect_inputs_at_03d908_part_at_03d914 \
@@ -6399,7 +6399,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_incoming_win
     field_ro_return_value_at_0029b4_part_at_0891d4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_predicates_002f10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_predicates_002f10_windows.o: src/FieldRo/core/field_ro_scalar_predicates_002f10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_predicates_002f10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_predicates_002f10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_predicates_002f10_windows,armcc,field_ro_scalar_predicate_at_002f10_part_at_002f10 \
     field_ro_scalar_predicate_at_003180_part_at_003180 \
@@ -6556,7 +6556,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_predicates_002f10_wind
     field_ro_scalar_predicate_at_038a8c_part_at_04e7c4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_predicates_00c7a0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_predicates_00c7a0_windows.o: src/FieldRo/core/field_ro_scalar_predicates_00c7a0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_predicates_00c7a0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_predicates_00c7a0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_predicates_00c7a0_windows,armcc,field_ro_scalar_predicate_at_00c7a0_part_at_00c7a0 \
     field_ro_scalar_predicate_at_011c30_part_at_011c30 \
@@ -6714,7 +6714,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_predicates_00c7a0_wind
     field_ro_scalar_predicate_at_050bdc_part_at_07e518))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_predicates_0575a0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_predicates_0575a0_windows.o: src/FieldRo/core/field_ro_scalar_predicates_0575a0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_predicates_0575a0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_predicates_0575a0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_predicates_0575a0_windows,armcc,field_ro_scalar_predicate_at_0575a0_part_at_0575a0 \
     field_ro_scalar_predicate_at_0575a0_part_at_0576a8 \
@@ -6795,7 +6795,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_access_inputs_windo
     field_ro_component_access_at_0894d8_part_at_0894d8))
 
 $(BUILD_DIR)/cpp/field_ro_component_access_local_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_access_local_windows.o: src/FieldRo/core/field_ro_component_access_local.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_access_local_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_access_local.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_access_local_windows,armcc,field_ro_component_access_at_0027e4_part_at_0027e4 \
     field_ro_component_access_at_0027ec_part_at_0027ec \
@@ -6948,7 +6948,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_access_local_window
     field_ro_component_access_at_08c760_part_at_08c760))
 
 $(BUILD_DIR)/cpp/field_ro_component_access_lower_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_access_lower_windows.o: src/FieldRo/core/field_ro_component_access_lower.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_access_lower_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_access_lower.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_access_lower_windows,armcc,field_ro_component_access_at_0027e0_part_at_0027e0 \
     field_ro_component_access_at_0027e8_part_at_0027e8 \
@@ -7055,7 +7055,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_access_lower_window
     field_ro_component_access_at_08a258_part_at_08a258))
 
 $(BUILD_DIR)/cpp/field_ro_component_access_upper_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_access_upper_windows.o: src/FieldRo/core/field_ro_component_access_upper.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_access_upper_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_access_upper.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_access_upper_windows,armcc,field_ro_component_access_at_004448_part_at_004448 \
     field_ro_component_access_at_020cec_part_at_020cec \
@@ -7094,7 +7094,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_access_upper_window
     field_ro_component_access_at_08bf4c_part_at_08bf4c))
 
 $(BUILD_DIR)/cpp/field_ro_method_transfers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_transfers_windows.o: src/FieldRo/core/field_ro_method_transfers.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_transfers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_transfers.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_transfers_windows,armcc,field_ro_method_transfer_at_002cf0_part_at_002cf0 \
     field_ro_method_transfer_at_006510_part_at_006510 \
@@ -7138,7 +7138,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_transfers_windows,armc
     field_ro_method_transfer_at_08b298_part_at_08b298))
 
 $(BUILD_DIR)/cpp/field_ro_ordered_checks_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_ordered_checks_windows.o: src/FieldRo/core/field_ro_ordered_checks.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_ordered_checks_windows.o: src/field_and_navigation/FieldRo/core/field_ro_ordered_checks.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_ordered_checks_windows,armcc,field_ro_compare_ordered_at_002628_part_at_002628 \
     field_ro_compare_ordered_at_002670_part_at_002670 \
@@ -7218,7 +7218,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_ordered_checks_windows,armcc,
     field_ro_compare_ordered_at_08dfd8_part_at_08dfd8))
 
 $(BUILD_DIR)/cpp/field_ro_retained_groups_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_groups_windows.o: src/FieldRo/core/field_ro_retained_groups.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_groups_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_groups.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_groups_windows,armcc,field_ro_retained_groups_at_002700_part_at_002700 \
     field_ro_retained_groups_at_002704_part_at_002704 \
@@ -7334,7 +7334,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_groups_windows,armcc
     field_ro_retained_groups_at_086d20_part_at_086d20))
 
 $(BUILD_DIR)/cpp/field_ro_stack_writes_4_5_7_8_9_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_stack_writes_4_5_7_8_9_10_11_windows.o: src/FieldRo/core/field_ro_stack_writes_4_5_7_8_9_10_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_stack_writes_4_5_7_8_9_10_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_stack_writes_4_5_7_8_9_10_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_stack_writes_4_5_7_8_9_10_11_windows,armcc,field_ro_write_stack_at_0034a8_part_at_0034a8 \
     field_ro_write_stack_at_0057f8_part_at_0057f8 \
@@ -7405,12 +7405,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_stack_writes_4_5_7_8_9_10_11_
     field_ro_write_stack_at_089a64_part_at_089a64))
 
 $(BUILD_DIR)/cpp/field_ro_stack_writes_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_stack_writes_4_6_windows.o: src/FieldRo/core/field_ro_stack_writes_4_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_stack_writes_4_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_stack_writes_4_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_stack_writes_4_6_windows,armcc,field_ro_write_stack_at_0694ac_part_at_0694ac))
 
 $(BUILD_DIR)/cpp/field_ro_stack_writes_5_6_7_8_9_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_stack_writes_5_6_7_8_9_10_11_windows.o: src/FieldRo/core/field_ro_stack_writes_5_6_7_8_9_10_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_stack_writes_5_6_7_8_9_10_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_stack_writes_5_6_7_8_9_10_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_stack_writes_5_6_7_8_9_10_11_windows,armcc,field_ro_write_stack_at_00c1ac_part_at_00c1ac \
     field_ro_write_stack_at_00c218_part_at_00c218 \
@@ -7718,7 +7718,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_delayed_inputs_0048fc_windows
     field_ro_delayed_call_input_at_080ac4_part_at_080ac4))
 
 $(BUILD_DIR)/cpp/field_ro_delayed_inputs_080b7c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_delayed_inputs_080b7c_windows.o: src/FieldRo/core/field_ro_delayed_inputs_080b7c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_delayed_inputs_080b7c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_delayed_inputs_080b7c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_delayed_inputs_080b7c_windows,armcc,field_ro_delayed_operand_at_080b7c_part_at_080b7c \
     field_ro_delayed_call_input_at_080bf4_part_at_080bf4 \
@@ -7767,7 +7767,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_delayed_inputs_080b7c_windows
     field_ro_delayed_store_input_at_0ca0bc_part_at_0ca0bc))
 
 $(BUILD_DIR)/cpp/field_ro_live_inputs_4_6_9_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_inputs_4_6_9_10_windows.o: src/FieldRo/core/field_ro_live_inputs_4_6_9_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_inputs_4_6_9_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_inputs_4_6_9_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_inputs_4_6_9_10_windows,armcc,field_ro_live_retain_operand_at_00e998_part_at_00e998 \
     field_ro_live_call_input_at_0130f8_part_at_0130f8 \
@@ -7799,7 +7799,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_inputs_4_6_9_10_windows,
     field_ro_live_call_input_at_08bec8_part_at_08bec8))
 
 $(BUILD_DIR)/cpp/field_ro_live_inputs_4_7_8_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_inputs_4_7_8_11_windows.o: src/FieldRo/core/field_ro_live_inputs_4_7_8_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_inputs_4_7_8_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_inputs_4_7_8_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_inputs_4_7_8_11_windows,armcc,field_ro_live_retain_store_input_at_02a124_part_at_02a124 \
     field_ro_live_retain_operand_at_037ed0_part_at_037ed0 \
@@ -7808,7 +7808,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_inputs_4_7_8_11_windows,
     field_ro_live_retain_store_input_at_07d73c_part_at_07d73c))
 
 $(BUILD_DIR)/cpp/field_ro_live_inputs_5_7_8_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_inputs_5_7_8_10_windows.o: src/FieldRo/core/field_ro_live_inputs_5_7_8_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_inputs_5_7_8_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_inputs_5_7_8_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_inputs_5_7_8_10_windows,armcc,field_ro_live_retain_operand_at_0029fc_part_at_0029fc \
     field_ro_live_call_input_at_003260_part_at_003260 \
@@ -7886,7 +7886,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_inputs_5_7_8_10_windows,
     field_ro_live_retain_operand_at_08cab8_part_at_08cab8))
 
 $(BUILD_DIR)/cpp/field_ro_live_internal_calls_003180_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_internal_calls_003180_windows.o: src/FieldRo/core/field_ro_live_internal_calls_003180.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_internal_calls_003180_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_internal_calls_003180.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_internal_calls_003180_windows,armcc,field_ro_forward_live_local_003180_part_at_002fb8 \
     field_ro_forward_live_local_06fc94_part_at_0070f4 \
@@ -8171,7 +8171,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_internal_calls_003180_wi
     field_ro_forward_live_local_04c0cc_part_at_08e674))
 
 $(BUILD_DIR)/cpp/field_ro_nonnull_calls_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nonnull_calls_windows.o: src/FieldRo/core/field_ro_nonnull_calls.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nonnull_calls_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nonnull_calls.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nonnull_calls_windows,armcc,field_ro_if_nonnull_070c88_part_at_002c84 \
     field_ro_if_nonnull_070c88_part_at_002c88 \
@@ -8414,7 +8414,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_nonnull_calls_windows,armcc,f
     field_ro_if_nonnull_04ca18_part_at_08da9c))
 
 $(BUILD_DIR)/cpp/field_ro_switch_continuations_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_switch_continuations_windows.o: src/FieldRo/core/field_ro_switch_continuations.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_switch_continuations_windows.o: src/field_and_navigation/FieldRo/core/field_ro_switch_continuations.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_switch_continuations_windows,armcc,field_ro_switch_continue_005fb8_part_at_005f6c \
     field_ro_switch_continue_005fb8_part_at_005fa0 \
@@ -8693,7 +8693,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_002a9c_windo
     field_ro_guard_at_022bb0_exit_022c08_part_at_022bb0))
 
 $(BUILD_DIR)/cpp/field_ro_block_conditions_017490_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_block_conditions_017490_windows.o: src/FieldRo/core/field_ro_block_conditions_017490.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_block_conditions_017490_windows.o: src/field_and_navigation/FieldRo/core/field_ro_block_conditions_017490.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_017490_windows,armcc,field_ro_guard_at_017490_exit_0174b8_part_at_017488 \
     field_ro_guard_at_017490_exit_0174b8_part_at_017490 \
@@ -8893,7 +8893,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_017490_windo
     field_ro_guard_at_045d88_exit_045da0_part_at_045d88))
 
 $(BUILD_DIR)/cpp/field_ro_block_conditions_026bf0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_block_conditions_026bf0_windows.o: src/FieldRo/core/field_ro_block_conditions_026bf0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_block_conditions_026bf0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_block_conditions_026bf0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_026bf0_windows,armcc,field_ro_guard_at_026bf0_exit_026c50_part_at_026bec \
     field_ro_loop_at_027534_exit_02757c_part_at_027530 \
@@ -9091,7 +9091,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_026bf0_windo
     field_ro_loop_at_05fd94_exit_05fdc4_part_at_05fd94))
 
 $(BUILD_DIR)/cpp/field_ro_block_conditions_050acc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_block_conditions_050acc_windows.o: src/FieldRo/core/field_ro_block_conditions_050acc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_block_conditions_050acc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_block_conditions_050acc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_050acc_windows,armcc,field_ro_guard_at_050acc_exit_050b04_part_at_050ac4 \
     field_ro_guard_at_050acc_exit_050b04_part_at_050acc \
@@ -9304,7 +9304,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_050acc_windo
     field_ro_guard_at_083a14_exit_083a80_part_at_083a14))
 
 $(BUILD_DIR)/cpp/field_ro_block_conditions_059738_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_block_conditions_059738_windows.o: src/FieldRo/core/field_ro_block_conditions_059738.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_block_conditions_059738_windows.o: src/field_and_navigation/FieldRo/core/field_ro_block_conditions_059738.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_059738_windows,armcc,field_ro_guard_at_059738_exit_059cd8_part_at_059730 \
     field_ro_guard_at_059738_exit_059cd8_part_at_059738 \
@@ -9384,7 +9384,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_059738_windo
     field_ro_guard_at_0c9f58_exit_0c9f90_part_at_0c9f58))
 
 $(BUILD_DIR)/cpp/field_ro_block_conditions_063fc8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_block_conditions_063fc8_windows.o: src/FieldRo/core/field_ro_block_conditions_063fc8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_block_conditions_063fc8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_block_conditions_063fc8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_063fc8_windows,armcc,field_ro_guard_at_063fc8_exit_0640b4_part_at_063fc0 \
     field_ro_guard_at_063fc8_exit_0640b4_part_at_063fc8 \
@@ -9408,7 +9408,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_block_conditions_063fc8_windo
     field_ro_guard_at_08d9c8_exit_08d9e0_part_at_08d9c4))
 
 $(BUILD_DIR)/cpp/field_ro_float_decisions_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_float_decisions_windows.o: src/FieldRo/core/field_ro_float_decisions.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_float_decisions_windows.o: src/field_and_navigation/FieldRo/core/field_ro_float_decisions.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_float_decisions_windows,armcc,field_ro_float_decision_at_002bf0_return_to_002c2c_part_at_002bf4 \
     field_ro_float_decision_at_003550_return_to_00356c_part_at_003554 \
@@ -9552,7 +9552,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_float_decisions_windows,armcc
     field_ro_float_decision_at_08c0a8_return_to_08c0c4_part_at_08c0ac))
 
 $(BUILD_DIR)/cpp/field_ro_linked_tests_003370_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_linked_tests_003370_windows.o: src/FieldRo/core/field_ro_linked_tests_003370.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_linked_tests_003370_windows.o: src/field_and_navigation/FieldRo/core/field_ro_linked_tests_003370.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_linked_tests_003370_windows,armcc,field_ro_linked_tests_at_003370_exit_0035cc_part_at_003384 \
     field_ro_linked_tests_at_006614_exit_006634_part_at_006620 \
@@ -9599,19 +9599,19 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_linked_tests_003370_windows,a
     field_ro_linked_tests_at_08d58c_exit_08d5d4_part_at_08d5a0))
 
 $(BUILD_DIR)/cpp/field_ro_linked_tests_060d6c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_linked_tests_060d6c_windows.o: src/FieldRo/core/field_ro_linked_tests_060d6c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_linked_tests_060d6c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_linked_tests_060d6c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_linked_tests_060d6c_windows,armcc,field_ro_linked_tests_at_060d6c_exit_060ec4_part_at_060d78 \
     field_ro_linked_tests_at_06a924_exit_06a98c_part_at_06a924))
 
 FIELD_FOUR_OBJECT := $(BUILD_DIR)/cpp/field_ro_four_case_tables_windows.o
 $(FIELD_FOUR_OBJECT): private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(FIELD_FOUR_OBJECT): src/FieldRo/core/field_ro_four_case_tables.cpp Makefile | $(BUILD_DIR)/cpp
+$(FIELD_FOUR_OBJECT): src/field_and_navigation/FieldRo/core/field_ro_four_case_tables.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_four_case_tables_windows,armcc,field_ro_saved_state_dispatch_part_at_068be4))
 
 $(BUILD_DIR)/cpp/field_ro_switch_dispatch_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_switch_dispatch_arguments_windows.o: src/FieldRo/core/field_ro_switch_dispatch_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_switch_dispatch_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_switch_dispatch_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_switch_dispatch_arguments_windows,armcc,field_ro_dispatch_at_005f68_part_at_005f60 \
     field_ro_dispatch_at_005f68_part_at_005f68 \
@@ -9661,13 +9661,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_switch_dispatch_arguments_win
     field_ro_dispatch_at_08db20_part_at_08db1c))
 
 $(BUILD_DIR)/cpp/field_ro_switch_dispatch_r10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_switch_dispatch_r10_windows.o: src/FieldRo/core/field_ro_switch_dispatch_r10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_switch_dispatch_r10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_switch_dispatch_r10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_switch_dispatch_r10_windows,armcc,field_ro_dispatch_at_00fd78_part_at_00fd74 \
     field_ro_dispatch_at_06b904_part_at_06b900))
 
 $(BUILD_DIR)/cpp/field_ro_switch_dispatch_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_switch_dispatch_r4_windows.o: src/FieldRo/core/field_ro_switch_dispatch_r4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_switch_dispatch_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_switch_dispatch_r4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_switch_dispatch_r4_windows,armcc,field_ro_dispatch_at_03141c_part_at_031414 \
     field_ro_dispatch_at_03141c_part_at_03141c \
@@ -9675,7 +9675,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_switch_dispatch_r4_windows,ar
     field_ro_dispatch_at_06dc78_part_at_06dc78))
 
 $(BUILD_DIR)/cpp/field_ro_switch_dispatch_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_switch_dispatch_r5_windows.o: src/FieldRo/core/field_ro_switch_dispatch_r5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_switch_dispatch_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_switch_dispatch_r5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_switch_dispatch_r5_windows,armcc,field_ro_dispatch_at_006060_part_at_006050 \
     field_ro_dispatch_at_006060_part_at_006060 \
@@ -9688,7 +9688,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_switch_dispatch_r5_windows,ar
     field_ro_dispatch_at_05fa80_part_at_05fa80))
 
 $(BUILD_DIR)/cpp/field_ro_switch_dispatch_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_switch_dispatch_r6_windows.o: src/FieldRo/core/field_ro_switch_dispatch_r6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_switch_dispatch_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_switch_dispatch_r6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_switch_dispatch_r6_windows,armcc,field_ro_dispatch_at_04c65c_part_at_04c63c \
     field_ro_dispatch_at_04c65c_part_at_04c65c \
@@ -9886,7 +9886,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_combine_components_0025e8_win
     field_ro_combine_components_at_02a25c_part_at_02a25c))
 
 $(BUILD_DIR)/cpp/field_ro_combine_components_02a268_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_combine_components_02a268_windows.o: src/FieldRo/core/field_ro_combine_components_02a268.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_combine_components_02a268_windows.o: src/field_and_navigation/FieldRo/core/field_ro_combine_components_02a268.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_combine_components_02a268_windows,armcc,field_ro_combine_components_at_02a268_part_at_02a268 \
     field_ro_combine_components_at_02a270_part_at_02a270 \
@@ -10080,7 +10080,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_combine_components_02a268_win
     field_ro_combine_components_at_03cf58_part_at_03cf58))
 
 $(BUILD_DIR)/cpp/field_ro_combine_components_03cf60_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_combine_components_03cf60_windows.o: src/FieldRo/core/field_ro_combine_components_03cf60.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_combine_components_03cf60_windows.o: src/field_and_navigation/FieldRo/core/field_ro_combine_components_03cf60.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_combine_components_03cf60_windows,armcc,field_ro_combine_components_at_03cf60_part_at_03cf60 \
     field_ro_combine_components_at_03cf64_part_at_03cf64 \
@@ -10274,7 +10274,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_combine_components_03cf60_win
     field_ro_combine_components_at_05109c_part_at_05109c))
 
 $(BUILD_DIR)/cpp/field_ro_combine_components_0510a8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_combine_components_0510a8_windows.o: src/FieldRo/core/field_ro_combine_components_0510a8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_combine_components_0510a8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_combine_components_0510a8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_combine_components_0510a8_windows,armcc,field_ro_combine_components_at_0510a8_part_at_0510a8 \
     field_ro_combine_components_at_0510ac_part_at_0510ac \
@@ -10468,7 +10468,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_combine_components_0510a8_win
     field_ro_combine_components_at_074c74_part_at_074c74))
 
 $(BUILD_DIR)/cpp/field_ro_combine_components_075408_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_combine_components_075408_windows.o: src/FieldRo/core/field_ro_combine_components_075408.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_combine_components_075408_windows.o: src/field_and_navigation/FieldRo/core/field_ro_combine_components_075408.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_combine_components_075408_windows,armcc,field_ro_combine_components_at_075408_part_at_075408 \
     field_ro_combine_components_at_077810_part_at_077810 \
@@ -10613,7 +10613,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_combine_components_075408_win
     field_ro_combine_components_at_0c9fc4_part_at_0c9fc4))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_00272c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_00272c_windows.o: src/FieldRo/core/field_ro_conditional_updates_00272c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_00272c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_00272c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_00272c_windows,armcc,field_ro_conditional_update_at_00272c_part_at_00272c \
     field_ro_conditional_update_at_002a34_part_at_002a34 \
@@ -10826,7 +10826,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_00272c_wi
     field_ro_conditional_update_at_01f8f8_part_at_01f8f8))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_005cb8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_005cb8_windows.o: src/FieldRo/core/field_ro_conditional_updates_005cb8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_005cb8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_005cb8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_005cb8_windows,armcc,field_ro_conditional_update_at_005cb8_part_at_005cb8 \
     field_ro_conditional_update_at_005e10_part_at_005e10 \
@@ -11024,7 +11024,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_005cb8_wi
     field_ro_conditional_update_at_045550_part_at_045550))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_00b6f4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_00b6f4_windows.o: src/FieldRo/core/field_ro_conditional_updates_00b6f4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_00b6f4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_00b6f4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_00b6f4_windows,armcc,field_ro_conditional_update_at_00b6f4_part_at_00b6ec \
     field_ro_conditional_update_at_00b6f4_part_at_00b6f4 \
@@ -11222,7 +11222,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_00b6f4_wi
     field_ro_conditional_update_at_05db74_part_at_05db70))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_00d158_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_00d158_windows.o: src/FieldRo/core/field_ro_conditional_updates_00d158.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_00d158_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_00d158.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_00d158_windows,armcc,field_ro_conditional_update_at_00d158_part_at_00d154 \
     field_ro_conditional_update_at_010028_part_at_010024 \
@@ -11431,7 +11431,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_00d158_wi
     field_ro_conditional_update_at_06c33c_part_at_06c33c))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_021d70_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_021d70_windows.o: src/FieldRo/core/field_ro_conditional_updates_021d70.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_021d70_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_021d70.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_021d70_windows,armcc,field_ro_conditional_update_at_021d70_part_at_021d70 \
     field_ro_conditional_update_at_023008_part_at_023008 \
@@ -11628,7 +11628,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_021d70_wi
     field_ro_conditional_update_at_07dedc_part_at_07dedc))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_02c004_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_02c004_windows.o: src/FieldRo/core/field_ro_conditional_updates_02c004.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_02c004_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_02c004.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_02c004_windows,armcc,field_ro_conditional_update_at_02c004_part_at_02c004 \
     field_ro_conditional_update_at_037c40_part_at_037c40 \
@@ -11776,7 +11776,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_02c004_wi
     field_ro_conditional_update_at_08e708_part_at_08e708))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_02fcb8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_02fcb8_windows.o: src/FieldRo/core/field_ro_conditional_updates_02fcb8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_02fcb8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_02fcb8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_02fcb8_windows,armcc,field_ro_conditional_update_at_02fcb8_part_at_02fcb4 \
     field_ro_conditional_update_at_03c490_part_at_03c490 \
@@ -11808,7 +11808,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_02fcb8_wi
     field_ro_conditional_update_at_08d984_part_at_08d980))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_051ab0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_051ab0_windows.o: src/FieldRo/core/field_ro_conditional_updates_051ab0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_051ab0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_051ab0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_051ab0_windows,armcc,field_ro_conditional_update_at_051ab0_part_at_051ab0 \
     field_ro_conditional_update_at_0543cc_part_at_0543cc \
@@ -11820,7 +11820,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_051ab0_wi
     field_ro_conditional_update_at_0865a0_part_at_08659c))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_051d8c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_051d8c_windows.o: src/FieldRo/core/field_ro_conditional_updates_051d8c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_051d8c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_051d8c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_051d8c_windows,armcc,field_ro_conditional_update_at_051d8c_part_at_051d8c \
     field_ro_conditional_update_at_05fb60_part_at_05fb5c \
@@ -11843,7 +11843,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_051d8c_wi
     field_ro_conditional_update_at_08d988_part_at_08d988))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_06f404_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_06f404_windows.o: src/FieldRo/core/field_ro_conditional_updates_06f404.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_06f404_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_06f404.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_06f404_windows,armcc,field_ro_conditional_update_at_06f404_part_at_06f400 \
     field_ro_conditional_update_at_0764d0_part_at_0764d0 \
@@ -11854,23 +11854,23 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_06f404_wi
     field_ro_conditional_update_at_084ac4_part_at_084ac0))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_0775bc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_0775bc_windows.o: src/FieldRo/core/field_ro_conditional_updates_0775bc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_0775bc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_0775bc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_0775bc_windows,armcc,field_ro_conditional_update_at_0775bc_part_at_0775bc \
     field_ro_conditional_update_at_07e87c_part_at_07e87c))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_087d58_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_087d58_windows.o: src/FieldRo/core/field_ro_conditional_updates_087d58.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_087d58_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_087d58.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_087d58_windows,armcc,field_ro_conditional_update_at_087d58_part_at_087d54))
 
 $(BUILD_DIR)/cpp/field_ro_conditional_updates_08d1bc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_conditional_updates_08d1bc_windows.o: src/FieldRo/core/field_ro_conditional_updates_08d1bc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_conditional_updates_08d1bc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_conditional_updates_08d1bc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_conditional_updates_08d1bc_windows,armcc,field_ro_conditional_update_at_08d1bc_part_at_08d1bc))
 
 $(BUILD_DIR)/cpp/field_ro_retain_result_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retain_result_windows.o: src/FieldRo/core/field_ro_retain_result.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retain_result_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retain_result.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retain_result_windows,armcc,field_ro_retain_result_at_002564_part_at_002564 \
     field_ro_retain_result_at_002f04_part_at_002f04 \
@@ -12223,7 +12223,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retain_result_windows,armcc,f
     field_ro_retain_result_at_0c9f68_part_at_0c9f68))
 
 $(BUILD_DIR)/cpp/field_ro_retain_sample_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retain_sample_windows.o: src/FieldRo/core/field_ro_retain_sample.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retain_sample_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retain_sample.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retain_sample_windows,armcc,field_ro_retain_sample_at_003570_part_at_003570 \
     field_ro_retain_sample_at_004990_part_at_004990 \
@@ -12358,7 +12358,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_float_exits_windows,armcc,fie
     field_ro_float_exit_at_089e44_return_to_089d70_part_at_089e44))
 
 $(BUILD_DIR)/cpp/field_ro_import_forwarded_calls_00018c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_import_forwarded_calls_00018c_windows.o: src/FieldRo/core/field_ro_import_forwarded_calls_00018c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_import_forwarded_calls_00018c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_import_forwarded_calls_00018c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_import_forwarded_calls_00018c_windows,armcc,field_ro_forward_import_000304_part_at_005f34 \
     field_ro_forward_import_00030c_part_at_005f5c \
@@ -12621,7 +12621,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_import_forwarded_calls_00018c
     field_ro_forward_import_00173c_part_at_08d738))
 
 $(BUILD_DIR)/cpp/field_ro_internal_forwarded_calls_052e0c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_internal_forwarded_calls_052e0c_windows.o: src/FieldRo/core/field_ro_internal_forwarded_calls_052e0c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_internal_forwarded_calls_052e0c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_internal_forwarded_calls_052e0c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_forwarded_calls_052e0c_windows,armcc,field_ro_forward_local_06e64c_part_at_008cc0 \
     field_ro_forward_local_06e64c_part_at_009094 \
@@ -12783,7 +12783,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_forwarded_calls_052e
     field_ro_forward_local_067318_part_at_08e568))
 
 $(BUILD_DIR)/cpp/field_ro_retained_exits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_exits_windows.o: src/FieldRo/core/field_ro_retained_exits.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_exits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_exits.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_exits_windows,armcc,field_ro_retained_exit_at_004b9c_resume_at_004c08_part_at_004b9c \
     field_ro_retained_exit_at_008e9c_resume_at_008ec4_part_at_008e9c \
@@ -12874,7 +12874,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_002a88_wi
     field_ro_pass_inputs_at_0884a4_part_at_0884a4))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_002e98_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_002e98_windows.o: src/FieldRo/core/field_ro_continuation_inputs_002e98.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_002e98_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_002e98.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_002e98_windows,armcc,field_ro_pass_inputs_at_002e98_part_at_002e98 \
     field_ro_pass_inputs_at_002f1c_part_at_002f1c \
@@ -13226,7 +13226,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_002e98_wi
     field_ro_pass_inputs_at_03da5c_part_at_03da5c))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_0045bc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_0045bc_windows.o: src/FieldRo/core/field_ro_continuation_inputs_0045bc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_0045bc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_0045bc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_0045bc_windows,armcc,field_ro_pass_inputs_at_0045bc_part_at_0045bc \
     field_ro_pass_inputs_at_0057f0_part_at_0057f0 \
@@ -13372,7 +13372,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_0045bc_wi
     field_ro_pass_inputs_at_08e354_part_at_08e354))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_0057fc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_0057fc_windows.o: src/FieldRo/core/field_ro_continuation_inputs_0057fc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_0057fc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_0057fc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_0057fc_windows,armcc,field_ro_pass_inputs_at_0057fc_part_at_0057fc \
     field_ro_pass_inputs_at_00581c_part_at_00581c \
@@ -13394,7 +13394,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_0057fc_wi
     field_ro_pass_inputs_at_07daf8_part_at_07daf8))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_005e58_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_005e58_windows.o: src/FieldRo/core/field_ro_continuation_inputs_005e58.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_005e58_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_005e58.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_005e58_windows,armcc,field_ro_pass_inputs_at_005e58_part_at_005e58 \
     field_ro_pass_inputs_at_005e58_part_at_005e5c \
@@ -13441,7 +13441,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_005e58_wi
     field_ro_pass_inputs_at_08e17c_part_at_08e17c))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_00602c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_00602c_windows.o: src/FieldRo/core/field_ro_continuation_inputs_00602c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_00602c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_00602c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_00602c_windows,armcc,field_ro_pass_inputs_at_00602c_part_at_00602c \
     field_ro_pass_inputs_at_00603c_part_at_00603c \
@@ -13486,7 +13486,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_00602c_wi
     field_ro_pass_inputs_at_08e4c4_part_at_08e4c4))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_0094ec_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_0094ec_windows.o: src/FieldRo/core/field_ro_continuation_inputs_0094ec.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_0094ec_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_0094ec.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_0094ec_windows,armcc,field_ro_pass_inputs_at_0094ec_part_at_0094ec \
     field_ro_pass_inputs_at_0094ec_part_at_0094f0 \
@@ -13530,7 +13530,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_0094ec_wi
     field_ro_pass_inputs_at_07f808_part_at_07f808))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_00c604_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_00c604_windows.o: src/FieldRo/core/field_ro_continuation_inputs_00c604.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_00c604_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_00c604.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_00c604_windows,armcc,field_ro_pass_inputs_at_00c604_part_at_00c604 \
     field_ro_pass_inputs_at_00eaf8_part_at_00eafc \
@@ -13588,7 +13588,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_00c604_wi
     field_ro_pass_inputs_at_08e14c_part_at_08e14c))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_00e90c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_00e90c_windows.o: src/FieldRo/core/field_ro_continuation_inputs_00e90c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_00e90c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_00e90c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_00e90c_windows,armcc,field_ro_pass_inputs_at_00e90c_part_at_00e910 \
     field_ro_pass_inputs_at_01017c_part_at_01017c \
@@ -13611,26 +13611,26 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_00e90c_wi
     field_ro_pass_inputs_at_08db78_part_at_08db78))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_00fff8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_00fff8_windows.o: src/FieldRo/core/field_ro_continuation_inputs_00fff8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_00fff8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_00fff8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_00fff8_windows,armcc,field_ro_pass_inputs_at_00fff8_part_at_00fff8))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_010050_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_010050_windows.o: src/FieldRo/core/field_ro_continuation_inputs_010050.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_010050_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_010050.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_010050_windows,armcc,field_ro_pass_inputs_at_010050_part_at_010050 \
     field_ro_pass_inputs_at_0712e4_part_at_0712e4 \
     field_ro_pass_inputs_at_0712e4_part_at_0712e8))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_0123e8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_0123e8_windows.o: src/FieldRo/core/field_ro_continuation_inputs_0123e8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_0123e8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_0123e8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_0123e8_windows,armcc,field_ro_pass_inputs_at_0123e8_part_at_0123e8 \
     field_ro_pass_inputs_at_0716e0_part_at_0716e0 \
     field_ro_pass_inputs_at_08c048_part_at_08c048))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_01f0f0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_01f0f0_windows.o: src/FieldRo/core/field_ro_continuation_inputs_01f0f0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_01f0f0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_01f0f0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_01f0f0_windows,armcc,field_ro_pass_inputs_at_01f0f0_part_at_01f0f0 \
     field_ro_pass_inputs_at_023aec_part_at_023aec \
@@ -13639,7 +13639,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_01f0f0_wi
     field_ro_pass_inputs_at_02b830_part_at_02b830))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_03da8c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_03da8c_windows.o: src/FieldRo/core/field_ro_continuation_inputs_03da8c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_03da8c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_03da8c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_03da8c_windows,armcc,field_ro_pass_inputs_at_03da8c_part_at_03da8c \
     field_ro_pass_inputs_at_03da8c_part_at_03da90 \
@@ -13978,7 +13978,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_03da8c_wi
     field_ro_pass_inputs_at_074358_part_at_074358))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_06aaf4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_06aaf4_windows.o: src/FieldRo/core/field_ro_continuation_inputs_06aaf4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_06aaf4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_06aaf4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_06aaf4_windows,armcc,field_ro_pass_inputs_at_06aaf4_part_at_06aaf4 \
     field_ro_pass_inputs_at_06abe4_part_at_06abe4 \
@@ -13987,13 +13987,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_06aaf4_wi
     field_ro_pass_inputs_at_08d194_part_at_08d194))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_071250_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_071250_windows.o: src/FieldRo/core/field_ro_continuation_inputs_071250.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_071250_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_071250.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_071250_windows,armcc,field_ro_pass_inputs_at_071250_part_at_071250 \
     field_ro_pass_inputs_at_0718b0_part_at_0718b0))
 
 $(BUILD_DIR)/cpp/field_ro_continuation_inputs_07437c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_continuation_inputs_07437c_windows.o: src/FieldRo/core/field_ro_continuation_inputs_07437c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_continuation_inputs_07437c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_continuation_inputs_07437c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_07437c_windows,armcc,field_ro_pass_inputs_at_07437c_part_at_07437c \
     field_ro_pass_inputs_at_074394_part_at_074394 \
@@ -14247,7 +14247,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_continuation_inputs_07437c_wi
     field_ro_pass_inputs_at_08e860_part_at_08e860))
 
 $(BUILD_DIR)/cpp/field_ro_retained_math_0025bc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_math_0025bc_windows.o: src/FieldRo/core/field_ro_retained_math_0025bc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_math_0025bc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_math_0025bc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_0025bc_windows,armcc,field_ro_retained_math_at_0025bc_part_at_0025bc \
     field_ro_retained_math_at_002788_part_at_002788 \
@@ -14297,7 +14297,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_0025bc_windows,
     field_ro_retained_math_at_020690_part_at_020690))
 
 $(BUILD_DIR)/cpp/field_ro_retained_math_0206b8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_math_0206b8_windows.o: src/FieldRo/core/field_ro_retained_math_0206b8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_math_0206b8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_math_0206b8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_0206b8_windows,armcc,field_ro_retained_math_at_020ad8_part_at_020ad8 \
     field_ro_retained_math_at_020b80_part_at_020b84 \
@@ -14364,7 +14364,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_0206b8_windows,
     field_ro_retained_math_at_036e20_part_at_036e20))
 
 $(BUILD_DIR)/cpp/field_ro_retained_math_038c18_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_math_038c18_windows.o: src/FieldRo/core/field_ro_retained_math_038c18.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_math_038c18_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_math_038c18.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_038c18_windows,armcc,field_ro_retained_math_at_038df0_part_at_038e08 \
     field_ro_retained_math_at_038ed4_part_at_038ed8 \
@@ -14413,7 +14413,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_038c18_windows,
     field_ro_retained_math_at_04da68_part_at_04da68))
 
 $(BUILD_DIR)/cpp/field_ro_retained_math_04dadc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_math_04dadc_windows.o: src/FieldRo/core/field_ro_retained_math_04dadc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_math_04dadc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_math_04dadc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_04dadc_windows,armcc,field_ro_retained_math_at_04dadc_part_at_04dadc \
     field_ro_retained_math_at_04dce0_part_at_04dce0 \
@@ -14463,7 +14463,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_04dadc_windows,
     field_ro_retained_math_at_0622b4_part_at_0622c8))
 
 $(BUILD_DIR)/cpp/field_ro_retained_math_0622d4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_math_0622d4_windows.o: src/FieldRo/core/field_ro_retained_math_0622d4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_math_0622d4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_math_0622d4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_0622d4_windows,armcc,field_ro_retained_math_at_063618_part_at_063618 \
     field_ro_retained_math_at_06367c_part_at_06367c \
@@ -14507,7 +14507,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_0622d4_windows,
     field_ro_retained_math_at_082eac_part_at_082eac))
 
 $(BUILD_DIR)/cpp/field_ro_retained_math_086af4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_math_086af4_windows.o: src/FieldRo/core/field_ro_retained_math_086af4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_math_086af4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_math_086af4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_086af4_windows,armcc,field_ro_retained_math_at_087224_part_at_08722c \
     field_ro_retained_math_at_08723c_part_at_087240 \
@@ -14537,7 +14537,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_math_086af4_windows,
     field_ro_retained_math_at_0c9f98_part_at_0c9f9c))
 
 $(BUILD_DIR)/cpp/field_ro_save_products_00a6dc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_save_products_00a6dc_windows.o: src/FieldRo/core/field_ro_save_products_00a6dc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_save_products_00a6dc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_save_products_00a6dc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_save_products_00a6dc_windows,armcc,field_ro_save_products_at_00a6dc_part_at_00a6dc \
     field_ro_save_products_at_018c64_part_at_018c64 \
@@ -14552,7 +14552,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_save_products_00a6dc_windows,
     field_ro_save_products_at_0894e4_part_at_0894e4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_conversions_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_conversions_windows.o: src/FieldRo/core/field_ro_scalar_conversions.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_conversions_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_conversions.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_conversions_windows,armcc,field_ro_float_bits_at_003544_part_at_003544 \
     field_ro_float_bits_at_0040ec_part_at_0040ec \
@@ -14591,7 +14591,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_conversions_windows,ar
     field_ro_word_bits_at_086e50_part_at_086e50))
 
 $(BUILD_DIR)/cpp/field_ro_table_calls_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_table_calls_windows.o: src/FieldRo/core/field_ro_table_calls.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_table_calls_windows.o: src/field_and_navigation/FieldRo/core/field_ro_table_calls.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_table_calls_windows,armcc,field_ro_table_call_at_0024f4_part_at_0024f4 \
     field_ro_table_call_at_002c80_part_at_002c80 \
@@ -14695,7 +14695,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_10_windows,armc
     field_ro_local_record_at_07b294_part_at_07b294))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_10_11_windows.o: src/FieldRo/core/field_ro_local_records_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_10_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_10_11_windows,armcc,field_ro_local_record_at_006ff0_part_at_006ff0 \
     field_ro_local_record_at_023474_part_at_023474 \
@@ -14704,7 +14704,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_10_11_windows,a
     field_ro_local_record_at_06108c_part_at_06108c))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_11_windows.o: src/FieldRo/core/field_ro_local_records_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_11_windows,armcc,field_ro_local_record_at_0032ac_part_at_0032ac \
     field_ro_local_record_at_0033dc_part_at_0033dc \
@@ -14740,7 +14740,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_11_windows,armc
     field_ro_local_record_at_076be8_part_at_076be8))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_4_windows.o: src/FieldRo/core/field_ro_local_records_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_4_windows,armcc,field_ro_local_record_at_00aea4_part_at_00aea4 \
     field_ro_local_record_at_0151c8_part_at_0151c8 \
@@ -14759,7 +14759,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_4_windows,armcc
     field_ro_local_record_at_085b5c_part_at_085b5c))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_4_5_windows.o: src/FieldRo/core/field_ro_local_records_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_4_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_4_5_windows,armcc,field_ro_local_record_at_07165c_part_at_07165c \
     field_ro_local_record_at_08316c_part_at_08316c \
@@ -14767,7 +14767,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_4_5_windows,arm
     field_ro_local_record_at_083250_part_at_083250))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_4_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_4_6_7_windows.o: src/FieldRo/core/field_ro_local_records_4_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_4_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_4_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_4_6_7_windows,armcc,field_ro_local_record_at_00eef0_part_at_00eef0 \
     field_ro_local_record_at_00eef0_part_at_00eefc \
@@ -14776,7 +14776,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_4_6_7_windows,a
     field_ro_local_record_at_05b4f8_part_at_05b4f8))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_4_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_4_7_windows.o: src/FieldRo/core/field_ro_local_records_4_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_4_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_4_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_4_7_windows,armcc,field_ro_local_record_at_0028b4_part_at_0028b4 \
     field_ro_local_record_at_00e308_part_at_00e308 \
@@ -14786,7 +14786,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_4_7_windows,arm
     field_ro_local_record_at_08a830_part_at_08a830))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_5_windows.o: src/FieldRo/core/field_ro_local_records_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_5_windows,armcc,field_ro_local_record_at_0049d0_part_at_0049d0 \
     field_ro_local_record_at_005324_part_at_005324 \
@@ -14811,7 +14811,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_5_windows,armcc
     field_ro_local_record_at_084078_part_at_084078))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_5_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_5_8_windows.o: src/FieldRo/core/field_ro_local_records_5_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_5_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_5_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_5_8_windows,armcc,field_ro_local_record_at_00ddd0_part_at_00ddd0 \
     field_ro_local_record_at_00f358_part_at_00f358 \
@@ -14824,7 +14824,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_5_8_windows,arm
     field_ro_local_record_at_06c62c_part_at_06c62c))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_6_windows.o: src/FieldRo/core/field_ro_local_records_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_6_windows,armcc,field_ro_local_record_at_004ae0_part_at_004ae0 \
     field_ro_local_record_at_00549c_part_at_00549c \
@@ -14850,7 +14850,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_6_windows,armcc
     field_ro_local_record_at_08036c_part_at_08036c))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_6_7_windows.o: src/FieldRo/core/field_ro_local_records_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_6_7_windows,armcc,field_ro_local_record_at_004b30_part_at_004b30 \
     field_ro_local_record_at_03396c_part_at_03396c \
@@ -14862,7 +14862,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_6_7_windows,arm
     field_ro_local_record_at_079f30_part_at_079f30))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_6_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_6_7_8_windows.o: src/FieldRo/core/field_ro_local_records_6_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_6_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_6_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_6_7_8_windows,armcc,field_ro_local_record_at_016be4_part_at_016be4 \
     field_ro_local_record_at_048124_part_at_048124 \
@@ -14871,7 +14871,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_6_7_8_windows,a
     field_ro_local_record_at_06f9dc_part_at_06f9dc))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_7_windows.o: src/FieldRo/core/field_ro_local_records_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_7_windows,armcc,field_ro_local_record_at_005380_part_at_005380 \
     field_ro_local_record_at_005774_part_at_005774 \
@@ -14906,7 +14906,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_7_windows,armcc
     field_ro_local_record_at_07984c_part_at_07984c))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_7_8_windows.o: src/FieldRo/core/field_ro_local_records_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_7_8_windows,armcc,field_ro_local_record_at_010770_part_at_010770 \
     field_ro_local_record_at_01d300_part_at_01d300 \
@@ -14932,7 +14932,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_7_8_windows,arm
     field_ro_local_record_at_08a7ac_part_at_08a7ac))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_8_windows.o: src/FieldRo/core/field_ro_local_records_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_8_windows,armcc,field_ro_local_record_at_01b914_part_at_01b914 \
     field_ro_local_record_at_01bac4_part_at_01bac4 \
@@ -14956,7 +14956,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_8_windows,armcc
     field_ro_local_record_at_086be8_part_at_086be8))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_9_windows.o: src/FieldRo/core/field_ro_local_records_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_9_windows,armcc,field_ro_local_record_at_0026f0_part_at_0026f0 \
     field_ro_local_record_at_006fe4_part_at_006fe4 \
@@ -14987,7 +14987,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_9_windows,armcc
     field_ro_local_record_at_07f594_part_at_07f594))
 
 $(BUILD_DIR)/cpp/field_ro_local_records_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_local_records_arguments_windows.o: src/FieldRo/core/field_ro_local_records_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_local_records_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_local_records_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_arguments_windows,armcc,field_ro_local_record_at_002f98_part_at_002f98 \
     field_ro_local_record_at_002fa4_part_at_002fa4 \
@@ -15261,7 +15261,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_local_records_arguments_windo
     field_ro_local_record_at_08e2d0_part_at_08e2d0))
 
 $(BUILD_DIR)/cpp/field_ro_outgoing_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_outgoing_components_windows.o: src/FieldRo/core/field_ro_outgoing_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_outgoing_components_windows.o: src/field_and_navigation/FieldRo/core/field_ro_outgoing_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_outgoing_components_windows,armcc,field_ro_outgoing_component_at_00292c_part_at_00292c \
     field_ro_outgoing_component_at_002958_part_at_002958 \
@@ -15324,7 +15324,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_outgoing_components_windows,a
     field_ro_outgoing_component_at_088954_part_at_088954))
 
 $(BUILD_DIR)/cpp/field_ro_record_groups_4_5_6_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_groups_4_5_6_10_windows.o: src/FieldRo/core/field_ro_record_groups_4_5_6_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_groups_4_5_6_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_groups_4_5_6_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_4_5_6_10_windows,armcc,field_ro_store_words_at_0060d4_part_at_0060d4 \
     field_ro_store_words_at_009124_part_at_009124 \
@@ -15346,7 +15346,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_4_5_6_10_window
     field_ro_store_words_at_074c38_part_at_074c38))
 
 $(BUILD_DIR)/cpp/field_ro_record_groups_4_5_8_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_groups_4_5_8_9_windows.o: src/FieldRo/core/field_ro_record_groups_4_5_8_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_groups_4_5_8_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_groups_4_5_8_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_4_5_8_9_windows,armcc,field_ro_load_words_at_00419c_part_at_00419c \
     field_ro_load_words_at_005920_part_at_005920 \
@@ -15393,7 +15393,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_4_5_8_9_windows
     field_ro_store_words_at_0895b4_part_at_0895b4))
 
 $(BUILD_DIR)/cpp/field_ro_record_groups_4_7_9_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_groups_4_7_9_10_windows.o: src/FieldRo/core/field_ro_record_groups_4_7_9_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_groups_4_7_9_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_groups_4_7_9_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_4_7_9_10_windows,armcc,field_ro_load_words_at_0094e8_part_at_0094e8 \
     field_ro_load_words_at_00c588_part_at_00c588 \
@@ -15408,7 +15408,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_4_7_9_10_window
     field_ro_store_words_at_072b20_part_at_072b20))
 
 $(BUILD_DIR)/cpp/field_ro_record_groups_5_6_7_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_groups_5_6_7_11_windows.o: src/FieldRo/core/field_ro_record_groups_5_6_7_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_groups_5_6_7_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_groups_5_6_7_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_5_6_7_11_windows,armcc,field_ro_store_words_at_002c6c_part_at_002c6c \
     field_ro_load_words_at_002ce8_part_at_002ce8 \
@@ -15516,7 +15516,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_5_6_7_11_window
     field_ro_load_words_at_08e7f4_part_at_08e7f4))
 
 $(BUILD_DIR)/cpp/field_ro_record_groups_6_7_8_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_groups_6_7_8_10_windows.o: src/FieldRo/core/field_ro_record_groups_6_7_8_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_groups_6_7_8_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_groups_6_7_8_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_6_7_8_10_windows,armcc,field_ro_load_words_at_00b96c_part_at_00b96c \
     field_ro_load_words_at_00c818_part_at_00c818 \
@@ -15533,24 +15533,24 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_6_7_8_10_window
     field_ro_store_words_at_08286c_part_at_08286c))
 
 $(BUILD_DIR)/cpp/field_ro_record_groups_6_8_9_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_groups_6_8_9_11_windows.o: src/FieldRo/core/field_ro_record_groups_6_8_9_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_groups_6_8_9_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_groups_6_8_9_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_6_8_9_11_windows,armcc,field_ro_load_words_at_011580_part_at_011580 \
     field_ro_load_words_at_020a58_part_at_020a58 \
     field_ro_store_words_at_07d750_part_at_07d750))
 
 $(BUILD_DIR)/cpp/field_ro_record_groups_7_8_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_groups_7_8_11_windows.o: src/FieldRo/core/field_ro_record_groups_7_8_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_groups_7_8_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_groups_7_8_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_groups_7_8_11_windows,armcc,field_ro_load_words_at_0697d4_part_at_0697d4))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_fp_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_fp_windows.o: src/FieldRo/core/field_ro_retained_components_fp.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_fp_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_fp.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_fp_windows,armcc,field_ro_store_retained_at_086b84_part_at_086b84))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_inputs_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_inputs_windows.o: src/FieldRo/core/field_ro_retained_components_inputs.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_inputs_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_inputs.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_inputs_windows,armcc,field_ro_pass_retained_at_002f94_part_at_002f94 \
     field_ro_pass_retained_at_006f20_part_at_006f20 \
@@ -15562,7 +15562,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_inputs_wi
     field_ro_pass_retained_at_00a728_part_at_0818d0))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_r0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_r0_windows.o: src/FieldRo/core/field_ro_retained_components_r0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_r0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_r0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r0_windows,armcc,field_ro_store_retained_at_0049c4_part_at_0049c4 \
     field_ro_store_retained_at_0049f0_part_at_0049f0 \
@@ -15666,7 +15666,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r0_window
     field_ro_store_retained_at_0883ac_part_at_0883ac))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_r4_windows.o: src/FieldRo/core/field_ro_retained_components_r4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_r4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r4_windows,armcc,field_ro_store_retained_at_00a0cc_part_at_00a0cc \
     field_ro_store_retained_at_020798_part_at_020798 \
@@ -15706,7 +15706,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r4_window
     field_ro_store_retained_at_0885f8_part_at_0885f8))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_r5_windows.o: src/FieldRo/core/field_ro_retained_components_r5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_r5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r5_windows,armcc,field_ro_store_retained_at_01d8a4_part_at_01d8a4 \
     field_ro_store_retained_at_02bc34_part_at_02bc34 \
@@ -15715,7 +15715,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r5_window
     field_ro_store_retained_at_05cca0_part_at_05cca0))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_r6_windows.o: src/FieldRo/core/field_ro_retained_components_r6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_r6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r6_windows,armcc,field_ro_copy_retained_at_00a034_part_at_00a034 \
     field_ro_store_retained_at_01fcf4_part_at_01fcf4 \
@@ -15726,27 +15726,27 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r6_window
     field_ro_store_retained_at_05c494_part_at_05c494))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_r7_windows.o: src/FieldRo/core/field_ro_retained_components_r7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_r7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r7_windows,armcc,field_ro_store_retained_at_02bc80_part_at_02bc80))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_r8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_r8_windows.o: src/FieldRo/core/field_ro_retained_components_r8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_r8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_r8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r8_windows,armcc,field_ro_copy_retained_at_0874c4_part_at_0874c4))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_r9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_r9_windows.o: src/FieldRo/core/field_ro_retained_components_r9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_r9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_r9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_r9_windows,armcc,field_ro_store_retained_at_070fb0_part_at_070fb0))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_sl_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_sl_windows.o: src/FieldRo/core/field_ro_retained_components_sl.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_sl_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_sl.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_sl_windows,armcc,field_ro_store_retained_at_086f14_part_at_086f14))
 
 $(BUILD_DIR)/cpp/field_ro_retained_components_sp_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_retained_components_sp_windows.o: src/FieldRo/core/field_ro_retained_components_sp.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_retained_components_sp_windows.o: src/field_and_navigation/FieldRo/core/field_ro_retained_components_sp.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_retained_components_sp_windows,armcc,field_ro_store_retained_at_002968_part_at_002968 \
     field_ro_store_retained_at_003344_part_at_003344 \
@@ -15896,12 +15896,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_10_windows,arm
     field_ro_compound_guard_at_073798_return_to_0737c4_part_at_073798))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_10_11_windows.o: src/FieldRo/core/field_ro_compound_guard_10_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_10_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_10_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_10_11_windows,armcc,field_ro_compound_guard_at_05cfc8_return_to_05cfdc_part_at_05cfc8))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_4_windows.o: src/FieldRo/core/field_ro_compound_guard_4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_4_windows,armcc,field_ro_compound_guard_at_0045fc_return_to_004858_part_at_0045fc \
     field_ro_compound_guard_at_007ce8_return_to_007d20_part_at_007ce8 \
@@ -15934,7 +15934,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_4_windows,armc
     field_ro_compound_guard_at_08d3dc_return_to_08d3f8_part_at_08d3e8))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_5_windows.o: src/FieldRo/core/field_ro_compound_guard_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_5_windows,armcc,field_ro_compound_guard_at_00459c_return_to_004868_part_at_00459c \
     field_ro_compound_guard_at_011364_return_to_011148_part_at_011364 \
@@ -15960,12 +15960,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_5_windows,armc
     field_ro_compound_guard_at_06b3a4_return_to_06b3d0_part_at_06b3a4))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_5_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_5_8_windows.o: src/FieldRo/core/field_ro_compound_guard_5_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_5_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_5_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_5_8_windows,armcc,field_ro_compound_guard_at_05cfe8_return_to_05d068_part_at_05cfe8))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_6_windows.o: src/FieldRo/core/field_ro_compound_guard_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_6_windows,armcc,field_ro_compound_guard_at_007024_return_to_007988_part_at_007024 \
     field_ro_compound_guard_at_043984_return_to_0439d8_part_at_043984 \
@@ -16011,7 +16011,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_6_windows,armc
     field_ro_compound_guard_at_081748_return_to_0817e0_part_at_081748))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_7_windows.o: src/FieldRo/core/field_ro_compound_guard_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_7_windows,armcc,field_ro_compound_guard_at_002768_return_to_0029c0_part_at_002768 \
     field_ro_compound_guard_at_002b48_return_to_002c2c_part_at_002b48 \
@@ -16023,17 +16023,17 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_7_windows,armc
     field_ro_compound_guard_at_07ffe4_return_to_08003c_part_at_07ffe4))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_7_8_windows.o: src/FieldRo/core/field_ro_compound_guard_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_7_8_windows,armcc,field_ro_compound_guard_at_00b9fc_return_to_00ba38_part_at_00b9fc))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_7_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_7_9_windows.o: src/FieldRo/core/field_ro_compound_guard_7_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_7_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_7_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_7_9_windows,armcc,field_ro_compound_guard_at_0095a8_return_to_009604_part_at_0095a8))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_8_windows.o: src/FieldRo/core/field_ro_compound_guard_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_8_windows,armcc,field_ro_compound_guard_at_062d7c_return_to_062da4_part_at_062d7c \
     field_ro_compound_guard_at_065408_return_to_065490_part_at_065408 \
@@ -16043,12 +16043,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_8_windows,armc
     field_ro_compound_guard_at_07ebfc_return_to_07ec28_part_at_07ebfc))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_9_windows.o: src/FieldRo/core/field_ro_compound_guard_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_9_windows,armcc,field_ro_compound_guard_at_00ba2c_return_to_00ba50_part_at_00ba2c))
 
 $(BUILD_DIR)/cpp/field_ro_compound_guard_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_compound_guard_arguments_windows.o: src/FieldRo/core/field_ro_compound_guard_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_compound_guard_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_compound_guard_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_arguments_windows,armcc,field_ro_compound_guard_at_0031a8_return_to_0032e0_part_at_0031a8 \
     field_ro_compound_guard_at_015040_return_to_01505c_part_at_015040 \
@@ -16155,7 +16155,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_compound_guard_arguments_wind
     field_ro_compound_guard_at_08d010_return_to_08d028_part_at_08d010))
 
 $(BUILD_DIR)/cpp/field_ro_empty_records_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_empty_records_windows.o: src/FieldRo/core/field_ro_empty_records.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_empty_records_windows.o: src/field_and_navigation/FieldRo/core/field_ro_empty_records.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_empty_records_windows,armcc,field_ro_count_empty_84_part_at_085790 \
     field_ro_count_empty_84_part_at_0857a4 \
@@ -16169,7 +16169,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_empty_records_windows,armcc,f
     field_ro_count_empty_56_part_at_08603c))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_6_7_windows.o: src/FieldRo/core/field_ro_record_offsets_4_5_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_5_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_6_7_windows,armcc,field_ro_record_expression_at_011018_part_at_011018 \
     field_ro_record_expression_at_011708_part_at_011708 \
@@ -16197,7 +16197,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_6_7_window
     field_ro_record_expression_at_089d0c_part_at_089d0c))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_6_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_6_9_windows.o: src/FieldRo/core/field_ro_record_offsets_4_5_6_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_6_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_5_6_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_6_9_windows,armcc,field_ro_record_expression_at_003224_part_at_003224 \
     field_ro_record_expression_at_0032c4_part_at_0032c4 \
@@ -16424,7 +16424,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_6_9_window
     field_ro_record_expression_at_08eeb8_part_at_08eeb8))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_7_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_7_11_windows.o: src/FieldRo/core/field_ro_record_offsets_4_5_7_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_7_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_5_7_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_7_11_windows,armcc,field_ro_record_expression_at_017ee4_part_at_017ee4 \
     field_ro_record_expression_at_046888_part_at_046888 \
@@ -16432,7 +16432,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_7_11_windo
     field_ro_record_expression_at_06ba80_part_at_06ba80))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_7_8_windows.o: src/FieldRo/core/field_ro_record_offsets_4_5_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_5_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_7_8_windows,armcc,field_ro_record_expression_at_00f388_part_at_00f388 \
     field_ro_record_expression_at_0184e4_part_at_0184e4 \
@@ -16440,19 +16440,19 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_7_8_window
     field_ro_record_expression_at_051d94_part_at_051d94))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_7_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_7_9_windows.o: src/FieldRo/core/field_ro_record_offsets_4_5_7_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_7_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_5_7_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_7_9_windows,armcc,field_ro_record_expression_at_051a20_part_at_051a20))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_8_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_8_10_windows.o: src/FieldRo/core/field_ro_record_offsets_4_5_8_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_8_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_5_8_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_8_10_windows,armcc,field_ro_record_expression_at_005494_part_at_005494 \
     field_ro_record_expression_at_05155c_part_at_05155c \
     field_ro_record_expression_at_05c2e8_part_at_05c2e8))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_8_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_8_9_windows.o: src/FieldRo/core/field_ro_record_offsets_4_5_8_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_5_8_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_5_8_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_8_9_windows,armcc,field_ro_record_expression_at_050be4_part_at_050be4 \
     field_ro_record_expression_at_05ee10_part_at_05ee10 \
@@ -16461,13 +16461,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_5_8_9_window
     field_ro_record_expression_at_086294_part_at_086294))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_6_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_6_11_windows.o: src/FieldRo/core/field_ro_record_offsets_4_6_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_6_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_6_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_6_11_windows,armcc,field_ro_record_expression_at_06f418_part_at_06f418 \
     field_ro_record_expression_at_073720_part_at_073720))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_6_7_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_6_7_10_windows.o: src/FieldRo/core/field_ro_record_offsets_4_6_7_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_6_7_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_6_7_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_6_7_10_windows,armcc,field_ro_record_expression_at_0045cc_part_at_0045cc \
     field_ro_record_expression_at_009598_part_at_009598 \
@@ -16490,7 +16490,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_6_7_10_windo
     field_ro_record_expression_at_076be0_part_at_076be0))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_6_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_6_7_8_windows.o: src/FieldRo/core/field_ro_record_offsets_4_6_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_6_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_6_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_6_7_8_windows,armcc,field_ro_record_expression_at_002fa0_part_at_002fa0 \
     field_ro_record_expression_at_002fa8_part_at_002fa8 \
@@ -16969,7 +16969,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_6_7_8_window
     field_ro_record_expression_at_08ea74_part_at_08ea74))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_7_8_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_7_8_9_windows.o: src/FieldRo/core/field_ro_record_offsets_4_7_8_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_7_8_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_7_8_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_7_8_9_windows,armcc,field_ro_record_expression_at_01ce60_part_at_01ce60 \
     field_ro_record_expression_at_0268c4_part_at_0268c4 \
@@ -16977,7 +16977,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_7_8_9_window
     field_ro_record_expression_at_06bb60_part_at_06bb60))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_4_9_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_4_9_10_11_windows.o: src/FieldRo/core/field_ro_record_offsets_4_9_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_4_9_10_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_4_9_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_9_10_11_windows,armcc,field_ro_record_expression_at_01071c_part_at_01071c \
     field_ro_record_expression_at_011130_part_at_011130 \
@@ -16989,7 +16989,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_4_9_10_11_wind
     field_ro_record_expression_at_072aec_part_at_072aec))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_7_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_7_11_windows.o: src/FieldRo/core/field_ro_record_offsets_5_6_7_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_7_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_5_6_7_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_5_6_7_11_windows,armcc,field_ro_record_expression_at_017e44_part_at_017e44 \
     field_ro_record_expression_at_018d98_part_at_018d98 \
@@ -17012,7 +17012,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_5_6_7_11_windo
     field_ro_record_expression_at_08bfec_part_at_08bfec))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_7_8_windows.o: src/FieldRo/core/field_ro_record_offsets_5_6_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_5_6_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_5_6_7_8_windows,armcc,field_ro_record_expression_at_011b60_part_at_011b60 \
     field_ro_record_expression_at_017e14_part_at_017e14 \
@@ -17031,7 +17031,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_5_6_7_8_window
     field_ro_record_expression_at_06f104_part_at_06f104))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_7_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_7_9_windows.o: src/FieldRo/core/field_ro_record_offsets_5_6_7_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_7_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_5_6_7_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_5_6_7_9_windows,armcc,field_ro_record_expression_at_013488_part_at_013488 \
     field_ro_record_expression_at_01ce98_part_at_01ce98 \
@@ -17044,7 +17044,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_5_6_7_9_window
     field_ro_record_expression_at_08cf14_part_at_08cf14))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_9_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_9_11_windows.o: src/FieldRo/core/field_ro_record_offsets_5_6_9_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_5_6_9_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_5_6_9_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_5_6_9_11_windows,armcc,field_ro_record_expression_at_004868_part_at_004868 \
     field_ro_record_expression_at_018210_part_at_018210 \
@@ -17053,7 +17053,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_5_6_9_11_windo
     field_ro_record_expression_at_086b90_part_at_086b90))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_5_9_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_5_9_10_11_windows.o: src/FieldRo/core/field_ro_record_offsets_5_9_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_5_9_10_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_5_9_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_5_9_10_11_windows,armcc,field_ro_record_expression_at_01d534_part_at_01d534 \
     field_ro_record_expression_at_0234ec_part_at_0234ec \
@@ -17065,14 +17065,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_5_9_10_11_wind
     field_ro_record_expression_at_0727e8_part_at_0727e8))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_6_7_8_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_6_7_8_9_windows.o: src/FieldRo/core/field_ro_record_offsets_6_7_8_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_6_7_8_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_6_7_8_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_6_7_8_9_windows,armcc,field_ro_record_expression_at_01a600_part_at_01a600 \
     field_ro_record_expression_at_0230b8_part_at_0230b8 \
     field_ro_record_expression_at_062e5c_part_at_062e5c))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_6_7_9_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_6_7_9_10_windows.o: src/FieldRo/core/field_ro_record_offsets_6_7_9_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_6_7_9_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_6_7_9_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_6_7_9_10_windows,armcc,field_ro_record_expression_at_00eb1c_part_at_00eb1c \
     field_ro_record_expression_at_011150_part_at_011150 \
@@ -17088,7 +17088,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_6_7_9_10_windo
     field_ro_record_expression_at_06ed94_part_at_06ed94))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_6_8_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_6_8_10_11_windows.o: src/FieldRo/core/field_ro_record_offsets_6_8_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_6_8_10_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_6_8_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_6_8_10_11_windows,armcc,field_ro_record_expression_at_005384_part_at_005384 \
     field_ro_record_expression_at_00b978_part_at_00b978 \
@@ -17142,7 +17142,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_6_8_10_11_wind
     field_ro_record_expression_at_08c000_part_at_08c000))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_6_8_9_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_6_8_9_10_windows.o: src/FieldRo/core/field_ro_record_offsets_6_8_9_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_6_8_9_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_6_8_9_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_6_8_9_10_windows,armcc,field_ro_record_expression_at_00fd3c_part_at_00fd3c \
     field_ro_record_expression_at_018218_part_at_018218 \
@@ -17158,12 +17158,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_6_8_9_10_windo
     field_ro_record_expression_at_072804_part_at_072804))
 
 $(BUILD_DIR)/cpp/field_ro_record_offsets_8_9_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_offsets_8_9_11_windows.o: src/FieldRo/core/field_ro_record_offsets_8_9_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_offsets_8_9_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_offsets_8_9_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_offsets_8_9_11_windows,armcc,field_ro_record_expression_at_06ed08_part_at_06ed08))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_10_windows.o: src/FieldRo/core/field_ro_spaced_guard_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_10_windows,armcc,field_ro_spaced_guard_at_00ea50_return_to_00ea14_part_at_00ea50 \
     field_ro_spaced_guard_at_00ea50_return_to_00ea14_part_at_00ea60 \
@@ -17185,7 +17185,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_10_windows,armcc
     field_ro_spaced_guard_at_06f2bc_return_to_06f670_part_at_06f2c4))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_11_windows.o: src/FieldRo/core/field_ro_spaced_guard_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_11_windows,armcc,field_ro_spaced_guard_at_04d748_return_to_04d758_part_at_04d748 \
     field_ro_spaced_guard_at_04dddc_return_to_04de00_part_at_04dddc \
@@ -17197,7 +17197,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_11_windows,armcc
     field_ro_spaced_guard_at_065168_return_to_065554_part_at_065168))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_4_windows.o: src/FieldRo/core/field_ro_spaced_guard_4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_4_windows,armcc,field_ro_spaced_guard_at_00b99c_return_to_00b9c4_part_at_00b99c \
     field_ro_spaced_guard_at_00b99c_return_to_00b9c4_part_at_00b9a8 \
@@ -17277,19 +17277,19 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_4_windows,armcc,
     field_ro_spaced_guard_at_08da00_return_to_08d9e4_part_at_08da0c))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_4_6_windows.o: src/FieldRo/core/field_ro_spaced_guard_4_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_4_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_4_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_4_6_windows,armcc,field_ro_spaced_guard_at_0764cc_return_to_076604_part_at_0764cc \
     field_ro_spaced_guard_at_0764cc_return_to_076604_part_at_0764d4))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_4_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_4_7_windows.o: src/FieldRo/core/field_ro_spaced_guard_4_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_4_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_4_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_4_7_windows,armcc,field_ro_spaced_guard_at_055b30_return_to_055ae4_part_at_055b30 \
     field_ro_spaced_guard_at_055b30_return_to_055ae4_part_at_055b38))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_4_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_4_8_windows.o: src/FieldRo/core/field_ro_spaced_guard_4_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_4_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_4_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_4_8_windows,armcc,field_ro_spaced_guard_at_02809c_return_to_0281a0_part_at_02809c \
     field_ro_spaced_guard_at_02809c_return_to_0281a0_part_at_0280a8 \
@@ -17297,13 +17297,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_4_8_windows,armc
     field_ro_spaced_guard_at_07217c_return_to_07212c_part_at_072184))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_4_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_4_9_windows.o: src/FieldRo/core/field_ro_spaced_guard_4_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_4_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_4_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_4_9_windows,armcc,field_ro_spaced_guard_at_07e6a8_return_to_07e5f4_part_at_07e6a8 \
     field_ro_spaced_guard_at_07e6a8_return_to_07e5f4_part_at_07e6b0))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_5_windows.o: src/FieldRo/core/field_ro_spaced_guard_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_5_windows,armcc,field_ro_spaced_guard_at_006d6c_return_to_006d8c_part_at_006d6c \
     field_ro_spaced_guard_at_006d6c_return_to_006d8c_part_at_006d74 \
@@ -17423,12 +17423,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_5_windows,armcc,
     field_ro_spaced_guard_at_08e680_return_to_08e6d4_part_at_08e688))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_5_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_5_11_windows.o: src/FieldRo/core/field_ro_spaced_guard_5_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_5_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_5_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_5_11_windows,armcc,field_ro_spaced_guard_at_05cff8_return_to_05d020_part_at_05cff8))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_5_7_windows.o: src/FieldRo/core/field_ro_spaced_guard_5_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_5_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_5_7_windows,armcc,field_ro_spaced_guard_at_052c64_return_to_052bf4_part_at_052c64 \
     field_ro_spaced_guard_at_052c64_return_to_052bf4_part_at_052c6c \
@@ -17436,18 +17436,18 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_5_7_windows,armc
     field_ro_spaced_guard_at_086b74_return_to_086a64_part_at_086b7c))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_5_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_5_8_windows.o: src/FieldRo/core/field_ro_spaced_guard_5_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_5_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_5_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_5_8_windows,armcc,field_ro_spaced_guard_at_05249c_return_to_052408_part_at_05249c \
     field_ro_spaced_guard_at_05249c_return_to_052408_part_at_0524a4))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_5_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_5_9_windows.o: src/FieldRo/core/field_ro_spaced_guard_5_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_5_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_5_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_5_9_windows,armcc,field_ro_spaced_guard_at_007b0c_return_to_007b1c_part_at_007b0c))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_6_windows.o: src/FieldRo/core/field_ro_spaced_guard_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_6_windows,armcc,field_ro_spaced_guard_at_00aaec_return_to_00ab98_part_at_00aaec \
     field_ro_spaced_guard_at_00aaec_return_to_00ab98_part_at_00aaf4 \
@@ -17553,18 +17553,18 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_6_windows,armcc,
     field_ro_spaced_guard_at_08d840_return_to_08d890_part_at_08d848))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_6_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_6_10_windows.o: src/FieldRo/core/field_ro_spaced_guard_6_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_6_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_6_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_6_10_windows,armcc,field_ro_spaced_guard_at_05219c_return_to_051f60_part_at_05219c))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_6_7_windows.o: src/FieldRo/core/field_ro_spaced_guard_6_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_6_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_6_7_windows,armcc,field_ro_spaced_guard_at_08694c_return_to_086840_part_at_08694c \
     field_ro_spaced_guard_at_08694c_return_to_086840_part_at_086954))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_6_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_6_9_windows.o: src/FieldRo/core/field_ro_spaced_guard_6_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_6_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_6_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_6_9_windows,armcc,field_ro_spaced_guard_at_007dec_return_to_007dfc_part_at_007dec \
     field_ro_spaced_guard_at_051f08_return_to_051e94_part_at_051f08 \
@@ -17572,7 +17572,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_6_9_windows,armc
     field_ro_spaced_guard_at_05307c_return_to_052f6c_part_at_05307c))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_7_windows.o: src/FieldRo/core/field_ro_spaced_guard_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_7_windows,armcc,field_ro_spaced_guard_at_00fd34_return_to_00fd74_part_at_00fd34 \
     field_ro_spaced_guard_at_00fd34_return_to_00fd74_part_at_00fd5c \
@@ -17620,18 +17620,18 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_7_windows,armcc,
     field_ro_spaced_guard_at_082890_return_to_0828b8_part_at_08289c))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_7_8_windows.o: src/FieldRo/core/field_ro_spaced_guard_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_7_8_windows,armcc,field_ro_spaced_guard_at_086ebc_return_to_086efc_part_at_086ebc))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_7_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_7_9_windows.o: src/FieldRo/core/field_ro_spaced_guard_7_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_7_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_7_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_7_9_windows,armcc,field_ro_spaced_guard_at_02794c_return_to_02786c_part_at_02794c \
     field_ro_spaced_guard_at_02794c_return_to_02786c_part_at_027958))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_8_windows.o: src/FieldRo/core/field_ro_spaced_guard_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_8_windows,armcc,field_ro_spaced_guard_at_00b720_return_to_00b748_part_at_00b720 \
     field_ro_spaced_guard_at_00b720_return_to_00b748_part_at_00b728 \
@@ -17659,12 +17659,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_8_windows,armcc,
     field_ro_spaced_guard_at_086158_return_to_086204_part_at_086170))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_8_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_8_10_windows.o: src/FieldRo/core/field_ro_spaced_guard_8_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_8_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_8_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_8_10_windows,armcc,field_ro_spaced_guard_at_072b48_return_to_072800_part_at_072b48))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_9_windows.o: src/FieldRo/core/field_ro_spaced_guard_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_9_windows,armcc,field_ro_spaced_guard_at_00e954_return_to_00e918_part_at_00e954 \
     field_ro_spaced_guard_at_00e954_return_to_00e918_part_at_00e964 \
@@ -17687,7 +17687,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_9_windows,armcc,
     field_ro_spaced_guard_at_08c08c_return_to_08c0c4_part_at_08c08c))
 
 $(BUILD_DIR)/cpp/field_ro_spaced_guard_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_spaced_guard_arguments_windows.o: src/FieldRo/core/field_ro_spaced_guard_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_spaced_guard_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_spaced_guard_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_arguments_windows,armcc,field_ro_spaced_guard_at_002728_return_to_002750_part_at_002728 \
     field_ro_spaced_guard_at_002728_return_to_002750_part_at_002730 \
@@ -19167,7 +19167,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_spaced_guard_arguments_window
     field_ro_spaced_guard_at_0bca94_return_to_0bcae8_part_at_0bcaa0))
 
 $(BUILD_DIR)/cpp/field_ro_transform_record_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_transform_record_windows.o: src/FieldRo/core/field_ro_transform_record.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_transform_record_windows.o: src/field_and_navigation/FieldRo/core/field_ro_transform_record.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_transform_record_windows,armcc,field_ro_set_transform_record_part_at_0069d8))
 
@@ -19175,7 +19175,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_10_windows,a
     field_ro_read_component_group_at_070f54_part_at_070f54))
 
 $(BUILD_DIR)/cpp/field_ro_component_groups_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_groups_4_windows.o: src/FieldRo/core/field_ro_component_groups_4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_groups_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_groups_4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_4_windows,armcc,field_ro_write_component_group_at_0039e4_part_at_0039e4 \
     field_ro_read_component_group_at_003a54_part_at_003a54 \
@@ -19195,7 +19195,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_4_windows,ar
     field_ro_write_component_group_at_086880_part_at_086880))
 
 $(BUILD_DIR)/cpp/field_ro_component_groups_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_groups_5_windows.o: src/FieldRo/core/field_ro_component_groups_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_groups_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_groups_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_5_windows,armcc,field_ro_write_component_group_at_003c14_part_at_003c14 \
     field_ro_read_component_group_at_004340_part_at_004340 \
@@ -19211,7 +19211,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_5_windows,ar
     field_ro_read_component_group_at_069ad4_part_at_069ad4))
 
 $(BUILD_DIR)/cpp/field_ro_component_groups_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_groups_6_windows.o: src/FieldRo/core/field_ro_component_groups_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_groups_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_groups_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_6_windows,armcc,field_ro_write_component_group_at_00316c_part_at_00316c \
     field_ro_read_component_group_at_02a298_part_at_02a298 \
@@ -19224,7 +19224,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_6_windows,ar
     field_ro_write_component_group_at_0802c8_part_at_0802c8))
 
 $(BUILD_DIR)/cpp/field_ro_component_groups_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_groups_7_windows.o: src/FieldRo/core/field_ro_component_groups_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_groups_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_groups_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_7_windows,armcc,field_ro_read_component_group_at_00436c_part_at_00436c \
     field_ro_write_component_group_at_05a6e8_part_at_05a6e8 \
@@ -19233,7 +19233,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_7_windows,ar
     field_ro_write_component_group_at_087500_part_at_087500))
 
 $(BUILD_DIR)/cpp/field_ro_component_groups_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_groups_8_windows.o: src/FieldRo/core/field_ro_component_groups_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_groups_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_groups_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_8_windows,armcc,field_ro_read_component_group_at_03f9b4_part_at_03f9b4 \
     field_ro_write_component_group_at_04f1e8_part_at_04f1e8 \
@@ -19242,12 +19242,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_8_windows,ar
     field_ro_read_component_group_at_06ef5c_part_at_06ef5c))
 
 $(BUILD_DIR)/cpp/field_ro_component_groups_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_groups_9_windows.o: src/FieldRo/core/field_ro_component_groups_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_groups_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_groups_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_9_windows,armcc,field_ro_read_component_group_at_02be88_part_at_02be88))
 
 $(BUILD_DIR)/cpp/field_ro_component_groups_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_component_groups_arguments_windows.o: src/FieldRo/core/field_ro_component_groups_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_component_groups_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_component_groups_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_arguments_windows,armcc,field_ro_read_component_group_at_002598_part_at_002598 \
     field_ro_write_component_group_at_0027a8_part_at_0027a8 \
@@ -19392,7 +19392,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_component_groups_arguments_wi
     field_ro_write_component_group_at_08af1c_part_at_08af1c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_10_windows.o: src/FieldRo/core/field_ro_scalar_inputs_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_10_windows,armcc,field_ro_call_input_at_00349c_part_at_00349c \
     field_ro_preserved_value_at_005d0c_part_at_005d0c \
@@ -19409,14 +19409,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_10_windows,armc
     field_ro_preserved_value_at_08cf18_part_at_08cf18))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_10_11_windows.o: src/FieldRo/core/field_ro_scalar_inputs_10_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_10_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_10_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_10_11_windows,armcc,field_ro_preserved_value_at_018a54_part_at_018a54 \
     field_ro_preserved_value_at_062ca8_part_at_062ca8 \
     field_ro_local_values_at_065150_part_at_065150))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_11_windows.o: src/FieldRo/core/field_ro_scalar_inputs_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_11_windows,armcc,field_ro_preserved_value_at_00347c_part_at_00347c \
     field_ro_preserved_value_at_00c214_part_at_00c214 \
@@ -19431,7 +19431,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_11_windows,armc
     field_ro_preserved_value_at_06ecf8_part_at_06ecf8))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_windows.o: src/FieldRo/core/field_ro_scalar_inputs_4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_windows,armcc,field_ro_preserved_value_at_003308_part_at_003308 \
     field_ro_preserved_value_at_005914_part_at_005914 \
@@ -19471,18 +19471,18 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_windows,armcc
     field_ro_store_input_at_086bcc_part_at_086bcc))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_10_windows.o: src/FieldRo/core/field_ro_scalar_inputs_4_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_4_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_10_windows,armcc,field_ro_preserved_value_at_0226f8_part_at_0226f8))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_11_windows.o: src/FieldRo/core/field_ro_scalar_inputs_4_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_4_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_11_windows,armcc,field_ro_preserved_value_at_02fb34_part_at_02fb34 \
     field_ro_preserved_value_at_07b298_part_at_07b298))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_5_windows.o: src/FieldRo/core/field_ro_scalar_inputs_4_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_4_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_5_windows,armcc,field_ro_preserved_value_at_01c49c_part_at_01c49c \
     field_ro_expression_input_at_01c850_part_at_01c850 \
@@ -19492,14 +19492,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_5_windows,arm
     field_ro_preserved_value_at_08b604_part_at_08b604))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_5_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_5_8_windows.o: src/FieldRo/core/field_ro_scalar_inputs_4_5_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_5_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_4_5_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_5_8_windows,armcc,field_ro_local_values_at_0521e0_part_at_0521e0 \
     field_ro_preserved_value_at_062ad4_part_at_062ad4 \
     field_ro_preserved_value_at_086fb8_part_at_086fb8))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_6_windows.o: src/FieldRo/core/field_ro_scalar_inputs_4_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_4_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_6_windows,armcc,field_ro_preserved_value_at_015868_part_at_015868 \
     field_ro_preserved_value_at_01b8ec_part_at_01b8ec \
@@ -19508,14 +19508,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_6_windows,arm
     field_ro_preserved_value_at_05d0cc_part_at_05d0cc))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_6_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_6_7_8_windows.o: src/FieldRo/core/field_ro_scalar_inputs_4_6_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_6_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_4_6_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_6_7_8_windows,armcc,field_ro_preserved_value_at_0204dc_part_at_0204dc \
     field_ro_local_values_at_026f1c_part_at_026f1c \
     field_ro_preserved_value_at_04d6bc_part_at_04d6bc))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_7_windows.o: src/FieldRo/core/field_ro_scalar_inputs_4_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_4_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_7_windows,armcc,field_ro_test_input_at_0045f8_part_at_0045f8 \
     field_ro_local_values_at_006dd8_part_at_006dd8 \
@@ -19523,17 +19523,17 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_7_windows,arm
     field_ro_preserved_value_at_06b830_part_at_06b830))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_8_windows.o: src/FieldRo/core/field_ro_scalar_inputs_4_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_4_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_8_windows,armcc,field_ro_preserved_value_at_02752c_part_at_02752c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_9_windows.o: src/FieldRo/core/field_ro_scalar_inputs_4_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_4_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_4_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_4_9_windows,armcc,field_ro_preserved_value_at_052710_part_at_052710))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_windows.o: src/FieldRo/core/field_ro_scalar_inputs_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_windows,armcc,field_ro_call_input_at_0049a8_part_at_0049a8 \
     field_ro_preserved_value_at_006570_part_at_006570 \
@@ -19567,25 +19567,25 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_windows,armcc
     field_ro_preserved_value_at_07dda0_part_at_07dda0))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_10_windows.o: src/FieldRo/core/field_ro_scalar_inputs_5_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_5_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_10_windows,armcc,field_ro_test_input_at_05ce80_part_at_05ce80))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_11_windows.o: src/FieldRo/core/field_ro_scalar_inputs_5_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_5_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_11_windows,armcc,field_ro_preserved_value_at_018d9c_part_at_018d9c \
     field_ro_local_values_at_01d278_part_at_01d278))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_6_windows.o: src/FieldRo/core/field_ro_scalar_inputs_5_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_5_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_6_windows,armcc,field_ro_preserved_value_at_02eb74_part_at_02eb74 \
     field_ro_preserved_value_at_038a5c_part_at_038a5c \
     field_ro_lookup_input_at_07b8b0_part_at_07b8b0))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_6_7_windows.o: src/FieldRo/core/field_ro_scalar_inputs_5_6_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_5_6_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_6_7_windows,armcc,field_ro_preserved_value_at_005de4_part_at_005de4 \
     field_ro_local_values_at_025a94_part_at_025a94 \
@@ -19595,26 +19595,26 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_6_7_windows,a
     field_ro_local_values_at_061424_part_at_061424))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_6_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_6_7_8_windows.o: src/FieldRo/core/field_ro_scalar_inputs_5_6_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_6_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_5_6_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_6_7_8_windows,armcc,field_ro_preserved_value_at_005ff4_part_at_005ff4 \
     field_ro_preserved_value_at_059488_part_at_059488 \
     field_ro_preserved_value_at_0837d4_part_at_0837d4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_7_windows.o: src/FieldRo/core/field_ro_scalar_inputs_5_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_5_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_7_windows,armcc,field_ro_preserved_value_at_056358_part_at_056358 \
     field_ro_preserved_value_at_0717ac_part_at_0717ac))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_7_8_windows.o: src/FieldRo/core/field_ro_scalar_inputs_5_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_5_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_7_8_windows,armcc,field_ro_preserved_value_at_0395bc_part_at_0395bc \
     field_ro_local_values_at_08b6f4_part_at_08b6f4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_8_windows.o: src/FieldRo/core/field_ro_scalar_inputs_5_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_5_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_8_windows,armcc,field_ro_preserved_value_at_002a0c_part_at_002a0c \
     field_ro_local_values_at_0296d0_part_at_0296d0 \
@@ -19622,12 +19622,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_8_windows,arm
     field_ro_lookup_input_at_068094_part_at_068094))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_9_windows.o: src/FieldRo/core/field_ro_scalar_inputs_5_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_5_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_5_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_5_9_windows,armcc,field_ro_preserved_value_at_062ee4_part_at_062ee4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_windows.o: src/FieldRo/core/field_ro_scalar_inputs_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_6_windows,armcc,field_ro_test_input_at_002f54_part_at_002f54 \
     field_ro_preserved_value_at_00577c_part_at_00577c \
@@ -19661,44 +19661,44 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_6_windows,armcc
     field_ro_preserved_value_at_08c928_part_at_08c928))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_11_windows.o: src/FieldRo/core/field_ro_scalar_inputs_6_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_6_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_6_11_windows,armcc,field_ro_preserved_value_at_02780c_part_at_02780c \
     field_ro_local_values_at_0653a4_part_at_0653a4 \
     field_ro_preserved_value_at_0711cc_part_at_0711cc))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_7_windows.o: src/FieldRo/core/field_ro_scalar_inputs_6_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_6_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_6_7_windows,armcc,field_ro_preserved_value_at_01c9f0_part_at_01c9f0 \
     field_ro_preserved_value_at_05469c_part_at_05469c \
     field_ro_preserved_value_at_08ce8c_part_at_08ce8c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_7_8_windows.o: src/FieldRo/core/field_ro_scalar_inputs_6_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_6_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_6_7_8_windows,armcc,field_ro_store_input_at_02ed00_part_at_02ed00 \
     field_ro_preserved_value_at_064bc4_part_at_064bc4 \
     field_ro_local_values_at_072690_part_at_072690))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_8_windows.o: src/FieldRo/core/field_ro_scalar_inputs_6_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_6_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_6_8_windows,armcc,field_ro_preserved_value_at_089d14_part_at_089d14))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_8_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_8_9_windows.o: src/FieldRo/core/field_ro_scalar_inputs_6_8_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_8_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_6_8_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_6_8_9_windows,armcc,field_ro_preserved_value_at_03f000_part_at_03f000))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_9_windows.o: src/FieldRo/core/field_ro_scalar_inputs_6_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_6_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_6_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_6_9_windows,armcc,field_ro_preserved_value_at_023ac4_part_at_023ac4 \
     field_ro_preserved_value_at_023b28_part_at_023b28))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_windows.o: src/FieldRo/core/field_ro_scalar_inputs_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_7_windows,armcc,field_ro_preserved_value_at_0035d0_part_at_0035d0 \
     field_ro_call_input_at_0053d8_part_at_0053d8 \
@@ -19727,7 +19727,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_7_windows,armcc
     field_ro_store_input_at_08be64_part_at_08be64))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_10_windows.o: src/FieldRo/core/field_ro_scalar_inputs_7_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_7_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_7_10_windows,armcc,field_ro_preserved_value_at_0564f4_part_at_0564f4 \
     field_ro_preserved_value_at_062f48_part_at_062f48 \
@@ -19735,29 +19735,29 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_7_10_windows,ar
     field_ro_preserved_value_at_0767cc_part_at_0767cc))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_11_windows.o: src/FieldRo/core/field_ro_scalar_inputs_7_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_7_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_7_11_windows,armcc,field_ro_preserved_value_at_05b3ec_part_at_05b3ec))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_8_windows.o: src/FieldRo/core/field_ro_scalar_inputs_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_7_8_windows,armcc,field_ro_preserved_value_at_01f1a4_part_at_01f1a4 \
     field_ro_preserved_value_at_0865b0_part_at_0865b0 \
     field_ro_preserved_value_at_0879c8_part_at_0879c8))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_9_windows.o: src/FieldRo/core/field_ro_scalar_inputs_7_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_7_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_7_9_windows,armcc,field_ro_local_values_at_0184a4_part_at_0184a4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_9_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_9_10_windows.o: src/FieldRo/core/field_ro_scalar_inputs_7_9_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_7_9_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_7_9_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_7_9_10_windows,armcc,field_ro_local_values_at_010e34_part_at_010e34))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_8_windows.o: src/FieldRo/core/field_ro_scalar_inputs_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_8_windows,armcc,field_ro_preserved_value_at_007040_part_at_007040 \
     field_ro_call_input_at_00b3b8_part_at_00b3b8 \
@@ -19785,19 +19785,19 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_8_windows,armcc
     field_ro_expression_input_at_086288_part_at_086288))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_8_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_8_9_windows.o: src/FieldRo/core/field_ro_scalar_inputs_8_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_8_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_8_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_8_9_windows,armcc,field_ro_preserved_value_at_023b78_part_at_023b78))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_8_9_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_8_9_10_windows.o: src/FieldRo/core/field_ro_scalar_inputs_8_9_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_8_9_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_8_9_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_8_9_10_windows,armcc,field_ro_local_values_at_01d264_part_at_01d264 \
     field_ro_preserved_value_at_06469c_part_at_06469c \
     field_ro_preserved_value_at_086b68_part_at_086b68))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_9_windows.o: src/FieldRo/core/field_ro_scalar_inputs_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_9_windows,armcc,field_ro_call_input_at_004278_part_at_004278 \
     field_ro_store_input_at_005cb0_part_at_005cb0 \
@@ -19819,7 +19819,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_9_windows,armcc
     field_ro_expression_input_at_086154_part_at_086154))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_inputs_incoming_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_inputs_incoming_windows.o: src/FieldRo/core/field_ro_scalar_inputs_incoming.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_inputs_incoming_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_inputs_incoming.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_inputs_incoming_windows,armcc,field_ro_expression_input_at_003cd0_part_at_003cd0 \
     field_ro_expression_input_at_0051f8_part_at_0051f8 \
@@ -20645,7 +20645,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_import_calls_00019c_windows,a
     field_ro_invoke_import_0004c4_part_at_08e2d8))
 
 $(BUILD_DIR)/cpp/field_ro_import_calls_000b04_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_import_calls_000b04_windows.o: src/FieldRo/core/field_ro_import_calls_000b04.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_import_calls_000b04_windows.o: src/field_and_navigation/FieldRo/core/field_ro_import_calls_000b04.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_import_calls_000b04_windows,armcc,field_ro_invoke_import_000b04_part_at_010668 \
     field_ro_invoke_import_000b0c_part_at_01067c \
@@ -21089,7 +21089,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_import_calls_000b04_windows,a
     field_ro_invoke_import_0015b4_part_at_087ce8))
 
 $(BUILD_DIR)/cpp/field_ro_import_calls_0016f4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_import_calls_0016f4_windows.o: src/FieldRo/core/field_ro_import_calls_0016f4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_import_calls_0016f4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_import_calls_0016f4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_import_calls_0016f4_windows,armcc,field_ro_invoke_import_0016f4_part_at_02f220 \
     field_ro_invoke_import_001704_part_at_02f38c \
@@ -21523,7 +21523,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_import_calls_0016f4_windows,a
     field_ro_invoke_import_0018fc_part_at_0bca90))
 
 $(BUILD_DIR)/cpp/field_ro_import_calls_001e64_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_import_calls_001e64_windows.o: src/FieldRo/core/field_ro_import_calls_001e64.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_import_calls_001e64_windows.o: src/field_and_navigation/FieldRo/core/field_ro_import_calls_001e64.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_import_calls_001e64_windows,armcc,field_ro_invoke_import_001e64_part_at_06da68 \
     field_ro_invoke_import_001e6c_part_at_06da80 \
@@ -21699,7 +21699,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_import_calls_001e64_windows,a
     field_ro_invoke_import_002334_part_at_0bcac8))
 
 $(BUILD_DIR)/cpp/field_ro_internal_calls_002eac_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_internal_calls_002eac_windows.o: src/FieldRo/core/field_ro_internal_calls_002eac.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_internal_calls_002eac_windows.o: src/field_and_navigation/FieldRo/core/field_ro_internal_calls_002eac.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_calls_002eac_windows,armcc,field_ro_invoke_local_007f6c_part_at_006bd8 \
     field_ro_invoke_local_006acc_part_at_006cbc \
@@ -21847,7 +21847,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_calls_002eac_windows
     field_ro_invoke_local_01d028_part_at_08e55c))
 
 $(BUILD_DIR)/cpp/field_ro_internal_calls_03e3b8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_internal_calls_03e3b8_windows.o: src/FieldRo/core/field_ro_internal_calls_03e3b8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_internal_calls_03e3b8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_internal_calls_03e3b8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_calls_03e3b8_windows,armcc,field_ro_invoke_local_054ba8_part_at_014e08 \
     field_ro_invoke_local_04bdb4_part_at_02b958 \
@@ -22224,7 +22224,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_calls_03e3b8_windows
     field_ro_invoke_local_05d27c_part_at_08e830))
 
 $(BUILD_DIR)/cpp/field_ro_internal_calls_05d2a4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_internal_calls_05d2a4_windows.o: src/FieldRo/core/field_ro_internal_calls_05d2a4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_internal_calls_05d2a4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_internal_calls_05d2a4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_calls_05d2a4_windows,armcc,field_ro_invoke_local_070b14_part_at_00314c \
     field_ro_invoke_local_070b14_part_at_003a30 \
@@ -22928,7 +22928,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_calls_05d2a4_windows
     field_ro_invoke_local_070e18_part_at_087a3c))
 
 $(BUILD_DIR)/cpp/field_ro_internal_calls_071ab0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_internal_calls_071ab0_windows.o: src/FieldRo/core/field_ro_internal_calls_071ab0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_internal_calls_071ab0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_internal_calls_071ab0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_internal_calls_071ab0_windows,armcc,field_ro_invoke_local_08437c_part_at_007020 \
     field_ro_invoke_local_0843a4_part_at_00b808 \
@@ -23069,7 +23069,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_0_windows,armcc,f
     field_ro_preserve_return_at_0864c0_part_at_086544))
 
 $(BUILD_DIR)/cpp/field_ro_call_frames_1_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_frames_1_windows.o: src/FieldRo/core/field_ro_call_frames_1.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_frames_1_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_frames_1.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_1_windows,armcc,field_ro_preserve_return_at_003854_part_at_003854 \
     field_ro_preserve_return_at_003854_part_at_003970 \
@@ -23190,7 +23190,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_1_windows,armcc,f
     field_ro_preserve_return_at_054548_part_at_0bc530))
 
 $(BUILD_DIR)/cpp/field_ro_call_frames_2_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_frames_2_windows.o: src/FieldRo/core/field_ro_call_frames_2.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_frames_2_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_frames_2.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_2_windows,armcc,field_ro_preserve_return_at_003a98_part_at_003a98 \
     field_ro_preserve_return_at_003a98_part_at_003aa4 \
@@ -23339,7 +23339,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_2_windows,armcc,f
     field_ro_preserve_return_at_067260_part_at_08d6c0))
 
 $(BUILD_DIR)/cpp/field_ro_call_frames_3_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_frames_3_windows.o: src/FieldRo/core/field_ro_call_frames_3.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_frames_3_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_frames_3.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_3_windows,armcc,field_ro_preserve_return_at_002c58_part_at_002c58 \
     field_ro_preserve_return_at_002c58_part_at_002cc8 \
@@ -23528,7 +23528,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_3_windows,armcc,f
     field_ro_preserve_return_at_087e94_part_at_088100))
 
 $(BUILD_DIR)/cpp/field_ro_call_frames_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_frames_4_windows.o: src/FieldRo/core/field_ro_call_frames_4.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_frames_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_frames_4.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_4_windows,armcc,field_ro_preserve_return_at_002fdc_part_at_002fdc \
     field_ro_preserve_return_at_002fdc_part_at_002fe8 \
@@ -23661,7 +23661,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_4_windows,armcc,f
     field_ro_preserve_return_at_08a220_part_at_08a3e0))
 
 $(BUILD_DIR)/cpp/field_ro_call_frames_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_frames_5_windows.o: src/FieldRo/core/field_ro_call_frames_5.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_frames_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_frames_5.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_5_windows,armcc,field_ro_preserve_return_at_002ac0_part_at_002ac0 \
     field_ro_preserve_return_at_002ac0_part_at_002ad0 \
@@ -23827,7 +23827,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_5_windows,armcc,f
     field_ro_preserve_return_at_08dd64_part_at_08de94))
 
 $(BUILD_DIR)/cpp/field_ro_call_frames_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_frames_6_windows.o: src/FieldRo/core/field_ro_call_frames_6.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_frames_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_frames_6.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_6_windows,armcc,field_ro_preserve_return_at_0026d8_part_at_0026d8 \
     field_ro_preserve_return_at_0026d8_part_at_0026e8 \
@@ -23946,7 +23946,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_6_windows,armcc,f
     field_ro_preserve_return_at_08e490_part_at_08e624))
 
 $(BUILD_DIR)/cpp/field_ro_call_frames_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_frames_7_windows.o: src/FieldRo/core/field_ro_call_frames_7.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_frames_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_frames_7.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_7_windows,armcc,field_ro_preserve_return_at_002eec_part_at_002eec \
     field_ro_preserve_return_at_002eec_part_at_002f00 \
@@ -24060,7 +24060,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_7_windows,armcc,f
     field_ro_preserve_return_at_08e148_part_at_08e3c0))
 
 $(BUILD_DIR)/cpp/field_ro_call_frames_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_frames_8_windows.o: src/FieldRo/core/field_ro_call_frames_8.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_frames_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_frames_8.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_8_windows,armcc,field_ro_preserve_return_at_0032f4_part_at_0032f4 \
     field_ro_preserve_return_at_0032f4_part_at_00330c \
@@ -24239,7 +24239,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_8_windows,armcc,f
     field_ro_preserve_return_at_08cf0c_part_at_08d1cc))
 
 $(BUILD_DIR)/cpp/field_ro_call_frames_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_frames_9_windows.o: src/FieldRo/core/field_ro_call_frames_9.cpp src/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_frames_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_frames_9.cpp src/field_and_navigation/FieldRo/core/field_ro_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_9_windows,armcc,field_ro_preserve_return_at_0029f4_part_at_0029f4 \
     field_ro_preserve_return_at_0029f4_part_at_002ab8 \
@@ -24248,7 +24248,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_frames_9_windows,armcc,f
     field_ro_preserve_return_at_037e94_part_at_038050))
 
 $(BUILD_DIR)/cpp/field_ro_segment_projection_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_segment_projection_windows.o: src/FieldRo/core/field_ro_segment_projection.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_segment_projection_windows.o: src/field_and_navigation/FieldRo/core/field_ro_segment_projection.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_segment_projection_windows,armcc,field_ro_segment_intersects_box_part_at_002614 \
     field_ro_segment_intersects_box_part_at_00262c \
@@ -24264,7 +24264,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_10_windows,a
     field_ro_return_value_at_0762e0_part_at_0762e0))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_11_windows.o: src/FieldRo/core/field_ro_scalar_arguments_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_11_windows,armcc,field_ro_prepare_arguments_at_005454_part_at_005454 \
     field_ro_capture_result_at_011fe0_part_at_011fe0 \
@@ -24273,7 +24273,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_11_windows,a
     field_ro_return_value_at_0890cc_part_at_0890cc))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_windows,armcc,field_ro_save_inputs_at_002c5c_part_at_002c5c \
     field_ro_prepare_arguments_at_002cbc_part_at_002cbc \
@@ -24308,7 +24308,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_windows,ar
     field_ro_return_value_at_08b364_part_at_08b364))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_10_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_10_windows,armcc,field_ro_save_inputs_at_00318c_part_at_00318c \
     field_ro_prepare_values_at_021014_part_at_021014 \
@@ -24317,7 +24317,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_10_windows
     field_ro_prepare_values_at_02ed1c_part_at_02ed1c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_5_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_5_windows,armcc,field_ro_save_inputs_at_002fe0_part_at_002fe0 \
     field_ro_save_inputs_at_006348_part_at_006348 \
@@ -24345,7 +24345,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_5_windows,
     field_ro_capture_result_at_08d39c_part_at_08d39c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_5_6_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_5_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_5_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_5_6_windows,armcc,field_ro_save_inputs_at_0094b4_part_at_0094b4 \
     field_ro_prepare_values_at_019110_part_at_019110 \
@@ -24360,7 +24360,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_5_6_window
     field_ro_prepare_values_at_083c30_part_at_083c30))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_5_7_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_5_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_5_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_5_7_windows,armcc,field_ro_save_inputs_at_01fda0_part_at_01fda0 \
     field_ro_save_inputs_at_062188_part_at_062188 \
@@ -24369,7 +24369,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_5_7_window
     field_ro_save_inputs_at_0860c8_part_at_0860c8))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_6_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_6_windows,armcc,field_ro_prepare_values_at_005318_part_at_005318 \
     field_ro_save_inputs_at_005678_part_at_005678 \
@@ -24397,7 +24397,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_6_windows,
     field_ro_prepare_values_at_08e1bc_part_at_08e1bc))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_6_7_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_6_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_6_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_6_7_windows,armcc,field_ro_save_inputs_at_018150_part_at_018150 \
     field_ro_save_inputs_at_026618_part_at_026618 \
@@ -24412,7 +24412,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_6_7_window
     field_ro_save_inputs_at_0855a4_part_at_0855a4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_6_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_6_8_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_6_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_6_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_6_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_6_8_windows,armcc,field_ro_prepare_arguments_at_01ba94_part_at_01ba94 \
     field_ro_save_inputs_at_01d498_part_at_01d498 \
@@ -24420,7 +24420,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_6_8_window
     field_ro_capture_result_at_07480c_part_at_07480c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_7_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_7_windows,armcc,field_ro_save_inputs_at_00933c_part_at_00933c \
     field_ro_save_inputs_at_009cac_part_at_009cac \
@@ -24437,7 +24437,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_7_windows,
     field_ro_save_inputs_at_08dd68_part_at_08dd68))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_7_8_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_7_8_windows,armcc,field_ro_save_inputs_at_007bcc_part_at_007bcc \
     field_ro_save_inputs_at_05ce50_part_at_05ce50 \
@@ -24445,7 +24445,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_7_8_window
     field_ro_save_inputs_at_08cd3c_part_at_08cd3c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_8_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_8_windows,armcc,field_ro_save_inputs_at_055a70_part_at_055a70 \
     field_ro_capture_result_at_07cdb8_part_at_07cdb8 \
@@ -24453,7 +24453,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_8_windows,
     field_ro_prepare_values_at_080b10_part_at_080b10))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_9_windows.o: src/FieldRo/core/field_ro_scalar_arguments_4_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_4_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_4_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_9_windows,armcc,field_ro_prepare_values_at_026d40_part_at_026d40 \
     field_ro_prepare_values_at_053d34_part_at_053d34 \
@@ -24461,7 +24461,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_4_9_windows,
     field_ro_prepare_values_at_0767e8_part_at_0767e8))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_windows.o: src/FieldRo/core/field_ro_scalar_arguments_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_5_windows,armcc,field_ro_prepare_arguments_at_00270c_part_at_00270c \
     field_ro_capture_result_at_004560_part_at_004560 \
@@ -24496,14 +24496,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_5_windows,ar
     field_ro_prepare_values_at_088c84_part_at_088c84))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_10_windows.o: src/FieldRo/core/field_ro_scalar_arguments_5_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_5_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_5_10_windows,armcc,field_ro_prepare_values_at_0032fc_part_at_0032fc \
     field_ro_save_inputs_at_011fb4_part_at_011fb4 \
     field_ro_capture_result_at_022628_part_at_022628))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_6_windows.o: src/FieldRo/core/field_ro_scalar_arguments_5_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_5_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_5_6_windows,armcc,field_ro_save_inputs_at_0026dc_part_at_0026dc \
     field_ro_prepare_values_at_0031e0_part_at_0031e0 \
@@ -24533,7 +24533,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_5_6_windows,
     field_ro_prepare_arguments_at_07c1b8_part_at_08e0e0))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_7_windows.o: src/FieldRo/core/field_ro_scalar_arguments_5_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_5_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_5_7_windows,armcc,field_ro_prepare_arguments_at_005c8c_part_at_005c8c \
     field_ro_prepare_values_at_00c194_part_at_00c194 \
@@ -24547,7 +24547,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_5_7_windows,
     field_ro_save_inputs_at_08befc_part_at_08befc))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_8_windows.o: src/FieldRo/core/field_ro_scalar_arguments_5_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_5_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_5_8_windows,armcc,field_ro_prepare_values_at_02056c_part_at_02056c \
     field_ro_prepare_values_at_038b54_part_at_038b54 \
@@ -24560,14 +24560,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_5_8_windows,
     field_ro_capture_result_at_07b2f4_part_at_07b2f4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_9_windows.o: src/FieldRo/core/field_ro_scalar_arguments_5_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_5_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_5_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_5_9_windows,armcc,field_ro_prepare_values_at_060c64_part_at_060c64 \
     field_ro_save_inputs_at_0632ec_part_at_0632ec \
     field_ro_prepare_arguments_at_083880_part_at_083880))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_windows.o: src/FieldRo/core/field_ro_scalar_arguments_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_6_windows,armcc,field_ro_prepare_arguments_at_00299c_part_at_00299c \
     field_ro_capture_result_at_002f28_part_at_002f28 \
@@ -24597,7 +24597,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_6_windows,ar
     field_ro_prepare_arguments_at_0886d8_part_at_0886d8))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_7_windows.o: src/FieldRo/core/field_ro_scalar_arguments_6_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_6_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_6_7_windows,armcc,field_ro_prepare_values_at_008a18_part_at_008a18 \
     field_ro_prepare_values_at_01ac4c_part_at_01ac4c \
@@ -24619,7 +24619,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_6_7_windows,
     field_ro_prepare_arguments_at_08e1e4_part_at_08e1e4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_8_windows.o: src/FieldRo/core/field_ro_scalar_arguments_6_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_6_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_6_8_windows,armcc,field_ro_prepare_values_at_016b44_part_at_016b44 \
     field_ro_prepare_values_at_051960_part_at_051960 \
@@ -24628,7 +24628,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_6_8_windows,
     field_ro_save_inputs_at_08cb7c_part_at_08cb7c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_9_windows.o: src/FieldRo/core/field_ro_scalar_arguments_6_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_6_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_6_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_6_9_windows,armcc,field_ro_prepare_values_at_0207b8_part_at_0207b8 \
     field_ro_save_inputs_at_025640_part_at_025640 \
@@ -24639,7 +24639,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_6_9_windows,
     field_ro_prepare_values_at_07e7f8_part_at_07e7f8))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_windows.o: src/FieldRo/core/field_ro_scalar_arguments_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_7_windows,armcc,field_ro_capture_result_at_002714_part_at_002714 \
     field_ro_return_value_at_003174_part_at_003174 \
@@ -24655,13 +24655,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_7_windows,ar
     field_ro_prepare_values_at_08b270_part_at_08b270))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_11_windows.o: src/FieldRo/core/field_ro_scalar_arguments_7_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_7_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_7_11_windows,armcc,field_ro_prepare_values_at_018d74_part_at_018d74 \
     field_ro_prepare_values_at_07151c_part_at_07151c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_8_windows.o: src/FieldRo/core/field_ro_scalar_arguments_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_7_8_windows,armcc,field_ro_prepare_values_at_016e28_part_at_016e28 \
     field_ro_prepare_values_at_01cca8_part_at_01cca8 \
@@ -24670,7 +24670,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_7_8_windows,
     field_ro_capture_result_at_07d674_part_at_07d674))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_9_windows.o: src/FieldRo/core/field_ro_scalar_arguments_7_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_7_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_7_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_7_9_windows,armcc,field_ro_save_inputs_at_0266a4_part_at_0266a4 \
     field_ro_prepare_values_at_05e4b4_part_at_05e4b4 \
@@ -24678,7 +24678,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_7_9_windows,
     field_ro_prepare_values_at_078f64_part_at_078f64))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_8_windows.o: src/FieldRo/core/field_ro_scalar_arguments_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_8_windows,armcc,field_ro_return_value_at_002ab4_part_at_002ab4 \
     field_ro_capture_result_at_005c9c_part_at_005c9c \
@@ -24694,14 +24694,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_8_windows,ar
     field_ro_capture_result_at_0836d4_part_at_0836d4))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_8_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_8_10_windows.o: src/FieldRo/core/field_ro_scalar_arguments_8_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_8_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_8_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_8_10_windows,armcc,field_ro_prepare_values_at_020290_part_at_020290 \
     field_ro_prepare_values_at_061874_part_at_061874 \
     field_ro_prepare_values_at_07c2f0_part_at_07c2f0))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_8_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_8_9_windows.o: src/FieldRo/core/field_ro_scalar_arguments_8_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_8_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_8_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_8_9_windows,armcc,field_ro_save_inputs_at_0230a8_part_at_0230a8 \
     field_ro_prepare_values_at_02bb5c_part_at_02bb5c \
@@ -24710,7 +24710,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_8_9_windows,
     field_ro_prepare_values_at_089448_part_at_089448))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_9_windows.o: src/FieldRo/core/field_ro_scalar_arguments_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_9_windows,armcc,field_ro_prepare_arguments_at_002fb4_part_at_002fb4 \
     field_ro_capture_result_at_006008_part_at_006008 \
@@ -24723,7 +24723,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_9_windows,ar
     field_ro_return_value_at_07b3b0_part_at_07b3b0))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_9_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_9_10_windows.o: src/FieldRo/core/field_ro_scalar_arguments_9_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_9_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_9_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_9_10_windows,armcc,field_ro_prepare_values_at_005784_part_at_005784 \
     field_ro_prepare_values_at_00c1a0_part_at_00c1a0 \
@@ -24735,7 +24735,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_9_10_windows
     field_ro_prepare_values_at_070e28_part_at_070e28))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_arguments_incoming_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_arguments_incoming_windows.o: src/FieldRo/core/field_ro_scalar_arguments_incoming.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_arguments_incoming_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_arguments_incoming.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_arguments_incoming_windows,armcc,field_ro_save_inputs_at_0024b4_part_at_0024b4 \
     field_ro_return_value_at_0026c0_part_at_0026c0 \
@@ -24923,7 +24923,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_float_local_windows,arm
     field_ro_store_local_components_at_08d7d0_part_at_08d7d0))
 
 $(BUILD_DIR)/cpp/field_ro_saved_float_member_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_float_member_windows.o: src/FieldRo/core/field_ro_saved_float_member.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_float_member_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_float_member.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_float_member_windows,armcc,field_ro_store_member_components_at_0049c4_part_at_0049c8 \
     field_ro_store_member_components_at_0049d8_part_at_0049d8 \
@@ -25012,7 +25012,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_float_member_windows,ar
     field_ro_store_member_components_at_07f598_part_at_07f5a4))
 
 $(BUILD_DIR)/cpp/field_ro_saved_float_owner_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_float_owner_r4_windows.o: src/FieldRo/core/field_ro_saved_float_owner_r4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_float_owner_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_float_owner_r4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_float_owner_r4_windows,armcc,field_ro_store_owner_r4_components_at_008400_part_at_008400 \
     field_ro_store_owner_r4_components_at_0088f0_part_at_0088f0 \
@@ -25059,7 +25059,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_float_owner_r4_windows,
     field_ro_store_owner_r4_components_at_06d36c_part_at_06d36c))
 
 $(BUILD_DIR)/cpp/field_ro_saved_float_owner_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_float_owner_r5_windows.o: src/FieldRo/core/field_ro_saved_float_owner_r5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_float_owner_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_float_owner_r5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_float_owner_r5_windows,armcc,field_ro_store_owner_r5_components_at_044a18_part_at_044a18 \
     field_ro_store_owner_r5_components_at_04d864_part_at_04d864 \
@@ -25067,7 +25067,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_float_owner_r5_windows,
     field_ro_store_owner_r5_components_at_080844_part_at_080844))
 
 $(BUILD_DIR)/cpp/field_ro_saved_float_owner_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_float_owner_r6_windows.o: src/FieldRo/core/field_ro_saved_float_owner_r6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_float_owner_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_float_owner_r6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_float_owner_r6_windows,armcc,field_ro_store_owner_r6_components_at_01b73c_part_at_01b73c \
     field_ro_store_owner_r6_components_at_01b8bc_part_at_01b8bc \
@@ -25077,7 +25077,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_float_owner_r6_windows,
     field_ro_store_owner_r6_components_at_050630_part_at_050630))
 
 $(BUILD_DIR)/cpp/field_ro_saved_float_owner_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_saved_float_owner_r7_windows.o: src/FieldRo/core/field_ro_saved_float_owner_r7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_saved_float_owner_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_saved_float_owner_r7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_saved_float_owner_r7_windows,armcc,field_ro_store_owner_r7_components_at_038000_part_at_038000 \
     field_ro_store_owner_r7_components_at_03f9c0_part_at_03f9c0 \
@@ -26240,14 +26240,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_block_exits_windows,armcc,fie
     field_ro_exit_to_0c9e0c_part_at_0c9e44))
 
 $(BUILD_DIR)/cpp/field_ro_guard_exits_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_guard_exits_10_windows.o: src/FieldRo/core/field_ro_guard_exits_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_guard_exits_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_guard_exits_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_10_windows,armcc,field_ro_guard_at_04ea60_return_to_04eb78_part_at_04ea60 \
     field_ro_guard_at_06f368_return_to_06f3ec_part_at_06f368 \
     field_ro_guard_at_06f3d0_return_to_06f3ec_part_at_06f3d0))
 
 $(BUILD_DIR)/cpp/field_ro_guard_exits_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_guard_exits_4_windows.o: src/FieldRo/core/field_ro_guard_exits_4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_guard_exits_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_guard_exits_4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_4_windows,armcc,field_ro_guard_at_00c5b0_return_to_00c5e4_part_at_00c5b0 \
     field_ro_guard_at_0141d0_return_to_0141e8_part_at_0141d0 \
@@ -26263,7 +26263,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_4_windows,armcc,f
     field_ro_guard_at_08d24c_return_to_08d290_part_at_08d24c))
 
 $(BUILD_DIR)/cpp/field_ro_guard_exits_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_guard_exits_5_windows.o: src/FieldRo/core/field_ro_guard_exits_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_guard_exits_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_guard_exits_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_5_windows,armcc,field_ro_guard_at_0053b0_return_to_0053cc_part_at_0053b0 \
     field_ro_guard_at_0054c8_return_to_0054e4_part_at_0054c8 \
@@ -26301,7 +26301,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_5_windows,armcc,f
     field_ro_guard_at_08e7bc_return_to_08e85c_part_at_08e7bc))
 
 $(BUILD_DIR)/cpp/field_ro_guard_exits_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_guard_exits_6_windows.o: src/FieldRo/core/field_ro_guard_exits_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_guard_exits_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_guard_exits_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_6_windows,armcc,field_ro_guard_at_01513c_return_to_015214_part_at_01513c \
     field_ro_guard_at_018eb8_return_to_018ed4_part_at_018eb8 \
@@ -26335,7 +26335,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_6_windows,armcc,f
     field_ro_guard_at_08d490_return_to_08d4c8_part_at_08d490))
 
 $(BUILD_DIR)/cpp/field_ro_guard_exits_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_guard_exits_7_windows.o: src/FieldRo/core/field_ro_guard_exits_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_guard_exits_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_guard_exits_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_7_windows,armcc,field_ro_guard_at_01c454_return_to_01c498_part_at_01c454 \
     field_ro_guard_at_01c454_return_to_01c498_part_at_01c45c \
@@ -26350,7 +26350,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_7_windows,armcc,f
     field_ro_guard_at_07f080_return_to_07f094_part_at_07f080))
 
 $(BUILD_DIR)/cpp/field_ro_guard_exits_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_guard_exits_8_windows.o: src/FieldRo/core/field_ro_guard_exits_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_guard_exits_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_guard_exits_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_8_windows,armcc,field_ro_guard_at_0520dc_return_to_052110_part_at_0520dc \
     field_ro_guard_at_065420_return_to_065540_part_at_065420 \
@@ -26359,7 +26359,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_8_windows,armcc,f
     field_ro_guard_at_0819c4_return_to_081b00_part_at_0819c4))
 
 $(BUILD_DIR)/cpp/field_ro_guard_exits_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_guard_exits_arguments_windows.o: src/FieldRo/core/field_ro_guard_exits_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_guard_exits_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_guard_exits_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_arguments_windows,armcc,field_ro_guard_at_00275c_return_to_0029c0_part_at_00275c \
     field_ro_guard_at_002a64_return_to_002aa0_part_at_002a64 \
@@ -27080,7 +27080,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_guard_exits_arguments_windows
     field_ro_guard_at_0bcab8_return_to_0bcaa4_part_at_0bcab8))
 
 $(BUILD_DIR)/cpp/field_ro_link_walk_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_link_walk_4_windows.o: src/FieldRo/core/field_ro_link_walk_4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_link_walk_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_link_walk_4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_link_walk_4_windows,armcc,field_ro_find_link_at_002734_part_at_002744 \
     field_ro_find_link_at_002a3c_part_at_002a4c \
@@ -27093,17 +27093,17 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_link_walk_4_windows,armcc,fie
     field_ro_find_link_at_0846b4_part_at_0846c4))
 
 $(BUILD_DIR)/cpp/field_ro_link_walk_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_link_walk_5_windows.o: src/FieldRo/core/field_ro_link_walk_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_link_walk_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_link_walk_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_link_walk_5_windows,armcc,field_ro_find_link_at_073d48_part_at_073d58))
 
 $(BUILD_DIR)/cpp/field_ro_link_walk_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_link_walk_6_windows.o: src/FieldRo/core/field_ro_link_walk_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_link_walk_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_link_walk_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_link_walk_6_windows,armcc,field_ro_find_link_at_073bdc_part_at_073bec))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_4_windows.o: src/FieldRo/core/field_ro_method_lookups_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_4_windows,armcc,field_ro_lookup_method_at_002c90_part_at_002ca4 \
     field_ro_lookup_method_at_007a74_part_at_007a78 \
@@ -27187,7 +27187,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_4_windows,armc
     field_ro_lookup_method_at_08b1c8_part_at_08b1e0))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_4_5_windows.o: src/FieldRo/core/field_ro_method_lookups_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_4_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_4_5_windows,armcc,field_ro_lookup_method_at_0191e0_part_at_0191f8 \
     field_ro_lookup_method_at_02fc30_part_at_02fc40 \
@@ -27215,7 +27215,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_4_5_windows,ar
     field_ro_lookup_method_at_08d530_part_at_08d54c))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_4_6_windows.o: src/FieldRo/core/field_ro_method_lookups_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_4_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_4_6_windows,armcc,field_ro_lookup_method_at_03c4b0_part_at_03c4b4 \
     field_ro_lookup_method_at_03c4b0_part_at_03c4c4 \
@@ -27226,7 +27226,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_4_6_windows,ar
     field_ro_lookup_method_at_08a980_part_at_08a99c))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_4_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_4_7_windows.o: src/FieldRo/core/field_ro_method_lookups_4_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_4_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_4_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_4_7_windows,armcc,field_ro_lookup_method_at_03ed94_part_at_03edac \
     field_ro_lookup_method_at_042ad0_part_at_042ae8 \
@@ -27241,12 +27241,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_4_7_windows,ar
     field_ro_lookup_method_at_08bf6c_part_at_08bf84))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_4_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_4_8_windows.o: src/FieldRo/core/field_ro_method_lookups_4_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_4_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_4_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_4_8_windows,armcc,field_ro_lookup_method_at_0761ec_part_at_0761f8))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_5_windows.o: src/FieldRo/core/field_ro_method_lookups_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_5_windows,armcc,field_ro_lookup_method_at_01ab94_part_at_01ab98 \
     field_ro_lookup_method_at_01ab94_part_at_01aba8 \
@@ -27286,7 +27286,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_5_windows,armc
     field_ro_lookup_method_at_08db54_part_at_08db68))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_5_6_windows.o: src/FieldRo/core/field_ro_method_lookups_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_5_6_windows,armcc,field_ro_lookup_method_at_00f468_part_at_00f46c \
     field_ro_lookup_method_at_00f468_part_at_00f478 \
@@ -27305,7 +27305,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_5_6_windows,ar
     field_ro_lookup_method_at_08b910_part_at_08b92c))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_5_7_windows.o: src/FieldRo/core/field_ro_method_lookups_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_5_7_windows,armcc,field_ro_lookup_method_at_080b84_part_at_080b8c \
     field_ro_lookup_method_at_080b84_part_at_080b98 \
@@ -27315,7 +27315,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_5_7_windows,ar
     field_ro_lookup_method_at_08a0b4_part_at_08a0cc))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_6_windows.o: src/FieldRo/core/field_ro_method_lookups_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_6_windows,armcc,field_ro_lookup_method_at_01af9c_part_at_01afa0 \
     field_ro_lookup_method_at_01af9c_part_at_01afac \
@@ -27330,7 +27330,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_6_windows,armc
     field_ro_lookup_method_at_082378_part_at_08238c))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_6_7_windows.o: src/FieldRo/core/field_ro_method_lookups_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_6_7_windows,armcc,field_ro_lookup_method_at_07ff90_part_at_07ff98 \
     field_ro_lookup_method_at_07ff90_part_at_07ffa4 \
@@ -27341,7 +27341,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_6_7_windows,ar
     field_ro_lookup_method_at_089de0_part_at_089df8))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_7_windows.o: src/FieldRo/core/field_ro_method_lookups_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_7_windows,armcc,field_ro_lookup_method_at_02bc10_part_at_02bc20 \
     field_ro_lookup_method_at_02be10_part_at_02be20 \
@@ -27349,19 +27349,19 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_7_windows,armc
     field_ro_lookup_method_at_066684_part_at_06668c))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_7_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_7_10_windows.o: src/FieldRo/core/field_ro_method_lookups_7_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_7_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_7_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_7_10_windows,armcc,field_ro_lookup_method_at_01caf0_part_at_01cb04))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_8_windows.o: src/FieldRo/core/field_ro_method_lookups_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_8_windows,armcc,field_ro_lookup_method_at_0183e4_part_at_0183fc \
     field_ro_lookup_method_at_018d34_part_at_018d34 \
     field_ro_lookup_method_at_018d34_part_at_018d40))
 
 $(BUILD_DIR)/cpp/field_ro_method_lookups_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_lookups_arguments_windows.o: src/FieldRo/core/field_ro_method_lookups_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_lookups_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_lookups_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_lookups_arguments_windows,armcc,field_ro_lookup_method_at_002718_part_at_002718 \
     field_ro_lookup_method_at_002718_part_at_002724 \
@@ -27782,7 +27782,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_4_windows,a
     field_ro_float_member_math_at_08dfb8_part_at_08dfb8))
 
 $(BUILD_DIR)/cpp/field_ro_float_member_math_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_float_member_math_4_5_windows.o: src/FieldRo/core/field_ro_float_member_math_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_float_member_math_4_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_float_member_math_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_4_5_windows,armcc,field_ro_float_member_math_at_003084_part_at_003084 \
     field_ro_float_member_math_at_04027c_part_at_04027c \
@@ -27804,7 +27804,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_4_5_windows
     field_ro_float_member_math_at_08765c_part_at_087694))
 
 $(BUILD_DIR)/cpp/field_ro_float_member_math_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_float_member_math_5_windows.o: src/FieldRo/core/field_ro_float_member_math_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_float_member_math_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_float_member_math_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_5_windows,armcc,field_ro_float_member_math_at_003034_part_at_003034 \
     field_ro_float_member_math_at_0030e4_part_at_0030e4 \
@@ -27947,7 +27947,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_5_windows,a
     field_ro_float_member_math_at_08c1a4_part_at_08c1a4))
 
 $(BUILD_DIR)/cpp/field_ro_float_member_math_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_float_member_math_6_windows.o: src/FieldRo/core/field_ro_float_member_math_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_float_member_math_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_float_member_math_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_6_windows,armcc,field_ro_float_member_math_at_00344c_part_at_00344c \
     field_ro_float_member_math_at_004010_part_at_004010 \
@@ -28010,7 +28010,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_6_windows,a
     field_ro_float_member_math_at_086ac0_part_at_086ac4))
 
 $(BUILD_DIR)/cpp/field_ro_float_member_math_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_float_member_math_7_windows.o: src/FieldRo/core/field_ro_float_member_math_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_float_member_math_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_float_member_math_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_7_windows,armcc,field_ro_float_member_math_at_002b6c_part_at_002b74 \
     field_ro_float_member_math_at_004218_part_at_004218 \
@@ -28039,7 +28039,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_7_windows,a
     field_ro_float_member_math_at_088c64_part_at_088c64))
 
 $(BUILD_DIR)/cpp/field_ro_float_member_math_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_float_member_math_9_windows.o: src/FieldRo/core/field_ro_float_member_math_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_float_member_math_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_float_member_math_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_9_windows,armcc,field_ro_float_member_math_at_00d68c_part_at_00d68c \
     field_ro_float_member_math_at_02a864_part_at_02a864 \
@@ -28051,7 +28051,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_9_windows,a
     field_ro_float_member_math_at_08d0ec_part_at_08d0ec))
 
 $(BUILD_DIR)/cpp/field_ro_float_member_math_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_float_member_math_arguments_windows.o: src/FieldRo/core/field_ro_float_member_math_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_float_member_math_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_float_member_math_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_arguments_windows,armcc,field_ro_float_member_math_at_002778_part_at_002778 \
     field_ro_float_member_math_at_002990_part_at_002990 \
@@ -28533,7 +28533,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_float_member_math_arguments_w
     field_ro_float_member_math_at_0c9794_part_at_0c9794))
 
 $(BUILD_DIR)/cpp/field_ro_vector_components_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_vector_components_4_windows.o: src/FieldRo/core/field_ro_vector_components_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_vector_components_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_vector_components_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_components_4_windows,armcc,field_ro_vector_components_at_002564_part_at_002568 \
     field_ro_vector_components_at_002564_part_at_00256c \
@@ -28689,7 +28689,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_components_4_windows,a
     field_ro_vector_components_at_0894c4_part_at_0894c4))
 
 $(BUILD_DIR)/cpp/field_ro_vector_components_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_vector_components_4_6_windows.o: src/FieldRo/core/field_ro_vector_components_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_vector_components_4_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_vector_components_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_components_4_6_windows,armcc,field_ro_vector_components_at_039714_part_at_039714 \
     field_ro_vector_components_at_039714_part_at_039720 \
@@ -28708,7 +28708,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_components_4_6_windows
     field_ro_vector_components_at_086a68_part_at_086a68))
 
 $(BUILD_DIR)/cpp/field_ro_vector_components_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_vector_components_5_windows.o: src/FieldRo/core/field_ro_vector_components_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_vector_components_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_vector_components_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_components_5_windows,armcc,field_ro_vector_components_at_00357c_part_at_00357c \
     field_ro_vector_components_at_0037f0_part_at_0037f0 \
@@ -28746,7 +28746,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_components_5_windows,a
     field_ro_vector_components_at_08ad50_part_at_08ad50))
 
 $(BUILD_DIR)/cpp/field_ro_vector_components_5_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_vector_components_5_8_windows.o: src/FieldRo/core/field_ro_vector_components_5_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_vector_components_5_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_vector_components_5_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_components_5_8_windows,armcc,field_ro_vector_components_at_03fa40_part_at_03fa40 \
     field_ro_vector_components_at_047c24_part_at_047c24 \
@@ -28755,7 +28755,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_components_5_8_windows
     field_ro_vector_components_at_04aae4_part_at_04aae4))
 
 $(BUILD_DIR)/cpp/field_ro_vector_components_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_vector_components_arguments_windows.o: src/FieldRo/core/field_ro_vector_components_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_vector_components_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_vector_components_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_components_arguments_windows,armcc,field_ro_vector_components_at_00252c_part_at_00252c \
     field_ro_vector_components_at_002540_part_at_002540 \
@@ -30152,7 +30152,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_10_window
     field_ro_compute_members_at_08cff8_part_at_08cff8))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_11_windows.o: src/FieldRo/core/field_ro_member_computations_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_11_windows,armcc,field_ro_compute_members_at_00e114_part_at_00e114 \
     field_ro_compute_members_at_00e17c_part_at_00e17c \
@@ -30178,7 +30178,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_11_window
     field_ro_compute_members_at_088cbc_part_at_088cbc))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_windows.o: src/FieldRo/core/field_ro_member_computations_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_windows,armcc,field_ro_compute_members_at_002c64_part_at_002c64 \
     field_ro_compute_members_at_003030_part_at_003030 \
@@ -30466,7 +30466,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_windows
     field_ro_compute_members_at_08ecdc_part_at_08ecdc))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_10_windows.o: src/FieldRo/core/field_ro_member_computations_4_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_10_windows,armcc,field_ro_compute_members_at_002f30_part_at_002f30 \
     field_ro_compute_members_at_006108_part_at_006108 \
@@ -30495,7 +30495,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_10_wind
     field_ro_compute_members_at_08d1c4_part_at_08d1c4))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_11_windows.o: src/FieldRo/core/field_ro_member_computations_4_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_11_windows,armcc,field_ro_compute_members_at_002a24_part_at_002a24 \
     field_ro_compute_members_at_020144_part_at_020144 \
@@ -30507,7 +30507,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_11_wind
     field_ro_compute_members_at_088be4_part_at_088be4))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_5_windows.o: src/FieldRo/core/field_ro_member_computations_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_5_windows,armcc,field_ro_compute_members_at_005420_part_at_005420 \
     field_ro_compute_members_at_005ea8_part_at_005ea8 \
@@ -30773,7 +30773,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_5_windo
     field_ro_compute_members_at_08e65c_part_at_08e65c))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_5_6_windows.o: src/FieldRo/core/field_ro_member_computations_4_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_5_6_windows,armcc,field_ro_compute_members_at_009210_part_at_009210 \
     field_ro_compute_members_at_00d5d0_part_at_00d5d0 \
@@ -30877,7 +30877,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_5_6_win
     field_ro_compute_members_at_08d82c_part_at_08d834))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_5_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_5_6_7_windows.o: src/FieldRo/core/field_ro_member_computations_4_5_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_5_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_5_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_5_6_7_windows,armcc,field_ro_compute_members_at_0083a8_part_at_0083a8 \
     field_ro_compute_members_at_018080_part_at_018080 \
@@ -30905,7 +30905,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_5_6_7_w
     field_ro_compute_members_at_08c2f0_part_at_08c2f0))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_5_7_windows.o: src/FieldRo/core/field_ro_member_computations_4_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_5_7_windows,armcc,field_ro_compute_members_at_005d30_part_at_005d30 \
     field_ro_compute_members_at_005d30_part_at_005d38 \
@@ -30937,7 +30937,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_5_7_win
     field_ro_compute_members_at_083644_part_at_083644))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_5_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_5_8_windows.o: src/FieldRo/core/field_ro_member_computations_4_5_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_5_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_5_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_5_8_windows,armcc,field_ro_compute_members_at_010364_part_at_010364 \
     field_ro_compute_members_at_011cf0_part_at_011cf0 \
@@ -30953,7 +30953,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_5_8_win
     field_ro_compute_members_at_08ab44_part_at_08ab50))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_6_windows.o: src/FieldRo/core/field_ro_member_computations_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_6_windows,armcc,field_ro_compute_members_at_006734_part_at_006734 \
     field_ro_compute_members_at_006750_part_at_006750 \
@@ -31136,7 +31136,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_6_windo
     field_ro_compute_members_at_08d1c8_part_at_08d1c8))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_6_7_windows.o: src/FieldRo/core/field_ro_member_computations_4_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_6_7_windows,armcc,field_ro_compute_members_at_007adc_part_at_007adc \
     field_ro_compute_members_at_010234_part_at_010234 \
@@ -31178,7 +31178,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_6_7_win
     field_ro_compute_members_at_08e4f4_part_at_08e504))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_7_windows.o: src/FieldRo/core/field_ro_member_computations_4_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_7_windows,armcc,field_ro_compute_members_at_006d88_part_at_006d88 \
     field_ro_compute_members_at_006d9c_part_at_006d9c \
@@ -31295,7 +31295,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_7_windo
     field_ro_compute_members_at_08cbec_part_at_08cbec))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_8_windows.o: src/FieldRo/core/field_ro_member_computations_4_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_8_windows,armcc,field_ro_compute_members_at_00271c_part_at_00271c \
     field_ro_compute_members_at_00a2e8_part_at_00a2e8 \
@@ -31364,7 +31364,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_8_windo
     field_ro_compute_members_at_08b5d8_part_at_08b5d8))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_4_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_4_9_windows.o: src/FieldRo/core/field_ro_member_computations_4_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_4_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_4_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_9_windows,armcc,field_ro_compute_members_at_0031b8_part_at_0031b8 \
     field_ro_compute_members_at_0031b8_part_at_0031bc \
@@ -31402,7 +31402,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_4_9_windo
     field_ro_compute_members_at_088db4_part_at_088db4))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_5_windows.o: src/FieldRo/core/field_ro_member_computations_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_windows,armcc,field_ro_compute_members_at_0029c0_part_at_0029c0 \
     field_ro_compute_members_at_002c70_part_at_002c70 \
@@ -31629,7 +31629,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_windows
     field_ro_compute_members_at_08ec74_part_at_08ec74))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_5_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_5_10_windows.o: src/FieldRo/core/field_ro_member_computations_5_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_5_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_5_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_10_windows,armcc,field_ro_compute_members_at_005500_part_at_005500 \
     field_ro_compute_members_at_018b18_part_at_018b18 \
@@ -31647,7 +31647,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_10_wind
     field_ro_compute_members_at_08cf4c_part_at_08cf4c))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_5_6_windows.o: src/FieldRo/core/field_ro_member_computations_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_6_windows,armcc,field_ro_compute_members_at_007db4_part_at_007db4 \
     field_ro_compute_members_at_007eac_part_at_007eac \
@@ -31759,7 +31759,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_6_windo
     field_ro_compute_members_at_08dd9c_part_at_08dd9c))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_5_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_5_6_7_windows.o: src/FieldRo/core/field_ro_member_computations_5_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_5_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_5_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_6_7_windows,armcc,field_ro_compute_members_at_00e094_part_at_00e094 \
     field_ro_compute_members_at_00e094_part_at_00e098 \
@@ -31789,7 +31789,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_6_7_win
     field_ro_compute_members_at_08212c_part_at_08212c))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_5_6_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_5_6_8_windows.o: src/FieldRo/core/field_ro_member_computations_5_6_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_5_6_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_5_6_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_6_8_windows,armcc,field_ro_compute_members_at_02e690_part_at_02e690 \
     field_ro_compute_members_at_02e690_part_at_02e694 \
@@ -31810,7 +31810,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_6_8_win
     field_ro_compute_members_at_08b9fc_part_at_08ba0c))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_5_7_windows.o: src/FieldRo/core/field_ro_member_computations_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_7_windows,armcc,field_ro_compute_members_at_002fbc_part_at_002fbc \
     field_ro_compute_members_at_007988_part_at_007988 \
@@ -31911,7 +31911,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_7_windo
     field_ro_compute_members_at_08dc68_part_at_08dc68))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_5_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_5_8_windows.o: src/FieldRo/core/field_ro_member_computations_5_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_5_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_5_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_8_windows,armcc,field_ro_compute_members_at_0053cc_part_at_0053cc \
     field_ro_compute_members_at_011d14_part_at_011d14 \
@@ -31960,7 +31960,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_8_windo
     field_ro_compute_members_at_086130_part_at_086130))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_5_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_5_9_windows.o: src/FieldRo/core/field_ro_member_computations_5_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_5_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_5_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_9_windows,armcc,field_ro_compute_members_at_007de8_part_at_007de8 \
     field_ro_compute_members_at_011b78_part_at_011b78 \
@@ -31973,7 +31973,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_5_9_windo
     field_ro_compute_members_at_078ffc_part_at_078ffc))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_6_windows.o: src/FieldRo/core/field_ro_member_computations_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_windows,armcc,field_ro_compute_members_at_0032c8_part_at_0032c8 \
     field_ro_compute_members_at_003368_part_at_003368 \
@@ -32308,7 +32308,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_windows
     field_ro_compute_members_at_08e524_part_at_08e524))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_6_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_6_10_windows.o: src/FieldRo/core/field_ro_member_computations_6_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_6_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_6_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_10_windows,armcc,field_ro_compute_members_at_0054e8_part_at_0054e8 \
     field_ro_compute_members_at_02e78c_part_at_02e78c \
@@ -32322,7 +32322,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_10_wind
     field_ro_compute_members_at_076c4c_part_at_076c4c))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_6_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_6_11_windows.o: src/FieldRo/core/field_ro_member_computations_6_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_6_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_6_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_11_windows,armcc,field_ro_compute_members_at_00544c_part_at_00544c \
     field_ro_compute_members_at_01ca98_part_at_01ca98 \
@@ -32340,7 +32340,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_11_wind
     field_ro_compute_members_at_06f4cc_part_at_06f4d0))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_6_7_windows.o: src/FieldRo/core/field_ro_member_computations_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_7_windows,armcc,field_ro_compute_members_at_006df8_part_at_006df8 \
     field_ro_compute_members_at_0094e0_part_at_0094e0 \
@@ -32432,7 +32432,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_7_windo
     field_ro_compute_members_at_08e554_part_at_08e554))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_6_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_6_8_windows.o: src/FieldRo/core/field_ro_member_computations_6_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_6_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_6_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_8_windows,armcc,field_ro_compute_members_at_0045ac_part_at_0045ac \
     field_ro_compute_members_at_004858_part_at_004858 \
@@ -32482,7 +32482,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_8_windo
     field_ro_compute_members_at_08d89c_part_at_08d89c))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_6_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_6_9_windows.o: src/FieldRo/core/field_ro_member_computations_6_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_6_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_6_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_9_windows,armcc,field_ro_compute_members_at_007b08_part_at_007b08 \
     field_ro_compute_members_at_00a2b0_part_at_00a2b0 \
@@ -32512,7 +32512,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_6_9_windo
     field_ro_compute_members_at_08c9c8_part_at_08c9c8))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_7_windows.o: src/FieldRo/core/field_ro_member_computations_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_7_windows,armcc,field_ro_compute_members_at_002758_part_at_002758 \
     field_ro_compute_members_at_002764_part_at_002764 \
@@ -32674,7 +32674,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_7_windows
     field_ro_compute_members_at_08e344_part_at_08e344))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_7_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_7_10_windows.o: src/FieldRo/core/field_ro_member_computations_7_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_7_10_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_7_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_7_10_windows,armcc,field_ro_compute_members_at_01364c_part_at_01364c \
     field_ro_compute_members_at_013860_part_at_013860 \
@@ -32689,7 +32689,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_7_10_wind
     field_ro_compute_members_at_086f20_part_at_086f20))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_7_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_7_11_windows.o: src/FieldRo/core/field_ro_member_computations_7_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_7_11_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_7_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_7_11_windows,armcc,field_ro_compute_members_at_011d54_part_at_011d54 \
     field_ro_compute_members_at_018f64_part_at_018f64 \
@@ -32704,7 +32704,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_7_11_wind
     field_ro_compute_members_at_08cfe8_part_at_08cfec))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_7_8_windows.o: src/FieldRo/core/field_ro_member_computations_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_7_8_windows,armcc,field_ro_compute_members_at_010300_part_at_010300 \
     field_ro_compute_members_at_0128f8_part_at_0128f8 \
@@ -32744,7 +32744,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_7_8_windo
     field_ro_compute_members_at_083814_part_at_083814))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_7_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_7_9_windows.o: src/FieldRo/core/field_ro_member_computations_7_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_7_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_7_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_7_9_windows,armcc,field_ro_compute_members_at_00bcd8_part_at_00bcd8 \
     field_ro_compute_members_at_022f00_part_at_022f00 \
@@ -32768,7 +32768,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_7_9_windo
     field_ro_compute_members_at_06c10c_part_at_06c110))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_8_windows.o: src/FieldRo/core/field_ro_member_computations_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_8_windows,armcc,field_ro_compute_members_at_002f90_part_at_002f90 \
     field_ro_compute_members_at_009e6c_part_at_009e6c \
@@ -32839,7 +32839,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_8_windows
     field_ro_compute_members_at_08caa8_part_at_08caa8))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_9_windows.o: src/FieldRo/core/field_ro_member_computations_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_9_windows,armcc,field_ro_compute_members_at_003334_part_at_003334 \
     field_ro_compute_members_at_003398_part_at_003398 \
@@ -32879,7 +32879,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_9_windows
     field_ro_compute_members_at_07eb18_part_at_07eb18))
 
 $(BUILD_DIR)/cpp/field_ro_member_computations_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_computations_arguments_windows.o: src/FieldRo/core/field_ro_member_computations_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_computations_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_computations_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_computations_arguments_windows,armcc,field_ro_compute_members_at_00244c_part_at_00244c \
     field_ro_compute_members_at_0027dc_part_at_0027dc \
@@ -33345,7 +33345,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_10_windows,ar
     field_ro_direct_request_at_08cfd8_part_at_08cfe0))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_4_windows.o: src/FieldRo/core/field_ro_direct_requests_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_4_windows,armcc,field_ro_direct_request_at_00a6f0_part_at_00a6f0 \
     field_ro_direct_request_at_00a6f0_part_at_00a6f8 \
@@ -33530,7 +33530,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_4_windows,arm
     field_ro_direct_request_at_04ef4c_part_at_08e4ac))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_4_5_windows.o: src/FieldRo/core/field_ro_direct_requests_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_4_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_4_5_windows,armcc,field_ro_direct_request_at_006740_part_at_006740 \
     field_ro_direct_request_at_006740_part_at_00674c \
@@ -33604,7 +33604,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_4_5_windows,a
     field_ro_direct_request_at_08e64c_part_at_08e654))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_4_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_4_5_6_windows.o: src/FieldRo/core/field_ro_direct_requests_4_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_4_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_4_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_4_5_6_windows,armcc,field_ro_direct_request_at_00a640_part_at_00a640 \
     field_ro_direct_request_at_00a640_part_at_00a64c \
@@ -33618,7 +33618,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_4_5_6_windows
     field_ro_direct_request_at_0834c0_part_at_0834cc))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_4_6_windows.o: src/FieldRo/core/field_ro_direct_requests_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_4_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_4_6_windows,armcc,field_ro_direct_request_at_00b928_part_at_00b928 \
     field_ro_direct_request_at_00b928_part_at_00b934 \
@@ -33655,7 +33655,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_4_6_windows,a
     field_ro_direct_request_at_0881a8_part_at_0881b0))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_5_windows.o: src/FieldRo/core/field_ro_direct_requests_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_5_windows,armcc,field_ro_direct_request_at_004a1c_part_at_004a1c \
     field_ro_direct_request_at_004a1c_part_at_004a20 \
@@ -33888,7 +33888,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_5_windows,arm
     field_ro_direct_request_at_08932c_part_at_08daec))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_5_6_windows.o: src/FieldRo/core/field_ro_direct_requests_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_5_6_windows,armcc,field_ro_direct_request_at_009428_part_at_009428 \
     field_ro_direct_request_at_009428_part_at_009430 \
@@ -33918,7 +33918,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_5_6_windows,a
     field_ro_direct_request_at_08c818_part_at_08c820))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_5_7_windows.o: src/FieldRo/core/field_ro_direct_requests_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_5_7_windows,armcc,field_ro_direct_request_at_00d878_part_at_00d878 \
     field_ro_direct_request_at_00d878_part_at_00d880 \
@@ -33932,7 +33932,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_5_7_windows,a
     field_ro_direct_request_at_088c24_part_at_088c2c))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_6_windows.o: src/FieldRo/core/field_ro_direct_requests_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_6_windows,armcc,field_ro_direct_request_at_005ca0_part_at_005ca0 \
     field_ro_direct_request_at_005ca0_part_at_005ca8 \
@@ -34158,7 +34158,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_6_windows,arm
     field_ro_direct_request_at_03f9a8_part_at_08df68))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_6_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_6_7_windows.o: src/FieldRo/core/field_ro_direct_requests_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_6_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_6_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_6_7_windows,armcc,field_ro_direct_request_at_004b20_part_at_004b20 \
     field_ro_direct_request_at_004b20_part_at_004b28 \
@@ -34177,7 +34177,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_6_7_windows,a
     field_ro_direct_request_at_08c808_part_at_08c810))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_6_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_6_8_windows.o: src/FieldRo/core/field_ro_direct_requests_6_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_6_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_6_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_6_8_windows,armcc,field_ro_direct_request_at_03f99c_part_at_03f99c \
     field_ro_direct_request_at_03f99c_part_at_03f9a0 \
@@ -34191,7 +34191,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_6_8_windows,a
     field_ro_direct_request_at_08c9b8_part_at_08c9c0))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_6_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_6_9_windows.o: src/FieldRo/core/field_ro_direct_requests_6_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_6_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_6_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_6_9_windows,armcc,field_ro_direct_request_at_00d15c_part_at_00d15c \
     field_ro_direct_request_at_00d15c_part_at_00d160 \
@@ -34210,7 +34210,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_6_9_windows,a
     field_ro_direct_request_at_0121c8_part_at_0121d0))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_7_windows.o: src/FieldRo/core/field_ro_direct_requests_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_7_windows,armcc,field_ro_direct_request_at_00600c_part_at_00600c \
     field_ro_direct_request_at_00600c_part_at_006014 \
@@ -34395,7 +34395,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_7_windows,arm
     field_ro_direct_request_at_08cf78_part_at_08cf7c))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_7_8_windows.o: src/FieldRo/core/field_ro_direct_requests_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_7_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_7_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_7_8_windows,armcc,field_ro_direct_request_at_00eda8_part_at_00eda8 \
     field_ro_direct_request_at_00eda8_part_at_00edb0 \
@@ -34427,7 +34427,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_7_8_windows,a
     field_ro_direct_request_at_0481c8_part_at_07f5dc))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_8_windows.o: src/FieldRo/core/field_ro_direct_requests_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_8_windows,armcc,field_ro_direct_request_at_007bf8_part_at_007bf8 \
     field_ro_direct_request_at_007bf8_part_at_007bfc \
@@ -34527,7 +34527,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_8_windows,arm
     field_ro_direct_request_at_08cdf4_part_at_08d970))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_8_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_8_9_windows.o: src/FieldRo/core/field_ro_direct_requests_8_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_8_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_8_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_8_9_windows,armcc,field_ro_direct_request_at_027b74_part_at_027b74 \
     field_ro_direct_request_at_027b74_part_at_027b78 \
@@ -34543,7 +34543,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_8_9_windows,a
     field_ro_direct_request_at_088e68_part_at_088efc))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_9_windows.o: src/FieldRo/core/field_ro_direct_requests_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_9_windows,armcc,field_ro_direct_request_at_00bcdc_part_at_00bcdc \
     field_ro_direct_request_at_00bcdc_part_at_00bce0 \
@@ -34582,7 +34582,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_9_windows,arm
     field_ro_direct_request_at_08ca98_part_at_08caa4))
 
 $(BUILD_DIR)/cpp/field_ro_direct_requests_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_direct_requests_arguments_windows.o: src/FieldRo/core/field_ro_direct_requests_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_direct_requests_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_direct_requests_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_direct_requests_arguments_windows,armcc,field_ro_direct_request_at_0048ac_part_at_0048ac \
     field_ro_direct_request_at_00498c_part_at_00498c \
@@ -37085,7 +37085,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_10_020764_wi
     field_ro_compare_at_06f3e4_part_at_06f3e4))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_11_027964_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_11_027964_windows.o: src/FieldRo/core/field_ro_comparison_paths_11_027964.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_11_027964_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_11_027964.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_11_027964_windows,armcc,field_ro_compare_at_027964_part_at_027964 \
     field_ro_compare_at_05cfa4_part_at_05cfa4 \
@@ -37094,7 +37094,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_11_027964_wi
     field_ro_compare_at_07cb58_part_at_07cb58))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_4_002738_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_4_002738_windows.o: src/FieldRo/core/field_ro_comparison_paths_4_002738.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_4_002738_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_4_002738.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_4_002738_windows,armcc,field_ro_compare_at_002738_part_at_002738 \
     field_ro_compare_at_002a40_part_at_002a40 \
@@ -37404,7 +37404,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_4_002738_win
     field_ro_compare_at_08ce80_part_at_08ce80))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_4_5_007af4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_4_5_007af4_windows.o: src/FieldRo/core/field_ro_comparison_paths_4_5_007af4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_4_5_007af4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_4_5_007af4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_4_5_007af4_windows,armcc,field_ro_compare_at_007af4_part_at_007af4 \
     field_ro_compare_at_0226d0_part_at_0226d0 \
@@ -37416,7 +37416,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_4_5_007af4_w
     field_ro_compare_at_08500c_part_at_08500c))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_4_6_007dd4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_4_6_007dd4_windows.o: src/FieldRo/core/field_ro_comparison_paths_4_6_007dd4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_4_6_007dd4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_4_6_007dd4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_4_6_007dd4_windows,armcc,field_ro_compare_at_007dd4_part_at_007dd4 \
     field_ro_compare_at_00e98c_part_at_00e98c \
@@ -37437,7 +37437,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_4_6_007dd4_w
     field_ro_compare_at_08c0c8_part_at_08c0c8))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_4_7_01f10c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_4_7_01f10c_windows.o: src/FieldRo/core/field_ro_comparison_paths_4_7_01f10c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_4_7_01f10c_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_4_7_01f10c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_4_7_01f10c_windows,armcc,field_ro_compare_at_01f10c_part_at_01f10c \
     field_ro_compare_at_022684_part_at_022684 \
@@ -37448,14 +37448,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_4_7_01f10c_w
     field_ro_compare_at_072b80_part_at_072b80))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_4_8_009608_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_4_8_009608_windows.o: src/FieldRo/core/field_ro_comparison_paths_4_8_009608.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_4_8_009608_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_4_8_009608.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_4_8_009608_windows,armcc,field_ro_compare_at_009608_part_at_009608 \
     field_ro_compare_at_01fa50_part_at_01fa50 \
     field_ro_compare_at_035f24_part_at_035f24))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_5_0029cc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_5_0029cc_windows.o: src/FieldRo/core/field_ro_comparison_paths_5_0029cc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_5_0029cc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_5_0029cc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_5_0029cc_windows,armcc,field_ro_compare_at_0029cc_part_at_0029cc \
     field_ro_compare_at_002aac_part_at_002aac \
@@ -37746,14 +37746,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_5_0029cc_win
     field_ro_compare_at_08e434_part_at_08e434))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_5_10_05cf60_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_5_10_05cf60_windows.o: src/FieldRo/core/field_ro_comparison_paths_5_10_05cf60.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_5_10_05cf60_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_5_10_05cf60.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_5_10_05cf60_windows,armcc,field_ro_compare_at_05cf60_part_at_05cf60 \
     field_ro_compare_at_05cf70_part_at_05cf70 \
     field_ro_compare_at_05cfdc_part_at_05cfdc))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_5_6_0068f8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_5_6_0068f8_windows.o: src/FieldRo/core/field_ro_comparison_paths_5_6_0068f8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_5_6_0068f8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_5_6_0068f8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_5_6_0068f8_windows,armcc,field_ro_compare_at_0068f8_part_at_0068f8 \
     field_ro_compare_at_0273a0_part_at_0273a0 \
@@ -37765,7 +37765,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_5_6_0068f8_w
     field_ro_compare_at_076314_part_at_076314))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_5_7_026e58_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_5_7_026e58_windows.o: src/FieldRo/core/field_ro_comparison_paths_5_7_026e58.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_5_7_026e58_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_5_7_026e58.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_5_7_026e58_windows,armcc,field_ro_compare_at_026e58_part_at_026e58 \
     field_ro_compare_at_027504_part_at_027504 \
@@ -37773,14 +37773,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_5_7_026e58_w
     field_ro_compare_at_06671c_part_at_06671c))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_5_8_0032d8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_5_8_0032d8_windows.o: src/FieldRo/core/field_ro_comparison_paths_5_8_0032d8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_5_8_0032d8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_5_8_0032d8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_5_8_0032d8_windows,armcc,field_ro_compare_at_0032d8_part_at_0032d8 \
     field_ro_compare_at_007b00_part_at_007b00 \
     field_ro_compare_at_053264_part_at_053264))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_6_0032cc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_6_0032cc_windows.o: src/FieldRo/core/field_ro_comparison_paths_6_0032cc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_6_0032cc_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_6_0032cc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_6_0032cc_windows,armcc,field_ro_compare_at_0032cc_part_at_0032cc \
     field_ro_compare_at_004860_part_at_004860 \
@@ -37933,7 +37933,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_6_0032cc_win
     field_ro_compare_at_08da30_part_at_08da30))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_6_8_007de0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_6_8_007de0_windows.o: src/FieldRo/core/field_ro_comparison_paths_6_8_007de0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_6_8_007de0_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_6_8_007de0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_6_8_007de0_windows,armcc,field_ro_compare_at_007de0_part_at_007de0 \
     field_ro_compare_at_052ab8_part_at_052ab8 \
@@ -37942,7 +37942,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_6_8_007de0_w
     field_ro_compare_at_08d114_part_at_08d114))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_7_002750_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_7_002750_windows.o: src/FieldRo/core/field_ro_comparison_paths_7_002750.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_7_002750_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_7_002750.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_7_002750_windows,armcc,field_ro_compare_at_002750_part_at_002750 \
     field_ro_compare_at_002a58_part_at_002a58 \
@@ -38048,7 +38048,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_7_002750_win
     field_ro_compare_at_088b4c_part_at_088b4c))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_8_01d9d8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_8_01d9d8_windows.o: src/FieldRo/core/field_ro_comparison_paths_8_01d9d8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_8_01d9d8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_8_01d9d8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_8_01d9d8_windows,armcc,field_ro_compare_at_01d9d8_part_at_01d9d8 \
     field_ro_compare_at_022f30_part_at_022f30 \
@@ -38102,7 +38102,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_8_01d9d8_win
     field_ro_compare_at_08de78_part_at_08de78))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_9_004870_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_9_004870_windows.o: src/FieldRo/core/field_ro_comparison_paths_9_004870.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_9_004870_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_9_004870.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_9_004870_windows,armcc,field_ro_compare_at_004870_part_at_004870 \
     field_ro_compare_at_00b6fc_part_at_00b6fc \
@@ -38131,7 +38131,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_9_004870_win
     field_ro_compare_at_086eac_part_at_086eac))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_002610_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_002610_windows.o: src/FieldRo/core/field_ro_comparison_paths_arguments_002610.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_002610_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_arguments_002610.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_002610_windows,armcc,field_ro_compare_at_0029a4_part_at_0029a4 \
     field_ro_compare_at_0029a4_part_at_0029ac \
@@ -38656,7 +38656,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_00
     field_ro_compare_at_01d02c_part_at_01d02c))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_01d0f8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_01d0f8_windows.o: src/FieldRo/core/field_ro_comparison_paths_arguments_01d0f8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_01d0f8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_arguments_01d0f8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_01d0f8_windows,armcc,field_ro_compare_at_01d0f8_part_at_01d0f8 \
     field_ro_compare_at_01d108_part_at_01d108 \
@@ -39203,7 +39203,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_01
     field_ro_compare_at_030980_part_at_030980))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_030990_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_030990_windows.o: src/FieldRo/core/field_ro_comparison_paths_arguments_030990.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_030990_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_arguments_030990.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_030990_windows,armcc,field_ro_compare_at_030990_part_at_030990 \
     field_ro_compare_at_0309a0_part_at_0309a0 \
@@ -39698,7 +39698,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_03
     field_ro_compare_at_0511e0_part_at_0511e0))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_051630_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_051630_windows.o: src/FieldRo/core/field_ro_comparison_paths_arguments_051630.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_051630_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_arguments_051630.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_051630_windows,armcc,field_ro_compare_at_051630_part_at_051630 \
     field_ro_compare_at_051654_part_at_051654 \
@@ -40200,7 +40200,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_05
     field_ro_compare_at_065be4_part_at_065be4))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_065c00_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_065c00_windows.o: src/FieldRo/core/field_ro_comparison_paths_arguments_065c00.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_065c00_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_arguments_065c00.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_065c00_windows,armcc,field_ro_compare_at_065c00_part_at_065c00 \
     field_ro_compare_at_065c24_part_at_065c24 \
@@ -40733,7 +40733,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_06
     field_ro_compare_at_07bbe0_part_at_07bbe0))
 
 $(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_07bc00_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_07bc00_windows.o: src/FieldRo/core/field_ro_comparison_paths_arguments_07bc00.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_comparison_paths_arguments_07bc00_windows.o: src/field_and_navigation/FieldRo/core/field_ro_comparison_paths_arguments_07bc00.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_comparison_paths_arguments_07bc00_windows,armcc,field_ro_compare_at_07bc00_part_at_07bc00 \
     field_ro_compare_at_07bc1c_part_at_07bc1c \
@@ -41260,7 +41260,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_easing_windows,armcc,field_ro
     field_ro_ease_elastic_in_out_part_at_0c9fc8))
 
 $(BUILD_DIR)/cpp/field_ro_live_member_queries_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_member_queries_5_windows.o: src/FieldRo/core/field_ro_live_member_queries_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_member_queries_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_member_queries_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_member_queries_5_windows,armcc,field_ro_read_members_at_004650_part_at_004650 \
     field_ro_read_members_at_0057dc_part_at_0057dc \
@@ -41570,7 +41570,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_member_queries_5_windows
     field_ro_read_members_at_08dcf0_part_at_08dcf0))
 
 $(BUILD_DIR)/cpp/field_ro_live_member_queries_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_member_queries_arguments_windows.o: src/FieldRo/core/field_ro_live_member_queries_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_member_queries_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_member_queries_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_member_queries_arguments_windows,armcc,field_ro_read_members_at_0024e8_part_at_0024e8 \
     field_ro_read_members_at_0024f0_part_at_0024f0 \
@@ -42127,7 +42127,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_member_queries_arguments
     field_ro_read_members_at_0bcab0_part_at_0bcab0))
 
 $(BUILD_DIR)/cpp/field_ro_resource_queries_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_resource_queries_windows.o: src/FieldRo/core/field_ro_resource_queries.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_resource_queries_windows.o: src/field_and_navigation/FieldRo/core/field_ro_resource_queries.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_resource_queries_windows,armcc,field_ro_enable_position_flag_part_at_066de0 \
     field_ro_enable_position_flag_part_at_066dec \
@@ -42164,7 +42164,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_resource_queries_windows,armc
     field_ro_query_position_and_direction_part_at_06f184))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_stack_records_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_4_windows.o: src/FieldRo/core/field_ro_scalar_stack_records_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_stack_records_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_4_windows,armcc,field_ro_prepare_stack_record_at_002554_part_at_002554 \
     field_ro_prepare_stack_record_at_003c44_part_at_003c44 \
@@ -42408,7 +42408,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_4_window
     field_ro_prepare_stack_record_at_08c79c_part_at_08c79c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_stack_records_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_4_5_windows.o: src/FieldRo/core/field_ro_scalar_stack_records_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_4_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_stack_records_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_4_5_windows,armcc,field_ro_prepare_stack_record_at_005530_part_at_005530 \
     field_ro_prepare_stack_record_at_00c24c_part_at_00c24c \
@@ -42511,7 +42511,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_4_5_wind
     field_ro_prepare_stack_record_at_08bd38_part_at_08bd38))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_stack_records_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_5_windows.o: src/FieldRo/core/field_ro_scalar_stack_records_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_stack_records_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_5_windows,armcc,field_ro_prepare_stack_record_at_004674_part_at_004674 \
     field_ro_prepare_stack_record_at_004978_part_at_004978 \
@@ -42823,7 +42823,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_5_window
     field_ro_prepare_stack_record_at_0922a8_part_at_0922a8))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_stack_records_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_5_6_windows.o: src/FieldRo/core/field_ro_scalar_stack_records_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_stack_records_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_5_6_windows,armcc,field_ro_prepare_stack_record_at_005688_part_at_005688 \
     field_ro_prepare_stack_record_at_005688_part_at_00568c \
@@ -42904,7 +42904,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_5_6_wind
     field_ro_prepare_stack_record_at_08e080_part_at_08e080))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_stack_records_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_5_7_windows.o: src/FieldRo/core/field_ro_scalar_stack_records_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_stack_records_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_5_7_windows,armcc,field_ro_prepare_stack_record_at_00576c_part_at_00576c \
     field_ro_prepare_stack_record_at_00576c_part_at_005770 \
@@ -42951,7 +42951,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_5_7_wind
     field_ro_prepare_stack_record_at_08c380_part_at_08c380))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_stack_records_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_6_windows.o: src/FieldRo/core/field_ro_scalar_stack_records_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_stack_records_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_6_windows,armcc,field_ro_prepare_stack_record_at_004014_part_at_004014 \
     field_ro_prepare_stack_record_at_004adc_part_at_004adc \
@@ -43199,7 +43199,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_6_window
     field_ro_prepare_stack_record_at_08e2cc_part_at_08e2cc))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_stack_records_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_7_windows.o: src/FieldRo/core/field_ro_scalar_stack_records_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_stack_records_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_7_windows,armcc,field_ro_prepare_stack_record_at_003824_part_at_003824 \
     field_ro_prepare_stack_record_at_004238_part_at_004238 \
@@ -43323,7 +43323,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_7_window
     field_ro_prepare_stack_record_at_08e56c_part_at_08e56c))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_stack_records_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_8_windows.o: src/FieldRo/core/field_ro_scalar_stack_records_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_stack_records_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_8_windows,armcc,field_ro_prepare_stack_record_at_003484_part_at_003484 \
     field_ro_prepare_stack_record_at_0036e4_part_at_0036e4 \
@@ -43410,7 +43410,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_8_window
     field_ro_prepare_stack_record_at_08d128_part_at_08d128))
 
 $(BUILD_DIR)/cpp/field_ro_scalar_stack_records_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_arguments_windows.o: src/FieldRo/core/field_ro_scalar_stack_records_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scalar_stack_records_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scalar_stack_records_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scalar_stack_records_arguments_windows,armcc,field_ro_prepare_stack_record_at_0024d0_part_at_0024d0 \
     field_ro_prepare_stack_record_at_002780_part_at_002780 \
@@ -47334,7 +47334,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_float_expressions_argume
     field_ro_evaluate_float_fields_at_020cc8_part_at_0c9fa0))
 
 $(BUILD_DIR)/cpp/field_ro_live_member_queries_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_member_queries_4_windows.o: src/FieldRo/core/field_ro_live_member_queries_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_member_queries_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_member_queries_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_member_queries_4_windows,armcc,field_ro_read_members_at_002c90_part_at_002c90 \
     field_ro_read_members_at_003a14_part_at_003a14 \
@@ -50761,7 +50761,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_member_queries_4_windows
     field_ro_read_members_at_005888_part_at_08ed10))
 
 $(BUILD_DIR)/cpp/field_ro_resource_lifecycle_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_resource_lifecycle_windows.o: src/FieldRo/core/field_ro_resource_lifecycle.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_resource_lifecycle_windows.o: src/field_and_navigation/FieldRo/core/field_ro_resource_lifecycle.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_resource_lifecycle_windows,armcc,field_ro_reset_resource_owner_part_at_033840 \
     field_ro_reset_resource_owner_part_at_03385c \
@@ -52284,7 +52284,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_field_stores_4_windows,a
     field_ro_write_live_fields_at_066454_part_at_0c94a4))
 
 $(BUILD_DIR)/cpp/field_ro_live_field_stores_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_live_field_stores_arguments_windows.o: src/FieldRo/core/field_ro_live_field_stores_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_live_field_stores_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_live_field_stores_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_live_field_stores_arguments_windows,armcc,field_ro_write_live_fields_at_00243c_part_at_002d68 \
     field_ro_write_live_fields_at_002e94_part_at_002e94 \
@@ -53335,7 +53335,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_live_field_stores_arguments_w
     field_ro_write_live_fields_at_0ca1a8_part_at_0ca1a8))
 
 $(BUILD_DIR)/cpp/field_ro_resource_parameters_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_resource_parameters_windows.o: src/FieldRo/core/field_ro_resource_parameters.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_resource_parameters_windows.o: src/field_and_navigation/FieldRo/core/field_ro_resource_parameters.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_resource_parameters_windows,armcc,field_ro_forward_position_update_part_at_0024b8 \
     field_ro_forward_position_update_part_at_0024e0 \
@@ -53361,7 +53361,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_resource_parameters_windows,a
     field_ro_initialize_position_record_part_at_0394ec))
 
 $(BUILD_DIR)/cpp/field_ro_virtual_dispatch_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_4_windows.o: src/FieldRo/core/field_ro_virtual_dispatch_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_virtual_dispatch_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_4_windows,armcc,field_ro_invoke_method_at_006878_part_at_006878 \
     field_ro_invoke_method_at_00b848_part_at_00b848 \
@@ -53459,7 +53459,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_4_windows,ar
     field_ro_invoke_method_at_04c1c8_part_at_08e5a8))
 
 $(BUILD_DIR)/cpp/field_ro_virtual_dispatch_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_4_5_windows.o: src/FieldRo/core/field_ro_virtual_dispatch_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_4_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_virtual_dispatch_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_4_5_windows,armcc,field_ro_invoke_method_at_045570_part_at_045570 \
     field_ro_invoke_method_at_05e24c_part_at_05e24c \
@@ -53468,7 +53468,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_4_5_windows,
     field_ro_invoke_method_at_075f3c_part_at_075f3c))
 
 $(BUILD_DIR)/cpp/field_ro_virtual_dispatch_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_4_6_windows.o: src/FieldRo/core/field_ro_virtual_dispatch_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_4_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_virtual_dispatch_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_4_6_windows,armcc,field_ro_invoke_method_at_006260_part_at_006260 \
     field_ro_invoke_method_at_006260_part_at_0062b4 \
@@ -53477,7 +53477,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_4_6_windows,
     field_ro_invoke_method_at_0666a0_part_at_0666a0))
 
 $(BUILD_DIR)/cpp/field_ro_virtual_dispatch_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_5_windows.o: src/FieldRo/core/field_ro_virtual_dispatch_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_virtual_dispatch_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_5_windows,armcc,field_ro_invoke_method_at_010278_part_at_010278 \
     field_ro_invoke_method_at_026680_part_at_026680 \
@@ -53509,19 +53509,19 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_5_windows,ar
     field_ro_invoke_method_at_08db94_part_at_08dcbc))
 
 $(BUILD_DIR)/cpp/field_ro_virtual_dispatch_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_5_6_windows.o: src/FieldRo/core/field_ro_virtual_dispatch_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_virtual_dispatch_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_5_6_windows,armcc,field_ro_invoke_method_at_056338_part_at_056338 \
     field_ro_invoke_method_at_056338_part_at_056680))
 
 $(BUILD_DIR)/cpp/field_ro_virtual_dispatch_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_5_7_windows.o: src/FieldRo/core/field_ro_virtual_dispatch_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_virtual_dispatch_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_5_7_windows,armcc,field_ro_invoke_method_at_05646c_part_at_05646c \
     field_ro_invoke_method_at_07651c_part_at_07651c))
 
 $(BUILD_DIR)/cpp/field_ro_virtual_dispatch_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_6_windows.o: src/FieldRo/core/field_ro_virtual_dispatch_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_virtual_dispatch_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_6_windows,armcc,field_ro_invoke_method_at_018b44_part_at_018b44 \
     field_ro_invoke_method_at_029918_part_at_029918 \
@@ -53546,18 +53546,18 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_6_windows,ar
     field_ro_invoke_method_at_07a350_part_at_07aacc))
 
 $(BUILD_DIR)/cpp/field_ro_virtual_dispatch_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_7_windows.o: src/FieldRo/core/field_ro_virtual_dispatch_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_virtual_dispatch_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_7_windows,armcc,field_ro_invoke_method_at_02a8f4_part_at_02a8f4 \
     field_ro_invoke_method_at_08002c_part_at_08002c))
 
 $(BUILD_DIR)/cpp/field_ro_virtual_dispatch_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_8_windows.o: src/FieldRo/core/field_ro_virtual_dispatch_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_virtual_dispatch_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_8_windows,armcc,field_ro_invoke_method_at_04d838_part_at_04d838))
 
 $(BUILD_DIR)/cpp/field_ro_virtual_dispatch_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_arguments_windows.o: src/FieldRo/core/field_ro_virtual_dispatch_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_virtual_dispatch_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_virtual_dispatch_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_virtual_dispatch_arguments_windows,armcc,field_ro_invoke_method_at_016bb8_part_at_016bb8 \
     field_ro_invoke_method_at_016bb8_part_at_016c30 \
@@ -53633,7 +53633,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_11_windows,armcc
     field_ro_call_at_088cb4_part_at_088cb4))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_4_windows.o: src/FieldRo/core/field_ro_call_context_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_windows,armcc,field_ro_call_at_0068a4_part_at_0068a4 \
     field_ro_call_at_008480_part_at_008480 \
@@ -54010,7 +54010,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_windows,armcc,
     field_ro_call_at_02a85c_part_at_08cc04))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_4_5_windows.o: src/FieldRo/core/field_ro_call_context_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_4_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_5_windows,armcc,field_ro_call_at_016f18_part_at_016f18 \
     field_ro_call_at_017a90_part_at_017a90 \
@@ -54053,7 +54053,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_5_windows,armc
     field_ro_call_at_08125c_part_at_08125c))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_4_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_4_5_6_windows.o: src/FieldRo/core/field_ro_call_context_4_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_4_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_4_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_5_6_windows,armcc,field_ro_call_at_00aa5c_part_at_00aa5c \
     field_ro_call_at_01391c_part_at_01391c \
@@ -54061,14 +54061,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_5_6_windows,ar
     field_ro_call_at_068660_part_at_068660))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_4_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_4_5_7_windows.o: src/FieldRo/core/field_ro_call_context_4_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_4_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_4_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_5_7_windows,armcc,field_ro_call_at_01a470_part_at_01a470 \
     field_ro_call_at_068a20_part_at_068a20 \
     field_ro_call_at_084930_part_at_084930))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_4_6_windows.o: src/FieldRo/core/field_ro_call_context_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_4_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_6_windows,armcc,field_ro_call_at_007eb0_part_at_007eb0 \
     field_ro_call_at_011944_part_at_011944 \
@@ -54083,7 +54083,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_6_windows,armc
     field_ro_call_at_077598_part_at_077598))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_4_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_4_7_windows.o: src/FieldRo/core/field_ro_call_context_4_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_4_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_4_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_7_windows,armcc,field_ro_call_at_016aa0_part_at_016aa0 \
     field_ro_call_at_0561f8_part_at_0561f8 \
@@ -54091,18 +54091,18 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_7_windows,armc
     field_ro_call_at_067c24_part_at_067c24))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_4_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_4_8_windows.o: src/FieldRo/core/field_ro_call_context_4_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_4_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_4_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_8_windows,armcc,field_ro_call_at_061854_part_at_061854 \
     field_ro_call_at_061864_part_at_061864))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_4_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_4_9_windows.o: src/FieldRo/core/field_ro_call_context_4_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_4_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_4_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_4_9_windows,armcc,field_ro_call_at_0520b4_part_at_0520b8))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_5_windows.o: src/FieldRo/core/field_ro_call_context_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_5_windows,armcc,field_ro_call_at_00d1f4_part_at_00d1f4 \
     field_ro_call_at_01203c_part_at_01203c \
@@ -54218,7 +54218,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_5_windows,armcc,
     field_ro_call_at_02ae34_part_at_08d514))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_5_6_windows.o: src/FieldRo/core/field_ro_call_context_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_5_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_5_6_windows,armcc,field_ro_call_at_007b80_part_at_007b80 \
     field_ro_call_at_018174_part_at_018174 \
@@ -54236,17 +54236,17 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_5_6_windows,armc
     field_ro_call_at_084724_part_at_084724))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_5_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_5_7_windows.o: src/FieldRo/core/field_ro_call_context_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_5_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_5_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_5_7_windows,armcc,field_ro_call_at_00f8d8_part_at_00f8d8))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_5_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_5_8_windows.o: src/FieldRo/core/field_ro_call_context_5_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_5_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_5_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_5_8_windows,armcc,field_ro_call_at_00c034_part_at_00c034))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_6_windows.o: src/FieldRo/core/field_ro_call_context_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_6_windows,armcc,field_ro_call_at_00a630_part_at_00a634 \
     field_ro_call_at_00c0cc_part_at_00c0cc \
@@ -54273,18 +54273,18 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_6_windows,armcc,
     field_ro_call_at_085d00_part_at_085d00))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_6_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_6_8_windows.o: src/FieldRo/core/field_ro_call_context_6_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_6_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_6_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_6_8_windows,armcc,field_ro_call_at_023354_part_at_023354 \
     field_ro_call_at_023374_part_at_023374))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_6_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_6_9_windows.o: src/FieldRo/core/field_ro_call_context_6_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_6_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_6_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_6_9_windows,armcc,field_ro_call_at_02eb7c_part_at_02eb7c))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_7_windows.o: src/FieldRo/core/field_ro_call_context_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_7_windows,armcc,field_ro_call_at_00c010_part_at_00c010 \
     field_ro_call_at_02a9b0_part_at_02a9b0 \
@@ -54295,19 +54295,19 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_7_windows,armcc,
     field_ro_call_at_079760_part_at_079760))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_7_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_7_9_windows.o: src/FieldRo/core/field_ro_call_context_7_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_7_9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_7_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_7_9_windows,armcc,field_ro_call_at_051b54_part_at_051b54 \
     field_ro_call_at_051b64_part_at_051b64 \
     field_ro_call_at_051b74_part_at_051b74))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_8_windows.o: src/FieldRo/core/field_ro_call_context_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_8_windows,armcc,field_ro_call_at_04e8b4_part_at_04e8b4))
 
 $(BUILD_DIR)/cpp/field_ro_call_context_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_call_context_arguments_windows.o: src/FieldRo/core/field_ro_call_context_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_call_context_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_call_context_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_arguments_windows,armcc,field_ro_call_at_006ba0_part_at_006ba0 \
     field_ro_call_at_008868_part_at_008868 \
@@ -54427,7 +54427,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_call_context_arguments_window
     field_ro_call_at_08e6e8_part_at_08e6e8))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_constant_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_constant_arguments_windows.o: src/FieldRo/core/field_ro_member_update_constant_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_constant_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_constant_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_constant_arguments_windows,armcc,field_ro_update_member_at_002eb0_part_at_002eb0 \
     field_ro_update_member_at_006184_part_at_006184 \
@@ -54491,14 +54491,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_constant_argume
     field_ro_update_member_at_089e88_part_at_089e88))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_fp_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_fp_windows.o: src/FieldRo/core/field_ro_member_update_constant_destination_fp.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_fp_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_constant_destination_fp.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_constant_destination_fp_windows,armcc,field_ro_update_member_at_011148_part_at_011148 \
     field_ro_update_member_at_011214_part_at_011214 \
     field_ro_update_member_at_050bbc_part_at_050bbc))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r4_windows.o: src/FieldRo/core/field_ro_member_update_constant_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_constant_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_constant_destination_r4_windows,armcc,field_ro_update_member_at_009370_part_at_009370 \
     field_ro_update_member_at_009774_part_at_009774 \
@@ -54523,7 +54523,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_constant_destin
     field_ro_update_member_at_08627c_part_at_08be38))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r5_windows.o: src/FieldRo/core/field_ro_member_update_constant_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_constant_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_constant_destination_r5_windows,armcc,field_ro_update_member_at_00d3d8_part_at_00d3d8 \
     field_ro_update_member_at_00d3d8_part_at_01d430 \
@@ -54537,18 +54537,18 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_constant_destin
     field_ro_update_member_at_08c2e8_part_at_08c2e8))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r6_windows.o: src/FieldRo/core/field_ro_member_update_constant_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_constant_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_constant_destination_r6_windows,armcc,field_ro_update_member_at_00b86c_part_at_00b86c \
     field_ro_update_member_at_01d3a4_part_at_01d3a4))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r7_windows.o: src/FieldRo/core/field_ro_member_update_constant_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_constant_destination_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_constant_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_constant_destination_r7_windows,armcc,field_ro_update_member_at_037fcc_part_at_037fcc))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_field_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_field_arguments_windows.o: src/FieldRo/core/field_ro_member_update_field_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_field_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_field_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_arguments_windows,armcc,field_ro_update_member_at_00698c_part_at_00790c \
     field_ro_update_member_at_006ecc_part_at_007960 \
@@ -54560,13 +54560,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_arguments
     field_ro_update_member_at_08c8c8_part_at_08c8c8))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_field_source_fp_destination_fp_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_field_source_fp_destination_fp_windows.o: src/FieldRo/core/field_ro_member_update_field_source_fp_destination_fp.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_field_source_fp_destination_fp_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_field_source_fp_destination_fp.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_fp_destination_fp_windows,armcc,field_ro_update_member_at_055204_part_at_055204 \
     field_ro_update_member_at_072b38_part_at_072b38))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_field_source_r4_destination_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r4_destination_r4_windows.o: src/FieldRo/core/field_ro_member_update_field_source_r4_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r4_destination_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_field_source_r4_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_r4_destination_r4_windows,armcc,field_ro_update_member_at_008c34_part_at_008c34 \
     field_ro_update_member_at_008c34_part_at_008c70 \
@@ -54650,12 +54650,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_r4
     field_ro_update_member_at_088d94_part_at_089088))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_field_source_r4_destination_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r4_destination_r6_windows.o: src/FieldRo/core/field_ro_member_update_field_source_r4_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r4_destination_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_field_source_r4_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_r4_destination_r6_windows,armcc,field_ro_update_member_at_0179d8_part_at_0179d8))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_field_source_r5_destination_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r5_destination_r5_windows.o: src/FieldRo/core/field_ro_member_update_field_source_r5_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r5_destination_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_field_source_r5_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_r5_destination_r5_windows,armcc,field_ro_update_member_at_018b0c_part_at_018b0c \
     field_ro_update_member_at_01f818_part_at_01f818 \
@@ -54680,7 +54680,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_r5
     field_ro_update_member_at_089594_part_at_089594))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_field_source_r6_destination_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r6_destination_r6_windows.o: src/FieldRo/core/field_ro_member_update_field_source_r6_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r6_destination_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_field_source_r6_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_r6_destination_r6_windows,armcc,field_ro_update_member_at_01028c_part_at_01028c \
     field_ro_update_member_at_01028c_part_at_010338 \
@@ -54693,7 +54693,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_r6
     field_ro_update_member_at_020168_part_at_07b93c))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_field_source_r7_destination_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r7_destination_r7_windows.o: src/FieldRo/core/field_ro_member_update_field_source_r7_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r7_destination_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_field_source_r7_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_r7_destination_r7_windows,armcc,field_ro_update_member_at_0133ac_part_at_0133ac \
     field_ro_update_member_at_0133ac_part_at_0135b0 \
@@ -54703,17 +54703,17 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_r7
     field_ro_update_member_at_0560e8_part_at_0560e8))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_field_source_r8_destination_r8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r8_destination_r8_windows.o: src/FieldRo/core/field_ro_member_update_field_source_r8_destination_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_field_source_r8_destination_r8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_field_source_r8_destination_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_r8_destination_r8_windows,armcc,field_ro_update_member_at_023538_part_at_023538))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_field_source_sl_destination_sl_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_field_source_sl_destination_sl_windows.o: src/FieldRo/core/field_ro_member_update_field_source_sl_destination_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_field_source_sl_destination_sl_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_field_source_sl_destination_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_field_source_sl_destination_sl_windows,armcc,field_ro_update_member_at_051a88_part_at_051a88))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_value_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_value_arguments_windows.o: src/FieldRo/core/field_ro_member_update_value_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_value_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_value_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_arguments_windows,armcc,field_ro_update_member_at_006f28_part_at_006f28 \
     field_ro_update_member_at_006f28_part_at_040000 \
@@ -54726,7 +54726,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_arguments
     field_ro_update_member_at_08c8e8_part_at_08c8e8))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_value_destination_fp_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_fp_windows.o: src/FieldRo/core/field_ro_member_update_value_destination_fp.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_fp_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_value_destination_fp.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destination_fp_windows,armcc,field_ro_update_member_at_054db0_part_at_054db0 \
     field_ro_update_member_at_054db0_part_at_054e9c \
@@ -54741,7 +54741,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destinati
     field_ro_update_member_at_054db0_part_at_073cd0))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r4_windows.o: src/FieldRo/core/field_ro_member_update_value_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_value_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destination_r4_windows,armcc,field_ro_update_member_at_0083e4_part_at_0083e4 \
     field_ro_update_member_at_00944c_part_at_00944c \
@@ -54767,24 +54767,24 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destinati
     field_ro_update_member_at_00944c_part_at_081b74))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r5_windows.o: src/FieldRo/core/field_ro_member_update_value_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_value_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destination_r5_windows,armcc,field_ro_update_member_at_01853c_part_at_018e3c \
     field_ro_update_member_at_04dc34_part_at_04dc34 \
     field_ro_update_member_at_089484_part_at_089484))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r6_windows.o: src/FieldRo/core/field_ro_member_update_value_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_value_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destination_r6_windows,armcc,field_ro_update_member_at_04ec74_part_at_04ec74))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r7_windows.o: src/FieldRo/core/field_ro_member_update_value_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_value_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destination_r7_windows,armcc,field_ro_update_member_at_07ea74_part_at_07ea74))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r8_windows.o: src/FieldRo/core/field_ro_member_update_value_destination_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_value_destination_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destination_r8_windows,armcc,field_ro_update_member_at_019194_part_at_019194 \
     field_ro_update_member_at_019194_part_at_01b23c \
@@ -54795,7 +54795,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destinati
     field_ro_update_member_at_019194_part_at_043e00))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r9_windows.o: src/FieldRo/core/field_ro_member_update_value_destination_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_r9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_value_destination_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destination_r9_windows,armcc,field_ro_update_member_at_018ee4_part_at_018ee4 \
     field_ro_update_member_at_018ee4_part_at_01caa8 \
@@ -54806,7 +54806,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destinati
     field_ro_update_member_at_018ee4_part_at_045638))
 
 $(BUILD_DIR)/cpp/field_ro_member_update_value_destination_sl_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_sl_windows.o: src/FieldRo/core/field_ro_member_update_value_destination_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_update_value_destination_sl_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_update_value_destination_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destination_sl_windows,armcc,field_ro_update_member_at_0053dc_part_at_0053dc \
     field_ro_update_member_at_0053dc_part_at_0054f0 \
@@ -54815,7 +54815,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_update_value_destinati
     field_ro_update_member_at_0053dc_part_at_07e854))
 
 $(BUILD_DIR)/cpp/field_ro_resource_controls_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_resource_controls_windows.o: src/FieldRo/core/field_ro_resource_controls.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_resource_controls_windows.o: src/field_and_navigation/FieldRo/core/field_ro_resource_controls.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_resource_controls_windows,armcc,field_ro_remove_available_entry_part_at_01c55c \
     field_ro_remove_available_entry_part_at_01c564 \
@@ -54922,7 +54922,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_cleanup_windows,arm
     field_ro_register_cleanup_part_at_060c48))
 
 $(BUILD_DIR)/cpp/field_ro_animation_dispatch_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_animation_dispatch_windows.o: src/FieldRo/core/field_ro_animation_dispatch.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_animation_dispatch_windows.o: src/field_and_navigation/FieldRo/core/field_ro_animation_dispatch.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_dispatch_windows,armcc,field_ro_register_animation_dispatch_part_at_060358 \
     field_ro_register_animation_dispatch_part_at_060364 \
@@ -54977,7 +54977,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_dispatch_windows,ar
     field_ro_register_animation_dispatch_part_at_060c54))
 
 $(BUILD_DIR)/cpp/field_ro_animation_loading_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_animation_loading_windows.o: src/FieldRo/core/field_ro_animation_loading.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_animation_loading_windows.o: src/field_and_navigation/FieldRo/core/field_ro_animation_loading.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_loading_windows,armcc,field_ro_initialize_animation_resources_part_at_0602d4 \
     field_ro_initialize_animation_resources_part_at_0602dc \
@@ -55011,7 +55011,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_loading_windows,arm
     field_ro_load_animation_resource_part_at_060eec))
 
 $(BUILD_DIR)/cpp/field_ro_animation_removal_cases_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_animation_removal_cases_windows.o: src/FieldRo/core/field_ro_animation_removal_cases.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_animation_removal_cases_windows.o: src/field_and_navigation/FieldRo/core/field_ro_animation_removal_cases.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_removal_cases_windows,armcc,field_ro_animation_remove_case_05ffc4_part_at_05ffc4 \
     field_ro_animation_remove_case_05ffc4_part_at_05ffcc \
@@ -55117,7 +55117,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_removal_cases_windo
     field_ro_animation_register_finish_060bec_part_at_060bec))
 
 $(BUILD_DIR)/cpp/field_ro_animation_unregistration_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_animation_unregistration_windows.o: src/FieldRo/core/field_ro_animation_unregistration.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_animation_unregistration_windows.o: src/field_and_navigation/FieldRo/core/field_ro_animation_unregistration.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_unregistration_windows,armcc,field_ro_unregister_animation_dispatch_part_at_05fdfc \
     field_ro_unregister_animation_dispatch_part_at_05fe04 \
@@ -55197,7 +55197,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_unregistration_wind
     field_ro_unregister_animation_dispatch_part_at_0602cc))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_arguments_windows.o: src/FieldRo/core/field_ro_member_copy_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_arguments_windows,armcc,field_ro_copy_member_fields_at_0089d8_part_at_0089d8 \
     field_ro_copy_member_fields_at_009274_part_at_009274 \
@@ -55239,7 +55239,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_arguments_windows
     field_ro_copy_member_fields_at_07e42c_part_at_07e42c))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_destination_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_destination_r4_windows.o: src/FieldRo/core/field_ro_member_copy_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_destination_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_destination_r4_windows,armcc,field_ro_copy_member_fields_at_01c980_part_at_01c980 \
     field_ro_copy_member_fields_at_01dbd8_value_part_at_01dbd8 \
@@ -55310,7 +55310,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_destination_r4_wi
     field_ro_copy_member_fields_at_08b5e0_part_at_08d698))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_destination_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_destination_r5_windows.o: src/FieldRo/core/field_ro_member_copy_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_destination_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_destination_r5_windows,armcc,field_ro_copy_member_fields_at_030ee4_value_part_at_030ee4 \
     field_ro_copy_member_fields_at_033490_value_part_at_033490 \
@@ -55336,7 +55336,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_destination_r5_wi
     field_ro_copy_member_fields_at_04d69c_value_part_at_08d444))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_destination_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_destination_r6_windows.o: src/FieldRo/core/field_ro_member_copy_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_destination_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_destination_r6_windows,armcc,field_ro_copy_member_fields_at_017c88_value_part_at_017c88 \
     field_ro_copy_member_fields_at_017cec_part_at_017cec \
@@ -55350,13 +55350,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_destination_r6_wi
     field_ro_copy_member_fields_at_079748_part_at_082e08))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_destination_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_destination_r7_windows.o: src/FieldRo/core/field_ro_member_copy_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_destination_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_destination_r7_windows,armcc,field_ro_copy_member_fields_at_026c3c_part_at_026c3c \
     field_ro_copy_member_fields_at_037ff8_value_part_at_037ff8))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_windows.o: src/FieldRo/core/field_ro_member_copy_source_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r4_windows,armcc,field_ro_copy_member_fields_at_019c48_part_at_019c50 \
     field_ro_copy_member_fields_at_01b340_part_at_01b358 \
@@ -55400,7 +55400,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r4_windows
     field_ro_copy_member_fields_at_0695e4_part_at_08ad04))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r4_windows.o: src/FieldRo/core/field_ro_member_copy_source_r4_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r4_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r4_destination_r4_windows,armcc,field_ro_copy_member_fields_at_0065bc_part_at_0065bc \
     field_ro_copy_member_fields_at_01dc3c_part_at_01dc3c \
@@ -55427,7 +55427,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r4_destina
     field_ro_copy_member_fields_at_08a194_part_at_08a384))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r5_windows.o: src/FieldRo/core/field_ro_member_copy_source_r4_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r4_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r4_destination_r5_windows,armcc,field_ro_copy_member_fields_at_020864_part_at_020864 \
     field_ro_copy_member_fields_at_02d528_value_part_at_02d528 \
@@ -55440,7 +55440,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r4_destina
     field_ro_copy_member_fields_at_02d528_value_part_at_078dd0))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r7_windows.o: src/FieldRo/core/field_ro_member_copy_source_r4_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r4_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r4_destination_r7_windows,armcc,field_ro_copy_member_fields_at_01b2fc_part_at_01b2fc \
     field_ro_copy_member_fields_at_01b31c_part_at_01b31c \
@@ -55448,12 +55448,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r4_destina
     field_ro_copy_member_fields_at_069a50_value_part_at_069a50))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r8_windows.o: src/FieldRo/core/field_ro_member_copy_source_r4_destination_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r4_destination_r8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r4_destination_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r4_destination_r8_windows,armcc,field_ro_copy_member_fields_at_069a58_part_at_069a58))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_windows.o: src/FieldRo/core/field_ro_member_copy_source_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r5_windows,armcc,field_ro_copy_member_fields_at_03933c_part_at_03933c \
     field_ro_copy_member_fields_at_0462ac_part_at_0462b4 \
@@ -55473,7 +55473,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r5_windows
     field_ro_copy_member_fields_at_0840e8_part_at_0840e8))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r4_windows.o: src/FieldRo/core/field_ro_member_copy_source_r5_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r5_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r5_destination_r4_windows,armcc,field_ro_copy_member_fields_at_020154_part_at_020154 \
     field_ro_copy_member_fields_at_0227bc_value_part_at_0227bc \
@@ -55507,29 +55507,29 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r5_destina
     field_ro_copy_member_fields_at_0644fc_part_at_0644fc))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r5_windows.o: src/FieldRo/core/field_ro_member_copy_source_r5_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r5_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r5_destination_r5_windows,armcc,field_ro_copy_member_fields_at_0636e8_part_at_0636e8))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r6_windows.o: src/FieldRo/core/field_ro_member_copy_source_r5_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r5_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r5_destination_r6_windows,armcc,field_ro_copy_member_fields_at_01fa38_part_at_01fa38 \
     field_ro_copy_member_fields_at_08a454_value_part_at_08a454))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r7_windows.o: src/FieldRo/core/field_ro_member_copy_source_r5_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r5_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r5_destination_r7_windows,armcc,field_ro_copy_member_fields_at_074df8_value_part_at_074df8))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r9_windows.o: src/FieldRo/core/field_ro_member_copy_source_r5_destination_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r5_destination_r9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r5_destination_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r5_destination_r9_windows,armcc,field_ro_copy_member_fields_at_020bdc_part_at_020bdc \
     field_ro_copy_member_fields_at_021130_part_at_021130))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_windows.o: src/FieldRo/core/field_ro_member_copy_source_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r6_windows,armcc,field_ro_copy_member_fields_at_03c7fc_part_at_03c804 \
     field_ro_copy_member_fields_at_0682d4_part_at_0682d4 \
@@ -55541,7 +55541,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r6_windows
     field_ro_copy_member_fields_at_0840a8_part_at_0840a8))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_destination_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_destination_r4_windows.o: src/FieldRo/core/field_ro_member_copy_source_r6_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_destination_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r6_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r6_destination_r4_windows,armcc,field_ro_copy_member_fields_at_018af8_part_at_018af8 \
     field_ro_copy_member_fields_at_01dea8_value_part_at_01dea8 \
@@ -55556,7 +55556,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r6_destina
     field_ro_copy_member_fields_at_08e58c_value_part_at_08e58c))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_destination_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_destination_r5_windows.o: src/FieldRo/core/field_ro_member_copy_source_r6_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_destination_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r6_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r6_destination_r5_windows,armcc,field_ro_copy_member_fields_at_020930_part_at_020930 \
     field_ro_copy_member_fields_at_0378b8_value_part_at_0378b8 \
@@ -55565,12 +55565,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r6_destina
     field_ro_copy_member_fields_at_044d50_value_part_at_044d50))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_destination_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_destination_r7_windows.o: src/FieldRo/core/field_ro_member_copy_source_r6_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r6_destination_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r6_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r6_destination_r7_windows,armcc,field_ro_copy_member_fields_at_0181b0_part_at_0181b0))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_windows.o: src/FieldRo/core/field_ro_member_copy_source_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r7_windows,armcc,field_ro_copy_member_fields_at_064814_part_at_064814 \
     field_ro_copy_member_fields_at_0682ec_part_at_0682ec \
@@ -55578,7 +55578,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r7_windows
     field_ro_copy_member_fields_at_0840b8_part_at_0840b8))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r4_windows.o: src/FieldRo/core/field_ro_member_copy_source_r7_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r7_destination_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r7_destination_r4_windows,armcc,field_ro_copy_member_fields_at_03d7ac_part_at_03d7ac \
     field_ro_copy_member_fields_at_041280_value_part_at_041280 \
@@ -55589,44 +55589,44 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r7_destina
     field_ro_copy_member_fields_at_06b10c_part_at_06b10c))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r5_windows.o: src/FieldRo/core/field_ro_member_copy_source_r7_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r7_destination_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r7_destination_r5_windows,armcc,field_ro_copy_member_fields_at_035ff4_part_at_035ff4 \
     field_ro_copy_member_fields_at_035ff4_part_at_07b928))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r6_windows.o: src/FieldRo/core/field_ro_member_copy_source_r7_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r7_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r7_destination_r6_windows,armcc,field_ro_copy_member_fields_at_01fd04_part_at_01fd04))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r7_windows.o: src/FieldRo/core/field_ro_member_copy_source_r7_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r7_destination_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r7_destination_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r7_destination_r7_windows,armcc,field_ro_copy_member_fields_at_074e18_value_part_at_074e18))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r8_windows.o: src/FieldRo/core/field_ro_member_copy_source_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r8_windows,armcc,field_ro_copy_member_fields_at_0840d0_part_at_0840d0))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r8_destination_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r8_destination_r6_windows.o: src/FieldRo/core/field_ro_member_copy_source_r8_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r8_destination_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r8_destination_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r8_destination_r6_windows,armcc,field_ro_copy_member_fields_at_018bcc_part_at_018bcc \
     field_ro_copy_member_fields_at_018bcc_part_at_053c64))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r9_windows.o: src/FieldRo/core/field_ro_member_copy_source_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r9_windows,armcc,field_ro_copy_member_fields_at_08cf28_part_at_08cf28))
 
 $(BUILD_DIR)/cpp/field_ro_member_copy_source_r9_destination_r8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_copy_source_r9_destination_r8_windows.o: src/FieldRo/core/field_ro_member_copy_source_r9_destination_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_copy_source_r9_destination_r8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_copy_source_r9_destination_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_copy_source_r9_destination_r8_windows,armcc,field_ro_copy_member_fields_at_023558_value_part_at_023558))
 
 $(BUILD_DIR)/cpp/field_ro_nested_member_lookup_argument_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_argument_windows.o: src/FieldRo/core/field_ro_nested_member_lookup_argument.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_argument_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nested_member_lookup_argument.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_argument_windows,armcc,field_ro_follow_member_at_002c78_part_at_002c78 \
     field_ro_follow_member_at_002c78_part_at_002c9c \
@@ -56147,12 +56147,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_argument
     field_ro_follow_member_at_06fc78_part_at_0c9478))
 
 $(BUILD_DIR)/cpp/field_ro_nested_member_lookup_fp_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_fp_windows.o: src/FieldRo/core/field_ro_nested_member_lookup_fp.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_fp_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nested_member_lookup_fp.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_fp_windows,armcc,field_ro_follow_member_at_018fb4_part_at_018fb4))
 
 $(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r4_windows.o: src/FieldRo/core/field_ro_nested_member_lookup_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nested_member_lookup_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r4_windows,armcc,field_ro_follow_member_at_002cb4_part_at_002cb4 \
     field_ro_follow_member_at_005554_part_at_005554 \
@@ -56429,7 +56429,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r4_windo
     field_ro_follow_member_at_081be4_part_at_08dd1c))
 
 $(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r5_windows.o: src/FieldRo/core/field_ro_nested_member_lookup_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nested_member_lookup_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r5_windows,armcc,field_ro_follow_member_at_0057a0_part_at_0057a0 \
     field_ro_follow_member_at_006f3c_part_at_006f3c \
@@ -56582,7 +56582,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r5_windo
     field_ro_follow_member_at_0800d8_part_at_08e5f4))
 
 $(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r6_windows.o: src/FieldRo/core/field_ro_nested_member_lookup_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nested_member_lookup_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r6_windows,armcc,field_ro_follow_member_at_0029c4_part_at_0029c4 \
     field_ro_follow_member_at_0029c4_part_at_002aa4 \
@@ -56665,7 +56665,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r6_windo
     field_ro_follow_member_at_08cb38_part_at_08cb38))
 
 $(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r7_windows.o: src/FieldRo/core/field_ro_nested_member_lookup_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nested_member_lookup_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r7_windows,armcc,field_ro_follow_member_at_00b6d0_part_at_00b6d0 \
     field_ro_follow_member_at_00b83c_part_at_00b83c \
@@ -56692,7 +56692,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r7_windo
     field_ro_follow_member_at_02c288_part_at_088a50))
 
 $(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r8_windows.o: src/FieldRo/core/field_ro_nested_member_lookup_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nested_member_lookup_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r8_windows,armcc,field_ro_follow_member_at_01370c_part_at_01370c \
     field_ro_follow_member_at_02313c_part_at_02313c \
@@ -56714,13 +56714,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r8_windo
     field_ro_follow_member_at_07a3fc_part_at_07a5b0))
 
 $(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r9_windows.o: src/FieldRo/core/field_ro_nested_member_lookup_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_r9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nested_member_lookup_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_r9_windows,armcc,field_ro_follow_member_at_02aab4_part_at_02aab4 \
     field_ro_follow_member_at_053234_part_at_053234))
 
 $(BUILD_DIR)/cpp/field_ro_nested_member_lookup_sl_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_sl_windows.o: src/FieldRo/core/field_ro_nested_member_lookup_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_nested_member_lookup_sl_windows.o: src/field_and_navigation/FieldRo/core/field_ro_nested_member_lookup_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_nested_member_lookup_sl_windows,armcc,field_ro_follow_member_at_01e350_part_at_01e350))
 
@@ -56793,7 +56793,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_case_windows,armcc,
     field_ro_animation_case_060bf0_part_at_060c20))
 
 $(BUILD_DIR)/cpp/field_ro_array_initialization_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_array_initialization_windows.o: src/FieldRo/core/field_ro_array_initialization.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_array_initialization_windows.o: src/field_and_navigation/FieldRo/core/field_ro_array_initialization.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_array_initialization_windows,armcc,field_ro_initialize_members_at_004a30_part_at_004a30 \
     field_ro_initialize_members_at_004af0_part_at_004af0 \
@@ -56869,7 +56869,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_array_initialization_windows,
     field_ro_initialize_members_at_08c668_part_at_08c668))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_arguments_windows.o: src/FieldRo/core/field_ro_member_initialization_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_arguments_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_arguments_windows,armcc,field_ro_initialize_members_at_005c0c_part_at_005c0c \
     field_ro_initialize_members_at_0066e0_part_at_0066e0 \
@@ -56989,7 +56989,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_argumen
     field_ro_initialize_members_at_08aff0_part_at_08aff0))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_windows.o: src/FieldRo/core/field_ro_member_initialization_owner_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_owner_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r4_windows,armcc,field_ro_initialize_members_at_00555c_part_at_00555c \
     field_ro_initialize_members_at_00556c_part_at_00556c \
@@ -57014,7 +57014,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r
     field_ro_initialize_members_at_08ca38_part_at_08ca38))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r5_windows.o: src/FieldRo/core/field_ro_member_initialization_owner_r4_value_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_owner_r4_value_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r4_value_r5_windows,armcc,field_ro_initialize_members_at_01cf4c_part_at_01cf4c \
     field_ro_initialize_members_at_01ebe8_part_at_01ebe8 \
@@ -57030,7 +57030,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r
     field_ro_initialize_members_at_07e1b8_part_at_07e1b8))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r6_windows.o: src/FieldRo/core/field_ro_member_initialization_owner_r4_value_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_owner_r4_value_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r4_value_r6_windows,armcc,field_ro_initialize_members_at_017200_part_at_017200 \
     field_ro_initialize_members_at_024928_part_at_024928 \
@@ -57042,31 +57042,31 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r
     field_ro_initialize_members_at_066788_part_at_066788))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r7_windows.o: src/FieldRo/core/field_ro_member_initialization_owner_r4_value_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_owner_r4_value_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r4_value_r7_windows,armcc,field_ro_initialize_members_at_01d250_part_at_01d250 \
     field_ro_initialize_members_at_081658_part_at_081658))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r8_windows.o: src/FieldRo/core/field_ro_member_initialization_owner_r4_value_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_owner_r4_value_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r4_value_r8_windows,armcc,field_ro_initialize_members_at_029b6c_part_at_029b6c))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r9_windows.o: src/FieldRo/core/field_ro_member_initialization_owner_r4_value_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_r9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_owner_r4_value_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r4_value_r9_windows,armcc,field_ro_initialize_members_at_035d40_part_at_035d40 \
     field_ro_initialize_members_at_04c67c_part_at_04c67c \
     field_ro_initialize_members_at_06b770_part_at_06b770))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_sl_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_sl_windows.o: src/FieldRo/core/field_ro_member_initialization_owner_r4_value_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r4_value_sl_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_owner_r4_value_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r4_value_sl_windows,armcc,field_ro_initialize_members_at_01ff44_part_at_01ff44 \
     field_ro_initialize_members_at_01ffe4_part_at_01ffe4))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r5_value_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r5_value_r7_windows.o: src/FieldRo/core/field_ro_member_initialization_owner_r5_value_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r5_value_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_owner_r5_value_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r5_value_r7_windows,armcc,field_ro_initialize_members_at_01e670_part_at_01e670 \
     field_ro_initialize_members_at_01e6a8_part_at_01e6a8 \
@@ -57077,23 +57077,23 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r
     field_ro_initialize_members_at_083c84_part_at_083c84))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r6_value_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r6_value_r7_windows.o: src/FieldRo/core/field_ro_member_initialization_owner_r6_value_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r6_value_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_owner_r6_value_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r6_value_r7_windows,armcc,field_ro_initialize_members_at_0678b8_part_at_0678b8))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r6_value_sl_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r6_value_sl_windows.o: src/FieldRo/core/field_ro_member_initialization_owner_r6_value_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_owner_r6_value_sl_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_owner_r6_value_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_owner_r6_value_sl_windows,armcc,field_ro_initialize_members_at_06791c_part_at_06791c))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_value_fp_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_value_fp_windows.o: src/FieldRo/core/field_ro_member_initialization_value_fp.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_value_fp_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_value_fp.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_fp_windows,armcc,field_ro_initialize_members_at_011bc4_part_at_011bc4 \
     field_ro_initialize_members_at_011dfc_part_at_011dfc))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_value_r4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r4_windows.o: src/FieldRo/core/field_ro_member_initialization_value_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r4_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_value_r4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r4_windows,armcc,field_ro_initialize_members_at_005bec_part_at_005bec \
     field_ro_initialize_members_at_0379c4_part_at_0379c4 \
@@ -57106,7 +57106,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r
     field_ro_initialize_members_at_06d1a8_part_at_06d1a8))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_value_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r5_windows.o: src/FieldRo/core/field_ro_member_initialization_value_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r5_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_value_r5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r5_windows,armcc,field_ro_initialize_members_at_035f64_part_at_035f64 \
     field_ro_initialize_members_at_036050_part_at_036050 \
@@ -57114,7 +57114,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r
     field_ro_initialize_members_at_077c94_part_at_077c94))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_value_r6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r6_windows.o: src/FieldRo/core/field_ro_member_initialization_value_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r6_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_value_r6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r6_windows,armcc,field_ro_initialize_members_at_006684_part_at_006684 \
     field_ro_initialize_members_at_00671c_part_at_00671c \
@@ -57127,7 +57127,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r
     field_ro_initialize_members_at_07af48_part_at_07af48))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_value_r7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r7_windows.o: src/FieldRo/core/field_ro_member_initialization_value_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r7_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_value_r7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r7_windows,armcc,field_ro_initialize_members_at_017a1c_part_at_017a1c \
     field_ro_initialize_members_at_01f580_part_at_01f580 \
@@ -57144,7 +57144,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r
     field_ro_initialize_members_at_0760c4_part_at_0760c4))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_value_r8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r8_windows.o: src/FieldRo/core/field_ro_member_initialization_value_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r8_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_value_r8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r8_windows,armcc,field_ro_initialize_members_at_055698_part_at_055698 \
     field_ro_initialize_members_at_055b14_part_at_055b14 \
@@ -57155,7 +57155,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r
     field_ro_initialize_members_at_076654_part_at_076654))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_value_r9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r9_windows.o: src/FieldRo/core/field_ro_member_initialization_value_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_value_r9_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_value_r9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r9_windows,armcc,field_ro_initialize_members_at_06b7c0_part_at_06b7c0 \
     field_ro_initialize_members_at_07215c_part_at_07215c \
@@ -57167,7 +57167,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_r
     field_ro_initialize_members_at_07eb08_part_at_07eb08))
 
 $(BUILD_DIR)/cpp/field_ro_member_initialization_value_sl_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_initialization_value_sl_windows.o: src/FieldRo/core/field_ro_member_initialization_value_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_initialization_value_sl_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_initialization_value_sl.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_sl_windows,armcc,field_ro_initialize_members_at_0134ec_part_at_0134ec \
     field_ro_initialize_members_at_0136ec_part_at_0136ec \
@@ -57180,7 +57180,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_initialization_value_s
     field_ro_initialize_members_at_07423c_part_at_07423c))
 
 $(BUILD_DIR)/cpp/field_ro_parameter_initialization_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_parameter_initialization_windows.o: src/FieldRo/core/field_ro_parameter_initialization.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_parameter_initialization_windows.o: src/field_and_navigation/FieldRo/core/field_ro_parameter_initialization.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_parameter_initialization_windows,armcc,field_ro_reset_actor_parameters_part_at_0082b4 \
     field_ro_reset_actor_parameters_part_at_0082bc \
@@ -57222,7 +57222,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_parameter_initialization_wind
     field_ro_copy_view_record_part_at_05dbcc))
 
 $(BUILD_DIR)/cpp/field_ro_projection_effect_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_projection_effect_windows.o: src/FieldRo/core/field_ro_projection_effect.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_projection_effect_windows.o: src/field_and_navigation/FieldRo/core/field_ro_projection_effect.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_projection_effect_windows,armcc,field_ro_effect_translation_03a62c_part_at_03a634 \
     field_ro_effect_translation_03a62c_part_at_03a63c \
@@ -57278,7 +57278,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_projection_effect_windows,arm
     field_ro_project_effect_0567d4_part_at_0569e0))
 
 $(BUILD_DIR)/cpp/field_ro_resource_initialization_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_resource_initialization_windows.o: src/FieldRo/core/field_ro_resource_initialization.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_resource_initialization_windows.o: src/field_and_navigation/FieldRo/core/field_ro_resource_initialization.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_resource_initialization_windows,armcc,field_ro_release_container_0088ac_part_at_0088b0 \
     field_ro_release_container_0088ac_part_at_0088c8 \
@@ -57388,7 +57388,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_resource_initialization_windo
     field_ro_load_resource_children_052c80_part_at_052dc0))
 
 $(BUILD_DIR)/cpp/field_ro_script_transitions_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_script_transitions_windows.o: src/FieldRo/core/field_ro_script_transitions.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_script_transitions_windows.o: src/field_and_navigation/FieldRo/core/field_ro_script_transitions.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_script_transitions_windows,armcc,field_ro_apply_script_character_motion_part_at_00b2a4 \
     field_ro_apply_script_character_motion_part_at_00b2c0 \
@@ -57549,7 +57549,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_script_transitions_windows,ar
     field_ro_wait_script_motion_slot_part_at_016920))
 
 $(BUILD_DIR)/cpp/field_ro_vector_math_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_vector_math_windows.o: src/FieldRo/core/field_ro_vector_math.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_vector_math_windows.o: src/field_and_navigation/FieldRo/core/field_ro_vector_math.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_vector_math_windows,armcc,field_ro_adjust_model_height_part_at_006aec \
     field_ro_adjust_model_height_part_at_006b00 \
@@ -57700,7 +57700,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_actor_helpers_windows,armcc,f
     field_ro_update_resource_0858f0_part_at_085924))
 
 $(BUILD_DIR)/cpp/field_ro_extended_initializers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_extended_initializers_windows.o: src/FieldRo/core/field_ro_extended_initializers.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_extended_initializers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_extended_initializers.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_extended_initializers_windows,armcc,field_ro_initialize_extended_01df08_part_at_01df08 \
     field_ro_initialize_extended_01df08_part_at_01df14 \
@@ -57768,7 +57768,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_extended_initializers_windows
     field_ro_initialize_scene_parameters_part_at_07e168))
 
 $(BUILD_DIR)/cpp/field_ro_matrix_core_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_matrix_core_windows.o: src/FieldRo/core/field_ro_matrix_core.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_matrix_core_windows.o: src/field_and_navigation/FieldRo/core/field_ro_matrix_core.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_matrix_core_windows,armcc,field_ro_axis_rotation_x_part_at_0704d0 \
     field_ro_axis_rotation_x_part_at_0704dc \
@@ -57791,7 +57791,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_matrix_core_windows,armcc,fie
     field_ro_axis_rotation_z_part_at_070670))
 
 $(BUILD_DIR)/cpp/field_ro_matrix_operations_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_matrix_operations_windows.o: src/FieldRo/core/field_ro_matrix_operations.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_matrix_operations_windows.o: src/field_and_navigation/FieldRo/core/field_ro_matrix_operations.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_matrix_operations_windows,armcc,field_ro_advance_animation_state_part_at_00648c \
     field_ro_advance_animation_state_part_at_006494 \
@@ -57831,7 +57831,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_matrix_operations_windows,arm
     field_ro_notify_script_member_part_at_016de4))
 
 $(BUILD_DIR)/cpp/field_ro_quaternion_effect_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_quaternion_effect_windows.o: src/FieldRo/core/field_ro_quaternion_effect.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_quaternion_effect_windows.o: src/field_and_navigation/FieldRo/core/field_ro_quaternion_effect.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_quaternion_effect_windows,armcc,field_ro_update_quaternion_effect_057880_part_at_057884 \
     field_ro_update_quaternion_effect_057880_part_at_057888 \
@@ -57926,7 +57926,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_action_commands_windows,armcc
 $(eval $(call register_cpp_branch,FieldRo,field_ro_action_tables_windows,armcc,field_ro_initialize_actions_081fc8_part_at_082040))
 
 $(BUILD_DIR)/cpp/field_ro_actor_setup_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_actor_setup_windows.o: src/FieldRo/core/field_ro_actor_setup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_actor_setup_windows.o: src/field_and_navigation/FieldRo/core/field_ro_actor_setup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_actor_setup_windows,armcc,field_ro_actor_setup_03a0d0_part_at_03a0d0 \
     field_ro_actor_setup_03a0d0_part_at_03a120 \
@@ -57954,7 +57954,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_actor_setup_windows,armcc,fie
     field_ro_actor_setup_048dc0_part_at_048ea4))
 
 $(BUILD_DIR)/cpp/field_ro_asset_loader_groups_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_asset_loader_groups_windows.o: src/FieldRo/core/field_ro_asset_loader_groups.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_asset_loader_groups_windows.o: src/field_and_navigation/FieldRo/core/field_ro_asset_loader_groups.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_asset_loader_groups_windows,armcc,field_ro_initialize_linked_actor_042f10_part_at_042f14 \
     field_ro_initialize_linked_actor_042f10_part_at_042f18 \
@@ -58092,7 +58092,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_asset_loader_groups_windows,a
     field_ro_load_cached_resource_047734_part_at_047870))
 
 $(BUILD_DIR)/cpp/field_ro_bind_actor_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_bind_actor_windows.o: src/FieldRo/core/field_ro_bind_actor.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_bind_actor_windows.o: src/field_and_navigation/FieldRo/core/field_ro_bind_actor.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_bind_actor_windows,armcc,field_ro_bind_actor_025dc8_part_at_025dc8 \
     field_ro_bind_actor_025dc8_part_at_025dd8 \
@@ -58106,7 +58106,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_bind_actor_windows,armcc,fiel
     field_ro_bind_actor_02aff8_part_at_02b074))
 
 $(BUILD_DIR)/cpp/field_ro_camera_position_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_camera_position_windows.o: src/FieldRo/core/field_ro_camera_position.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_camera_position_windows.o: src/field_and_navigation/FieldRo/core/field_ro_camera_position.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_camera_position_windows,armcc,field_ro_camera_position_06e120_part_at_06e124 \
     field_ro_camera_position_06e120_part_at_06e130 \
@@ -58152,7 +58152,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_child_links_windows,armcc,fie
     field_ro_detach_list_064408_part_at_064460))
 
 $(BUILD_DIR)/cpp/field_ro_effect_rotation_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_effect_rotation_windows.o: src/FieldRo/core/field_ro_effect_rotation.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_effect_rotation_windows.o: src/field_and_navigation/FieldRo/core/field_ro_effect_rotation.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_effect_rotation_windows,armcc,field_ro_effect_rotation_040530_part_at_040548 \
     field_ro_effect_rotation_040530_part_at_040554 \
@@ -58256,7 +58256,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_field_parameter_copies_window
     field_ro_visit_view_child_part_at_0255b4))
 
 $(BUILD_DIR)/cpp/field_ro_field_transition_dispatch_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_field_transition_dispatch_windows.o: src/FieldRo/core/field_ro_field_transition_dispatch.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_field_transition_dispatch_windows.o: src/field_and_navigation/FieldRo/core/field_ro_field_transition_dispatch.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_field_transition_dispatch_windows,armcc,field_ro_update_field_transition_part_at_009a20 \
     field_ro_update_field_transition_part_at_009a48 \
@@ -58329,7 +58329,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_group_lifetimes_windows,armcc
     field_ro_restore_changed_animation_part_at_08930c))
 
 $(BUILD_DIR)/cpp/field_ro_initialize_mesh_actor_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_initialize_mesh_actor_windows.o: src/FieldRo/core/field_ro_initialize_mesh_actor.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_initialize_mesh_actor_windows.o: src/field_and_navigation/FieldRo/core/field_ro_initialize_mesh_actor.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_initialize_mesh_actor_windows,armcc,field_ro_initialize_mesh_actor_03f7ec_part_at_03f7f0 \
     field_ro_initialize_mesh_actor_03f7ec_part_at_03f800 \
@@ -58469,7 +58469,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_operations_windows,arm
     field_ro_remove_edge_target_part_at_045eb8))
 
 $(BUILD_DIR)/cpp/field_ro_member_search_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_search_windows.o: src/FieldRo/core/field_ro_member_search.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_search_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_search.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_search_windows,armcc,field_ro_find_member_key_part_at_026fe8 \
     field_ro_find_member_other_key_part_at_06b3dc))
@@ -58500,7 +58500,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_table_setup_windows,ar
     field_ro_dispatch_move_work_08a9e8_part_at_08aa00))
 
 $(BUILD_DIR)/cpp/field_ro_mesh_transform_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_mesh_transform_windows.o: src/FieldRo/core/field_ro_mesh_transform.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_mesh_transform_windows.o: src/field_and_navigation/FieldRo/core/field_ro_mesh_transform.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_mesh_transform_windows,armcc,field_ro_transform_mesh_pose_047fa4_part_at_047fa8 \
     field_ro_transform_mesh_pose_047fa4_part_at_047fb4 \
@@ -58748,7 +58748,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_model_lifetime_tables_windows
     field_ro_release_three_attachments_0c948c_part_at_0c949c))
 
 $(BUILD_DIR)/cpp/field_ro_model_modes_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_model_modes_windows.o: src/FieldRo/core/field_ro_model_modes.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_model_modes_windows.o: src/field_and_navigation/FieldRo/core/field_ro_model_modes.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_model_modes_windows,armcc,field_ro_transition_model_mode_part_at_04c5dc \
     field_ro_transition_model_mode_part_at_04c5e4 \
@@ -58924,7 +58924,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_paired_animation_windows,armc
     field_ro_play_paired_08140c_part_at_0814c8))
 
 $(BUILD_DIR)/cpp/field_ro_pending_resources_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pending_resources_windows.o: src/FieldRo/core/field_ro_pending_resources.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pending_resources_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pending_resources.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_pending_resources_windows,armcc,field_ro_update_pending_resources_07613c_part_at_07613c \
     field_ro_update_pending_resources_07613c_part_at_07614c \
@@ -58976,7 +58976,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_pending_resources_windows,arm
     field_ro_update_pending_resources_0762f0_part_at_07649c))
 
 $(BUILD_DIR)/cpp/field_ro_pose_constructors_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pose_constructors_windows.o: src/FieldRo/core/field_ro_pose_constructors.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pose_constructors_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pose_constructors.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_pose_constructors_windows,armcc,field_ro_construct_pose_actor_0403dc_part_at_0403dc \
     field_ro_construct_pose_actor_0403dc_part_at_040448 \
@@ -58990,7 +58990,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_pose_constructors_windows,arm
     field_ro_construct_pose_actor_04b3e8_part_at_04b454))
 
 $(BUILD_DIR)/cpp/field_ro_pose_history_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_pose_history_windows.o: src/FieldRo/core/field_ro_pose_history.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_pose_history_windows.o: src/field_and_navigation/FieldRo/core/field_ro_pose_history.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_pose_history_windows,armcc,field_ro_pose_history_08b4a0_part_at_08b4ac \
     field_ro_pose_history_08b4a0_part_at_08b4b8 \
@@ -59016,7 +59016,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_pose_history_windows,armcc,fi
     field_ro_pose_history_08d558_part_at_08d660))
 
 $(BUILD_DIR)/cpp/field_ro_prepare_effect_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_prepare_effect_windows.o: src/FieldRo/core/field_ro_prepare_effect.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_prepare_effect_windows.o: src/field_and_navigation/FieldRo/core/field_ro_prepare_effect.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_prepare_effect_windows,armcc,field_ro_prepare_effect_04085c_part_at_04085c \
     field_ro_prepare_effect_04085c_part_at_040898 \
@@ -59367,7 +59367,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_small_queries_windows,armcc,f
     field_ro_set_ribbon_part_at_016530))
 
 $(BUILD_DIR)/cpp/field_ro_switch_factories_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_switch_factories_windows.o: src/FieldRo/core/field_ro_switch_factories.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_switch_factories_windows.o: src/field_and_navigation/FieldRo/core/field_ro_switch_factories.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_switch_factories_windows,armcc,field_ro_create_field_actor_part_at_021790 \
     field_ro_create_field_actor_part_at_0217c8 \
@@ -59422,12 +59422,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_action_commands_windows,armcc
     field_ro_advance_frame_counter_part_at_0826e4))
 
 $(BUILD_DIR)/cpp/field_ro_action_tables_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_action_tables_windows.o: src/FieldRo/core/field_ro_action_tables.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_action_tables_windows.o: src/field_and_navigation/FieldRo/core/field_ro_action_tables.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_action_tables_windows,armcc,field_ro_initialize_actions_081fc8_part_at_081fd0))
 
 $(BUILD_DIR)/cpp/field_ro_child_links_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_child_links_windows.o: src/FieldRo/core/field_ro_child_links.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_child_list.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_child_links_windows.o: src/field_and_navigation/FieldRo/core/field_ro_child_links.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_child_list.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_child_links_windows,armcc,field_ro_detach_list_062944_part_at_06294c \
     field_ro_detach_list_062944_part_at_062970 \
@@ -59438,7 +59438,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_child_links_windows,armcc,fie
     field_ro_detach_list_064408_part_at_064434))
 
 $(BUILD_DIR)/cpp/field_ro_event_factories_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_event_factories_windows.o: src/FieldRo/core/field_ro_event_factories.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_event_factories_windows.o: src/field_and_navigation/FieldRo/core/field_ro_event_factories.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_event_factories_windows,armcc,field_ro_create_event_188_part_at_021788 \
     field_ro_create_event_236_part_at_023d20))
@@ -59481,7 +59481,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_field_operations_windows,armc
     field_ro_has_unflagged_list_member_part_at_087df0))
 
 $(BUILD_DIR)/cpp/field_ro_field_parameter_copies_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_field_parameter_copies_windows.o: src/FieldRo/core/field_ro_field_parameter_copies.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_field_parameter_copies_windows.o: src/field_and_navigation/FieldRo/core/field_ro_field_parameter_copies.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_field_parameter_copies_windows,armcc,field_ro_initialize_parameter_limits_part_at_0048f0 \
     field_ro_initialize_parameter_limits_part_at_004910 \
@@ -59494,7 +59494,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_field_parameter_copies_window
     field_ro_select_model_animation_part_at_06e678))
 
 $(BUILD_DIR)/cpp/field_ro_group_initializers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_group_initializers_windows.o: src/FieldRo/core/field_ro_group_initializers.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_group_initializers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_group_initializers.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_group_initializers_windows,armcc,field_ro_initialize_member_directory_part_at_029bac \
     field_ro_initialize_member_directory_part_at_029bf0 \
@@ -59568,7 +59568,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_large_initializers_windows,ar
     field_ro_initialize_resource_parameters_part_at_026564))
 
 $(BUILD_DIR)/cpp/field_ro_member_operations_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_operations_windows.o: src/FieldRo/core/field_ro_member_operations.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_operations_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_operations.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_operations_windows,armcc,field_ro_notify_member_pair_part_at_002cd0 \
     field_ro_remove_edge_target_part_at_045eb0 \
@@ -59748,7 +59748,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_model_service_calls_windows,a
     field_ro_clear_two_resource_groups_part_at_07e1d4))
 
 $(BUILD_DIR)/cpp/field_ro_model_transforms_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_model_transforms_windows.o: src/FieldRo/core/field_ro_model_transforms.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_model_transforms_windows.o: src/field_and_navigation/FieldRo/core/field_ro_model_transforms.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_model_transforms_windows,armcc,field_ro_refresh_state_three_position_part_at_0391e4 \
     field_ro_refresh_state_three_position_part_at_0391f8 \
@@ -59844,7 +59844,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_paired_animation_windows,armc
     field_ro_play_paired_08140c_part_at_0814fc))
 
 $(BUILD_DIR)/cpp/field_ro_record_access_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_access_windows.o: src/FieldRo/core/field_ro_record_access.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_access_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_access.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_access_windows,armcc,field_ro_animation_advance_01ab28_part_at_01ab28 \
     field_ro_animation_advance_01ab28_part_at_01ab3c \
@@ -59879,7 +59879,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_lookup_windows,armcc,f
     field_ro_find_indexed_record_part_at_085050))
 
 $(BUILD_DIR)/cpp/field_ro_render_setup_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_render_setup_windows.o: src/FieldRo/core/field_ro_render_setup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_render_setup_windows.o: src/field_and_navigation/FieldRo/core/field_ro_render_setup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_render_setup_windows,armcc,field_ro_configure_render_target_023a0c_part_at_023a18 \
     field_ro_configure_render_target_023a0c_part_at_023a3c \
@@ -60032,7 +60032,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_resources_windows,armcc,field
     field_ro_load_indexed_model_059f20_part_at_059fc8))
 
 $(BUILD_DIR)/cpp/field_ro_scene_allocator_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scene_allocator_windows.o: src/FieldRo/core/field_ro_scene_allocator.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scene_allocator_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scene_allocator.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_allocator_windows,armcc,field_ro_initialize_scene_allocator_part_at_01c114 \
     field_ro_initialize_scene_allocator_part_at_01c150 \
@@ -60057,13 +60057,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_allocator_windows,armcc
     field_ro_initialize_scene_allocator_part_at_01c390))
 
 $(BUILD_DIR)/cpp/field_ro_scene_forwards_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scene_forwards_windows.o: src/FieldRo/core/field_ro_scene_forwards.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scene_forwards_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scene_forwards.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_forwards_windows,armcc,field_ro_add_edge_target_part_at_02cf50 \
     field_ro_add_edge_target_part_at_02cf60))
 
 $(BUILD_DIR)/cpp/field_ro_scene_group_update_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scene_group_update_windows.o: src/FieldRo/core/field_ro_scene_group_update.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scene_group_update_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scene_group_update.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_group_update_windows,armcc,field_ro_update_scene_member_groups_part_at_07d880 \
     field_ro_update_scene_member_groups_part_at_07d8f0 \
@@ -60072,7 +60072,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_group_update_windows,ar
     field_ro_update_scene_member_groups_part_at_07d9bc))
 
 $(BUILD_DIR)/cpp/field_ro_scene_operations_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scene_operations_windows.o: src/FieldRo/core/field_ro_scene_operations.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scene_operations_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scene_operations.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_operations_windows,armcc,field_ro_configure_script_scene_part_at_00cbc0 \
     field_ro_configure_script_scene_part_at_00cbd4 \
@@ -60104,7 +60104,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_slot_dispatch_windows,a
     field_ro_release_pair_and_buffers_part_at_077268))
 
 $(BUILD_DIR)/cpp/field_ro_script_operands_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_script_operands_windows.o: src/FieldRo/core/field_ro_script_operands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_script_operands_windows.o: src/field_and_navigation/FieldRo/core/field_ro_script_operands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_script_operands_windows,armcc,field_ro_set_world_rate_part_at_00a668 \
     field_ro_relative_script_index_part_at_00b5a4 \
@@ -60125,7 +60125,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_script_operands_windows,armcc
     field_ro_clear_scout_trainer_part_at_01662c))
 
 $(BUILD_DIR)/cpp/field_ro_script_services_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_script_services_windows.o: src/FieldRo/core/field_ro_script_services.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_script_services_windows.o: src/field_and_navigation/FieldRo/core/field_ro_script_services.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_script_services_windows,armcc,field_ro_trial_model_display_part_at_00b09c \
     field_ro_trial_model_display_part_at_00b0bc \
@@ -60139,7 +60139,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_script_services_windows,armcc
     field_ro_pokecen_command_000c6c_part_at_013c30))
 
 $(BUILD_DIR)/cpp/field_ro_script_transition_models_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_script_transition_models_windows.o: src/FieldRo/core/field_ro_script_transition_models.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_script_transition_models_windows.o: src/field_and_navigation/FieldRo/core/field_ro_script_transition_models.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_script_transition_models_windows,armcc,field_ro_apply_model_transition_a_part_at_011b40 \
     field_ro_apply_model_transition_a_part_at_011b7c \
@@ -60250,7 +60250,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_script_wait_commands_windows,
     field_ro_setup_loaded_dressup_animation_0169dc_part_at_016a54))
 
 $(BUILD_DIR)/cpp/field_ro_slot_visits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_slot_visits_windows.o: src/FieldRo/core/field_ro_slot_visits.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_slot_visits_windows.o: src/field_and_navigation/FieldRo/core/field_ro_slot_visits.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_slot_visits_windows,armcc,field_ro_visit_tail_027d5c_part_at_027d5c \
     field_ro_visit_tail_027d5c_part_at_027d6c \
@@ -60264,7 +60264,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_slot_visits_windows,armcc,fie
     field_ro_visit_tail_028a1c_part_at_028a50))
 
 $(BUILD_DIR)/cpp/field_ro_small_queries_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_small_queries_windows.o: src/FieldRo/core/field_ro_small_queries.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_small_queries_windows.o: src/field_and_navigation/FieldRo/core/field_ro_small_queries.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_small_queries_windows,armcc,field_ro_restore_model_rate_part_at_00618c \
     field_ro_restore_model_rate_part_at_006198 \
@@ -60287,7 +60287,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_action_commands_windows,armcc
     field_ro_advance_action_counter_part_at_07f214))
 
 $(BUILD_DIR)/cpp/field_ro_animation_mode_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_animation_mode_windows.o: src/FieldRo/core/field_ro_animation_mode.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_animation_mode_windows.o: src/field_and_navigation/FieldRo/core/field_ro_animation_mode.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_mode_windows,armcc,field_ro_initialize_animation_mode_part_at_08a410 \
     field_ro_initialize_animation_mode_part_at_08a460 \
@@ -60297,7 +60297,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_animation_mode_windows,armcc,
     field_ro_initialize_animation_mode_part_at_08a50c))
 
 $(BUILD_DIR)/cpp/field_ro_field_operations_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_field_operations_windows.o: src/FieldRo/core/field_ro_field_operations.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_field_operations_windows.o: src/field_and_navigation/FieldRo/core/field_ro_field_operations.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_field_operations_windows,armcc,field_ro_reset_slot_fields_part_at_01d728 \
     field_ro_reset_slot_fields_part_at_01d74c \
@@ -60305,7 +60305,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_field_operations_windows,armc
     field_ro_read_model_vector_part_at_086074))
 
 $(BUILD_DIR)/cpp/field_ro_group_lifetimes_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_group_lifetimes_windows.o: src/FieldRo/core/field_ro_group_lifetimes.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp src/FieldRo/core/field_ro_grid_state.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_group_lifetimes_windows.o: src/field_and_navigation/FieldRo/core/field_ro_group_lifetimes.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp src/field_and_navigation/FieldRo/core/field_ro_grid_state.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_group_lifetimes_windows,armcc,field_ro_release_model_group_resources_part_at_01e62c \
     field_ro_release_model_group_resources_part_at_01e648 \
@@ -60324,7 +60324,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_group_lifetimes_windows,armcc
     field_ro_apply_animation_and_flag_part_at_08a5d4))
 
 $(BUILD_DIR)/cpp/field_ro_groups_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_groups_windows.o: src/FieldRo/core/field_ro_groups.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_groups_windows.o: src/field_and_navigation/FieldRo/core/field_ro_groups.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_groups_windows,armcc,field_ro_enable_group_1060_part_at_0276b8 \
     field_ro_enable_group_1060_part_at_0276d4 \
@@ -60352,7 +60352,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_groups_windows,armcc,field_ro
     field_ro_enable_group_540_part_at_02903c))
 
 $(BUILD_DIR)/cpp/field_ro_large_initializers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_large_initializers_windows.o: src/FieldRo/core/field_ro_large_initializers.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_large_initializers_windows.o: src/field_and_navigation/FieldRo/core/field_ro_large_initializers.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_large_initializers_windows,armcc,field_ro_clear_field_object_lists_part_at_03e038 \
     field_ro_clear_field_object_lists_part_at_03e04c \
@@ -60362,7 +60362,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_large_initializers_windows,ar
     field_ro_clear_field_object_lists_part_at_03e278))
 
 $(BUILD_DIR)/cpp/field_ro_member_table_setup_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_member_table_setup_windows.o: src/FieldRo/core/field_ro_member_table_setup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_member_table_setup_windows.o: src/field_and_navigation/FieldRo/core/field_ro_member_table_setup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_member_table_setup_windows,armcc,field_ro_allocate_resource_array_01c970_part_at_01c998 \
     field_ro_allocate_resource_array_01c970_part_at_01c9d4 \
@@ -60376,7 +60376,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_member_table_setup_windows,ar
     field_ro_resolve_two_collision_records_086978_part_at_0869e4))
 
 $(BUILD_DIR)/cpp/field_ro_method_table_members_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_method_table_members_windows.o: src/FieldRo/core/field_ro_method_table_members.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_method_table_members_windows.o: src/field_and_navigation/FieldRo/core/field_ro_method_table_members.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_method_table_members_windows,armcc,field_ro_release_member_views_0331dc_part_at_0331f8 \
     field_ro_release_member_views_0331dc_part_at_03320c \
@@ -60401,7 +60401,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_method_table_members_windows,
     field_ro_release_node_resource_members_08edd8_part_at_08ee28))
 
 $(BUILD_DIR)/cpp/field_ro_model_commands_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_model_commands_windows.o: src/FieldRo/core/field_ro_model_commands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_model_commands_windows.o: src/field_and_navigation/FieldRo/core/field_ro_model_commands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_model_commands_windows,armcc,field_ro_model_byte_756_part_at_00b214 \
     field_ro_model_byte_756_part_at_00b254 \
@@ -60411,7 +60411,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_model_commands_windows,armcc,
     field_ro_model_byte_760_part_at_00c740))
 
 $(BUILD_DIR)/cpp/field_ro_model_initialization_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_model_initialization_windows.o: src/FieldRo/core/field_ro_model_initialization.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_model_initialization_windows.o: src/field_and_navigation/FieldRo/core/field_ro_model_initialization.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_model_initialization_windows,armcc,field_ro_initialize_model_with_options_part_at_0465e0 \
     field_ro_initialize_model_with_options_part_at_0466a0 \
@@ -60421,7 +60421,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_model_initialization_windows,
     field_ro_initialize_model_with_extras_part_at_046b3c))
 
 $(BUILD_DIR)/cpp/field_ro_model_lifetime_tables_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_model_lifetime_tables_windows.o: src/FieldRo/core/field_ro_model_lifetime_tables.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_model_lifetime_tables_windows.o: src/field_and_navigation/FieldRo/core/field_ro_model_lifetime_tables.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_model_lifetime_tables_windows,armcc,field_ro_release_three_owned_models_002d5c_part_at_002d78 \
     field_ro_release_three_owned_models_002d5c_part_at_002d8c \
@@ -60443,7 +60443,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_model_lifetime_tables_windows
     field_ro_release_three_attachments_0c948c_part_at_0c94f8))
 
 $(BUILD_DIR)/cpp/field_ro_model_service_calls_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_model_service_calls_windows.o: src/FieldRo/core/field_ro_model_service_calls.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_model_service_calls_windows.o: src/field_and_navigation/FieldRo/core/field_ro_model_service_calls.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_model_service_calls_windows,armcc,field_ro_release_script_chara_model_part_at_00af28 \
     field_ro_release_script_chara_model_part_at_00afa4 \
@@ -60451,7 +60451,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_model_service_calls_windows,a
     field_ro_release_script_chara_model_part_at_00afb0))
 
 $(BUILD_DIR)/cpp/field_ro_object_lifetimes_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_object_lifetimes_windows.o: src/FieldRo/core/field_ro_object_lifetimes.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_object_lifetimes_windows.o: src/field_and_navigation/FieldRo/core/field_ro_object_lifetimes.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_object_lifetimes_windows,armcc,field_ro_destroy_derived_00527c_part_at_005288 \
     field_ro_destroy_derived_00527c_part_at_0052a4 \
@@ -60459,7 +60459,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_object_lifetimes_windows,armc
     field_ro_destroy_derived_037a6c_part_at_037a94))
 
 $(BUILD_DIR)/cpp/field_ro_object_lists_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_object_lists_windows.o: src/FieldRo/core/field_ro_object_lists.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_object_lists_windows.o: src/field_and_navigation/FieldRo/core/field_ro_object_lists.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_object_lists_windows,armcc,field_ro_clear_unused_408_part_at_026a00 \
     field_ro_clear_unused_408_part_at_026a1c \
@@ -60470,14 +60470,14 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_object_lists_windows,armcc,fi
     field_ro_clear_used_408_part_at_027d30))
 
 $(BUILD_DIR)/cpp/field_ro_object_transitions_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_object_transitions_windows.o: src/FieldRo/core/field_ro_object_transitions.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_object_transitions_windows.o: src/field_and_navigation/FieldRo/core/field_ro_object_transitions.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_object_transitions_windows,armcc,field_ro_allocate_view_record_part_at_048a58 \
     field_ro_initialize_free_model_part_at_06432c \
     field_ro_copy_twelve_words_part_at_06dbe8))
 
 $(BUILD_DIR)/cpp/field_ro_paired_animation_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_paired_animation_windows.o: src/FieldRo/core/field_ro_paired_animation.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_paired_animation_windows.o: src/field_and_navigation/FieldRo/core/field_ro_paired_animation.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_paired_animation_windows,armcc,field_ro_play_paired_0808d4_part_at_0808d4 \
     field_ro_play_paired_0808d4_part_at_080904 \
@@ -60513,7 +60513,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_paired_animation_windows,armc
     field_ro_play_paired_08140c_part_at_081518))
 
 $(BUILD_DIR)/cpp/field_ro_record_lookup_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_record_lookup_windows.o: src/FieldRo/core/field_ro_record_lookup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_record_lookup_windows.o: src/field_and_navigation/FieldRo/core/field_ro_record_lookup.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_record_lookup_windows,armcc,field_ro_find_record_by_range_part_at_0668d4 \
     field_ro_find_record_by_range_part_at_066900 \
@@ -60530,13 +60530,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_record_lookup_windows,armcc,f
     field_ro_find_record_by_range_part_at_066aa8))
 
 $(BUILD_DIR)/cpp/field_ro_resource_lifetimes_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_resource_lifetimes_windows.o: src/FieldRo/core/field_ro_resource_lifetimes.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_resource_lifetimes_windows.o: src/field_and_navigation/FieldRo/core/field_ro_resource_lifetimes.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_cleanup.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_resource_lifetimes_windows,armcc,field_ro_reset_active_object_part_at_02d7ac \
     field_ro_check_and_set_field_key_part_at_069ba0))
 
 $(BUILD_DIR)/cpp/field_ro_resources_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_resources_windows.o: src/FieldRo/core/field_ro_resources.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_resources_windows.o: src/field_and_navigation/FieldRo/core/field_ro_resources.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_resources_windows,armcc,field_ro_load_indexed_model_03b200_part_at_03b248 \
     field_ro_load_indexed_model_03b200_part_at_03b264 \
@@ -60667,7 +60667,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_resources_windows,armcc,field
     field_ro_load_indexed_model_059f20_part_at_05a024))
 
 $(BUILD_DIR)/cpp/field_ro_scene_slot_dispatch_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_scene_slot_dispatch_windows.o: src/FieldRo/core/field_ro_scene_slot_dispatch.cpp src/leaf_fields.hpp src/FieldRo/core/field_ro_slot_owner.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_scene_slot_dispatch_windows.o: src/field_and_navigation/FieldRo/core/field_ro_scene_slot_dispatch.cpp src/leaf_fields.hpp src/field_and_navigation/FieldRo/core/field_ro_slot_owner.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_slot_dispatch_windows,armcc,field_ro_paired_slot_method_4_part_at_0294f8 \
     field_ro_paired_slot_method_4_part_at_029538 \
@@ -60675,7 +60675,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_slot_dispatch_windows,a
     field_ro_paired_slot_method_4_part_at_02955c))
 
 $(BUILD_DIR)/cpp/field_ro_script_wait_commands_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_script_wait_commands_windows.o: src/FieldRo/core/field_ro_script_wait_commands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_script_wait_commands_windows.o: src/field_and_navigation/FieldRo/core/field_ro_script_wait_commands.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_script_wait_commands_windows,armcc,field_ro_wait_on_script_work_00c440_part_at_00c45c \
     field_ro_wait_on_script_work_00c440_part_at_00c484 \
@@ -60697,7 +60697,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_script_wait_commands_windows,
     field_ro_setup_loaded_dressup_animation_0169dc_part_at_016a6c))
 
 $(BUILD_DIR)/cpp/field_ro_type_checks_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/field_ro_type_checks_windows.o: src/FieldRo/core/field_ro_type_checks.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_type_checks_windows.o: src/field_and_navigation/FieldRo/core/field_ro_type_checks.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,FieldRo,field_ro_type_checks_windows,armcc,field_ro_init_typed_effect_0407d4_part_at_0407d4 \
     field_ro_init_typed_effect_0407d4_part_at_040804 \
@@ -60747,16 +60747,16 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_object_transitions,armcc,fiel
     field_ro_is_selected_move_kind_extended))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_script_resource_commands,armcc,field_ro_release_script_allocation \
-    field_ro_fix_alola_time \
+    field_ro_set_alola_fake_time \
     field_ro_load_script_model \
-    field_ro_clear_alola_time \
-    field_ro_request_encount_capture \
+    field_ro_clear_alola_fake_time \
+    field_ro_request_encounter_field_capture_if_needed \
     field_ro_get_saved_win_count \
-    field_ro_start_battle_instance \
-    field_ro_clear_saved_win_count \
-    field_ro_set_instance_rule \
-    field_ro_create_battle_manager \
-    field_ro_set_window_message))
+    field_ro_start_facility_battle \
+    field_ro_clear_facility_wins_for_current_type_and_rank \
+    field_ro_set_facility_rule_from_regulation \
+    field_ro_create_battle_facility_manager \
+    field_ro_set_message_and_open_talk_window))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_resource_lifetimes,armcc,field_ro_initialize_edge_rendering \
     field_ro_clear_model_then_group \
@@ -60795,7 +60795,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_slot_groups,armcc,field
     field_ro_copy_to_present_slots \
     field_ro_count_matching_slots \
     field_ro_release_six_slots \
-    field_ro_release_matching_slots))
+    field_ro_release_all_matching_slots))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_bounded_records,armcc,field_ro_record_or_first_stride_52 \
     field_ro_require_record_stride_16 \
@@ -60821,7 +60821,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_script_operands,armcc,field_r
     field_ro_add_trainer_object \
     field_ro_add_dressup_object))
 
-$(eval $(call register_cpp_branch,FieldRo,field_ro_scout_query_b1049,armcc,field_ro_has_scout_trainer))
+$(eval $(call register_cpp_branch,FieldRo,field_ro_scout_query_b1049,armcc,field_ro_check_trainer_already_scouted))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_script_services,armcc,field_ro_pokecen_command_0005ec \
     field_ro_apply_optional_03a38c \
@@ -60833,7 +60833,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_script_services,armcc,field_r
     field_ro_read_slot_616 \
     field_ro_apply_effect_03c854 \
     field_ro_apply_effect_03cb00 \
-    field_ro_button_triggered \
+    field_ro_poll_device_button_trigger \
     field_ro_read_slot_604 \
     field_ro_query_empty_087dd8 \
     field_ro_query_empty_06a13c \
@@ -60843,9 +60843,9 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_script_services,armcc,field_r
     field_ro_pokecen_query \
     field_ro_query_effect \
     field_ro_daycare_leave \
-    field_ro_daycare_takeback \
-    field_ro_set_trainer_name \
-    field_ro_set_trainer_type))
+    field_ro_take_back_nursery_pokemon \
+    field_ro_register_facility_trainer_name \
+    field_ro_register_facility_trainer_type_name))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_scene_forwards,armcc,field_ro_clear_and_return \
     field_ro_add_member_56 \
@@ -60888,17 +60888,17 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_slot_visits,armcc,field_ro_vi
 $(eval $(call register_cpp_branch,FieldRo,field_ro_script_queries,armcc,field_ro_end_event_bgm \
     field_ro_start_event_bgm \
     field_ro_change_event_bgm \
-    field_ro_change_field_bgm \
+    field_ro_change_bgm_for_current_map \
     field_ro_start_battle_bgm \
     field_ro_change_battle_bgm \
-    field_ro_change_bgm_volume \
-    field_ro_query_species \
+    field_ro_change_field_bgm_volume \
+    field_ro_get_pokemon_species \
     field_ro_query_sex \
-    field_ro_query_move_number \
-    field_ro_query_egg \
+    field_ro_get_move_number \
+    field_ro_check_pokemon_is_egg \
     field_ro_query_memory_7 \
-    field_ro_query_nature \
-    field_ro_query_move_count \
+    field_ro_get_pokemon_nature \
+    field_ro_get_pokemon_move_count \
     field_ro_query_memory_3))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_child_links,armcc,field_ro_attach_children_02516c \
@@ -60998,12 +60998,12 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_stack_calls,armcc,field_ro_in
     field_ro_forward_selection_at_08d994))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_small_queries,armcc,field_ro_ride_matches \
-    field_ro_voice_active \
+    field_ro_check_voice_finished \
     field_ro_script_indexed_value \
     field_ro_script_value_3 \
     field_ro_script_value_6 \
-    field_ro_set_child_param \
-    field_ro_set_parent_param \
+    field_ro_set_child_script_parameter \
+    field_ro_set_parent_script_parameter \
     field_ro_missing_view_util))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_move_work,armcc,field_ro_restore_move_word \
@@ -61019,9 +61019,9 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_move_work,armcc,field_ro_rest
     field_ro_move_has_pair \
     field_ro_clear_move_if_enabled))
 
-$(eval $(call register_cpp_branch,FieldRo,field_ro_model_commands,armcc,field_ro_model_can_delete \
-    field_ro_model_last_frame \
-    field_ro_model_finished_load \
+$(eval $(call register_cpp_branch,FieldRo,field_ro_model_commands,armcc,field_ro_can_delete_poke_model \
+    field_ro_check_model_animation_last_frame \
+    field_ro_is_poke_model_load_complete \
     field_ro_model_flag_756 \
     field_ro_model_flag_760 \
     field_ro_script_model_exists \
@@ -61087,18 +61087,18 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_cleanup,armcc,field_ro_releas
     field_ro_release_effect_at_04b8d4))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_forwards,armcc, \
-    field_ro_forward_ambient \
-    field_ro_initialized \
-    field_ro_terminated \
-    field_ro_music_playing \
+    field_ro_set_ambient_color_enabled_if_model_present \
+    field_ro_is_model_system_initialization_complete \
+    field_ro_is_model_system_termination_complete \
+    field_ro_check_current_bgm \
     field_ro_forward_if_present \
-    field_ro_uniform_scale \
-    field_ro_register_name \
+    field_ro_set_uniform_model_scale \
+    field_ro_register_species_name_in_word_set \
     field_ro_forward_member_2c \
     field_ro_animation_step \
     field_ro_forward_menu))
 
-$(BUILD_DIR)/cpp/field_ro_release.o: src/FieldRo/core/field_ro_release.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/field_ro_release.o: src/field_and_navigation/FieldRo/core/field_ro_release.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_release,armcc, \
@@ -61181,25 +61181,25 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_branches_armcc,armcc, \
     field_ro_forward_at_002e74 \
     field_ro_forward_at_002ee4 \
     field_ro_forward_at_0052e8 \
-    field_ro_forward_loaded_at_005300 \
+    field_ro_allocate_aligned_heap_block \
     field_ro_forward_at_005308 \
     field_ro_forward_at_00575c \
-    field_ro_forward_present_member_at_006a94 \
-    field_ro_forward_loaded_at_00ad98 \
-    field_ro_forward_loaded_at_00c4c0 \
-    field_ro_forward_loaded_at_00d8a8 \
-    field_ro_forward_loaded_at_010488 \
-    field_ro_forward_loaded_at_010f60 \
-    field_ro_forward_loaded_at_01154c \
-    field_ro_forward_loaded_at_011a38 \
-    field_ro_forward_loaded_at_015d58 \
-    field_ro_forward_loaded_at_015f10 \
-    field_ro_forward_loaded_at_016310 \
-    field_ro_forward_loaded_at_01649c \
+    field_ro_set_model_ambient_color \
+    field_ro_check_sound_effect_playing \
+    field_ro_query_player_sound_form \
+    field_ro_check_message_update_finished \
+    field_ro_check_party_for_pokerus \
+    field_ro_get_child_script_parameter \
+    field_ro_check_alola_other_world \
+    field_ro_get_parent_script_parameter \
+    field_ro_check_royal_boss \
+    field_ro_wait_for_facility_models \
+    field_ro_get_selected_battle_royal_rank \
+    field_ro_get_facility_partner_character_id \
     field_ro_forward_loaded_at_016510 \
     field_ro_forward_loaded_at_016570 \
-    field_ro_forward_loaded_at_016844 \
-    field_ro_forward_loaded_at_016858 \
+    field_ro_check_facility_battle_won \
+    field_ro_check_facility_boss \
     field_ro_forward_at_0169d4 \
     field_ro_release_result_at_017258 \
     field_ro_forward_at_017268 \
@@ -61279,17 +61279,17 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_branches_armcc,armcc, \
     field_ro_forward_at_037234 \
     field_ro_forward_at_037608 \
     field_ro_forward_at_038ff0 \
-    field_ro_forward_loaded_at_03a384 \
-    field_ro_forward_loaded_at_03bb94 \
+    field_ro_effect_fade_detach_from_superview \
+    field_ro_effect_rotom_detach_from_superview \
     field_ro_forward_at_03bc8c \
-    field_ro_forward_at_03bcec \
-    field_ro_forward_loaded_at_03c2b8 \
+    field_ro_effect_layout_update \
+    field_ro_effect_report_detach_from_superview \
     field_ro_forward_at_03c7dc \
     field_ro_forward_at_03caa0 \
     field_ro_forward_at_03d0d0 \
     field_ro_forward_at_03e524 \
     field_ro_forward_at_03eba8 \
-    field_ro_forward_loaded_at_03f738 \
+    field_ro_effect_fade_spot_detach_from_superview \
     field_ro_forward_at_0407b0 \
     field_ro_release_result_at_0407c4 \
     field_ro_forward_at_0409d8 \
@@ -61297,15 +61297,15 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_branches_armcc,armcc, \
     field_ro_forward_at_041208 \
     field_ro_forward_at_041c80 \
     field_ro_forward_at_041fb0 \
-    field_ro_forward_adjusted_at_042300 \
-    field_ro_forward_loaded_at_04284c \
-    field_ro_forward_adjusted_at_042c28 \
+    field_ro_effect_lens_flare_update_animation \
+    field_ro_effect_place_name_detach_from_superview \
+    field_ro_effect_sand_storm_update_animation \
     field_ro_forward_at_043414 \
     field_ro_forward_at_04352c \
     field_ro_forward_adjusted_at_0436b0 \
     field_ro_release_result_at_0437f4 \
     field_ro_forward_at_0440c4 \
-    field_ro_forward_loaded_at_044290 \
+    field_ro_effect_trial_start_detach_from_superview \
     field_ro_forward_at_0448c0 \
     field_ro_forward_at_04534c \
     field_ro_release_result_at_04543c \
@@ -61313,7 +61313,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_branches_armcc,armcc, \
     field_ro_forward_at_045ab0 \
     field_ro_forward_at_045fb8 \
     field_ro_forward_at_0460dc \
-    field_ro_forward_loaded_at_0460e0 \
+    field_ro_effect_action_button_detach_from_superview \
     field_ro_forward_at_046290 \
     field_ro_forward_at_04696c \
     field_ro_release_result_at_0469e0 \
@@ -61323,24 +61323,24 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_branches_armcc,armcc, \
     field_ro_forward_at_046f0c \
     field_ro_forward_at_047100 \
     field_ro_forward_at_047114 \
-    field_ro_forward_loaded_at_047270 \
+    field_ro_effect_trainer_focus_detach_from_superview \
     field_ro_forward_at_0485e0 \
     field_ro_forward_at_048910 \
     field_ro_release_result_at_048a10 \
     field_ro_forward_at_048a20 \
     field_ro_forward_at_048c78 \
     field_ro_forward_at_048dbc \
-    field_ro_forward_loaded_at_048fdc \
+    field_ro_effect_trainer_encount_detach_from_superview \
     field_ro_forward_at_04b63c \
     field_ro_forward_at_04b968 \
     field_ro_forward_at_04c034 \
     field_ro_forward_loaded_at_05dc6c \
     field_ro_forward_at_061350 \
     field_ro_forward_loaded_at_064214 \
-    field_ro_forward_loaded_at_068210 \
+    field_ro_remove_scene_graph_child \
     field_ro_forward_loaded_at_06aa5c \
-    field_ro_forward_present_member_at_06db4c \
-    field_ro_forward_loaded_at_06e428 \
+    field_ro_set_timer_icon_visibility \
+    field_ro_set_interest_speed \
     field_ro_forward_at_070e04 \
     field_ro_forward_at_074084 \
     field_ro_forward_at_0766c4 \
@@ -61381,7 +61381,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_branches_armcc,armcc, \
     field_ro_forward_at_0ca0a8))
 
 $(eval $(call register_cpp_branch,Finder,finder_branches_armcc,armcc, \
-    finder_forward_present_member_at_001708 \
+    finder_frame_draw_view_tree \
     finder_forward_at_001b84 \
     finder_release_result_at_002738 \
     finder_forward_at_002748 \
@@ -61389,19 +61389,19 @@ $(eval $(call register_cpp_branch,Finder,finder_branches_armcc,armcc, \
     finder_forward_at_002af4 \
     finder_release_result_at_003190 \
     finder_forward_at_0031a0 \
-    finder_forward_loaded_at_0061b0 \
-    finder_forward_adjusted_at_008c78 \
-    finder_forward_adjusted_at_008d84 \
-    finder_forward_adjusted_at_008d8c \
-    finder_forward_adjusted_at_008d94 \
-    finder_forward_adjusted_at_008d9c \
+    finder_get_view_button_manager \
+    finder_get_current_date_into_member \
+    finder_get_date_millisecond \
+    finder_get_date_hour \
+    finder_get_date_minute \
+    finder_get_date_second \
     finder_forward_adjusted_at_009020))
 
 $(eval $(call register_cpp_branch,FinderMenu,finder_menu_branches_armcc,armcc, \
     finder_menu_forward_present_member_at_000d80 \
-    finder_menu_forward_present_member_at_0010a4 \
+    finder_menu_frame_draw_view_tree \
     finder_menu_forward_at_0015a0 \
-    finder_menu_forward_at_00174c \
+    finder_menu_bg_draw_update \
     finder_menu_release_result_at_001790 \
     finder_menu_forward_at_0017a0 \
     finder_menu_release_result_at_00251c \
@@ -61410,17 +61410,17 @@ $(eval $(call register_cpp_branch,FinderMenu,finder_menu_branches_armcc,armcc, \
     finder_menu_forward_at_002870 \
     finder_menu_release_result_at_0032a4 \
     finder_menu_forward_at_0032b4 \
-    finder_menu_forward_present_member_at_003920 \
-    finder_menu_forward_loaded_at_003fb0 \
+    finder_menu_update_menu_cursor_if_present \
+    finder_menu_get_view_button_manager \
     finder_menu_release_result_at_004fb8 \
     finder_menu_forward_at_004fc8 \
     finder_menu_release_result_at_005d84 \
     finder_menu_forward_at_005d94 \
     finder_menu_release_result_at_006168 \
     finder_menu_forward_at_006178 \
-    finder_menu_forward_loaded_at_0062b4 \
+    finder_menu_prepare_renderer_for_draw \
     finder_menu_forward_present_member_at_006bfc \
-    finder_menu_forward_loaded_at_006cf4))
+    finder_menu_prepare_renderer_for_draw_from_secondary_base))
 
 $(eval $(call register_cpp_branch,GTS,gts_branches_gcc,armcc, \
     gts_forward_at_000de4 \
@@ -61434,10 +61434,10 @@ $(eval $(call register_cpp_branch,GTS,gts_branches_gcc,armcc, \
     gts_forward_at_000f80 \
     gts_release_result_at_0029fc \
     gts_forward_at_002b28 \
-    gts_forward_arguments_at_002b30 \
-    gts_forward_arguments_at_002bec \
-    gts_forward_arguments_at_002bf4 \
-    gts_forward_arguments_at_002c74 \
+    gts_one_select_menu_lower_view_hide_cursor_on_child_added \
+    gts_one_select_menu_lower_view_show_cursor_on_child_removed \
+    gts_one_select_menu_lower_view_show_cursor_when_attached_to_parent \
+    gts_one_select_menu_lower_view_hide_cursor_when_detached_from_parent \
     gts_forward_at_003184 \
     gts_forward_at_0037a4 \
     gts_forward_at_0038d8 \
@@ -61445,17 +61445,17 @@ $(eval $(call register_cpp_branch,GTS,gts_branches_gcc,armcc, \
     gts_forward_at_0038e8 \
     gts_release_result_at_0038f0 \
     gts_forward_at_004b28 \
-    gts_forward_arguments_at_004e20 \
-    gts_forward_arguments_at_005018 \
-    gts_forward_arguments_at_005088 \
-    gts_forward_arguments_at_00539c \
+    gts_search_pokemon_lower_view_hide_cursor_on_child_added \
+    gts_search_pokemon_lower_view_show_cursor_on_child_removed \
+    gts_search_pokemon_lower_view_show_cursor_when_attached_to_parent \
+    gts_search_pokemon_lower_view_hide_cursor_when_detached_from_parent \
     gts_forward_at_0053e8 \
     gts_forward_at_00555c \
     gts_forward_at_005564 \
-    gts_forward_arguments_at_0061d8 \
-    gts_forward_arguments_at_0063ec \
-    gts_forward_arguments_at_00645c \
-    gts_forward_arguments_at_00672c \
+    gts_upload_pokemon_lower_view_hide_cursor_on_child_added \
+    gts_upload_pokemon_lower_view_show_cursor_on_child_removed \
+    gts_upload_pokemon_lower_view_show_cursor_when_attached_to_parent \
+    gts_upload_pokemon_lower_view_hide_cursor_when_detached_from_parent \
     gts_forward_at_006778 \
     gts_forward_at_007304 \
     gts_forward_at_00730c \
@@ -61471,15 +61471,15 @@ $(eval $(call register_cpp_branch,GTS,gts_branches_gcc,armcc, \
     gts_release_result_at_00eaac \
     gts_forward_at_0126f8 \
     gts_forward_at_012b08 \
-    gts_forward_at_012bf4 \
-    gts_forward_at_012c3c \
+    gts_slc_lower_view_base_update \
+    gts_slc_lower_view_base_draw \
     gts_forward_arguments_at_014f28 \
     gts_forward_loaded_at_014f94 \
     gts_forward_at_0151fc \
-    gts_forward_arguments_at_015e88 \
-    gts_forward_arguments_at_016008 \
-    gts_forward_arguments_at_016010 \
-    gts_forward_arguments_at_016270 \
+    gts_trade_person_refine_search_lower_view_hide_cursor_on_child_added \
+    gts_trade_person_refine_search_lower_view_show_cursor_on_child_removed \
+    gts_trade_person_refine_search_lower_view_show_cursor_when_attached_to_parent \
+    gts_trade_person_refine_search_lower_view_hide_cursor_when_detached_from_parent \
     gts_forward_at_0162bc \
     gts_forward_at_0163ec \
     gts_release_result_at_0184cc \
@@ -61510,17 +61510,17 @@ $(eval $(call register_cpp_branch,GameClearSave,game_clear_save_branches_armcc,a
     game_clear_save_release_result_at_0005cc \
     game_clear_save_forward_at_0005dc \
     game_clear_save_forward_at_00061c \
-    game_clear_save_forward_adjusted_at_0014b0 \
-    game_clear_save_forward_adjusted_at_001520 \
-    game_clear_save_forward_adjusted_at_001528 \
-    game_clear_save_forward_adjusted_at_001530 \
-    game_clear_save_forward_adjusted_at_001538 \
+    game_clear_save_get_current_date_into_member \
+    game_clear_save_get_date_millisecond \
+    game_clear_save_get_date_hour \
+    game_clear_save_get_date_minute \
+    game_clear_save_get_date_second \
     game_clear_save_forward_adjusted_at_00155c))
 
 $(eval $(call register_cpp_branch,GameOver,game_over_branches_armcc,armcc, \
     game_over_forward_at_000918 \
-    game_over_forward_at_000b60 \
-    game_over_forward_loaded_at_000f08 \
+    game_over_update_view \
+    game_over_draw_frame_cell_view_tree \
     game_over_forward_at_001030 \
     game_over_forward_at_0014b8 \
     game_over_forward_at_0014d4))
@@ -61534,8 +61534,8 @@ $(eval $(call register_cpp_branch,GameSync,game_sync_branches_armcc,armcc, \
     game_sync_forward_at_000b0c \
     game_sync_release_result_at_000bcc \
     game_sync_forward_at_000bdc \
-    game_sync_forward_at_00105c \
-    game_sync_forward_at_0015d4 \
+    game_sync_two_select_menu_lower_view_update \
+    game_sync_three_select_menu_lower_view_update \
     game_sync_forward_at_00174c \
     game_sync_forward_at_001754 \
     game_sync_forward_at_00175c \
@@ -61551,12 +61551,12 @@ $(eval $(call register_cpp_branch,GameSync,game_sync_branches_armcc,armcc, \
     game_sync_forward_at_003b80))
 
 $(eval $(call register_cpp_branch,HeroSelect,hero_select_branches_armcc,armcc, \
-    hero_select_forward_present_member_at_0008ac \
-    hero_select_forward_present_member_at_000fdc \
+    hero_select_update_menu_cursor_if_present \
+    hero_select_frame_draw_view_tree \
     hero_select_forward_at_001160 \
     hero_select_release_result_at_0013dc \
     hero_select_forward_at_0013ec \
-    hero_select_forward_loaded_at_001f70 \
+    hero_select_get_view_g2d_util \
     hero_select_release_result_at_0024e8 \
     hero_select_forward_at_0024f8))
 
@@ -61565,7 +61565,7 @@ $(eval $(call register_cpp_branch,JoinFesta,join_festa_branches_armcc,armcc, \
     join_festa_forward_arguments_at_0018a4 \
     join_festa_forward_arguments_at_0018ac \
     join_festa_forward_arguments_at_0018b4 \
-    join_festa_forward_at_0032c8 \
+    join_festa_check_wireless_switch \
     join_festa_release_result_at_008a78 \
     join_festa_forward_at_0092e8 \
     join_festa_forward_present_member_at_009488 \
@@ -61575,8 +61575,8 @@ $(eval $(call register_cpp_branch,JoinFesta,join_festa_branches_armcc,armcc, \
     join_festa_forward_at_009788 \
     join_festa_release_result_at_009978 \
     join_festa_forward_at_009988 \
-    join_festa_forward_loaded_at_00a688 \
-    join_festa_forward_loaded_at_00b734 \
+    join_festa_get_character_model_id \
+    join_festa_get_character_sex \
     join_festa_forward_at_00bb04 \
     join_festa_release_result_at_00bc9c \
     join_festa_forward_at_00bcac \
@@ -61585,16 +61585,16 @@ $(eval $(call register_cpp_branch,JoinFesta,join_festa_branches_armcc,armcc, \
     join_festa_release_result_at_00d16c \
     join_festa_forward_at_00d17c \
     join_festa_forward_at_00dc6c \
-    join_festa_forward_adjusted_at_00dc74 \
-    join_festa_forward_adjusted_at_00e3f8 \
-    join_festa_forward_adjusted_at_00e400 \
-    join_festa_forward_adjusted_at_00e408 \
-    join_festa_forward_adjusted_at_00e410 \
+    join_festa_get_current_date_into_member \
+    join_festa_get_date_millisecond \
+    join_festa_get_date_hour \
+    join_festa_get_date_minute \
+    join_festa_get_date_second \
     join_festa_forward_at_014520))
 
 $(eval $(call register_cpp_branch,JoinFestaAttractionListSelect,join_festa_attraction_list_select_branches_armcc,armcc, \
     join_festa_attraction_list_select_release_result_at_00070c \
-    join_festa_attraction_list_select_forward_loaded_at_0015f0 \
+    join_festa_attraction_list_select_hide_player_list_update_button \
     join_festa_attraction_list_select_forward_at_001bf0 \
     join_festa_attraction_list_select_release_result_at_001fb8 \
     join_festa_attraction_list_select_forward_at_002144 \
@@ -61621,10 +61621,10 @@ $(eval $(call register_cpp_branch,JoinFestaAttractionResult,join_festa_attractio
     join_festa_attraction_result_forward_at_002554))
 
 $(eval $(call register_cpp_branch,JoinFestaBeacon,join_festa_beacon_branches_armcc,armcc, \
-    join_festa_beacon_forward_at_002020 \
+    join_festa_beacon_lower_view_update \
     join_festa_beacon_release_result_at_002120 \
-    join_festa_beacon_forward_at_00228c \
-    join_festa_beacon_forward_loaded_at_002bc8 \
+    join_festa_beacon_upper_view_update \
+    join_festa_beacon_set_pane_visible \
     join_festa_beacon_release_result_at_00322c \
     join_festa_beacon_forward_at_00323c \
     join_festa_beacon_forward_at_003408 \
@@ -61682,7 +61682,7 @@ $(eval $(call register_cpp_branch,JoinFestaPlayerDetail,join_festa_player_detail
     join_festa_player_detail_forward_at_001b94))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelect,join_festa_player_list_select_branches_armcc,armcc, \
-    join_festa_player_list_select_forward_loaded_at_000a88 \
+    join_festa_player_list_select_hide_player_list_update_button \
     join_festa_player_list_select_release_result_at_000c9c \
     join_festa_player_list_select_forward_at_000f14 \
     join_festa_player_list_select_release_result_at_0012c0 \
@@ -61712,7 +61712,7 @@ $(eval $(call register_cpp_branch,JoinFestaPlayerListSelectForScript,join_festa_
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelectMulti,join_festa_player_list_select_multi_branches_armcc,armcc, \
     join_festa_player_list_select_multi_release_result_at_0008d4 \
     join_festa_player_list_select_multi_forward_at_0008e4 \
-    join_festa_player_list_select_multi_forward_loaded_at_000fb8 \
+    join_festa_player_list_select_multi_hide_player_list_update_button \
     join_festa_player_list_select_multi_release_result_at_00134c \
     join_festa_player_list_select_multi_forward_at_001730 \
     join_festa_player_list_select_multi_release_result_at_001acc \
@@ -61727,7 +61727,7 @@ $(eval $(call register_cpp_branch,JoinFestaPlayerListSelectMulti,join_festa_play
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListShow,join_festa_player_list_show_branches_armcc,armcc, \
     join_festa_player_list_show_release_result_at_000750 \
-    join_festa_player_list_show_forward_loaded_at_001254 \
+    join_festa_player_list_show_hide_player_list_update_button \
     join_festa_player_list_show_forward_at_0019fc \
     join_festa_player_list_show_release_result_at_001e80 \
     join_festa_player_list_show_forward_at_002044 \
@@ -61784,7 +61784,7 @@ $(eval $(call register_cpp_branch,JoinFestaSubScreen,join_festa_sub_screen_branc
     join_festa_sub_screen_forward_at_0009d4 \
     join_festa_sub_screen_forward_at_0009f4 \
     join_festa_sub_screen_release_result_at_00136c \
-    join_festa_sub_screen_forward_at_00147c \
+    join_festa_sub_screen_bg_lower_view_update \
     join_festa_sub_screen_release_result_at_0014c8 \
     join_festa_sub_screen_forward_at_0014d8 \
     join_festa_sub_screen_forward_at_001918 \
@@ -61846,7 +61846,7 @@ $(eval $(call register_cpp_branch,Kawaigari,kawaigari_branches_armcc,armcc, \
     kawaigari_forward_at_0208b4 \
     kawaigari_forward_at_0213c4 \
     kawaigari_forward_at_021984 \
-    kawaigari_forward_loaded_at_02199c \
+    kawaigari_allocate_aligned_heap_block \
     kawaigari_forward_at_0219a4 \
     kawaigari_forward_at_026d20))
 
@@ -61861,15 +61861,15 @@ $(eval $(call register_cpp_branch,Kisekae,kisekae_branches_armcc,armcc, \
     kisekae_forward_at_0041a8 \
     kisekae_release_result_at_0049d0 \
     kisekae_forward_at_0049e0 \
-    kisekae_forward_loaded_at_004d1c \
-    kisekae_forward_loaded_at_005e68 \
-    kisekae_forward_loaded_at_005e70 \
-    kisekae_forward_loaded_at_005f1c \
+    kisekae_get_dress_up_resource_manager_core \
+    kisekae_add_subview_to_second_view \
+    kisekae_add_subview_to_first_view \
+    kisekae_check_dress_up_combination \
     kisekae_forward_at_007ae8 \
     kisekae_forward_loaded_at_007b2c \
     kisekae_forward_at_007ed8 \
     kisekae_forward_at_0083a0 \
-    kisekae_forward_loaded_at_0085a8 \
+    kisekae_application_system_set_camera \
     kisekae_forward_loaded_at_0085bc \
     kisekae_release_result_at_0089e0 \
     kisekae_forward_at_008b38 \
@@ -61883,12 +61883,12 @@ $(eval $(call register_cpp_branch,Kisekae,kisekae_branches_armcc,armcc, \
     kisekae_forward_adjusted_at_00a094))
 
 $(eval $(call register_cpp_branch,LangSelect,lang_select_branches_armcc,armcc, \
-    lang_select_forward_present_member_at_000920 \
-    lang_select_forward_present_member_at_0011a4 \
+    lang_select_update_menu_cursor_if_present \
+    lang_select_frame_draw_view_tree \
     lang_select_forward_at_001540 \
     lang_select_release_result_at_0019dc \
     lang_select_forward_at_0019ec \
-    lang_select_forward_loaded_at_002524 \
+    lang_select_get_view_button_manager \
     lang_select_release_result_at_003870 \
     lang_select_forward_at_003880))
 
@@ -61905,7 +61905,7 @@ $(eval $(call register_cpp_branch,Live,live_branches_armcc,armcc, \
     live_forward_at_002ab4 \
     live_release_result_at_003460 \
     live_forward_at_003470 \
-    live_forward_loaded_at_0043b8 \
+    live_lower_view_selection_set_input_enabled \
     live_release_result_at_00718c \
     live_forward_loaded_at_00719c \
     live_release_result_at_007a4c \
@@ -61941,31 +61941,31 @@ $(eval $(call register_cpp_branch,MiracleTrade,miracle_trade_branches_armcc,armc
     miracle_trade_forward_at_004068))
 
 $(eval $(call register_cpp_branch,MovieLib,movie_lib_branches_armcc,armcc, \
-    movie_lib_forward_loaded_at_005808 \
-    movie_lib_forward_loaded_at_005810 \
-    movie_lib_forward_adjusted_at_005818 \
-    movie_lib_forward_loaded_at_005820 \
-    movie_lib_forward_loaded_at_005828 \
-    movie_lib_forward_loaded_at_00587c \
-    movie_lib_forward_loaded_at_005884 \
-    movie_lib_forward_loaded_at_00588c \
-    movie_lib_forward_loaded_at_005894 \
-    movie_lib_forward_adjusted_at_0058a4 \
-    movie_lib_forward_loaded_at_0058ac \
-    movie_lib_forward_loaded_at_0058b4 \
-    movie_lib_forward_loaded_at_0058bc \
-    movie_lib_forward_loaded_at_005910 \
-    movie_lib_forward_loaded_at_005918 \
-    movie_lib_forward_adjusted_at_005920 \
-    movie_lib_forward_loaded_at_005928 \
-    movie_lib_forward_loaded_at_005930 \
+    movie_lib_imaadpcm_decoder_unpack_frame \
+    movie_lib_imaadpcm_decoder_print_statistics \
+    movie_lib_imaadpcm_decoder_create \
+    movie_lib_imaadpcm_decoder_release \
+    movie_lib_imaadpcm_decoder_get_frame \
+    movie_lib_mobiclip_decoder_unpack_frame \
+    movie_lib_mobiclip_decoder_print_statistics \
+    movie_lib_mobiclip_decoder_get_nb_pushed_frame \
+    movie_lib_mobiclip_decoder_get_queue_capacity \
+    movie_lib_mobiclip_decoder_create \
+    movie_lib_mobiclip_decoder_release \
+    movie_lib_mobiclip_decoder_get_frame \
+    movie_lib_mobiclip_decoder_pop_frame \
+    movie_lib_fastaudio_decoder_unpack_frame \
+    movie_lib_fastaudio_decoder_print_statistics \
+    movie_lib_fastaudio_decoder_create \
+    movie_lib_fastaudio_decoder_release \
+    movie_lib_fastaudio_decoder_get_frame \
     movie_lib_forward_at_005984 \
-    movie_lib_forward_adjusted_at_0059b0 \
-    movie_lib_forward_adjusted_at_005a10 \
+    movie_lib_file_input_stream_try_set_position \
+    movie_lib_file_input_stream_try_read \
     movie_lib_release_result_at_006a90 \
-    movie_lib_forward_at_007850 \
+    movie_lib_free_heap_block \
     movie_lib_release_result_at_00845c \
-    movie_lib_forward_adjusted_at_008748))
+    movie_lib_file_input_stream_try_get_size))
 
 $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_branches_armcc,armcc, \
     mystery_gift_release_result_at_000dd0 \
@@ -61996,7 +61996,7 @@ $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_branches_armcc,armcc,
     mystery_gift_forward_loaded_at_005078 \
     mystery_gift_forward_loaded_at_005080 \
     mystery_gift_forward_loaded_at_005810 \
-    mystery_gift_forward_loaded_at_005818 \
+    mystery_gift_delivery_util_impl_update \
     mystery_gift_release_result_at_006074 \
     mystery_gift_forward_at_006084 \
     mystery_gift_release_result_at_006588 \
@@ -62040,9 +62040,9 @@ $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_branches_armcc,armcc,
     mystery_gift_forward_loaded_at_00c274 \
     mystery_gift_release_result_at_00d154 \
     mystery_gift_forward_at_00db48 \
-    mystery_gift_forward_at_00db94 \
-    mystery_gift_forward_loaded_at_00dbe0 \
-    mystery_gift_forward_loaded_at_00dc60 \
+    mystery_gift_lower_view_selection_base_update \
+    mystery_gift_lower_view_select_instruction_set_input_enabled \
+    mystery_gift_lower_view_select_instruction_get_resource_buffer \
     mystery_gift_forward_loaded_at_00dc6c \
     mystery_gift_release_result_at_00dff4 \
     mystery_gift_forward_at_00e004 \
@@ -62054,9 +62054,9 @@ $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_branches_armcc,armcc,
     mystery_gift_release_result_at_00e9f8 \
     mystery_gift_forward_at_00ed84 \
     mystery_gift_forward_loaded_at_00ee7c \
-    mystery_gift_forward_at_00ee84 \
+    mystery_gift_delivery_util_impl_check_wlan_switch \
     mystery_gift_forward_adjusted_at_00f154 \
-    mystery_gift_forward_loaded_at_00f64c \
+    mystery_gift_get_network_resource_buffer \
     mystery_gift_forward_adjusted_at_00f7c0 \
     mystery_gift_forward_adjusted_at_00f7ec \
     mystery_gift_forward_adjusted_at_00f808 \
@@ -62082,12 +62082,12 @@ $(eval $(call register_cpp_branch,NBR,nbr_branches_armcc,armcc, \
     nbr_forward_at_0009e4 \
     nbr_forward_at_000a04 \
     nbr_forward_at_000cd8 \
-    nbr_forward_present_member_at_000d10 \
-    nbr_forward_present_member_at_000e24 \
-    nbr_forward_present_member_at_000e3c \
+    nbr_application_system_update_view_tree \
+    nbr_application_system_draw_view_tree \
+    nbr_application_system_update \
     nbr_release_result_at_00106c \
     nbr_forward_at_00107c \
-    nbr_forward_at_0014ec \
+    nbr_parent_view_update \
     nbr_release_result_at_001810 \
     nbr_release_result_at_001824 \
     nbr_forward_adjusted_at_0023c0 \
@@ -62110,8 +62110,8 @@ $(eval $(call register_cpp_branch,NBR,nbr_branches_armcc,armcc, \
     nbr_forward_at_00661c \
     nbr_release_result_at_00665c \
     nbr_forward_at_00666c \
-    nbr_forward_adjusted_at_0079d4 \
-    nbr_forward_adjusted_at_0079e0 \
+    nbr_check_timeout \
+    nbr_start_timeout \
     nbr_forward_at_008614 \
     nbr_forward_at_008900 \
     nbr_release_result_at_008cf0 \
@@ -62131,18 +62131,18 @@ $(eval $(call register_cpp_branch,NBR,nbr_branches_armcc,armcc, \
     nbr_forward_loaded_at_00b194))
 
 $(eval $(call register_cpp_branch,NumberInput,number_input_branches_armcc,armcc, \
-    number_input_forward_loaded_at_001604 \
-    number_input_forward_loaded_at_001c44 \
-    number_input_forward_loaded_at_001c4c))
+    number_input_set_pane_visible \
+    number_input_get_cursor_id \
+    number_input_get_held_button_id))
 
 $(eval $(call register_cpp_branch,Object,object_branches_armcc,armcc, \
     object_forward_at_0009e4 \
-    object_forward_loaded_at_000d74 \
-    object_forward_present_member_at_000f44 \
-    object_forward_present_member_at_001090 \
-    object_forward_at_00129c \
+    object_is_poke_model_load_complete \
+    object_set_shader_color_if_model_present \
+    object_get_effect_node_position_if_model_present \
+    object_poke_model_traverse_scene_models_fast \
     object_release_result_at_002b38 \
-    object_forward_at_003930 \
+    object_character_and_gfmdl_traverse_scene_models_fast \
     object_forward_at_003f44 \
     object_forward_at_004ecc \
     object_forward_at_008754 \
@@ -62174,8 +62174,8 @@ $(eval $(call register_cpp_branch,P2PTrade,p2_p_trade_branches_armcc,armcc, \
 $(eval $(call register_cpp_branch,ParurePokeList,parure_poke_list_branches_armcc,armcc, \
     parure_poke_list_release_result_at_00172c \
     parure_poke_list_forward_at_00173c \
-    parure_poke_list_forward_loaded_at_00176c \
-    parure_poke_list_forward_loaded_at_001ecc \
+    parure_poke_list_prepare_renderer_for_draw \
+    parure_poke_list_draw_member_view_tree \
     parure_poke_list_forward_at_002164))
 
 $(eval $(call register_cpp_branch,QRReader,qr_reader_branches_armcc,armcc, \
@@ -62188,7 +62188,7 @@ $(eval $(call register_cpp_branch,QRReader,qr_reader_branches_armcc,armcc, \
     qr_reader_forward_at_002218 \
     qr_reader_release_result_at_002408 \
     qr_reader_forward_at_002418 \
-    qr_reader_forward_loaded_at_0028d0 \
+    qr_reader_lower_view_main_set_input_enabled \
     qr_reader_forward_at_002a08 \
     qr_reader_release_result_at_0034b8 \
     qr_reader_forward_at_0034fc \
@@ -62200,11 +62200,11 @@ $(eval $(call register_cpp_branch,QRReader,qr_reader_branches_armcc,armcc, \
     qr_reader_forward_loaded_at_006e70 \
     qr_reader_release_result_at_008000 \
     qr_reader_forward_at_008010 \
-    qr_reader_forward_adjusted_at_008f6c \
-    qr_reader_forward_adjusted_at_0090e8 \
-    qr_reader_forward_adjusted_at_0090f0 \
-    qr_reader_forward_adjusted_at_0090f8 \
-    qr_reader_forward_adjusted_at_009100 \
+    qr_reader_get_current_date_into_member \
+    qr_reader_get_date_millisecond \
+    qr_reader_get_date_hour \
+    qr_reader_get_date_minute \
+    qr_reader_get_date_second \
     qr_reader_forward_adjusted_at_00912c \
     qr_reader_forward_adjusted_at_009380 \
     qr_reader_forward_adjusted_at_0093c4 \
@@ -62223,7 +62223,7 @@ $(eval $(call register_cpp_branch,QRReader,qr_reader_branches_armcc,armcc, \
 
 $(eval $(call register_cpp_branch,QuickMatch,quick_match_branches_armcc,armcc, \
     quick_match_release_result_at_00109c \
-    quick_match_forward_at_0013c4 \
+    quick_match_upper_view_update \
     quick_match_release_result_at_001e1c \
     quick_match_forward_at_001e2c \
     quick_match_release_result_at_001f5c \
@@ -62244,7 +62244,7 @@ $(eval $(call register_cpp_branch,RaderChart,rader_chart_branches_armcc,armcc, \
     rader_chart_forward_at_002968))
 
 $(eval $(call register_cpp_branch,RegulationSelect,regulation_select_branches_armcc,armcc, \
-    regulation_select_forward_at_0008ac \
+    regulation_select_cancel_request \
     regulation_select_forward_at_000e48 \
     regulation_select_release_result_at_0011b4 \
     regulation_select_forward_at_0013c8 \
@@ -62255,26 +62255,26 @@ $(eval $(call register_cpp_branch,RegulationSelect,regulation_select_branches_ar
     regulation_select_forward_at_002094 \
     regulation_select_release_result_at_002128 \
     regulation_select_forward_at_002138 \
-    regulation_select_forward_loaded_at_002628 \
-    regulation_select_forward_loaded_at_00288c \
-    regulation_select_forward_adjusted_at_002d18 \
+    regulation_select_main_lower_view_show_cursor \
+    regulation_select_main_lower_view_hide_cursor \
+    regulation_select_reset_regulation_draw_info \
     regulation_select_forward_at_0033e4 \
     regulation_select_forward_at_0033ec \
     regulation_select_forward_loaded_at_003aa8 \
-    regulation_select_forward_adjusted_at_003ab0 \
+    regulation_select_regulation_detail_frame_update \
     regulation_select_release_result_at_0048dc \
-    regulation_select_forward_loaded_at_005b00 \
+    regulation_select_set_regulation_draw_info \
     regulation_select_forward_at_005c18 \
     regulation_select_release_result_at_00753c \
     regulation_select_forward_at_00754c \
     regulation_select_forward_adjusted_at_007e14))
 
 $(eval $(call register_cpp_branch,Resort,resort_branches_armcc,armcc, \
-    resort_forward_present_member_at_0058f4 \
+    resort_proc_prepare_draw \
     resort_release_result_at_0075d0 \
     resort_forward_at_0075e0 \
     resort_forward_present_member_at_007a04 \
-    resort_forward_present_member_at_008814 \
+    resort_frame_set_input_enabled \
     resort_forward_at_009dbc \
     resort_release_result_at_00a2b0 \
     resort_forward_at_00a2c0 \
@@ -62290,10 +62290,10 @@ $(eval $(call register_cpp_branch,Resort,resort_branches_armcc,armcc, \
     resort_forward_at_00b76c \
     resort_release_result_at_00bd28 \
     resort_forward_at_00bd38 \
-    resort_forward_loaded_at_00c0ac \
+    resort_get_bonus_level \
     resort_forward_at_00cb10 \
     resort_forward_present_member_at_012760 \
-    resort_forward_loaded_at_0153c0 \
+    resort_get_view_button_manager \
     resort_forward_at_01b260 \
     resort_release_result_at_01d3c4 \
     resort_forward_at_01d3d4 \
@@ -62310,24 +62310,24 @@ $(eval $(call register_cpp_branch,Resort,resort_branches_armcc,armcc, \
     resort_forward_at_01fe54 \
     resort_forward_at_01fe58 \
     resort_forward_at_01fe94 \
-    resort_forward_at_02011c \
-    resort_forward_at_021cd8 \
+    resort_get_display_sex \
+    resort_upper_draw_update \
     resort_release_result_at_021d68 \
     resort_forward_at_021d78 \
-    resort_forward_adjusted_at_021eb4 \
-    resort_forward_adjusted_at_022024 \
-    resort_forward_adjusted_at_02202c \
-    resort_forward_adjusted_at_022034 \
-    resort_forward_adjusted_at_02203c \
+    resort_get_current_date_into_member \
+    resort_get_date_millisecond \
+    resort_get_date_hour \
+    resort_get_date_minute \
+    resort_get_date_second \
     resort_forward_loaded_at_022480 \
     resort_forward_present_member_at_0224c0 \
-    resort_forward_present_member_at_0225d8 \
+    resort_frame_set_input_enabled_from_secondary_base \
     resort_forward_at_027798))
 
 $(eval $(call register_cpp_branch,SequencePlayer,sequence_player_branches_armcc,armcc, \
     sequence_player_forward_at_000f98 \
     sequence_player_forward_at_000fa0 \
-    sequence_player_forward_loaded_at_000fb8 \
+    sequence_player_allocate_aligned_heap_block \
     sequence_player_forward_at_000fc0 \
     sequence_player_release_result_at_007348 \
     sequence_player_forward_at_007358 \
@@ -62345,7 +62345,7 @@ $(eval $(call register_cpp_branch,SequencePlayer,sequence_player_branches_armcc,
     sequence_player_forward_at_009bd8 \
     sequence_player_release_result_at_00bf74 \
     sequence_player_forward_at_00bf84 \
-    sequence_player_forward_arguments_at_00c678 \
+    sequence_player_request_bgm_end_with_fade_10 \
     sequence_player_forward_arguments_at_00d17c \
     sequence_player_forward_arguments_at_00d184 \
     sequence_player_forward_arguments_at_00d18c \
@@ -62357,13 +62357,13 @@ $(eval $(call register_cpp_branch,SequencePlayer,sequence_player_branches_armcc,
     sequence_player_forward_arguments_at_00d1bc \
     sequence_player_forward_arguments_at_00d1cc \
     sequence_player_forward_present_member_at_013078 \
-    sequence_player_forward_present_member_at_013720 \
+    sequence_player_sequence_rendering_pipeline_remove_node \
     sequence_player_forward_loaded_at_015018 \
     sequence_player_forward_at_015024 \
     sequence_player_release_result_at_015030 \
     sequence_player_forward_at_015040 \
     sequence_player_forward_present_member_at_01a760 \
-    sequence_player_forward_present_member_at_01a8cc \
+    sequence_player_sequence_rendering_pipeline_remove_node_from_secondary_base \
     sequence_player_forward_at_01bfcc \
     sequence_player_forward_at_01c078 \
     sequence_player_forward_at_01c108 \
@@ -62373,12 +62373,12 @@ $(eval $(call register_cpp_branch,SequencePlayer,sequence_player_branches_armcc,
 $(eval $(call register_cpp_branch,Shop,shop_branches_armcc,armcc, \
     shop_release_result_at_00153c \
     shop_forward_at_00154c \
-    shop_forward_present_member_at_003354 \
+    shop_frame_draw_view_tree \
     shop_forward_at_003dec))
 
 $(eval $(call register_cpp_branch,Staffroll,staffroll_branches_armcc,armcc, \
     staffroll_forward_at_000a5c \
-    staffroll_forward_loaded_at_000ab8 \
+    staffroll_check_texture_replacement \
     staffroll_forward_loaded_at_000cdc \
     staffroll_forward_loaded_at_000ce4 \
     staffroll_forward_at_002150 \
@@ -62386,23 +62386,23 @@ $(eval $(call register_cpp_branch,Staffroll,staffroll_branches_armcc,armcc, \
     staffroll_release_result_at_002e08 \
     staffroll_forward_at_002e18 \
     staffroll_forward_at_003068 \
-    staffroll_forward_loaded_at_003070 \
+    staffroll_add_subview_to_first_view \
     staffroll_forward_at_003b70 \
     staffroll_release_result_at_003cec \
     staffroll_forward_at_003cfc))
 
 $(eval $(call register_cpp_branch,Status,status_branches_armcc,armcc, \
-    status_forward_present_member_at_002788 \
+    status_frame_draw_view_tree \
     status_forward_at_002ee8 \
     status_release_result_at_005a9c \
     status_forward_at_005aac \
-    status_forward_present_member_at_005e74 \
-    status_forward_present_member_at_006140 \
-    status_forward_loaded_at_006728 \
+    status_update_menu_cursor_if_present \
+    status_set_key_input_enabled \
+    status_get_view_button_manager \
     status_forward_present_member_at_006ee8 \
     status_forward_present_member_at_006f38 \
     status_forward_present_member_at_006f4c \
-    status_forward_loaded_at_007d50 \
+    status_get_view_g2d_util \
     status_forward_present_member_at_008070 \
     status_release_result_at_00829c \
     status_forward_at_0082ac \
@@ -62410,13 +62410,13 @@ $(eval $(call register_cpp_branch,Status,status_branches_armcc,armcc, \
     status_forward_at_008658 \
     status_release_result_at_008b40 \
     status_forward_at_008b50 \
-    status_forward_loaded_at_008e74 \
+    status_prepare_renderer_for_draw \
     status_forward_present_member_at_009908 \
     status_forward_at_00a580 \
     status_forward_adjusted_at_00afc8 \
     status_forward_adjusted_at_00b0f0 \
     status_forward_adjusted_at_00b4e8 \
-    status_forward_loaded_at_00b6c4))
+    status_prepare_renderer_for_draw_from_secondary_base))
 
 $(eval $(call register_cpp_branch,StatusUpper,status_upper_branches_armcc,armcc, \
     status_upper_release_result_at_0008dc \
@@ -62432,14 +62432,14 @@ $(eval $(call register_cpp_branch,StrInput,str_input_branches_armcc,armcc, \
     str_input_forward_loaded_at_004704 \
     str_input_forward_loaded_at_004b88 \
     str_input_forward_loaded_at_0055b8 \
-    str_input_forward_loaded_at_005afc \
-    str_input_forward_loaded_at_005d08 \
+    str_input_check_file_open \
+    str_input_check_file_closed \
     str_input_forward_loaded_at_005ea4 \
     str_input_forward_at_006568 \
     str_input_forward_loaded_at_006588 \
-    str_input_forward_loaded_at_006c3c \
-    str_input_forward_loaded_at_006fb8 \
-    str_input_forward_loaded_at_007bb4))
+    str_input_set_notification_timing \
+    str_input_prepare_renderer_for_draw \
+    str_input_prepare_renderer_for_draw_from_secondary_base))
 
 $(eval $(call register_cpp_branch,SuperTraining,super_training_branches_armcc,armcc, \
     super_training_forward_at_000a00 \
@@ -62454,14 +62454,14 @@ $(eval $(call register_cpp_branch,SuperTraining,super_training_branches_armcc,ar
     super_training_forward_at_002afc \
     super_training_forward_at_002b60 \
     super_training_forward_at_002ccc \
-    super_training_forward_loaded_at_003154 \
-    super_training_forward_loaded_at_00315c \
+    super_training_add_subview_to_second_view \
+    super_training_add_subview_to_first_view \
     super_training_release_result_at_003460 \
     super_training_forward_at_003470 \
     super_training_forward_adjusted_at_003680))
 
 $(eval $(call register_cpp_branch,TeamSelect,team_select_branches_armcc,armcc, \
-    team_select_forward_loaded_at_001140 \
+    team_select_proc_prepare_draw \
     team_select_release_result_at_0021ac \
     team_select_forward_at_002f40 \
     team_select_forward_at_003a20 \
@@ -62475,27 +62475,27 @@ $(eval $(call register_cpp_branch,TeamSelect,team_select_branches_armcc,armcc, \
 $(eval $(call register_cpp_branch,Title,title_branches_armcc,armcc, \
     title_forward_at_000b80 \
     title_forward_at_000d30 \
-    title_forward_loaded_at_001be4))
+    title_prepare_renderer_for_draw))
 
 $(eval $(call register_cpp_branch,TitleMenu,title_menu_branches_armcc,armcc, \
-    title_menu_forward_present_member_at_000a30 \
-    title_menu_forward_present_member_at_001170 \
+    title_menu_update_menu_cursor_if_present \
+    title_menu_frame_draw_view_tree \
     title_menu_forward_at_00140c \
     title_menu_release_result_at_0017e4 \
     title_menu_forward_at_0017f4 \
-    title_menu_forward_loaded_at_002458 \
+    title_menu_get_view_button_manager \
     title_menu_release_result_at_002fd8 \
     title_menu_forward_at_002fe8 \
-    title_menu_forward_loaded_at_003008 \
-    title_menu_forward_loaded_at_0034fc \
-    title_menu_forward_loaded_at_0035f0))
+    title_menu_prepare_renderer_for_draw \
+    title_menu_get_view_g2d_util \
+    title_menu_prepare_renderer_for_draw_from_secondary_base))
 
 $(eval $(call register_cpp_branch,TownMap,town_map_branches_armcc,armcc, \
-    town_map_forward_at_000f8c \
+    town_map_update_view \
     town_map_release_result_at_0010a4 \
     town_map_forward_at_0010b4 \
-    town_map_forward_loaded_at_0010e4 \
-    town_map_forward_loaded_at_001ff8 \
+    town_map_prepare_renderer_for_draw \
+    town_map_draw_member_view_tree \
     town_map_forward_at_002368))
 
 $(eval $(call register_cpp_branch,TownMapParts,town_map_parts_branches_armcc,armcc, \
@@ -62505,30 +62505,30 @@ $(eval $(call register_cpp_branch,TownMapParts,town_map_parts_branches_armcc,arm
 $(eval $(call register_cpp_branch,TrainerPass,trainer_pass_branches_armcc,armcc, \
     trainer_pass_release_result_at_001300 \
     trainer_pass_forward_at_001310 \
-    trainer_pass_forward_loaded_at_001340 \
-    trainer_pass_forward_loaded_at_00248c \
+    trainer_pass_proc_prepare_draw \
+    trainer_pass_draw_member_view_tree \
     trainer_pass_forward_at_00294c))
 
 $(eval $(call register_cpp_branch,TrainerPhoto,trainer_photo_branches_armcc,armcc, \
-    trainer_photo_forward_loaded_at_000970 \
-    trainer_photo_forward_at_002350 \
-    trainer_photo_forward_loaded_at_003a84 \
+    trainer_photo_prepare_renderer_for_draw \
+    trainer_photo_upp_root_view_update \
+    trainer_photo_shoot_confirm_frame_draw_view_tree \
     trainer_photo_forward_at_003bb4 \
-    trainer_photo_forward_at_003c68))
+    trainer_photo_upp_shoot_frame_view_update))
 
 $(eval $(call register_cpp_branch,WazaOmoidasi,waza_omoidasi_branches_armcc,armcc, \
-    waza_omoidasi_forward_loaded_at_001f84 \
+    waza_omoidasi_get_remembered_move_number \
     waza_omoidasi_release_result_at_002900 \
     waza_omoidasi_forward_at_002910 \
-    waza_omoidasi_forward_loaded_at_002940 \
-    waza_omoidasi_forward_loaded_at_0039e0))
+    waza_omoidasi_prepare_renderer_for_draw \
+    waza_omoidasi_frame_draw_view_tree))
 
 $(eval $(call register_cpp_branch,WazaOshie,waza_oshie_branches_armcc,armcc, \
-    waza_oshie_forward_present_member_at_000adc \
-    waza_oshie_forward_present_member_at_000e2c \
+    waza_oshie_update_menu_cursor_if_present \
+    waza_oshie_frame_draw_view_tree \
     waza_oshie_forward_at_0011ec \
-    waza_oshie_forward_loaded_at_003324 \
-    waza_oshie_forward_loaded_at_00332c \
+    waza_oshie_get_view_button_manager \
+    waza_oshie_get_view_g2d_util \
     waza_oshie_release_result_at_003ae8 \
     waza_oshie_forward_at_003af8 \
     waza_oshie_release_result_at_003d34 \
@@ -62536,44 +62536,44 @@ $(eval $(call register_cpp_branch,WazaOshie,waza_oshie_branches_armcc,armcc, \
     waza_oshie_forward_adjusted_at_0048d0))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_10_windows.o: src/Zukan/core/zukan_direct_requests_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_10_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/zukan_comparison_paths_10_005f1c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_10_005f1c_windows.o: src/Zukan/core/zukan_comparison_paths_10_005f1c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_10_005f1c_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_10_005f1c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/zukan_call_frames_0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_call_frames_0_windows.o: src/Zukan/core/zukan_call_frames_0.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_call_frames_0_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_call_frames_0.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/zukan_component_groups_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_groups_11_windows.o: src/Zukan/core/zukan_component_groups_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_groups_11_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_groups_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/zukan_frame_addresses_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_frame_addresses_windows.o: src/Zukan/core/zukan_frame_addresses.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_frame_addresses_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_frame_addresses.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/zukan_component_arithmetic_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_arithmetic_windows.o: src/Zukan/core/zukan_component_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_arithmetic_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_arithmetic.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/zukan_adjacent_words_001eb4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_adjacent_words_001eb4_windows.o: src/Zukan/core/zukan_adjacent_words_001eb4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_adjacent_words_001eb4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_adjacent_words_001eb4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(BUILD_DIR)/cpp/zukan_chain_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_chain_components_windows.o: src/Zukan/core/zukan_chain_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_chain_components_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_chain_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_chain_components_windows,armcc,zukan_xy_0_2_0_part_at_00f9e8 \
     zukan_chain_sum_0_5_2_part_at_01961c))
 
 $(BUILD_DIR)/cpp/zukan_cleared_fields_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_cleared_fields_windows.o: src/Zukan/core/zukan_cleared_fields.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_cleared_fields_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_cleared_fields.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_cleared_fields_windows,armcc,zukan_combine_bits_0_0_9_part_at_0125e8))
 
 $(BUILD_DIR)/cpp/zukan_component_bounds_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_bounds_windows.o: src/Zukan/core/zukan_component_bounds.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_bounds_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_bounds.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_component_bounds_windows,armcc,zukan_bound_right_2_0_direct_part_at_019660))
 
 $(BUILD_DIR)/cpp/zukan_conditional_frames_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_conditional_frames_windows.o: src/Zukan/core/zukan_conditional_frames.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_conditional_frames_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_conditional_frames.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_conditional_frames_windows,armcc,zukan_select_record_00250c_choose_0_part_at_00250c \
     zukan_select_record_0028b8_choose_0_part_at_0028b8 \
@@ -62589,7 +62589,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_conditional_frames_windows,armcc,z
     zukan_select_record_025270_choose_0_part_at_025270))
 
 $(BUILD_DIR)/cpp/zukan_exchange_members_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_exchange_members_windows.o: src/Zukan/core/zukan_exchange_members.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_exchange_members_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_exchange_members.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_exchange_members_windows,armcc,zukan_conditional_pair_1_0_0_part_at_009548 \
     zukan_exchange_4_5_0_part_at_0099cc \
@@ -62599,17 +62599,17 @@ $(eval $(call register_cpp_branch,Zukan,zukan_exchange_members_windows,armcc,zuk
     zukan_adjacent_input_2_3_part_at_020224))
 
 $(BUILD_DIR)/cpp/zukan_final_record_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_final_record_arguments_windows.o: src/Zukan/core/zukan_final_record_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_final_record_arguments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_final_record_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_final_record_arguments_windows,armcc,zukan_send_records_0_0_part_at_025c94))
 
 $(BUILD_DIR)/cpp/zukan_fraction_scale_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_fraction_scale_windows.o: src/Zukan/core/zukan_fraction_scale.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_fraction_scale_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_fraction_scale.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_fraction_scale_windows,armcc,zukan_signed_scale_0_0_4_part_at_00de7c))
 
 $(BUILD_DIR)/cpp/zukan_indexed_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_indexed_arguments_windows.o: src/Zukan/core/zukan_indexed_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_indexed_arguments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_indexed_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_indexed_arguments_windows,armcc,zukan_lookup_stack_3_part_at_00ecb8 \
     zukan_top_stack_0_part_at_01ba48 \
@@ -62622,18 +62622,18 @@ $(eval $(call register_cpp_branch,Zukan,zukan_indexed_arguments_windows,armcc,zu
     zukan_component_stack_1_part_at_02bc14))
 
 $(BUILD_DIR)/cpp/zukan_indexed_output_fields_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_indexed_output_fields_windows.o: src/Zukan/core/zukan_indexed_output_fields.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_indexed_output_fields_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_indexed_output_fields.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_indexed_output_fields_windows,armcc,zukan_table_fields_0_1_0_0_part_at_025f9c))
 
 $(BUILD_DIR)/cpp/zukan_live_input_fields_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_live_input_fields_windows.o: src/Zukan/core/zukan_live_input_fields.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_live_input_fields_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_live_input_fields.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_live_input_fields_windows,armcc,zukan_read_3_at_1_to_6_9_0_3_0_part_at_002b4c \
     zukan_read_4_at_0_to_4_10_0_4_1_part_at_0155f8))
 
 $(BUILD_DIR)/cpp/zukan_live_record_stores_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_live_record_stores_windows.o: src/Zukan/core/zukan_live_record_stores.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_live_record_stores_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_live_record_stores.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_live_record_stores_windows,armcc,zukan_record_0078a0_live_part_at_0078a0 \
     zukan_record_0078c0_live_part_at_0078c0 \
@@ -62643,13 +62643,13 @@ $(eval $(call register_cpp_branch,Zukan,zukan_live_record_stores_windows,armcc,z
     zukan_record_020770_live_part_at_020770))
 
 $(BUILD_DIR)/cpp/zukan_node_offsets_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_node_offsets_windows.o: src/Zukan/core/zukan_node_offsets.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_node_offsets_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_node_offsets.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_node_offsets_windows,armcc,zukan_optional_float_1_part_at_0137fc \
     zukan_offset_bounds_0213_1_part_at_01966c))
 
 $(BUILD_DIR)/cpp/zukan_packed_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_packed_components_windows.o: src/Zukan/core/zukan_packed_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_packed_components_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_packed_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_packed_components_windows,armcc,zukan_receive_group_3_slot_2_part_at_006074 \
     zukan_local_components_8_order_1_part_at_00df74 \
@@ -62663,20 +62663,20 @@ $(eval $(call register_cpp_branch,Zukan,zukan_packed_components_windows,armcc,zu
     zukan_write_group_0_1_at_slot_0_part_at_02d244))
 
 $(BUILD_DIR)/cpp/zukan_qualified_matches_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_qualified_matches_windows.o: src/Zukan/core/zukan_qualified_matches.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_qualified_matches_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_qualified_matches.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_qualified_matches_windows,armcc,zukan_match_second_word_0_part_at_00d220 \
     zukan_callback_pair_part_at_02431c \
     zukan_match_second_word_2_part_at_026104))
 
 $(BUILD_DIR)/cpp/zukan_record_pair_assignments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_record_pair_assignments_windows.o: src/Zukan/core/zukan_record_pair_assignments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_record_pair_assignments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_record_pair_assignments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_record_pair_assignments_windows,armcc,zukan_assign_pair_other_1_0_part_at_010cfc \
     zukan_read_pair_1_496_0_part_at_0167e4))
 
 $(BUILD_DIR)/cpp/zukan_relative_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_relative_components_windows.o: src/Zukan/core/zukan_relative_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_relative_components_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_relative_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_relative_components_windows,armcc,zukan_share_last_7_3_part_at_005898 \
     zukan_relative_xy_0123_2_part_at_00f9e4 \
@@ -62685,17 +62685,17 @@ $(eval $(call register_cpp_branch,Zukan,zukan_relative_components_windows,armcc,
     zukan_adjust_bounds_2130_0_part_at_019664))
 
 $(BUILD_DIR)/cpp/zukan_retained_index_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_retained_index_windows.o: src/Zukan/core/zukan_retained_index.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_retained_index_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_retained_index.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_retained_index_windows,armcc,zukan_record_members_2_3_0_part_at_004174))
 
 $(BUILD_DIR)/cpp/zukan_retained_members_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_retained_members_windows.o: src/Zukan/core/zukan_retained_members.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_retained_members_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_retained_members.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_retained_members_windows,armcc,zukan_retained_address_2_1_part_at_02d9d8))
 
 $(BUILD_DIR)/cpp/zukan_saved_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_saved_components_windows.o: src/Zukan/core/zukan_saved_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_saved_components_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_saved_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_saved_components_windows,armcc,zukan_limit_saved_upper_18_part_at_0057d8 \
     zukan_copy_component_17_15_16_part_at_0058c4 \
@@ -62714,12 +62714,12 @@ $(eval $(call register_cpp_branch,Zukan,zukan_saved_components_windows,armcc,zuk
     zukan_write_neighbours_part_at_028c4c))
 
 $(BUILD_DIR)/cpp/zukan_saved_pair_destination_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_saved_pair_destination_windows.o: src/Zukan/core/zukan_saved_pair_destination.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_saved_pair_destination_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_saved_pair_destination.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_saved_pair_destination_windows,armcc,zukan_write_entry_pair_0_3_part_at_010fa4))
 
 $(BUILD_DIR)/cpp/zukan_secondary_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_secondary_values_windows.o: src/Zukan/core/zukan_secondary_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_secondary_values_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_secondary_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_secondary_values_windows,armcc,zukan_offset_member_next_increment_part_at_004ef8 \
     zukan_offset_six_next_both_part_at_009b88 \
@@ -62738,7 +62738,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_secondary_values_windows,armcc,zuk
     zukan_offset_back_after_increment_part_at_02cbd4))
 
 $(BUILD_DIR)/cpp/zukan_submit_records_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_submit_records_windows.o: src/Zukan/core/zukan_submit_records.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_submit_records_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_submit_records.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_submit_records_windows,armcc,zukan_local_address_7_18_1_part_at_0041b0 \
     zukan_submit_5_row_2_0_0_part_at_010354 \
@@ -62761,12 +62761,12 @@ $(eval $(call register_cpp_branch,Zukan,zukan_adjacent_words_001eb4_windows,armc
     zukan_adjacent_words_at_025cfc_part_at_025cfc))
 
 $(BUILD_DIR)/cpp/zukan_adjacent_words_0239bc_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_adjacent_words_0239bc_windows.o: src/Zukan/core/zukan_adjacent_words_0239bc.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_adjacent_words_0239bc_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_adjacent_words_0239bc.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_adjacent_words_0239bc_windows,armcc,zukan_adjacent_words_at_0239bc_part_at_0239bc))
 
 $(BUILD_DIR)/cpp/zukan_adjusted_frame_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_adjusted_frame_values_windows.o: src/Zukan/core/zukan_adjusted_frame_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_adjusted_frame_values_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_adjusted_frame_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_adjusted_frame_values_windows,armcc,zukan_record_end_14_in_15_mode_0_part_at_00416c \
     zukan_record_end_4_in_5_mode_0_part_at_007890 \
@@ -62776,7 +62776,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_adjusted_frame_values_windows,armc
     zukan_record_end_13_in_14_mode_0_part_at_01e2f0))
 
 $(BUILD_DIR)/cpp/zukan_argument_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_argument_products_windows.o: src/Zukan/core/zukan_argument_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_argument_products_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_argument_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_argument_products_windows,armcc,zukan_multiply_4_by_0_for_argument_1_part_at_006680 \
     zukan_multiply_0_by_1_for_argument_2_part_at_01423c \
@@ -62784,7 +62784,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_argument_products_windows,armcc,zu
     zukan_multiply_3_by_2_for_argument_3_part_at_02e3c4))
 
 $(BUILD_DIR)/cpp/zukan_argument_workspace_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_argument_workspace_windows.o: src/Zukan/core/zukan_argument_workspace.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_argument_workspace_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_argument_workspace.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_argument_workspace_windows,armcc,zukan_argument_workspace_part_at_001314 \
     zukan_resume_7_words_part_at_002f80 \
@@ -62794,7 +62794,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_argument_workspace_windows,armcc,z
     zukan_forward_5_words_part_at_01ac24))
 
 $(BUILD_DIR)/cpp/zukan_component_word_conversions_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_word_conversions_windows.o: src/Zukan/core/zukan_component_word_conversions.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_word_conversions_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_word_conversions.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_component_word_conversions_windows,armcc,zukan_convert_at_005554_and_pass_part_at_005554 \
     zukan_convert_at_00582c_and_pass_part_at_00582c \
@@ -62806,17 +62806,17 @@ $(eval $(call register_cpp_branch,Zukan,zukan_component_word_conversions_windows
     zukan_convert_at_01a030_and_pass_part_at_01a030))
 
 $(BUILD_DIR)/cpp/zukan_frame_callbacks_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_frame_callbacks_windows.o: src/Zukan/core/zukan_frame_callbacks.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_frame_callbacks_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_frame_callbacks.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_frame_callbacks_windows,armcc,zukan_return_incoming_byte_0_part_at_024ffc))
 
 $(BUILD_DIR)/cpp/zukan_gather_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_gather_components_windows.o: src/Zukan/core/zukan_gather_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_gather_components_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_gather_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_gather_components_windows,armcc,zukan_gather_at_024de0_after_0_and_pass_part_at_024de0))
 
 $(BUILD_DIR)/cpp/zukan_remote_pairs_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_remote_pairs_windows.o: src/Zukan/core/zukan_remote_pairs.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_remote_pairs_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_remote_pairs.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_remote_pairs_windows,armcc,zukan_compare_flag_one_part_at_0052e8 \
     zukan_copy_pair_396_input_1_output_2_part_at_00b160 \
@@ -62824,7 +62824,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_remote_pairs_windows,armcc,zukan_c
     zukan_copy_pair_396_input_1_output_3_part_at_00be70))
 
 $(BUILD_DIR)/cpp/zukan_retained_groups_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_retained_groups_windows.o: src/Zukan/core/zukan_retained_groups.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_retained_groups_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_retained_groups.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_retained_groups_windows,armcc,zukan_retained_groups_at_00557c_part_at_00557c \
     zukan_retained_groups_at_00df44_part_at_00df44 \
@@ -62837,7 +62837,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_retained_groups_windows,armcc,zuka
     zukan_retained_groups_at_01cf44_part_at_01cf44))
 
 $(BUILD_DIR)/cpp/zukan_sample_history_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_sample_history_windows.o: src/Zukan/core/zukan_sample_history.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_sample_history_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_sample_history.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_sample_history_windows,armcc,zukan_append_2_of_5_part_at_00f9a8 \
     zukan_append_1_of_2_while_ready_part_at_00f9b4 \
@@ -62846,7 +62846,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_sample_history_windows,armcc,zukan
     zukan_prepend_2_of_5_while_ready_part_at_019668))
 
 $(BUILD_DIR)/cpp/zukan_word_products_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_word_products_windows.o: src/Zukan/core/zukan_word_products.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_word_products_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_word_products.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_word_products_windows,armcc,zukan_product_003764_parts_order_0_part_at_003764 \
     zukan_product_003830_parts_order_0_part_at_003830 \
@@ -62880,7 +62880,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_component_arithmetic_windows,armcc
     zukan_preserved_quotient_0_1_1_2_part_at_01acf4))
 
 $(BUILD_DIR)/cpp/zukan_component_words_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_words_windows.o: src/Zukan/core/zukan_component_words.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_words_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_words.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_component_words_windows,armcc,zukan_dispatch_component_2_from_value_6_part_at_005538 \
     zukan_dispatch_component_3_from_value_8_part_at_00553c \
@@ -62894,7 +62894,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_component_words_windows,armcc,zuka
     zukan_send_extra_component_1_part_at_01a008))
 
 $(BUILD_DIR)/cpp/zukan_extra_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_extra_arguments_windows.o: src/Zukan/core/zukan_extra_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_extra_arguments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_extra_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_extra_arguments_windows,armcc,zukan_input_through_argument_0014a4_part_at_0014a4 \
     zukan_input_through_argument_002b8c_part_at_002b8c \
@@ -62933,7 +62933,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_extra_arguments_windows,armcc,zuka
     zukan_input_through_argument_02cc48_part_at_02cc48))
 
 $(BUILD_DIR)/cpp/zukan_extra_word_tests_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_extra_word_tests_windows.o: src/Zukan/core/zukan_extra_word_tests.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_extra_word_tests_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_extra_word_tests.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_extra_word_tests_windows,armcc,zukan_test_002c50_above_into_word_1_part_at_002c50 \
     zukan_test_002ca4_above_into_word_1_part_at_002ca4 \
@@ -62957,7 +62957,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_extra_word_tests_windows,armcc,zuk
     zukan_test_02611c_above_into_word_1_part_at_02611c))
 
 $(BUILD_DIR)/cpp/zukan_index_calculations_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_index_calculations_windows.o: src/Zukan/core/zukan_index_calculations.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_index_calculations_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_index_calculations.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_index_calculations_windows,armcc,zukan_calculate_0029a4_with_word_0_part_at_0029a4 \
     zukan_calculate_002c90_with_word_0_part_at_002c90 \
@@ -62991,7 +62991,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_index_calculations_windows,armcc,z
     zukan_calculate_026594_with_word_0_part_at_026594))
 
 $(BUILD_DIR)/cpp/zukan_local_offsets_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_offsets_windows.o: src/Zukan/core/zukan_local_offsets.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_offsets_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_offsets.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_offsets_windows,armcc,zukan_local_19_slot_18_single_keep_part_at_0010f4 \
     zukan_local_9_slot_8_single_keep_part_at_0041b8 \
@@ -63004,7 +63004,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_offsets_windows,armcc,zukan_
     zukan_local_6_slot_5_single_keep_part_at_020774))
 
 $(BUILD_DIR)/cpp/zukan_paired_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_paired_values_windows.o: src/Zukan/core/zukan_paired_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_paired_values_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_paired_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_paired_values_windows,armcc,zukan_str_pair_sp_96_save_4_part_at_001420 \
     zukan_str_pair_sp_0_save_0_part_at_0035b8 \
@@ -63037,7 +63037,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_frame_addresses_windows,armcc,zuka
     zukan_stack_record_2_in_3_part_at_0251a0))
 
 $(BUILD_DIR)/cpp/zukan_live_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_live_values_windows.o: src/Zukan/core/zukan_live_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_live_values_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_live_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_live_values_windows,armcc,zukan_swap_words_1_0_part_at_004f2c \
     zukan_swap_words_1_0_part_at_00899c \
@@ -63050,7 +63050,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_live_values_windows,armcc,zukan_sw
     zukan_index_words_3_0_part_at_01f3c4))
 
 $(BUILD_DIR)/cpp/zukan_preserved_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_preserved_components_windows.o: src/Zukan/core/zukan_preserved_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_preserved_components_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_preserved_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_preserved_components_windows,armcc,zukan_ldr_r0_slot_9_with_1_keep_0_part_at_005404 \
     zukan_ldr_r4_slot_0_with_2_keep_1_part_at_005418 \
@@ -63098,7 +63098,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_preserved_components_windows,armcc
     zukan_ldr_sp_slot_16_with_1_keep_0_part_at_0239c8))
 
 $(BUILD_DIR)/cpp/zukan_record_transfers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_record_transfers_windows.o: src/Zukan/core/zukan_record_transfers.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_record_transfers_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_record_transfers.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_record_transfers_windows,armcc,zukan_load_group_0010dc_forward_retain_part_at_0010dc \
     zukan_store_group_0010e0_forward_retain_part_at_0010e0 \
@@ -63135,7 +63135,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_record_transfers_windows,armcc,zuk
     zukan_store_group_0203c8_forward_retain_part_at_0203c8))
 
 $(BUILD_DIR)/cpp/zukan_sign_exits_arguments_003754_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_sign_exits_arguments_003754_windows.o: src/Zukan/core/zukan_sign_exits_arguments_003754.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_sign_exits_arguments_003754_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_sign_exits_arguments_003754.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_sign_exits_arguments_003754_windows,armcc,zukan_exit_at_003754_part_at_003754 \
     zukan_exit_at_006f10_part_at_006f10 \
@@ -63149,7 +63149,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_sign_exits_arguments_003754_window
 $(eval $(call register_cpp_branch,Zukan,control_legacy_noop,armcc,zukan_legacy_slot))
 
 $(BUILD_DIR)/cpp/zukan_bound_comparisons_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_bound_comparisons_windows.o: src/Zukan/core/zukan_bound_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_bound_comparisons_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_bound_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_bound_comparisons_windows,armcc,zukan_compare_bound_at_0029cc_part_at_0029cc \
     zukan_compare_bound_at_002c74_part_at_002c74 \
@@ -63172,7 +63172,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_bound_comparisons_windows,armcc,zu
     zukan_compare_bound_at_026100_part_at_026100))
 
 $(BUILD_DIR)/cpp/zukan_calculation_flags_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_calculation_flags_windows.o: src/Zukan/core/zukan_calculation_flags.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_calculation_flags_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_calculation_flags.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_calculation_flags_windows,armcc,zukan_test_copy_at_0010bc_part_at_0010bc \
     zukan_test_copy_at_0028b0_part_at_0028b0 \
@@ -63220,7 +63220,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_calculation_flags_windows,armcc,zu
     zukan_test_copy_at_026168_part_at_026168))
 
 $(BUILD_DIR)/cpp/zukan_component_comparisons_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_comparisons_windows.o: src/Zukan/core/zukan_component_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_comparisons_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_component_comparisons_windows,armcc,zukan_compare_component_0_to_15_part_at_0058b0 \
     zukan_compare_component_1_to_0_part_at_01a774 \
@@ -63250,13 +63250,13 @@ $(eval $(call register_cpp_branch,Zukan,zukan_component_comparisons_windows,armc
     zukan_compare_component_5_to_0_part_at_025ab4))
 
 $(BUILD_DIR)/cpp/zukan_component_flags_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_flags_windows.o: src/Zukan/core/zukan_component_flags.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_flags_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_flags.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_component_flags_windows,armcc,zukan_test_both_above_part_at_0058b4 \
     zukan_test_both_above_part_at_00e2b4))
 
 $(BUILD_DIR)/cpp/zukan_conditional_comparisons_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_conditional_comparisons_windows.o: src/Zukan/core/zukan_conditional_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_conditional_comparisons_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_conditional_comparisons.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_conditional_comparisons_windows,armcc,zukan_conditional_comparison_at_00268c_part_at_00268c \
     zukan_conditional_comparison_at_002698_part_at_002698 \
@@ -63303,12 +63303,12 @@ $(eval $(call register_cpp_branch,Zukan,zukan_conditional_comparisons_windows,ar
     zukan_conditional_comparison_at_026134_part_at_026134))
 
 $(BUILD_DIR)/cpp/zukan_conditional_transfers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_conditional_transfers_windows.o: src/Zukan/core/zukan_conditional_transfers.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_conditional_transfers_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_conditional_transfers.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_conditional_transfers_windows,armcc,zukan_conditional_transfer_at_01d238_part_at_01d238))
 
 $(BUILD_DIR)/cpp/zukan_convert_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_convert_components_windows.o: src/Zukan/core/zukan_convert_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_convert_components_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_convert_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_convert_components_windows,armcc,zukan_scale_by_int_2_part_at_0014f8 \
     zukan_int_to_float_after_7_part_at_005550 \
@@ -63334,7 +63334,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_convert_components_windows,armcc,z
     zukan_int_to_float_after_7_part_at_02583c))
 
 $(BUILD_DIR)/cpp/zukan_cursor_updates_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_cursor_updates_windows.o: src/Zukan/core/zukan_cursor_updates.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_cursor_updates_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_cursor_updates.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_cursor_updates_windows,armcc,zukan_advance_cursor_at_00105c_part_at_00105c \
     zukan_advance_cursor_at_004cfc_part_at_004cfc \
@@ -63384,7 +63384,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_cursor_updates_windows,armcc,zukan
     zukan_advance_cursor_at_027078_part_at_027078))
 
 $(BUILD_DIR)/cpp/zukan_forward_frames_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_forward_frames_windows.o: src/Zukan/core/zukan_forward_frames.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_forward_frames_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_forward_frames.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_forward_frames_windows,armcc,zukan_save_4_args_1_locals_0_components_part_at_00246c \
     zukan_restore_2_words_1_locals_8_components_part_at_003f4c \
@@ -63395,7 +63395,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_forward_frames_windows,armcc,zukan
     zukan_restore_0_words_1_locals_8_components_part_at_0193f0))
 
 $(BUILD_DIR)/cpp/zukan_frame_exits_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_frame_exits_windows.o: src/Zukan/core/zukan_frame_exits.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_frame_exits_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_frame_exits.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_frame_exits_windows,armcc,zukan_preserve_0_in_33_words_part_at_001318 \
     zukan_preserve_0_in_35_words_part_at_001880 \
@@ -63472,7 +63472,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_frame_exits_windows,armcc,zukan_pr
     zukan_preserve_0_in_0_words_then_forward_part_at_02720c))
 
 $(BUILD_DIR)/cpp/zukan_frame_transfers_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_frame_transfers_windows.o: src/Zukan/core/zukan_frame_transfers.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_frame_transfers_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_frame_transfers.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_frame_transfers_windows,armcc,zukan_frame_read_at_002508_part_at_002508 \
     zukan_frame_write_at_002628_part_at_002628 \
@@ -63513,7 +63513,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_frame_transfers_windows,armcc,zuka
     zukan_frame_read_at_025264_part_at_025264))
 
 $(BUILD_DIR)/cpp/zukan_indirect_callbacks_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_indirect_callbacks_windows.o: src/Zukan/core/zukan_indirect_callbacks.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_indirect_callbacks_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_indirect_callbacks.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_indirect_callbacks_windows,armcc,zukan_invoke_argument_1_with_1_words_part_at_002850 \
     zukan_invoke_argument_3_with_3_words_part_at_005604 \
@@ -63523,7 +63523,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_indirect_callbacks_windows,armcc,z
     zukan_invoke_argument_0_with_0_words_part_at_0146e8))
 
 $(BUILD_DIR)/cpp/zukan_intermediate_values_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_intermediate_values_windows.o: src/Zukan/core/zukan_intermediate_values.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_intermediate_values_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_intermediate_values.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_intermediate_values_windows,armcc,zukan_intermediate_at_0014a0_part_at_0014a0 \
     zukan_intermediate_at_0014c0_part_at_0014c0 \
@@ -63675,7 +63675,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_intermediate_values_windows,armcc,
     zukan_intermediate_at_02d238_part_at_02d238))
 
 $(BUILD_DIR)/cpp/zukan_live_components_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_live_components_windows.o: src/Zukan/core/zukan_live_components.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_live_components_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_live_components.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_live_components_windows,armcc,zukan_restore_0_from_1_components_part_at_005998 \
     zukan_copy_1_preserved_components_part_at_00e044 \
@@ -63694,7 +63694,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_live_components_windows,armcc,zuka
     zukan_write_1_preserved_components_at_index_41_part_at_023ab4))
 
 $(BUILD_DIR)/cpp/zukan_live_member_updates_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_live_member_updates_windows.o: src/Zukan/core/zukan_live_member_updates.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_live_member_updates_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_live_member_updates.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_live_member_updates_windows,armcc,zukan_member_read_at_00148c_part_at_00148c \
     zukan_member_read_at_002b80_part_at_002b80 \
@@ -63823,7 +63823,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_live_member_updates_windows,armcc,
     zukan_member_write_at_02d26c_part_at_02d26c))
 
 $(BUILD_DIR)/cpp/zukan_negative_bounds_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_negative_bounds_windows.o: src/Zukan/core/zukan_negative_bounds.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_negative_bounds_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_negative_bounds.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_negative_bounds_windows,armcc,zukan_negative_bound_at_006458_part_at_006458 \
     zukan_negative_bound_at_0096dc_part_at_0096dc \
@@ -63834,7 +63834,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_negative_bounds_windows,armcc,zuka
     zukan_negative_bound_at_02646c_part_at_02646c))
 
 $(BUILD_DIR)/cpp/zukan_outgoing_records_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_outgoing_records_windows.o: src/Zukan/core/zukan_outgoing_records.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_outgoing_records_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_outgoing_records.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_outgoing_records_windows,armcc,zukan_pass_record_at_000fec_part_at_000fec \
     zukan_pass_record_at_001f48_part_at_001f48 \
@@ -63859,7 +63859,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_outgoing_records_windows,armcc,zuk
     zukan_pass_record_at_01f818_part_at_01f818))
 
 $(BUILD_DIR)/cpp/zukan_predicated_calls_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_predicated_calls_windows.o: src/Zukan/core/zukan_predicated_calls.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_predicated_calls_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_predicated_calls.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_predicated_calls_windows,armcc,zukan_call_if_ne_at_00494c_part_at_00494c \
     zukan_call_if_ne_at_004aa8_part_at_004aa8 \
@@ -63915,7 +63915,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_predicated_calls_windows,armcc,zuk
     zukan_call_if_ne_at_02fb14_part_at_02fb14))
 
 $(BUILD_DIR)/cpp/zukan_scalar_conversions_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_scalar_conversions_windows.o: src/Zukan/core/zukan_scalar_conversions.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_scalar_conversions_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_scalar_conversions.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_scalar_conversions_windows,armcc,zukan_signed_float_at_0014c8_part_at_0014c8 \
     zukan_word_bits_at_0014f0_part_at_0014f0 \
@@ -63940,7 +63940,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_scalar_conversions_windows,armcc,z
     zukan_word_bits_at_01a08c_part_at_01a08c))
 
 $(BUILD_DIR)/cpp/zukan_word_pairs_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_word_pairs_windows.o: src/Zukan/core/zukan_word_pairs.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_word_pairs_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_word_pairs.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_word_pairs_windows,armcc,zukan_pair_ldr_from_13_at_offset_0_after_0_part_at_002d48 \
     zukan_pair_str_from_5_at_offset_100_after_0_part_at_005648 \
@@ -63959,14 +63959,14 @@ $(eval $(call register_cpp_branch,Zukan,zukan_word_pairs_windows,armcc,zukan_pai
 $(eval $(call register_cpp_branch,Zukan,zukan_component_groups_11_windows,armcc,zukan_read_component_group_at_005540_part_at_005540))
 
 $(BUILD_DIR)/cpp/zukan_component_groups_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_groups_4_windows.o: src/Zukan/core/zukan_component_groups_4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_groups_4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_groups_4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_component_groups_4_windows,armcc,zukan_read_component_group_at_0136ec_part_at_0136ec \
     zukan_read_component_group_at_01543c_part_at_01543c \
     zukan_write_component_group_at_0154b8_part_at_0154b8))
 
 $(BUILD_DIR)/cpp/zukan_component_groups_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_groups_5_windows.o: src/Zukan/core/zukan_component_groups_5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_groups_5_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_groups_5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_component_groups_5_windows,armcc,zukan_read_component_group_at_001064_part_at_001064 \
     zukan_read_component_group_at_0010ec_part_at_0010ec \
@@ -63976,18 +63976,18 @@ $(eval $(call register_cpp_branch,Zukan,zukan_component_groups_5_windows,armcc,z
     zukan_read_component_group_at_01e26c_part_at_01e26c))
 
 $(BUILD_DIR)/cpp/zukan_component_groups_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_groups_6_windows.o: src/Zukan/core/zukan_component_groups_6.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_groups_6_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_groups_6.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_component_groups_6_windows,armcc,zukan_write_component_group_at_0133d8_part_at_0133d8))
 
 $(BUILD_DIR)/cpp/zukan_component_groups_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_groups_7_windows.o: src/Zukan/core/zukan_component_groups_7.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_groups_7_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_groups_7.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_component_groups_7_windows,armcc,zukan_read_component_group_at_0154c8_part_at_0154c8 \
     zukan_write_component_group_at_015560_part_at_015560))
 
 $(BUILD_DIR)/cpp/zukan_component_groups_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_component_groups_arguments_windows.o: src/Zukan/core/zukan_component_groups_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_component_groups_arguments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_component_groups_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_component_groups_arguments_windows,armcc,zukan_write_component_group_at_001070_part_at_001070 \
     zukan_read_component_group_at_001ec4_part_at_001ec4 \
@@ -64034,7 +64034,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_component_groups_arguments_windows
     zukan_write_component_group_at_026ff8_part_at_026ff8))
 
 $(BUILD_DIR)/cpp/zukan_conditional_exits_arguments_0010c4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_conditional_exits_arguments_0010c4_windows.o: src/Zukan/core/zukan_conditional_exits_arguments_0010c4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_conditional_exits_arguments_0010c4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_conditional_exits_arguments_0010c4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_conditional_exits_arguments_0010c4_windows,armcc,zukan_exit_at_0010c4_part_at_0010c4 \
     zukan_exit_at_001384_part_at_001384 \
@@ -64588,7 +64588,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_conditional_exits_arguments_0010c4
     zukan_exit_at_018edc_part_at_018edc))
 
 $(BUILD_DIR)/cpp/zukan_conditional_exits_arguments_018f1c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_conditional_exits_arguments_018f1c_windows.o: src/Zukan/core/zukan_conditional_exits_arguments_018f1c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_conditional_exits_arguments_018f1c_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_conditional_exits_arguments_018f1c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_conditional_exits_arguments_018f1c_windows,armcc,zukan_exit_at_018f1c_part_at_018f1c \
     zukan_exit_at_019128_part_at_019128 \
@@ -65108,7 +65108,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_conditional_exits_arguments_018f1c
     zukan_exit_at_02fa00_part_at_02fa00))
 
 $(BUILD_DIR)/cpp/zukan_conditional_tests_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_conditional_tests_windows.o: src/Zukan/core/zukan_conditional_tests.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_conditional_tests_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_conditional_tests.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_conditional_tests_windows,armcc,zukan_test_at_001374_part_at_001374 \
     zukan_test_at_001540_part_at_001540 \
@@ -65298,7 +65298,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_conditional_tests_windows,armcc,zu
     zukan_test_at_0265dc_part_at_0265dc))
 
 $(BUILD_DIR)/cpp/zukan_conditional_updates_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_conditional_updates_windows.o: src/Zukan/core/zukan_conditional_updates.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_conditional_updates_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_conditional_updates.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_conditional_updates_windows,armcc,zukan_conditional_transfer_at_00137c_part_at_00137c \
     zukan_conditional_transfer_at_001380_part_at_001380 \
@@ -65673,12 +65673,12 @@ $(eval $(call register_cpp_branch,Zukan,zukan_conditional_updates_windows,armcc,
     zukan_conditional_write_at_026628_part_at_026628))
 
 $(BUILD_DIR)/cpp/zukan_float_member_math_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_float_member_math_10_windows.o: src/Zukan/core/zukan_float_member_math_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_float_member_math_10_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_float_member_math_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_float_member_math_10_windows,armcc,zukan_float_member_math_at_0130c4_part_at_0130c4))
 
 $(BUILD_DIR)/cpp/zukan_float_member_math_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_float_member_math_4_windows.o: src/Zukan/core/zukan_float_member_math_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_float_member_math_4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_float_member_math_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_float_member_math_4_windows,armcc,zukan_float_member_math_at_001068_part_at_001068 \
     zukan_float_member_math_at_005428_part_at_005428 \
@@ -65719,7 +65719,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_float_member_math_4_windows,armcc,
     zukan_float_member_math_at_022e10_part_at_022e10))
 
 $(BUILD_DIR)/cpp/zukan_float_member_math_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_float_member_math_5_windows.o: src/Zukan/core/zukan_float_member_math_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_float_member_math_5_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_float_member_math_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_float_member_math_5_windows,armcc,zukan_float_member_math_at_001058_part_at_001058 \
     zukan_float_member_math_at_013724_part_at_013724 \
@@ -65732,7 +65732,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_float_member_math_5_windows,armcc,
     zukan_float_member_math_at_01cca8_part_at_01cca8))
 
 $(BUILD_DIR)/cpp/zukan_float_member_math_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_float_member_math_6_windows.o: src/Zukan/core/zukan_float_member_math_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_float_member_math_6_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_float_member_math_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_float_member_math_6_windows,armcc,zukan_float_member_math_at_00179c_part_at_00179c \
     zukan_float_member_math_at_0017b8_part_at_0017b8 \
@@ -65740,13 +65740,13 @@ $(eval $(call register_cpp_branch,Zukan,zukan_float_member_math_6_windows,armcc,
     zukan_float_member_math_at_024b40_part_at_024b40))
 
 $(BUILD_DIR)/cpp/zukan_float_member_math_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_float_member_math_9_windows.o: src/Zukan/core/zukan_float_member_math_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_float_member_math_9_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_float_member_math_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_float_member_math_9_windows,armcc,zukan_float_member_math_at_00554c_part_at_00554c \
     zukan_float_member_math_at_005558_part_at_005558))
 
 $(BUILD_DIR)/cpp/zukan_float_member_math_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_float_member_math_arguments_windows.o: src/Zukan/core/zukan_float_member_math_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_float_member_math_arguments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_float_member_math_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_float_member_math_arguments_windows,armcc,zukan_float_member_math_at_0014ac_part_at_0014ac \
     zukan_float_member_math_at_0014bc_part_at_0014bc \
@@ -65896,7 +65896,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_float_member_math_arguments_window
     zukan_float_member_math_at_02d8f0_part_at_02d8f0))
 
 $(BUILD_DIR)/cpp/zukan_record_groups_4_5_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_record_groups_4_5_10_11_windows.o: src/Zukan/core/zukan_record_groups_4_5_10_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_record_groups_4_5_10_11_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_record_groups_4_5_10_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_4_5_10_11_windows,armcc,zukan_load_words_at_00b6c4_part_at_00b6c4 \
     zukan_store_words_at_011940_part_at_011940 \
@@ -65904,7 +65904,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_4_5_10_11_windows,ar
     zukan_store_words_at_0251ac_part_at_0251ac))
 
 $(BUILD_DIR)/cpp/zukan_record_groups_4_5_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_record_groups_4_5_7_8_windows.o: src/Zukan/core/zukan_record_groups_4_5_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_record_groups_4_5_7_8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_record_groups_4_5_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_4_5_7_8_windows,armcc,zukan_store_words_at_001090_part_at_001090 \
     zukan_store_words_at_001390_part_at_001390 \
@@ -65975,7 +65975,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_4_5_7_8_windows,armc
     zukan_load_words_at_0270a4_part_at_0270a4))
 
 $(BUILD_DIR)/cpp/zukan_record_groups_5_6_7_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_record_groups_5_6_7_8_windows.o: src/Zukan/core/zukan_record_groups_5_6_7_8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_record_groups_5_6_7_8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_record_groups_5_6_7_8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_5_6_7_8_windows,armcc,zukan_load_words_at_008990_part_at_008990 \
     zukan_store_words_at_0089a0_part_at_0089a0 \
@@ -65984,7 +65984,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_5_6_7_8_windows,armc
     zukan_store_words_at_01fae4_part_at_01fae4))
 
 $(BUILD_DIR)/cpp/zukan_record_groups_5_6_8_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_record_groups_5_6_8_9_windows.o: src/Zukan/core/zukan_record_groups_5_6_8_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_record_groups_5_6_8_9_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_record_groups_5_6_8_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_5_6_8_9_windows,armcc,zukan_store_words_at_001120_part_at_001120 \
     zukan_store_words_at_004180_part_at_004180 \
@@ -66011,7 +66011,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_5_6_8_9_windows,armc
     zukan_load_words_at_025414_part_at_025414))
 
 $(BUILD_DIR)/cpp/zukan_record_groups_6_7_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_record_groups_6_7_10_11_windows.o: src/Zukan/core/zukan_record_groups_6_7_10_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_record_groups_6_7_10_11_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_record_groups_6_7_10_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_6_7_10_11_windows,armcc,zukan_store_words_at_012fe8_part_at_012fe8 \
     zukan_store_words_at_01b4b0_part_at_01b4b0 \
@@ -66019,7 +66019,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_6_7_10_11_windows,ar
     zukan_store_words_at_0209b4_part_at_0209b4))
 
 $(BUILD_DIR)/cpp/zukan_record_groups_6_7_8_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_record_groups_6_7_8_9_windows.o: src/Zukan/core/zukan_record_groups_6_7_8_9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_record_groups_6_7_8_9_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_record_groups_6_7_8_9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_6_7_8_9_windows,armcc,zukan_store_words_at_002b5c_part_at_002b5c \
     zukan_store_words_at_0041d8_part_at_0041d8 \
@@ -66028,12 +66028,12 @@ $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_6_7_8_9_windows,armc
     zukan_load_words_at_01c108_part_at_01c108))
 
 $(BUILD_DIR)/cpp/zukan_record_groups_6_8_9_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_record_groups_6_8_9_10_windows.o: src/Zukan/core/zukan_record_groups_6_8_9_10.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_record_groups_6_8_9_10_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_record_groups_6_8_9_10.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_6_8_9_10_windows,armcc,zukan_load_words_at_021340_part_at_021340))
 
 $(BUILD_DIR)/cpp/zukan_record_groups_8_9_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_record_groups_8_9_10_11_windows.o: src/Zukan/core/zukan_record_groups_8_9_10_11.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_record_groups_8_9_10_11_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_record_groups_8_9_10_11.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_8_9_10_11_windows,armcc,zukan_load_words_at_0041a0_part_at_0041a0 \
     zukan_store_words_at_00c11c_part_at_00c11c \
@@ -66046,7 +66046,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_record_groups_8_9_10_11_windows,ar
     zukan_store_words_at_022654_part_at_022654))
 
 $(BUILD_DIR)/cpp/zukan_switch_dispatch_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_switch_dispatch_arguments_windows.o: src/Zukan/core/zukan_switch_dispatch_arguments.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_switch_dispatch_arguments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_switch_dispatch_arguments.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_switch_dispatch_arguments_windows,armcc,zukan_dispatch_at_0033a8_part_at_0033a8 \
     zukan_dispatch_at_003b44_part_at_003b44 \
@@ -66085,7 +66085,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_switch_dispatch_arguments_windows,
     zukan_dispatch_at_025b00_part_at_025b00))
 
 $(BUILD_DIR)/cpp/zukan_switch_dispatch_r5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_switch_dispatch_r5_windows.o: src/Zukan/core/zukan_switch_dispatch_r5.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_switch_dispatch_r5_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_switch_dispatch_r5.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_switch_dispatch_r5_windows,armcc,zukan_dispatch_at_0018b0_part_at_0018b0 \
     zukan_dispatch_at_019060_part_at_019060 \
@@ -66093,13 +66093,13 @@ $(eval $(call register_cpp_branch,Zukan,zukan_switch_dispatch_r5_windows,armcc,z
     zukan_dispatch_at_019a44_part_at_019a44))
 
 $(BUILD_DIR)/cpp/zukan_switch_dispatch_r9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_switch_dispatch_r9_windows.o: src/Zukan/core/zukan_switch_dispatch_r9.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_switch_dispatch_r9_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_switch_dispatch_r9.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_switch_dispatch_r9_windows,armcc,zukan_dispatch_at_002800_part_at_002800 \
     zukan_dispatch_at_018a7c_part_at_018a7c))
 
 $(BUILD_DIR)/cpp/zukan_vector_components_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_vector_components_arguments_windows.o: src/Zukan/core/zukan_vector_components_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_vector_components_arguments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_vector_components_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_vector_components_arguments_windows,armcc,zukan_vector_components_at_005818_part_at_005818 \
     zukan_vector_components_at_005828_part_at_005828 \
@@ -66149,7 +66149,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_0_windows,armcc,zukan_
     zukan_preserve_return_at_0205a0_part_at_020640))
 
 $(BUILD_DIR)/cpp/zukan_call_frames_1_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_call_frames_1_windows.o: src/Zukan/core/zukan_call_frames_1.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_call_frames_1_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_call_frames_1.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_1_windows,armcc,zukan_preserve_forward_at_00121c_part_at_0011dc \
     zukan_preserve_forward_at_00121c_part_at_00121c \
@@ -66172,7 +66172,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_1_windows,armcc,zukan_
     zukan_preserve_return_at_02698c_part_at_02bc10))
 
 $(BUILD_DIR)/cpp/zukan_call_frames_2_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_call_frames_2_windows.o: src/Zukan/core/zukan_call_frames_2.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_call_frames_2_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_call_frames_2.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_2_windows,armcc,zukan_preserve_return_at_002cdc_part_at_002cdc \
     zukan_preserve_return_at_002cdc_part_at_002d6c \
@@ -66195,7 +66195,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_2_windows,armcc,zukan_
     zukan_preserve_return_at_0165c4_part_at_0166f0))
 
 $(BUILD_DIR)/cpp/zukan_call_frames_3_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_call_frames_3_windows.o: src/Zukan/core/zukan_call_frames_3.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_call_frames_3_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_call_frames_3.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_3_windows,armcc,zukan_preserve_forward_at_001940_part_at_00188c \
     zukan_preserve_return_at_00188c_part_at_0018b4 \
@@ -66226,7 +66226,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_3_windows,armcc,zukan_
     zukan_preserve_forward_at_01cfd8_part_at_01cfd8))
 
 $(BUILD_DIR)/cpp/zukan_call_frames_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_call_frames_4_windows.o: src/Zukan/core/zukan_call_frames_4.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_call_frames_4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_call_frames_4.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_4_windows,armcc,zukan_preserve_return_at_001028_part_at_001028 \
     zukan_preserve_return_at_001028_part_at_001030 \
@@ -66268,7 +66268,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_4_windows,armcc,zukan_
     zukan_preserve_return_at_025fb0_part_at_02615c))
 
 $(BUILD_DIR)/cpp/zukan_call_frames_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_call_frames_5_windows.o: src/Zukan/core/zukan_call_frames_5.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_call_frames_5_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_call_frames_5.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_5_windows,armcc,zukan_preserve_return_at_000fd0_part_at_000fd0 \
     zukan_preserve_return_at_000fd0_part_at_000fd4 \
@@ -66322,7 +66322,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_5_windows,armcc,zukan_
     zukan_preserve_return_at_00b114_part_at_01fbe4))
 
 $(BUILD_DIR)/cpp/zukan_call_frames_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_call_frames_6_windows.o: src/Zukan/core/zukan_call_frames_6.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_call_frames_6_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_call_frames_6.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_6_windows,armcc,zukan_preserve_return_at_0036f4_part_at_0036f4 \
     zukan_preserve_return_at_0036f4_part_at_0037b4 \
@@ -66349,7 +66349,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_6_windows,armcc,zukan_
     zukan_preserve_return_at_00388c_part_at_01c5c0))
 
 $(BUILD_DIR)/cpp/zukan_call_frames_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_call_frames_7_windows.o: src/Zukan/core/zukan_call_frames_7.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_call_frames_7_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_call_frames_7.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_7_windows,armcc,zukan_preserve_return_at_002238_part_at_002238 \
     zukan_preserve_return_at_002238_part_at_00223c \
@@ -66384,7 +66384,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_7_windows,armcc,zukan_
     zukan_preserve_return_at_0249c4_part_at_024a28))
 
 $(BUILD_DIR)/cpp/zukan_call_frames_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_call_frames_8_windows.o: src/Zukan/core/zukan_call_frames_8.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_call_frames_8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_call_frames_8.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_8_windows,armcc,zukan_preserve_return_at_003154_part_at_003154 \
     zukan_preserve_return_at_003154_part_at_003158 \
@@ -66451,7 +66451,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_8_windows,armcc,zukan_
     zukan_preserve_return_at_0224e8_part_at_022a4c))
 
 $(BUILD_DIR)/cpp/zukan_call_frames_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_call_frames_9_windows.o: src/Zukan/core/zukan_call_frames_9.cpp src/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_call_frames_9_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_call_frames_9.cpp src/encyclopedia_and_party/Zukan/core/zukan_call_frames.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_9_windows,armcc,zukan_preserve_return_at_002f68_part_at_002f68 \
     zukan_preserve_return_at_002f68_part_at_00308c \
@@ -66460,7 +66460,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_call_frames_9_windows,armcc,zukan_
     zukan_preserve_return_at_0239a0_part_at_023ab8))
 
 $(BUILD_DIR)/cpp/zukan_local_records_10_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_10_windows.o: src/Zukan/core/zukan_local_records_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_10_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_10.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_10_windows,armcc,zukan_local_record_at_002a7c_part_at_002a7c \
     zukan_local_record_at_00c10c_part_at_00c10c \
@@ -66476,7 +66476,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_10_windows,armcc,zuk
     zukan_local_record_at_0253e8_part_at_0253e8))
 
 $(BUILD_DIR)/cpp/zukan_local_records_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_11_windows.o: src/Zukan/core/zukan_local_records_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_11_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_11_windows,armcc,zukan_local_record_at_0028ec_part_at_0028ec \
     zukan_local_record_at_0055f4_part_at_0055f4 \
@@ -66496,7 +66496,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_11_windows,armcc,zuk
     zukan_local_record_at_0213e4_part_at_0213e4))
 
 $(BUILD_DIR)/cpp/zukan_local_records_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_4_windows.o: src/Zukan/core/zukan_local_records_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_4_windows,armcc,zukan_local_record_at_002b44_part_at_002b44 \
     zukan_local_record_at_0036a0_part_at_0036a0 \
@@ -66517,7 +66517,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_4_windows,armcc,zuka
     zukan_local_record_at_024f10_part_at_024f10))
 
 $(BUILD_DIR)/cpp/zukan_local_records_4_5_6_7_8_9_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_4_5_6_7_8_9_10_11_windows.o: src/Zukan/core/zukan_local_records_4_5_6_7_8_9_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_4_5_6_7_8_9_10_11_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_4_5_6_7_8_9_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_4_5_6_7_8_9_10_11_windows,armcc,zukan_local_record_at_001128_part_at_001128 \
     zukan_local_record_at_00249c_part_at_00249c \
@@ -66552,7 +66552,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_4_5_6_7_8_9_10_11_wi
     zukan_local_record_at_025f50_part_at_025f50))
 
 $(BUILD_DIR)/cpp/zukan_local_records_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_5_windows.o: src/Zukan/core/zukan_local_records_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_5_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_5_windows,armcc,zukan_local_record_at_0010fc_part_at_0010fc \
     zukan_local_record_at_001104_part_at_001104 \
@@ -66602,7 +66602,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_5_windows,armcc,zuka
     zukan_local_record_at_025cf8_part_at_025cf8))
 
 $(BUILD_DIR)/cpp/zukan_local_records_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_5_6_windows.o: src/Zukan/core/zukan_local_records_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_5_6_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_5_6_windows,armcc,zukan_local_record_at_00786c_part_at_00786c \
     zukan_local_record_at_008430_part_at_008430 \
@@ -66616,7 +66616,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_5_6_windows,armcc,zu
     zukan_local_record_at_0250bc_part_at_0250c4))
 
 $(BUILD_DIR)/cpp/zukan_local_records_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_6_windows.o: src/Zukan/core/zukan_local_records_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_6_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_6_windows,armcc,zukan_local_record_at_003d00_part_at_003d00 \
     zukan_local_record_at_004060_part_at_004060 \
@@ -66656,7 +66656,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_6_windows,armcc,zuka
     zukan_local_record_at_025fe4_part_at_025fe4))
 
 $(BUILD_DIR)/cpp/zukan_local_records_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_7_windows.o: src/Zukan/core/zukan_local_records_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_7_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_7_windows,armcc,zukan_local_record_at_0010cc_part_at_0010cc \
     zukan_local_record_at_001174_part_at_001174 \
@@ -66696,7 +66696,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_7_windows,armcc,zuka
     zukan_local_record_at_024d0c_part_at_024d0c))
 
 $(BUILD_DIR)/cpp/zukan_local_records_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_8_windows.o: src/Zukan/core/zukan_local_records_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_8_windows,armcc,zukan_local_record_at_001ef4_part_at_001ef4 \
     zukan_local_record_at_0022ac_part_at_0022ac \
@@ -66726,7 +66726,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_8_windows,armcc,zuka
     zukan_local_record_at_024fb8_part_at_024fb8))
 
 $(BUILD_DIR)/cpp/zukan_local_records_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_9_windows.o: src/Zukan/core/zukan_local_records_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_9_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_9_windows,armcc,zukan_local_record_at_002a70_part_at_002a70 \
     zukan_local_record_at_004168_part_at_004168 \
@@ -66751,7 +66751,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_9_windows,armcc,zuka
     zukan_local_record_at_024a90_part_at_024a90))
 
 $(BUILD_DIR)/cpp/zukan_local_records_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_local_records_arguments_windows.o: src/Zukan/core/zukan_local_records_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_local_records_arguments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_local_records_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_local_records_arguments_windows,armcc,zukan_local_record_at_001114_part_at_001114 \
     zukan_local_record_at_001324_part_at_001324 \
@@ -67135,7 +67135,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_local_records_arguments_windows,ar
     zukan_local_record_at_025e34_part_at_025e34))
 
 $(BUILD_DIR)/cpp/zukan_member_computes_00104c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_computes_00104c_windows.o: src/Zukan/core/zukan_member_computes_00104c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_computes_00104c_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_computes_00104c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_computes_00104c_windows,armcc,zukan_compute_at_00104c_part_at_00104c \
     zukan_compute_at_001060_part_at_001060 \
@@ -67558,7 +67558,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_computes_00104c_windows,arm
     zukan_compute_at_00bb94_part_at_00bb94))
 
 $(BUILD_DIR)/cpp/zukan_member_computes_00bc0c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_computes_00bc0c_windows.o: src/Zukan/core/zukan_member_computes_00bc0c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_computes_00bc0c_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_computes_00bc0c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_computes_00bc0c_windows,armcc,zukan_compute_at_00bc0c_part_at_00bc0c \
     zukan_compute_at_00bc18_part_at_00bc18 \
@@ -67979,7 +67979,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_computes_00bc0c_windows,arm
     zukan_compute_at_0159b0_part_at_0159b0))
 
 $(BUILD_DIR)/cpp/zukan_member_computes_0159b4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_computes_0159b4_windows.o: src/Zukan/core/zukan_member_computes_0159b4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_computes_0159b4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_computes_0159b4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_computes_0159b4_windows,armcc,zukan_compute_at_0159b4_part_at_0159b4 \
     zukan_compute_at_015b00_part_at_015b00 \
@@ -68398,7 +68398,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_computes_0159b4_windows,arm
     zukan_compute_at_02e2a0_part_at_02e2a0))
 
 $(BUILD_DIR)/cpp/zukan_member_transfers_000fd8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_transfers_000fd8_windows.o: src/Zukan/core/zukan_member_transfers_000fd8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_transfers_000fd8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_transfers_000fd8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_transfers_000fd8_windows,armcc,zukan_transfer_at_000fd8_part_at_000fd8 \
     zukan_transfer_at_000fdc_part_at_000fdc \
@@ -68811,13 +68811,13 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_10_005f1c_windows
     zukan_compare_at_01ba30_part_at_01ba30))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_10_11_009bb4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_10_11_009bb4_windows.o: src/Zukan/core/zukan_comparison_paths_10_11_009bb4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_10_11_009bb4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_10_11_009bb4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_10_11_009bb4_windows,armcc,zukan_compare_at_009bb4_part_at_009bb4 \
     zukan_compare_at_009c4c_part_at_009c4c))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_11_005bb4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_11_005bb4_windows.o: src/Zukan/core/zukan_comparison_paths_11_005bb4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_11_005bb4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_11_005bb4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_11_005bb4_windows,armcc,zukan_compare_at_005bb4_part_at_005bb4 \
     zukan_compare_at_00b85c_part_at_00b85c \
@@ -68825,7 +68825,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_11_005bb4_windows
     zukan_compare_at_025060_part_at_025060))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_4_0012d8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_4_0012d8_windows.o: src/Zukan/core/zukan_comparison_paths_4_0012d8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_4_0012d8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_4_0012d8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_4_0012d8_windows,armcc,zukan_compare_at_0012d8_part_at_0012d8 \
     zukan_compare_at_0012f4_part_at_0012f4 \
@@ -68918,7 +68918,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_4_0012d8_windows,
     zukan_compare_at_026318_part_at_026318))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_4_5_015b2c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_4_5_015b2c_windows.o: src/Zukan/core/zukan_comparison_paths_4_5_015b2c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_4_5_015b2c_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_4_5_015b2c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_4_5_015b2c_windows,armcc,zukan_compare_at_015b2c_part_at_015b2c \
     zukan_compare_at_015b94_part_at_015b94 \
@@ -68929,7 +68929,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_4_5_015b2c_window
     zukan_compare_at_024a70_part_at_024a70))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_4_6_002a54_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_4_6_002a54_windows.o: src/Zukan/core/zukan_comparison_paths_4_6_002a54.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_4_6_002a54_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_4_6_002a54.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_4_6_002a54_windows,armcc,zukan_compare_at_002a54_part_at_002a54 \
     zukan_compare_at_002ac0_part_at_002ac0 \
@@ -68937,14 +68937,14 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_4_6_002a54_window
     zukan_compare_at_01c704_part_at_01c704))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_4_7_002370_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_4_7_002370_windows.o: src/Zukan/core/zukan_comparison_paths_4_7_002370.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_4_7_002370_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_4_7_002370.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_4_7_002370_windows,armcc,zukan_compare_at_002370_part_at_002370 \
     zukan_compare_at_00b42c_part_at_00b42c \
     zukan_compare_at_025454_part_at_025454))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_4_8_002770_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_4_8_002770_windows.o: src/Zukan/core/zukan_comparison_paths_4_8_002770.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_4_8_002770_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_4_8_002770.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_4_8_002770_windows,armcc,zukan_compare_at_002770_part_at_002770 \
     zukan_compare_at_002b1c_part_at_002b1c \
@@ -68953,7 +68953,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_4_8_002770_window
     zukan_compare_at_02622c_part_at_02622c))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_5_001560_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_5_001560_windows.o: src/Zukan/core/zukan_comparison_paths_5_001560.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_5_001560_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_5_001560.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_5_001560_windows,armcc,zukan_compare_at_001560_part_at_001560 \
     zukan_compare_at_00162c_part_at_00162c \
@@ -69049,7 +69049,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_5_001560_windows,
     zukan_compare_at_0260dc_part_at_0260dc))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_5_10_009b54_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_5_10_009b54_windows.o: src/Zukan/core/zukan_comparison_paths_5_10_009b54.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_5_10_009b54_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_5_10_009b54.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_5_10_009b54_windows,armcc,zukan_compare_at_009b54_part_at_009b54 \
     zukan_compare_at_009d98_part_at_009d98 \
@@ -69058,13 +69058,13 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_5_10_009b54_windo
     zukan_compare_at_014378_part_at_014378))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_5_6_002eb0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_5_6_002eb0_windows.o: src/Zukan/core/zukan_comparison_paths_5_6_002eb0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_5_6_002eb0_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_5_6_002eb0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_5_6_002eb0_windows,armcc,zukan_compare_at_002eb0_part_at_002eb0 \
     zukan_compare_at_01ca24_part_at_01ca24))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_5_7_01a714_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_5_7_01a714_windows.o: src/Zukan/core/zukan_comparison_paths_5_7_01a714.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_5_7_01a714_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_5_7_01a714.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_5_7_01a714_windows,armcc,zukan_compare_at_01a714_part_at_01a714 \
     zukan_compare_at_01c228_part_at_01c228 \
@@ -69073,7 +69073,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_5_7_01a714_window
     zukan_compare_at_026200_part_at_026200))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_5_8_002f18_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_5_8_002f18_windows.o: src/Zukan/core/zukan_comparison_paths_5_8_002f18.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_5_8_002f18_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_5_8_002f18.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_5_8_002f18_windows,armcc,zukan_compare_at_002f18_part_at_002f18 \
     zukan_compare_at_012118_part_at_012118 \
@@ -69081,14 +69081,14 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_5_8_002f18_window
     zukan_compare_at_01c7c4_part_at_01c7c4))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_5_9_0099e4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_5_9_0099e4_windows.o: src/Zukan/core/zukan_comparison_paths_5_9_0099e4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_5_9_0099e4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_5_9_0099e4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_5_9_0099e4_windows,armcc,zukan_compare_at_0099e4_part_at_0099e4 \
     zukan_compare_at_009a40_part_at_009a40 \
     zukan_compare_at_009a9c_part_at_009a9c))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_6_0015b0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_6_0015b0_windows.o: src/Zukan/core/zukan_comparison_paths_6_0015b0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_6_0015b0_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_6_0015b0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_6_0015b0_windows,armcc,zukan_compare_at_0015b0_part_at_0015b0 \
     zukan_compare_at_001654_part_at_001654 \
@@ -69120,14 +69120,14 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_6_0015b0_windows,
     zukan_compare_at_0264c0_part_at_0264c0))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_6_7_00e718_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_6_7_00e718_windows.o: src/Zukan/core/zukan_comparison_paths_6_7_00e718.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_6_7_00e718_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_6_7_00e718.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_6_7_00e718_windows,armcc,zukan_compare_at_00e718_part_at_00e718 \
     zukan_compare_at_0174f8_part_at_0174f8 \
     zukan_compare_at_0262e8_part_at_0262e8))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_7_001d20_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_7_001d20_windows.o: src/Zukan/core/zukan_comparison_paths_7_001d20.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_7_001d20_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_7_001d20.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_7_001d20_windows,armcc,zukan_compare_at_00266c_part_at_00266c \
     zukan_compare_at_00294c_part_at_00294c \
@@ -69158,7 +69158,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_7_001d20_windows,
     zukan_compare_at_026444_part_at_026444))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_8_001538_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_8_001538_windows.o: src/Zukan/core/zukan_comparison_paths_8_001538.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_8_001538_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_8_001538.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_8_001538_windows,armcc,zukan_compare_at_001538_part_at_001538 \
     zukan_compare_at_0015d0_part_at_0015d0 \
@@ -69187,14 +69187,14 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_8_001538_windows,
     zukan_compare_at_026464_part_at_026464))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_8_9_0249ec_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_8_9_0249ec_windows.o: src/Zukan/core/zukan_comparison_paths_8_9_0249ec.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_8_9_0249ec_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_8_9_0249ec.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_8_9_0249ec_windows,armcc,zukan_compare_at_0249ec_part_at_0249ec \
     zukan_compare_at_025104_part_at_025104 \
     zukan_compare_at_02536c_part_at_02536c))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_9_002954_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_9_002954_windows.o: src/Zukan/core/zukan_comparison_paths_9_002954.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_9_002954_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_9_002954.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_9_002954_windows,armcc,zukan_compare_at_002954_part_at_002954 \
     zukan_compare_at_005618_part_at_005618 \
@@ -69212,14 +69212,14 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_9_002954_windows,
     zukan_compare_at_0263c8_part_at_0263c8))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_9_10_009af8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_9_10_009af8_windows.o: src/Zukan/core/zukan_comparison_paths_9_10_009af8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_9_10_009af8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_9_10_009af8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_9_10_009af8_windows,armcc,zukan_compare_at_009af8_part_at_009af8 \
     zukan_compare_at_009cc0_part_at_009cc0 \
     zukan_compare_at_009d34_part_at_009d34))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_arguments_001084_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_arguments_001084_windows.o: src/Zukan/core/zukan_comparison_paths_arguments_001084.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_arguments_001084_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_arguments_001084.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_arguments_001084_windows,armcc,zukan_compare_at_001084_part_at_001084 \
     zukan_compare_at_0011f8_part_at_0011f8 \
@@ -69843,7 +69843,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_arguments_001084_
     zukan_compare_at_01251c_part_at_01251c))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_arguments_012530_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_arguments_012530_windows.o: src/Zukan/core/zukan_comparison_paths_arguments_012530.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_arguments_012530_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_arguments_012530.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_arguments_012530_windows,armcc,zukan_compare_at_012530_part_at_012530 \
     zukan_compare_at_012578_part_at_012578 \
@@ -70372,7 +70372,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_arguments_012530_
     zukan_compare_at_020578_part_at_020578))
 
 $(BUILD_DIR)/cpp/zukan_comparison_paths_arguments_0205c8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_comparison_paths_arguments_0205c8_windows.o: src/Zukan/core/zukan_comparison_paths_arguments_0205c8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_comparison_paths_arguments_0205c8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_comparison_paths_arguments_0205c8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_arguments_0205c8_windows,armcc,zukan_compare_at_0205c8_part_at_0205c8 \
     zukan_compare_at_0205d0_part_at_0205d0 \
@@ -70774,7 +70774,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_comparison_paths_arguments_0205c8_
     zukan_compare_at_02fac8_part_at_02fac8))
 
 $(BUILD_DIR)/cpp/zukan_member_reads_000ff0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_reads_000ff0_windows.o: src/Zukan/core/zukan_member_reads_000ff0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_reads_000ff0_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_reads_000ff0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_reads_000ff0_windows,armcc,zukan_read_at_000ff0_part_at_000ff0 \
     zukan_read_at_001110_part_at_001110 \
@@ -71198,7 +71198,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_reads_000ff0_windows,armcc,
     zukan_read_at_00b534_part_at_00b534))
 
 $(BUILD_DIR)/cpp/zukan_member_reads_00b5b4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_reads_00b5b4_windows.o: src/Zukan/core/zukan_member_reads_00b5b4.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_reads_00b5b4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_reads_00b5b4.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_reads_00b5b4_windows,armcc,zukan_read_at_00b5b4_part_at_00b5b4 \
     zukan_read_at_00b63c_part_at_00b63c \
@@ -71622,7 +71622,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_reads_00b5b4_windows,armcc,
     zukan_read_at_0162f0_part_at_0162f0))
 
 $(BUILD_DIR)/cpp/zukan_member_reads_016350_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_reads_016350_windows.o: src/Zukan/core/zukan_member_reads_016350.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_reads_016350_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_reads_016350.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_reads_016350_windows,armcc,zukan_read_at_016350_part_at_016350 \
     zukan_read_at_0165cc_part_at_0165cc \
@@ -72011,7 +72011,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_reads_016350_windows,armcc,
     zukan_read_at_02d900_part_at_02d900))
 
 $(BUILD_DIR)/cpp/zukan_member_writes_001054_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_writes_001054_windows.o: src/Zukan/core/zukan_member_writes_001054.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_writes_001054_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_writes_001054.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_writes_001054_windows,armcc,zukan_write_at_001054_part_at_001054 \
     zukan_write_at_00106c_part_at_00106c \
@@ -72435,7 +72435,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_writes_001054_windows,armcc
     zukan_write_at_0089d4_part_at_0089d4))
 
 $(BUILD_DIR)/cpp/zukan_member_writes_0089e8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_writes_0089e8_windows.o: src/Zukan/core/zukan_member_writes_0089e8.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_writes_0089e8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_writes_0089e8.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_writes_0089e8_windows,armcc,zukan_write_at_0089e8_part_at_0089e8 \
     zukan_write_at_008a00_part_at_008a00 \
@@ -72859,7 +72859,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_writes_0089e8_windows,armcc
     zukan_write_at_010598_part_at_010598))
 
 $(BUILD_DIR)/cpp/zukan_member_writes_01059c_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_writes_01059c_windows.o: src/Zukan/core/zukan_member_writes_01059c.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_writes_01059c_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_writes_01059c.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_writes_01059c_windows,armcc,zukan_write_at_01059c_part_at_01059c \
     zukan_write_at_0105b4_part_at_0105b4 \
@@ -73283,7 +73283,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_writes_01059c_windows,armcc
     zukan_write_at_01e28c_part_at_01e28c))
 
 $(BUILD_DIR)/cpp/zukan_member_writes_01e4e0_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_writes_01e4e0_windows.o: src/Zukan/core/zukan_member_writes_01e4e0.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_writes_01e4e0_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_writes_01e4e0.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_writes_01e4e0_windows,armcc,zukan_write_at_01e4e0_part_at_01e4e0 \
     zukan_write_at_01e55c_part_at_01e55c \
@@ -73707,7 +73707,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_writes_01e4e0_windows,armcc
     zukan_write_at_02db10_part_at_02db10))
 
 $(BUILD_DIR)/cpp/zukan_member_writes_02db18_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_member_writes_02db18_windows.o: src/Zukan/core/zukan_member_writes_02db18.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_member_writes_02db18_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_member_writes_02db18.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_member_writes_02db18_windows,armcc,zukan_write_at_02db18_part_at_02db18 \
     zukan_write_at_02db20_part_at_02db20 \
@@ -73802,7 +73802,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_member_writes_02db18_windows,armcc
     zukan_write_at_02e26c_part_at_02e26c))
 
 $(BUILD_DIR)/cpp/zukan_virtual_dispatch_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_virtual_dispatch_4_windows.o: src/Zukan/core/zukan_virtual_dispatch_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_virtual_dispatch_4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_virtual_dispatch_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_virtual_dispatch_4_windows,armcc,zukan_invoke_method_at_001bc4_part_at_001bc4 \
     zukan_invoke_method_at_0051ac_part_at_0051ac \
@@ -73820,7 +73820,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_virtual_dispatch_4_windows,armcc,z
     zukan_invoke_method_at_023e60_part_at_023e60))
 
 $(BUILD_DIR)/cpp/zukan_virtual_dispatch_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_virtual_dispatch_5_windows.o: src/Zukan/core/zukan_virtual_dispatch_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_virtual_dispatch_5_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_virtual_dispatch_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_virtual_dispatch_5_windows,armcc,zukan_invoke_method_at_002878_part_at_002878 \
     zukan_invoke_method_at_00a1c8_part_at_00a1c8 \
@@ -73829,12 +73829,12 @@ $(eval $(call register_cpp_branch,Zukan,zukan_virtual_dispatch_5_windows,armcc,z
     zukan_invoke_method_at_023958_part_at_023958))
 
 $(BUILD_DIR)/cpp/zukan_virtual_dispatch_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_virtual_dispatch_7_windows.o: src/Zukan/core/zukan_virtual_dispatch_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_virtual_dispatch_7_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_virtual_dispatch_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_virtual_dispatch_7_windows,armcc,zukan_invoke_method_at_003650_part_at_003650))
 
 $(BUILD_DIR)/cpp/zukan_virtual_dispatch_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_virtual_dispatch_arguments_windows.o: src/Zukan/core/zukan_virtual_dispatch_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_virtual_dispatch_arguments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_virtual_dispatch_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_virtual_dispatch_arguments_windows,armcc,zukan_invoke_method_at_001200_part_at_001200 \
     zukan_invoke_method_at_0021a8_part_at_0021a8 \
@@ -73901,7 +73901,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_10_windows,armcc,z
     zukan_direct_request_at_022afc_part_at_022afc))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_11_windows.o: src/Zukan/core/zukan_direct_requests_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_11_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_11_windows,armcc,zukan_direct_request_at_0026dc_part_at_0026dc \
     zukan_direct_request_at_0026dc_part_at_0026e0 \
@@ -73951,7 +73951,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_11_windows,armcc,z
     zukan_direct_request_at_0227e0_part_at_0227e0))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_4_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_4_windows.o: src/Zukan/core/zukan_direct_requests_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_4_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_4.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_windows,armcc,zukan_direct_request_at_001034_part_at_001034 \
     zukan_direct_request_at_00109c_part_at_00109c \
@@ -75266,7 +75266,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_windows,armcc,zu
     zukan_direct_request_at_00a9dc_part_at_02fb1c))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_4_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_4_5_windows.o: src/Zukan/core/zukan_direct_requests_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_4_5_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_4_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_5_windows,armcc,zukan_direct_request_at_001cc8_part_at_001cc8 \
     zukan_direct_request_at_001dd8_part_at_001dd8 \
@@ -75382,7 +75382,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_5_windows,armcc,
     zukan_direct_request_at_024bc4_part_at_024bd0))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_4_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_4_5_6_windows.o: src/Zukan/core/zukan_direct_requests_4_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_4_5_6_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_4_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_5_6_windows,armcc,zukan_direct_request_at_001008_part_at_001008 \
     zukan_direct_request_at_0019dc_part_at_0019dc \
@@ -75417,7 +75417,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_5_6_windows,armc
     zukan_direct_request_at_024d28_part_at_024d34))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_4_5_6_7_8_9_10_11_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_4_5_6_7_8_9_10_11_windows.o: src/Zukan/core/zukan_direct_requests_4_5_6_7_8_9_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_4_5_6_7_8_9_10_11_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_4_5_6_7_8_9_10_11.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_5_6_7_8_9_10_11_windows,armcc,zukan_direct_request_at_000ff8_part_at_000ff8 \
     zukan_direct_request_at_000ff8_part_at_001000 \
@@ -75688,7 +75688,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_5_6_7_8_9_10_11_
     zukan_direct_request_at_025444_part_at_025448))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_4_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_4_6_windows.o: src/Zukan/core/zukan_direct_requests_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_4_6_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_4_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_6_windows,armcc,zukan_direct_request_at_001cb8_part_at_001cb8 \
     zukan_direct_request_at_001dcc_part_at_001dcc \
@@ -75780,7 +75780,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_6_windows,armcc,
     zukan_direct_request_at_023874_part_at_023874))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_4_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_4_7_windows.o: src/Zukan/core/zukan_direct_requests_4_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_4_7_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_4_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_7_windows,armcc,zukan_direct_request_at_001de4_part_at_001de4 \
     zukan_direct_request_at_001f80_part_at_001f80 \
@@ -75852,7 +75852,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_7_windows,armcc,
     zukan_direct_request_at_025e80_part_at_025e80))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_4_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_4_9_windows.o: src/Zukan/core/zukan_direct_requests_4_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_4_9_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_4_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_9_windows,armcc,zukan_direct_request_at_00132c_part_at_00132c \
     zukan_direct_request_at_00132c_part_at_001330 \
@@ -75885,7 +75885,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_4_9_windows,armcc,
     zukan_direct_request_at_023a44_part_at_023a44))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_5_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_5_windows.o: src/Zukan/core/zukan_direct_requests_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_5_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_5.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_5_windows,armcc,zukan_direct_request_at_001764_part_at_001764 \
     zukan_direct_request_at_001764_part_at_001768 \
@@ -76383,7 +76383,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_5_windows,armcc,zu
     zukan_direct_request_at_0247a4_part_at_0247a4))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_5_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_5_6_windows.o: src/Zukan/core/zukan_direct_requests_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_5_6_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_5_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_5_6_windows,armcc,zukan_direct_request_at_002ffc_part_at_002ffc \
     zukan_direct_request_at_007314_part_at_007314 \
@@ -76412,7 +76412,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_5_6_windows,armcc,
     zukan_direct_request_at_01e5c8_part_at_022c44))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_6_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_6_windows.o: src/Zukan/core/zukan_direct_requests_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_6_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_6.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_6_windows,armcc,zukan_direct_request_at_0019c4_part_at_0019c4 \
     zukan_direct_request_at_001fb0_part_at_001fb0 \
@@ -76592,7 +76592,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_6_windows,armcc,zu
     zukan_direct_request_at_024f58_part_at_024f5c))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_7_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_7_windows.o: src/Zukan/core/zukan_direct_requests_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_7_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_7.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_7_windows,armcc,zukan_direct_request_at_0012c8_part_at_0012c8 \
     zukan_direct_request_at_001fe0_part_at_001fe0 \
@@ -76712,7 +76712,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_7_windows,armcc,zu
     zukan_direct_request_at_007ddc_part_at_0215d8))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_8_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_8_windows.o: src/Zukan/core/zukan_direct_requests_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_8_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_8.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_8_windows,armcc,zukan_direct_request_at_00346c_part_at_00346c \
     zukan_direct_request_at_00346c_part_at_003478 \
@@ -76835,7 +76835,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_8_windows,armcc,zu
     zukan_direct_request_at_0215f8_part_at_0215f8))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_9_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_9_windows.o: src/Zukan/core/zukan_direct_requests_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_9_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_9.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_9_windows,armcc,zukan_direct_request_at_0013d0_part_at_0013d0 \
     zukan_direct_request_at_0013d0_part_at_0013d8 \
@@ -76926,7 +76926,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_9_windows,armcc,zu
     zukan_direct_request_at_0029f0_part_at_024ee4))
 
 $(BUILD_DIR)/cpp/zukan_direct_requests_arguments_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_direct_requests_arguments_windows.o: src/Zukan/core/zukan_direct_requests_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_direct_requests_arguments_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_direct_requests_arguments.cpp src/leaf_fields.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_arguments_windows,armcc,zukan_direct_request_at_000fe0_part_at_000fe0 \
     zukan_direct_request_at_001078_part_at_001078 \
@@ -79890,12 +79890,12 @@ $(eval $(call register_cpp_branch,Zukan,zukan_direct_requests_arguments_windows,
     zukan_direct_request_at_02fafc_part_at_02fafc))
 
 $(BUILD_DIR)/cpp/zukan_slots_windows.o: private CRO_ARMCC_CXX_FLAGS += -DNON_MATCHING
-$(BUILD_DIR)/cpp/zukan_slots_windows.o: src/Zukan/core/zukan_slots.cpp Makefile | $(BUILD_DIR)/cpp
+$(BUILD_DIR)/cpp/zukan_slots_windows.o: src/encyclopedia_and_party/Zukan/core/zukan_slots.cpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 $(eval $(call register_cpp_branch,Zukan,zukan_slots_windows,armcc,zukan_idle_slot_part_at_0010c0))
 
 $(eval $(call register_cpp_branch,Zukan,zukan_branches_armcc,armcc, \
-    zukan_forward_at_001024 \
+    zukan_view_bg_update \
     zukan_release_result_at_002130 \
     zukan_release_result_at_004448 \
     zukan_forward_at_004e48 \
@@ -79911,17 +79911,17 @@ $(eval $(call register_cpp_branch,Zukan,zukan_branches_armcc,armcc, \
     zukan_forward_at_013434 \
     zukan_forward_at_01344c \
     zukan_forward_at_013460 \
-    zukan_forward_loaded_at_019bf4 \
+    zukan_delete_layout_work \
     zukan_forward_adjusted_at_01a198 \
-    zukan_forward_at_01c098 \
-    zukan_forward_at_01ca30 \
+    zukan_release_button_manager \
+    zukan_check_button_visible \
     zukan_forward_at_01d290 \
     zukan_forward_at_01d370 \
-    zukan_forward_loaded_at_01d95c \
+    zukan_frame_poke_put_cell_draw_view_tree \
     zukan_forward_at_01dcbc \
     zukan_forward_at_01df08 \
     zukan_forward_at_01e438 \
-    zukan_forward_loaded_at_01e8cc \
+    zukan_frame_poke_name_cell_draw_view_tree \
     zukan_forward_at_01ed4c \
     zukan_forward_at_01ed60 \
     zukan_forward_at_01ed74 \
@@ -79957,18 +79957,18 @@ $(eval $(call register_cpp_branch,Zukan,zukan_branches_armcc,armcc, \
     zukan_forward_at_023e3c \
     zukan_release_result_at_0240c8 \
     zukan_forward_at_024b90 \
-    zukan_forward_at_024b98))
+    zukan_view_update))
 
 
 # Direct and indirect call wrappers.
 
 $(eval $(call register_cpp_branch,AppDemo,app_demo_calls_armcc,armcc, \
-    app_demo_call_and_return_value_at_000e1c))
+    app_demo_configure_evolution_sequence))
 
 $(eval $(call register_cpp_branch,Bag,bag_calls_armcc,armcc, \
-    bag_call_sequence_value_at_002bac \
-    bag_call_sequence_value_at_003fdc \
-    bag_call_sequence_value_at_00532c \
+    bag_load_and_bind_number_font \
+    bag_get_layout_parts_pane \
+    bag_get_string_in_temporary_buffer \
     bag_call_and_return_value_at_0054c4 \
     bag_call_and_return_value_at_01451c))
 
@@ -80044,17 +80044,17 @@ $(eval $(call register_cpp_branch,Battle,battle_calls_armcc,armcc, \
     battle_call_and_return_value_at_06b8c0 \
     battle_call_and_return_value_at_070ab0 \
     battle_call_and_return_value_at_074564 \
-    battle_call_and_return_value_at_076440 \
+    battle_check_sound_effect_finished \
     battle_call_and_return_value_at_07974c \
     battle_call_and_return_value_at_0797a8 \
     battle_call_sequence_value_at_07d848 \
     battle_call_and_return_value_at_08d4a8 \
     battle_indirect_dispatch_value_at_08e318 \
     battle_call_and_return_value_at_090a10 \
-    battle_call_and_return_value_at_091140 \
-    battle_call_and_return_void_at_091158 \
+    battle_check_music_effect_finished \
+    battle_start_music_effect \
     battle_call_sequence_value_at_09151c \
-    battle_call_and_return_value_at_091b80 \
+    battle_check_bgm_fade \
     battle_call_and_return_void_at_0b51d0 \
     battle_call_and_return_void_at_0b5238 \
     battle_call_and_return_void_at_0b53bc \
@@ -80131,8 +80131,8 @@ $(eval $(call register_cpp_branch,Battle,battle_calls_armcc,armcc, \
     battle_call_and_return_value_at_0d994c \
     battle_call_and_return_value_at_0daa88 \
     battle_call_and_return_value_at_0db9f8 \
-    battle_call_and_return_void_at_0dba5c \
-    battle_call_and_return_void_at_0dbac4 \
+    battle_start_base_bgm_from_music_effect \
+    battle_start_new_bgm_from_music_effect \
     battle_call_and_return_value_at_0dc298 \
     battle_indirect_dispatch_value_at_0decc4 \
     battle_indirect_dispatch_value_at_0def24 \
@@ -80143,24 +80143,24 @@ $(eval $(call register_cpp_branch,Battle,battle_calls_armcc,armcc, \
 
 $(eval $(call register_cpp_branch,BattleRoyalResult,battle_royal_result_calls_armcc,armcc, \
     battle_royal_result_call_and_return_value_at_000628 \
-    battle_royal_result_call_sequence_value_at_001cb8))
+    battle_royal_result_reset_both_subview_roots))
 
 $(eval $(call register_cpp_branch,BattleSpot,battle_spot_calls_armcc,armcc, \
     battle_spot_call_and_return_value_at_003930 \
-    battle_spot_indirect_dispatch_value_at_00851c \
-    battle_spot_indirect_dispatch_value_at_010914 \
-    battle_spot_indirect_dispatch_value_at_0118f4 \
-    battle_spot_indirect_dispatch_value_at_0121b8 \
-    battle_spot_indirect_dispatch_value_at_0125d4 \
+    battle_spot_frame_free_battle_matching_dispatch_nex \
+    battle_spot_frame_friend_battle_matching_dispatch_nex \
+    battle_spot_frame_rating_battle_matching_dispatch_nex \
+    battle_spot_frame_rating_after_rule_select_dispatch_nex \
+    battle_spot_frame_update_disconnect_count_dispatch_nex \
     battle_spot_call_sequence_value_at_012698 \
-    battle_spot_indirect_dispatch_value_at_013cf4 \
+    battle_spot_frame_internet_battle_matching_dispatch_nex \
     battle_spot_call_and_return_value_at_0144b8))
 
 $(eval $(call register_cpp_branch,BattleTree,battle_tree_calls_armcc,armcc, \
     battle_tree_call_and_return_value_at_000fa8 \
-    battle_tree_call_sequence_value_at_0016dc \
+    battle_tree_lower_npc_trainer_list_view_handle_selection_trigger \
     battle_tree_call_and_return_value_at_003060 \
-    battle_tree_call_sequence_value_at_0031b8))
+    battle_tree_reset_both_subview_roots))
 
 $(eval $(call register_cpp_branch,BattleTree,battle_tree_calls_gcc,armcc, \
     battle_tree_call_and_return_value_at_0035d4))
@@ -80235,13 +80235,13 @@ $(eval $(call register_cpp_branch,CaptureTutorial,capture_tutorial_calls_armcc,a
     capture_tutorial_call_sequence_value_at_0026f8))
 
 $(eval $(call register_cpp_branch,Config,config_calls_armcc,armcc, \
-    config_call_sequence_value_at_002ee4 \
+    config_start_selected_button_action \
     config_call_and_return_value_at_00372c))
 
 $(eval $(call register_cpp_branch,Connection,connection_calls_armcc,armcc, \
-    connection_call_and_return_value_at_0033a0 \
-    connection_call_and_return_value_at_0033bc \
-    connection_call_sequence_value_at_0033d8))
+    connection_push_second_subview \
+    connection_push_first_subview \
+    connection_reset_both_subview_roots))
 
 $(eval $(call register_cpp_branch,DendouDemo,dendou_demo_calls_armcc,armcc, \
     dendou_demo_call_and_return_value_at_002cd8))
@@ -80251,44 +80251,44 @@ $(eval $(call register_cpp_branch,EggHatching,egg_hatching_calls_armcc,armcc, \
     egg_hatching_call_and_return_value_at_000674))
 
 $(eval $(call register_cpp_branch,EndRoll,end_roll_calls_armcc,armcc, \
-    end_roll_call_sequence_value_at_000ce8))
+    end_roll_reset_both_subview_roots))
 
 $(eval $(call register_cpp_branch,Evolution,evolution_calls_armcc,armcc, \
     evolution_call_and_return_value_at_001288 \
     evolution_call_and_return_value_at_001c5c))
 
 $(eval $(call register_cpp_branch,FieldBag,field_bag_calls_armcc,armcc, \
-    field_bag_call_sequence_value_at_00202c))
+    field_bag_run_frame_and_update_renderer))
 
 $(eval $(call register_cpp_branch,FieldGimmickJoinFesta,field_gimmick_join_festa_calls_armcc,armcc, \
-    field_gimmick_join_festa_call_sequence_value_at_0006a8))
+    field_gimmick_join_festa_release_components_in_order))
 
 $(eval $(call register_cpp_branch,FieldGimmickJoinFestaRoom,field_gimmick_join_festa_room_calls_armcc,armcc, \
-    field_gimmick_join_festa_room_call_sequence_value_at_0006c4))
+    field_gimmick_join_festa_room_release_components_in_order))
 
 $(eval $(call register_cpp_branch,FieldMenu,field_menu_calls_armcc,armcc, \
     field_menu_call_sequence_value_at_002ff4 \
-    field_menu_call_and_return_value_at_0034dc \
-    field_menu_call_sequence_value_at_005d68 \
+    field_menu_frame_set_input_enabled \
+    field_menu_get_layout_resource_id \
     field_menu_call_sequence_value_at_008858 \
-    field_menu_call_sequence_value_at_009fbc \
+    field_menu_start_layout_animation \
     field_menu_indirect_dispatch_value_at_00b4f8 \
     field_menu_call_and_return_value_at_00f6f8))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_calls_armcc,armcc, \
     field_ro_indirect_dispatch_value_at_0023b8 \
     field_ro_indirect_dispatch_value_at_002408 \
-    field_ro_call_and_return_value_at_006acc \
-    field_ro_call_sequence_value_at_00a45c \
+    field_ro_check_model_ambient_color_enabled \
+    field_ro_call_child_field_script \
     field_ro_call_and_return_value_at_00b284 \
     field_ro_call_sequence_value_at_00bf74 \
-    field_ro_call_and_return_value_at_00c498 \
+    field_ro_disable_motion_blur_rendering \
     field_ro_call_and_return_value_at_00c6ac \
-    field_ro_call_sequence_value_at_00e190 \
-    field_ro_call_and_return_value_at_010f94 \
-    field_ro_call_sequence_value_at_010fbc \
-    field_ro_call_and_return_value_at_0119a0 \
-    field_ro_call_sequence_value_at_011a6c \
+    field_ro_request_escape_map_jump_and_suspend \
+    field_ro_deactivate_field_scan \
+    field_ro_set_up_encounter_effect_wait \
+    field_ro_get_camera_version \
+    field_ro_clear_terrain_control_position \
     field_ro_call_and_return_value_at_01242c \
     field_ro_call_and_return_value_at_01255c \
     field_ro_call_sequence_value_at_0131fc \
@@ -80297,34 +80297,34 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_calls_armcc,armcc, \
     field_ro_call_and_return_value_at_0145c8 \
     field_ro_call_and_return_value_at_015098 \
     field_ro_call_sequence_value_at_0150b8 \
-    field_ro_call_and_return_value_at_015224 \
-    field_ro_call_and_return_value_at_0152b0 \
-    field_ro_call_and_return_value_at_01567c \
-    field_ro_call_and_return_value_at_015920 \
-    field_ro_call_and_return_value_at_015cf0 \
-    field_ro_call_and_return_value_at_015f24 \
-    field_ro_call_and_return_value_at_015f4c \
-    field_ro_call_and_return_value_at_015f6c \
-    field_ro_call_and_return_value_at_015f8c \
+    field_ro_play_field_music_effect \
+    field_ro_stop_field_sound_effect \
+    field_ro_delete_script_effect \
+    field_ro_clear_nursery_egg \
+    field_ro_add_battle_facility_win \
+    field_ro_reset_facility_battle_type_and_rank \
+    field_ro_clear_facility_model_data \
+    field_ro_create_battle_royal_context \
+    field_ro_delete_battle_royal_context \
     field_ro_call_sequence_value_at_015fc8 \
-    field_ro_call_and_return_value_at_015fe8 \
-    field_ro_call_and_return_value_at_016008 \
-    field_ro_call_sequence_value_at_0160c4 \
+    field_ro_create_facility_ai_partner \
+    field_ro_add_battle_royal_win \
+    field_ro_start_battle_royal_and_suspend_script \
     field_ro_call_sequence_value_at_0160f4 \
-    field_ro_call_and_return_value_at_0162c0 \
-    field_ro_call_and_return_value_at_0162e8 \
+    field_ro_reset_prize_win_count \
+    field_ro_clear_battle_royal_win_count \
     field_ro_call_and_return_value_at_016358 \
     field_ro_call_sequence_value_at_0163a8 \
-    field_ro_call_and_return_value_at_016458 \
-    field_ro_call_sequence_value_at_016924 \
-    field_ro_call_sequence_value_at_016948 \
+    field_ro_unlock_next_battle_royal_rank \
+    field_ro_read_stick_trigger \
+    field_ro_set_up_loaded_move_model \
     field_ro_indirect_dispatch_value_at_01c91c \
     field_ro_call_and_return_value_at_01e0b8 \
     field_ro_call_and_return_value_at_01e190 \
     field_ro_call_and_return_value_at_01e5b4 \
     field_ro_call_and_return_value_at_0244c4 \
     field_ro_call_and_return_value_at_0244dc \
-    field_ro_indirect_dispatch_value_at_02cdc0 \
+    field_ro_terminate_move_model_work_if_active \
     field_ro_call_sequence_value_at_02f7d0 \
     field_ro_call_sequence_value_at_0318b0 \
     field_ro_call_and_return_value_at_033818 \
@@ -80342,13 +80342,13 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_calls_armcc,armcc, \
     field_ro_indirect_dispatch_value_at_04a238 \
     field_ro_indirect_dispatch_value_at_04ae38 \
     field_ro_call_sequence_value_at_059d7c \
-    field_ro_call_and_return_value_at_065008 \
-    field_ro_call_and_return_value_at_066378 \
+    field_ro_get_move_model_manager \
+    field_ro_create_field_heap \
     field_ro_call_and_return_value_at_071a7c \
     field_ro_call_and_return_value_at_0721ac \
     field_ro_indirect_dispatch_value_at_074064 \
     field_ro_call_and_return_value_at_075e24 \
-    field_ro_call_sequence_value_at_07b3b8 \
+    field_ro_release_footstep_sounds_and_reset_reverb \
     field_ro_call_sequence_value_at_07e440 \
     field_ro_call_sequence_value_at_07e460 \
     field_ro_indirect_dispatch_value_at_07eb8c \
@@ -80362,7 +80362,7 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_calls_armcc,armcc, \
     field_ro_indirect_dispatch_value_at_0c9504))
 
 $(eval $(call register_cpp_branch,Finder,finder_calls_armcc,armcc, \
-    finder_call_sequence_value_at_0029f8 \
+    finder_create_graphics_system \
     finder_call_and_return_value_at_005f20 \
     finder_call_and_return_value_at_006340))
 
@@ -80374,24 +80374,24 @@ $(eval $(call register_cpp_branch,FinderMenu,finder_menu_calls_armcc,armcc, \
     finder_menu_indirect_dispatch_value_at_004938))
 
 $(eval $(call register_cpp_branch,GTS,gts_calls_armcc,armcc, \
-    gts_call_sequence_value_at_009ad4 \
+    gts_save_serialized_upload_key \
     gts_indirect_dispatch_value_at_00eff8 \
-    gts_call_sequence_value_at_011e74 \
+    gts_disable_and_attach_subview_via_member_2c \
     gts_call_sequence_value_at_01238c \
     gts_call_sequence_value_at_012584 \
-    gts_call_sequence_value_at_01296c \
+    gts_disable_and_attach_subview_via_member_30 \
     gts_call_sequence_value_at_012b0c \
     gts_call_sequence_value_at_012b5c))
 
 $(eval $(call register_cpp_branch,GameOver,game_over_calls_armcc,armcc, \
-    game_over_call_and_return_value_at_000e9c))
+    game_over_disable_frame_view_input))
 
 $(eval $(call register_cpp_branch,GameSync,game_sync_calls_armcc,armcc, \
     game_sync_call_and_return_value_at_001e2c \
     game_sync_call_and_return_value_at_001e44 \
     game_sync_call_and_return_value_at_001ebc \
-    game_sync_call_and_return_value_at_003090 \
-    game_sync_call_and_return_value_at_003a04))
+    game_sync_push_second_subview \
+    game_sync_push_first_subview))
 
 $(eval $(call register_cpp_branch,GameSync,game_sync_calls_gcc,armcc, \
     game_sync_call_and_return_value_at_004130 \
@@ -80401,94 +80401,94 @@ $(eval $(call register_cpp_branch,HeroSelect,hero_select_calls_armcc,armcc, \
     hero_select_call_and_return_value_at_002094))
 
 $(eval $(call register_cpp_branch,JoinFesta,join_festa_calls_armcc,armcc, \
-    join_festa_call_and_return_value_at_000ccc \
-    join_festa_call_and_return_value_at_000d60 \
-    join_festa_call_and_return_value_at_000dec \
+    join_festa_add_festival_coins \
+    join_festa_subtract_festival_coins \
+    join_festa_set_festival_theme \
     join_festa_call_sequence_value_at_0029e8 \
-    join_festa_call_sequence_value_at_002be0 \
+    join_festa_add_attraction_score \
     join_festa_call_sequence_value_at_003038 \
     join_festa_call_sequence_value_at_003068 \
     join_festa_call_sequence_value_at_00316c \
     join_festa_call_sequence_value_at_0032cc \
     join_festa_call_sequence_value_at_0034d0 \
-    join_festa_call_and_return_value_at_00371c \
+    join_festa_set_temporary_theme \
     join_festa_call_sequence_value_at_004b58 \
     join_festa_call_sequence_value_at_0050a4 \
     join_festa_call_sequence_value_at_0050cc \
     join_festa_call_sequence_value_at_0050fc \
-    join_festa_call_and_return_value_at_005da8 \
+    join_festa_end_temporary_facility_change \
     join_festa_call_sequence_value_at_005dd0 \
-    join_festa_call_sequence_value_at_006d24 \
+    join_festa_start_attraction_countdown \
     join_festa_call_and_return_value_at_0091ec \
     join_festa_call_and_return_value_at_00aa44 \
     join_festa_call_and_return_value_at_00bab4 \
-    join_festa_call_and_return_value_at_00e170))
+    join_festa_roll_one_to_seven))
 
 $(eval $(call register_cpp_branch,JoinFestaAttractionListSelect,join_festa_attraction_list_select_calls_armcc,armcc, \
-    join_festa_attraction_list_select_call_and_return_value_at_0023ec \
-    join_festa_attraction_list_select_call_and_return_value_at_002408))
+    join_festa_attraction_list_select_push_second_subview \
+    join_festa_attraction_list_select_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaAttractionResult,join_festa_attraction_result_calls_armcc,armcc, \
-    join_festa_attraction_result_call_and_return_value_at_001b08 \
-    join_festa_attraction_result_call_and_return_value_at_001fdc))
+    join_festa_attraction_result_push_second_subview \
+    join_festa_attraction_result_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaBeacon,join_festa_beacon_calls_armcc,armcc, \
     join_festa_beacon_call_and_return_value_at_002654))
 
 $(eval $(call register_cpp_branch,JoinFestaGlobalAttraction,join_festa_global_attraction_calls_armcc,armcc, \
-    join_festa_global_attraction_call_and_return_value_at_003598 \
-    join_festa_global_attraction_call_and_return_value_at_0035b4))
+    join_festa_global_attraction_push_second_subview \
+    join_festa_global_attraction_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaOpenList,join_festa_open_list_calls_armcc,armcc, \
-    join_festa_open_list_call_and_return_value_at_001de0 \
-    join_festa_open_list_call_and_return_value_at_001dfc))
+    join_festa_open_list_push_second_subview \
+    join_festa_open_list_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerDetail,join_festa_player_detail_calls_armcc,armcc, \
-    join_festa_player_detail_call_and_return_value_at_001b98 \
-    join_festa_player_detail_call_and_return_value_at_001bb4))
+    join_festa_player_detail_push_second_subview \
+    join_festa_player_detail_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelect,join_festa_player_list_select_calls_armcc,armcc, \
-    join_festa_player_list_select_call_sequence_value_at_000f1c \
-    join_festa_player_list_select_call_and_return_value_at_001ad8 \
-    join_festa_player_list_select_call_and_return_value_at_001af4))
+    join_festa_player_list_select_reset_both_subview_roots \
+    join_festa_player_list_select_push_second_subview \
+    join_festa_player_list_select_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelectForScript,join_festa_player_list_select_for_script_calls_armcc,armcc, \
-    join_festa_player_list_select_for_script_call_and_return_value_at_001ddc \
-    join_festa_player_list_select_for_script_call_and_return_value_at_001df8))
+    join_festa_player_list_select_for_script_push_second_subview \
+    join_festa_player_list_select_for_script_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelectMulti,join_festa_player_list_select_multi_calls_armcc,armcc, \
     join_festa_player_list_select_multi_call_and_return_value_at_0004b8 \
-    join_festa_player_list_select_multi_call_sequence_value_at_001738 \
-    join_festa_player_list_select_multi_call_and_return_value_at_001d10 \
-    join_festa_player_list_select_multi_call_and_return_value_at_001d2c))
+    join_festa_player_list_select_multi_reset_both_subview_roots \
+    join_festa_player_list_select_multi_push_second_subview \
+    join_festa_player_list_select_multi_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListShow,join_festa_player_list_show_calls_armcc,armcc, \
-    join_festa_player_list_show_call_and_return_value_at_0024a0 \
-    join_festa_player_list_show_call_and_return_value_at_0024bc))
+    join_festa_player_list_show_push_second_subview \
+    join_festa_player_list_show_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaProfile,join_festa_profile_calls_armcc,armcc, \
-    join_festa_profile_call_and_return_value_at_003190 \
-    join_festa_profile_call_and_return_value_at_0031ac))
+    join_festa_profile_push_second_subview \
+    join_festa_profile_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaSelectWord,join_festa_select_word_calls_armcc,armcc, \
-    join_festa_select_word_call_and_return_value_at_002a8c \
-    join_festa_select_word_call_and_return_value_at_002aa8))
+    join_festa_select_word_push_second_subview \
+    join_festa_select_word_push_first_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaSubScreen,join_festa_sub_screen_calls_armcc,armcc, \
     join_festa_sub_screen_call_sequence_value_at_000808 \
-    join_festa_sub_screen_call_sequence_void_at_003fe8 \
-    join_festa_sub_screen_call_sequence_void_at_0042dc \
-    join_festa_sub_screen_call_sequence_void_at_0045b0 \
-    join_festa_sub_screen_call_sequence_void_at_0046dc \
-    join_festa_sub_screen_call_sequence_void_at_004838 \
+    join_festa_sub_screen_main_frame_set_view_and_button_input \
+    join_festa_sub_screen_alert_frame_set_view_and_button_input \
+    join_festa_sub_screen_trade_frame_set_view_and_button_input \
+    join_festa_sub_screen_ask_end_frame_set_view_and_button_input \
+    join_festa_sub_screen_battle_frame_set_view_and_button_input \
     join_festa_sub_screen_indirect_dispatch_value_at_004980 \
-    join_festa_sub_screen_call_sequence_void_at_004fb8))
+    join_festa_sub_screen_battle_rule_frame_set_view_and_button_input))
 
 $(eval $(call register_cpp_branch,Kawaigari,kawaigari_calls_armcc,armcc, \
     kawaigari_call_and_return_value_at_003b64 \
     kawaigari_call_and_return_value_at_010818 \
     kawaigari_call_and_return_value_at_01e9c4 \
-    kawaigari_call_and_return_value_at_01e9e8 \
+    kawaigari_check_archive_data_load_complete \
     kawaigari_call_and_return_value_at_01eae8 \
     kawaigari_call_and_return_value_at_01ebe0 \
     kawaigari_call_and_return_value_at_01f078 \
@@ -80509,7 +80509,7 @@ $(eval $(call register_cpp_branch,Kawaigari,kawaigari_calls_armcc,armcc, \
 $(eval $(call register_cpp_branch,Kisekae,kisekae_calls_armcc,armcc, \
     kisekae_call_and_return_value_at_003288 \
     kisekae_call_and_return_value_at_003ec8 \
-    kisekae_call_sequence_value_at_005e78 \
+    kisekae_reset_both_subview_roots \
     kisekae_call_and_return_value_at_0095e8))
 
 $(eval $(call register_cpp_branch,LangSelect,lang_select_calls_armcc,armcc, \
@@ -80520,21 +80520,21 @@ $(eval $(call register_cpp_branch,Live,live_calls_armcc,armcc, \
     live_call_sequence_value_at_001268 \
     live_call_sequence_value_at_00302c \
     live_call_sequence_value_at_0033c8 \
-    live_call_and_return_value_at_0076f4 \
+    live_deserialize_regulation_in_state_three \
     live_call_sequence_value_at_007c54))
 
 $(eval $(call register_cpp_branch,MiracleTrade,miracle_trade_calls_armcc,armcc, \
-    miracle_trade_call_sequence_value_at_003c4c \
-    miracle_trade_call_sequence_value_at_003c78))
+    miracle_trade_disable_and_attach_subview_via_member_30 \
+    miracle_trade_disable_and_attach_subview_via_member_2c))
 
 $(eval $(call register_cpp_branch,MovieLib,movie_lib_calls_armcc,armcc, \
-    movie_lib_call_and_return_value_at_0010c0 \
+    movie_lib_create_deblocker \
     movie_lib_call_and_return_value_at_0017f0 \
     movie_lib_call_and_return_value_at_001828 \
     movie_lib_call_and_return_value_at_002e90 \
-    movie_lib_call_and_return_value_at_004118 \
-    movie_lib_call_and_return_value_at_0057ec \
-    movie_lib_call_and_return_value_at_005a18 \
+    movie_lib_release_deblocker \
+    movie_lib_check_y2r_conversion_busy \
+    movie_lib_file_input_stream_try_seek \
     movie_lib_call_and_return_value_at_005ab4))
 
 $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_calls_armcc,armcc, \
@@ -80543,59 +80543,59 @@ $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_calls_armcc,armcc, \
     mystery_gift_call_sequence_value_at_0064e4 \
     mystery_gift_call_and_return_void_at_006c9c \
     mystery_gift_call_sequence_value_at_00d08c \
-    mystery_gift_indirect_dispatch_value_at_00dab4 \
+    mystery_gift_update_and_print_message \
     mystery_gift_call_sequence_value_at_00df80 \
     mystery_gift_call_sequence_value_at_00e074 \
     mystery_gift_call_sequence_value_at_00e168))
 
 $(eval $(call register_cpp_branch,NBR,nbr_calls_armcc,armcc, \
     nbr_call_and_return_value_at_0038d4 \
-    nbr_call_sequence_void_at_003ca4 \
+    nbr_continue_frame_unregister_receive_listener_and_clear_commands \
     nbr_indirect_dispatch_value_at_003f7c \
-    nbr_call_sequence_void_at_00413c \
+    nbr_team_select_frame_unregister_receive_listener_and_clear_commands \
     nbr_call_sequence_value_at_0047e0 \
     nbr_call_sequence_value_at_005018 \
-    nbr_call_sequence_void_at_005188 \
+    nbr_rule_select_wait_frame_unregister_receive_listener_and_clear_commands \
     nbr_indirect_dispatch_value_at_005520 \
-    nbr_call_sequence_void_at_0058d8 \
+    nbr_team_select_wait_frame_unregister_receive_listener_and_clear_commands \
     nbr_indirect_dispatch_value_at_005b54 \
-    nbr_call_sequence_void_at_005f0c \
+    nbr_multi_parent_wait_frame_unregister_receive_listener_and_clear_commands \
     nbr_indirect_dispatch_value_at_005fe0 \
-    nbr_call_sequence_void_at_006210 \
+    nbr_rule_select_app_end_frame_unregister_receive_listener_and_clear_commands \
     nbr_indirect_dispatch_value_at_006480 \
-    nbr_call_sequence_void_at_006670 \
-    nbr_call_sequence_void_at_0066ac \
+    nbr_multi_player_select_frame_register_receive_listener_and_commands \
+    nbr_multi_player_select_frame_unregister_receive_listener_and_clear_commands \
     nbr_indirect_dispatch_value_at_006b18 \
     nbr_call_and_return_value_at_00726c \
     nbr_call_sequence_value_at_008d70 \
-    nbr_call_sequence_void_at_008e24 \
+    nbr_rule_selector_decide_frame_unregister_receive_listener_and_clear_commands \
     nbr_indirect_dispatch_value_at_008fd8 \
-    nbr_call_sequence_void_at_0091b0 \
-    nbr_call_sequence_void_at_0091ec \
-    nbr_call_sequence_void_at_009464 \
-    nbr_call_sequence_void_at_009494 \
+    nbr_rule_selector_priority_frame_register_receive_listener_and_commands \
+    nbr_rule_selector_priority_frame_unregister_receive_listener_and_clear_commands \
+    nbr_rule_select_app_end_cancel_frame_register_receive_listener_and_commands \
+    nbr_rule_select_app_end_cancel_frame_unregister_receive_listener_and_clear_commands \
     nbr_call_and_return_value_at_009a0c))
 
 $(eval $(call register_cpp_branch,NumberInput,number_input_calls_armcc,armcc, \
     number_input_call_and_return_value_at_0004bc \
-    number_input_call_sequence_value_at_001614))
+    number_input_get_digit_character))
 
 $(eval $(call register_cpp_branch,Object,object_calls_armcc,armcc, \
-    object_indirect_dispatch_value_at_0013dc \
-    object_call_and_return_value_at_004a54))
+    object_delete_model_and_clear_pointer \
+    object_is_archive_data_load_complete))
 
 $(eval $(call register_cpp_branch,P2PTrade,p2_p_trade_calls_armcc,armcc, \
-    p2_p_trade_call_sequence_value_at_000a2c \
-    p2_p_trade_call_and_return_value_at_00290c \
-    p2_p_trade_call_and_return_value_at_002928))
+    p2_p_trade_get_parts_pane \
+    p2_p_trade_push_second_subview \
+    p2_p_trade_push_first_subview))
 
 $(eval $(call register_cpp_branch,ParurePokeList,parure_poke_list_calls_armcc,armcc, \
-    parure_poke_list_call_sequence_value_at_001740))
+    parure_poke_list_run_frame_and_update_renderer))
 
 $(eval $(call register_cpp_branch,QRReader,qr_reader_calls_armcc,armcc, \
     qr_reader_call_and_return_value_at_000934 \
     qr_reader_call_and_return_value_at_001a04 \
-    qr_reader_call_sequence_value_at_005f28 \
+    qr_reader_start_layout_animation \
     qr_reader_call_and_return_value_at_006fd4 \
     qr_reader_call_and_return_value_at_007e3c \
     qr_reader_call_and_return_value_at_0095e0))
@@ -80604,19 +80604,19 @@ $(eval $(call register_cpp_branch,RegulationSelect,regulation_select_calls_armcc
     regulation_select_call_and_return_value_at_002868 \
     regulation_select_call_sequence_value_at_00598c \
     regulation_select_call_sequence_value_at_005f20 \
-    regulation_select_call_sequence_value_at_005f4c))
+    regulation_select_disable_and_attach_subview))
 
 $(eval $(call register_cpp_branch,Resort,resort_calls_armcc,armcc, \
     resort_call_and_return_value_at_005b84 \
     resort_call_sequence_value_at_00a274 \
     resort_indirect_dispatch_value_at_00af44 \
-    resort_indirect_dispatch_value_at_00b470 \
-    resort_call_sequence_value_at_010038 \
+    resort_lower_farm_draw_update_view_input \
+    resort_release_scrollbar_and_pane_list \
     resort_call_and_return_value_at_013e2c \
     resort_call_sequence_value_at_013e40 \
     resort_call_sequence_value_at_013e68 \
     resort_call_and_return_value_at_01b088 \
-    resort_indirect_dispatch_value_at_01e83c \
+    resort_lower_beans_select_draw_set_input_enabled \
     resort_call_and_return_value_at_0228c0))
 
 $(eval $(call register_cpp_branch,SequencePlayer,sequence_player_calls_armcc,armcc, \
@@ -80627,31 +80627,31 @@ $(eval $(call register_cpp_branch,Shop,shop_calls_armcc,armcc, \
 
 $(eval $(call register_cpp_branch,Staffroll,staffroll_calls_armcc,armcc, \
     staffroll_call_sequence_value_at_001adc \
-    staffroll_call_sequence_value_at_003078))
+    staffroll_reset_both_subview_roots))
 
 $(eval $(call register_cpp_branch,Status,status_calls_armcc,armcc, \
     status_call_sequence_value_at_000a60 \
-    status_call_sequence_value_at_00131c \
-    status_call_and_return_value_at_00578c \
+    status_get_move_count_in_fast_mode \
+    status_lower_main_draw_set_input_enabled \
     status_call_and_return_value_at_0060cc \
     status_indirect_dispatch_value_at_0070fc \
-    status_call_sequence_value_at_00a064 \
-    status_call_sequence_value_at_00a87c))
+    status_get_capture_ball_in_fast_mode \
+    status_start_loading_simple_parameters))
 
 $(eval $(call register_cpp_branch,Status,status_calls_gcc,armcc, \
-    status_call_and_return_value_at_0085d8))
+    status_upper_memo_draw_update))
 
 $(eval $(call register_cpp_branch,StrInput,str_input_calls_armcc,armcc, \
-    str_input_call_sequence_value_at_0056f4 \
+    str_input_stop_finished_animation \
     str_input_call_and_return_value_at_0059bc \
-    str_input_indirect_dispatch_value_at_005de0 \
-    str_input_call_sequence_value_at_006f7c \
+    str_input_close_file \
+    str_input_restore_repeat_settings_and_delete_heap \
     str_input_call_and_return_value_at_007ad0))
 
 $(eval $(call register_cpp_branch,SuperTraining,super_training_calls_armcc,armcc, \
     super_training_call_and_return_value_at_000a30 \
     super_training_call_and_return_value_at_000a64 \
-    super_training_call_sequence_value_at_003164))
+    super_training_reset_both_subview_roots))
 
 $(eval $(call register_cpp_branch,TeamSelect,team_select_calls_armcc,armcc, \
     team_select_call_and_return_value_at_0027b8 \
@@ -80663,13 +80663,13 @@ $(eval $(call register_cpp_branch,TeamSelect,team_select_calls_armcc,armcc, \
     team_select_indirect_dispatch_value_at_006850))
 
 $(eval $(call register_cpp_branch,Title,title_calls_armcc,armcc, \
-    title_call_sequence_value_at_001bb8))
+    title_run_frame_and_update_renderer))
 
 $(eval $(call register_cpp_branch,TitleMenu,title_menu_calls_armcc,armcc, \
     title_menu_call_and_return_value_at_002554))
 
 $(eval $(call register_cpp_branch,TownMap,town_map_calls_armcc,armcc, \
-    town_map_call_sequence_value_at_0010b8))
+    town_map_run_frame_and_update_renderer))
 
 $(eval $(call register_cpp_branch,TrainerPass,trainer_pass_calls_armcc,armcc, \
     trainer_pass_call_sequence_value_at_001314))
@@ -80681,11 +80681,11 @@ $(eval $(call register_cpp_branch,TrainerPhoto,trainer_photo_calls_armcc,armcc, 
     trainer_photo_call_and_return_value_at_003c6c))
 
 $(eval $(call register_cpp_branch,WazaOmoidasi,waza_omoidasi_calls_armcc,armcc, \
-    waza_omoidasi_call_sequence_value_at_000820 \
+    waza_omoidasi_start_layout_animation \
     waza_omoidasi_call_sequence_value_at_000884 \
     waza_omoidasi_call_sequence_value_at_001f8c \
     waza_omoidasi_call_sequence_value_at_001fc0 \
-    waza_omoidasi_call_sequence_value_at_002914))
+    waza_omoidasi_run_frame_and_update_renderer))
 
 $(eval $(call register_cpp_branch,WazaOshie,waza_oshie_calls_armcc,armcc, \
     waza_oshie_call_sequence_value_at_0007a0 \
@@ -80693,24 +80693,24 @@ $(eval $(call register_cpp_branch,WazaOshie,waza_oshie_calls_armcc,armcc, \
 
 $(eval $(call register_cpp_branch,Zukan,zukan_calls_armcc,armcc, \
     zukan_call_sequence_value_at_001290 \
-    zukan_call_and_return_value_at_00a80c \
-    zukan_call_and_return_value_at_0257e4 \
-    zukan_call_and_return_value_at_02f200 \
-    zukan_call_and_return_value_at_02f36c \
-    zukan_call_and_return_value_at_02f4d8 \
-    zukan_call_and_return_value_at_02f648 \
-    zukan_call_and_return_value_at_02f7b4 \
-    zukan_call_and_return_value_at_02f920 \
-    zukan_call_and_return_value_at_02fa94))
+    zukan_frame_map_cell_set_all_view_inputs_enabled \
+    zukan_check_qr_texture_creation_busy \
+    zukan_frame_info_cell_set_all_view_inputs_enabled \
+    zukan_frame_launch_cell_set_all_view_inputs_enabled \
+    zukan_frame_search_cell_set_all_view_inputs_enabled \
+    zukan_frame_alola_top_cell_set_all_view_inputs_enabled \
+    zukan_frame_register_cell_set_all_view_inputs_enabled \
+    zukan_frame_island_top_cell_set_all_view_inputs_enabled \
+    zukan_frame_register_alola_top_cell_set_all_view_inputs_enabled))
 
 
 # Field operations, call sequences, and adjacent literal pools.
 
 $(eval $(call register_cpp_branch,Bag,bag_routines_armcc,armcc, \
-    bag_call_and_return_at_001c78_uint32 \
+    bag_get_list_pokemon_held_item \
     bag_call_and_return_at_002a74_uint32 \
-    bag_call_sequence_at_002c30_uint32 \
-    bag_call_and_return_at_003acc_uint32 \
+    bag_expand_message_with_move_name \
+    bag_check_layout_animation_end \
     bag_call_and_return_at_0054ac_uint32 \
     bag_bound_reference_at_007214_uint32 \
     bag_bound_reference_at_007688_uint32 \
@@ -80725,16 +80725,16 @@ $(eval $(call register_cpp_branch,Battle,battle_routines_armcc,armcc, \
     battle_call_sequence_at_008288_uint32 \
     battle_call_sequence_at_0087b4_uint32 \
     battle_call_sequence_at_00a0d4_uint32 \
-    battle_call_and_return_at_017014_uint32 \
+    battle_check_evolution_root \
     battle_call_sequence_at_01eca0_uint32 \
     battle_call_sequence_at_02a888_uint32 \
     battle_call_and_return_at_02deac_uint32 \
     battle_call_and_return_at_02e5ec_uint32 \
     battle_call_sequence_at_02e67c_uint32 \
     battle_call_and_return_at_02e814_uint32 \
-    battle_call_and_return_at_02ee40_uint32 \
+    battle_query_hidden_power_type \
     battle_call_and_return_at_02f010_uint32 \
-    battle_bound_reference_at_02f204_uint32 \
+    battle_check_move_damage_class \
     battle_call_and_return_at_02f4e0_uint32 \
     battle_call_and_return_at_02f508_uint32 \
     battle_call_and_return_at_036c78_uint32 \
@@ -80742,31 +80742,31 @@ $(eval $(call register_cpp_branch,Battle,battle_routines_armcc,armcc, \
     battle_call_and_return_at_03f560_uint32 \
     battle_call_and_return_at_03f81c_uint32 \
     battle_call_sequence_at_043168_uint32 \
-    battle_call_and_return_at_049a4c_uint32 \
+    battle_btlv_loader_chara_shadow_setup_models \
     battle_call_and_return_at_058124_uint32 \
     battle_call_and_return_at_05ed0c_uint32 \
     battle_call_and_return_at_05f270_uint32 \
     battle_call_sequence_at_060044_uint32 \
     battle_call_sequence_at_061f0c_uint32 \
-    battle_call_sequence_at_067fbc_uint32 \
+    battle_set_picture_pane_alpha \
     battle_call_and_return_at_06a6e4_uint32 \
     battle_call_and_return_at_06cd58_uint32 \
     battle_bound_reference_at_079bdc_uint32 \
-    battle_call_and_return_at_07bee8_uint32 \
+    battle_load_personal_parameter \
     battle_call_and_return_at_07d3a8_uint32 \
     battle_call_and_return_at_080a10_uint32 \
     battle_call_and_return_at_08b070_uint32 \
     battle_call_and_return_at_08bff8_uint32 \
-    battle_bound_reference_at_08e46c_uint32 \
+    battle_request_bgm_fade_out \
     battle_call_and_return_at_08f910_uint32 \
-    battle_call_sequence_at_09a9f0_uint32 \
-    battle_call_sequence_at_0a13f0_uint32 \
-    battle_call_and_return_at_0a5304_uint32 \
-    battle_call_and_return_at_0a5d44_uint32 \
-    battle_call_sequence_at_0a7300_uint32 \
-    battle_call_sequence_at_0a7d44_uint32 \
+    battle_ui_yes_no_lower_draw_update \
+    battle_ui_skill_select_lower_draw_update \
+    battle_ui_poke_list_lower_sub_view_base_update \
+    battle_ui_poke_entry_confirm_lower_draw_update \
+    battle_ui_poke_list_lower_detail_status_sub_view_update \
+    battle_ui_poke_list_lower_simple_status_sub_view_update \
     battle_call_sequence_at_0a9024_uint32 \
-    battle_call_and_return_at_0aca24_uint32 \
+    battle_load_growth_table_and_get_minimum_experience \
     battle_call_and_return_at_0afc98_uint32 \
     battle_call_sequence_at_0b9604_uint32 \
     battle_call_sequence_at_0b9650_uint32 \
@@ -80784,7 +80784,7 @@ $(eval $(call register_cpp_branch,Battle,battle_routines_armcc,armcc, \
     battle_call_and_return_at_0d3360_uint32 \
     battle_call_and_return_at_0d4ba8_uint32 \
     battle_call_sequence_at_0d4d8c_uint32 \
-    battle_bound_reference_at_0dbccc_uint32 \
+    battle_request_bgm_fade_in \
     battle_bound_reference_at_0dc26c_uint32 \
     battle_call_and_return_at_0de8b4_uint32 \
     battle_call_and_return_at_0debf0_uint32 \
@@ -80802,11 +80802,11 @@ $(eval $(call register_cpp_branch,Battle,battle_routines_gcc,armcc, \
 
 $(eval $(call register_cpp_branch,BattleRoyalResult,battle_royal_result_routines_armcc,armcc, \
     battle_royal_result_call_sequence_at_00063c_uint32 \
-    battle_royal_result_call_and_return_at_001eb0_uint32))
+    battle_royal_result_set_view_inputs_enabled))
 
 $(eval $(call register_cpp_branch,BattleSpot,battle_spot_routines_armcc,armcc, \
     battle_spot_call_sequence_at_0013a8_uint32 \
-    battle_spot_call_and_return_at_001d44_uint32 \
+    battle_spot_lower_view_card_update_and_invoke_on_update \
     battle_spot_call_sequence_at_004bb0_uint32 \
     battle_spot_call_sequence_at_0050b4_uint32 \
     battle_spot_call_and_return_at_0050d0_uint32 \
@@ -80847,29 +80847,29 @@ $(eval $(call register_cpp_branch,BattleSpot,battle_spot_routines_armcc,armcc, \
     battle_spot_call_and_return_at_016c70_uint32))
 
 $(eval $(call register_cpp_branch,BattleTree,battle_tree_routines_armcc,armcc, \
-    battle_tree_call_sequence_at_0025a0_uint32))
+    battle_tree_set_view_inputs_enabled))
 
 $(eval $(call register_cpp_branch,BattleVideoPlayer,battle_video_player_routines_armcc,armcc, \
     battle_video_player_call_and_return_at_001a38_uint32 \
-    battle_video_player_call_sequence_at_001af4_uint32 \
-    battle_video_player_call_sequence_at_006d10_uint32 \
+    battle_video_player_upp_root_view_update \
+    battle_video_player_attach_subviews \
     battle_video_player_bound_reference_at_00b108_uint32))
 
 $(eval $(call register_cpp_branch,Box,box_routines_armcc,armcc, \
-    box_call_and_return_at_0040cc_uint32 \
-    box_call_and_return_at_004fd4_uint32 \
+    box_low_bg_draw_get_parts_pane_from_256 \
+    box_low_bg_draw_get_parts_pane_from_298 \
     box_call_sequence_at_006354_uint32 \
-    box_call_sequence_at_0065c0_uint32 \
+    box_set_four_buttons_passive \
     box_bound_reference_at_00ba44_uint32 \
     box_call_and_return_at_00fdd8_uint32 \
-    box_call_and_return_at_00fdf8_uint32 \
+    box_register_species_name \
     box_call_and_return_at_011064_uint32 \
     box_call_and_return_at_013a90_uint32 \
-    box_call_sequence_at_013e40_uint32 \
+    box_force_three_buttons_active \
     box_call_and_return_at_014dd4_uint32 \
     box_call_and_return_at_014f10_uint32 \
     box_call_and_return_at_014f28_uint32 \
-    box_call_sequence_at_0156b4_uint32 \
+    box_bind_automatic_layout_animation \
     box_call_and_return_at_01837c_uint32 \
     box_call_sequence_at_018748_uint32 \
     box_call_and_return_at_019370_uint32 \
@@ -80877,36 +80877,36 @@ $(eval $(call register_cpp_branch,Box,box_routines_armcc,armcc, \
     box_call_sequence_at_01d588_uint32 \
     box_bound_reference_at_01e144_uint32 \
     box_call_sequence_at_025e60_uint32 \
-    box_call_sequence_at_026b38_uint32 \
-    box_bound_reference_at_0278b0_uint32 \
+    box_proc_draw \
+    box_exit_state_draw_view_tree_from_secondary_base \
     box_call_and_return_at_0278c0_uint32 \
-    box_bound_reference_at_027998_uint32 \
+    box_item_state_draw_view_tree_from_secondary_base \
     box_call_and_return_at_0279ec_uint32 \
-    box_bound_reference_at_027a78_uint32 \
+    box_mark_state_draw_view_tree_from_secondary_base \
     box_call_and_return_at_027ac4_uint32 \
     box_call_and_return_at_027bd4_uint32 \
-    box_bound_reference_at_027c78_uint32 \
+    box_escape_state_draw_view_tree_from_secondary_base \
     box_call_and_return_at_027cf0_uint32 \
-    box_bound_reference_at_027da4_uint32 \
+    box_normal_state_draw_view_tree_from_secondary_base \
     box_call_and_return_at_027e0c_uint32 \
-    box_bound_reference_at_027ec0_uint32 \
+    box_resort_state_draw_view_tree_from_secondary_base \
     box_call_and_return_at_027f28_uint32 \
     box_call_and_return_at_028098_uint32 \
-    box_bound_reference_at_028100_uint32 \
+    box_team_name_state_draw_view_tree_from_secondary_base \
     box_call_and_return_at_028110_uint32 \
-    box_bound_reference_at_0281b0_uint32 \
+    box_wallpaper_state_draw_view_tree_from_secondary_base \
     box_call_and_return_at_0281fc_uint32 \
-    box_bound_reference_at_0282d4_uint32 \
+    box_battle_team_state_draw_view_tree_from_secondary_base \
     box_call_and_return_at_02832c_uint32 \
-    box_bound_reference_at_0283ac_uint32 \
+    box_warrning_message_state_draw_view_tree_from_secondary_base \
     box_call_and_return_at_0283bc_uint32))
 
 $(eval $(call register_cpp_branch,Box,box_routines_gcc,armcc, \
     box_call_and_return_at_0276c0_uint32))
 
 $(eval $(call register_cpp_branch,BoxSearch,box_search_routines_armcc,armcc, \
-    box_search_call_and_return_at_003510_uint32 \
-    box_search_call_sequence_at_004c74_uint32))
+    box_search_lower_draw_setup_numeric_layout_font \
+    box_search_update_renderer_and_draw_frame))
 
 $(eval $(call register_cpp_branch,CaptureTutorial,capture_tutorial_routines_armcc,armcc, \
     capture_tutorial_call_sequence_at_000f88_uint32 \
@@ -80914,8 +80914,8 @@ $(eval $(call register_cpp_branch,CaptureTutorial,capture_tutorial_routines_armc
     capture_tutorial_call_and_return_at_0040f0_uint32))
 
 $(eval $(call register_cpp_branch,Connection,connection_routines_armcc,armcc, \
-    connection_call_and_return_at_000ea8_uint32 \
-    connection_call_sequence_at_00318c_uint32 \
+    connection_update_network_cursor_and_message_window \
+    connection_get_picture_pane \
     connection_call_sequence_at_003214_uint32 \
     connection_call_sequence_at_00326c_uint32 \
     connection_call_sequence_at_003320_uint32 \
@@ -80925,18 +80925,18 @@ $(eval $(call register_cpp_branch,Connection,connection_routines_armcc,armcc, \
     connection_bound_reference_at_003660_uint32))
 
 $(eval $(call register_cpp_branch,DendouDemo,dendou_demo_routines_armcc,armcc, \
-    dendou_demo_call_and_return_at_001860_uint32 \
+    dendou_demo_create_graphics_system \
     dendou_demo_call_sequence_at_003040_uint32))
 
 $(eval $(call register_cpp_branch,EggHatching,egg_hatching_routines_gcc,armcc, \
-    egg_hatching_call_and_return_at_0008a0_uint32))
+    egg_hatching_upper_view_demo_update_window))
 
 $(eval $(call register_cpp_branch,EggHatching,egg_hatching_routines_armcc,armcc, \
-    egg_hatching_call_and_return_at_000dd8_uint32))
+    egg_hatching_application_system_load_from_resource_buffer))
 
 $(eval $(call register_cpp_branch,Evolution,evolution_routines_armcc,armcc, \
-    evolution_call_and_return_at_000d50_uint32 \
-    evolution_call_and_return_at_00162c_uint32 \
+    evolution_upper_view_demo_update_window \
+    evolution_application_system_load_from_resource_buffer \
     evolution_call_and_return_at_00276c_uint32 \
     evolution_call_and_return_at_0027f0_uint32 \
     evolution_call_and_return_at_00293c_uint32 \
@@ -80945,109 +80945,109 @@ $(eval $(call register_cpp_branch,Evolution,evolution_routines_armcc,armcc, \
     evolution_call_and_return_at_002d90_uint32))
 
 $(eval $(call register_cpp_branch,FieldBag,field_bag_routines_armcc,armcc, \
-    field_bag_call_and_return_at_002208_uint32))
+    field_bag_draw_frame_then_renderer))
 
 $(eval $(call register_cpp_branch,FieldGimmickJoinFestaRoom,field_gimmick_join_festa_room_routines_armcc,armcc, \
-    field_gimmick_join_festa_room_call_and_return_at_000308_uint32))
+    field_gimmick_join_festa_room_update_components))
 
 $(eval $(call register_cpp_branch,FieldGimmickPokecen,field_gimmick_pokecen_routines_armcc,armcc, \
-    field_gimmick_pokecen_call_sequence_at_001b34_uint32))
+    field_gimmick_pokecen_initialize_nested_bin_linker))
 
 $(eval $(call register_cpp_branch,FieldMenu,field_menu_routines_armcc,armcc, \
-    field_menu_call_and_return_at_005704_uint32 \
-    field_menu_call_and_return_at_005d8c_uint32 \
-    field_menu_bound_reference_at_005da0_uint32 \
-    field_menu_call_and_return_at_005db8_uint32 \
-    field_menu_call_sequence_at_005dd4_uint32 \
+    field_menu_sub_window_proc_draw \
+    field_menu_get_layout_work \
+    field_menu_open_menu_file \
+    field_menu_set_layout_pane_alpha \
+    field_menu_get_layout_pane \
     field_menu_call_and_return_at_0062d4_uint32 \
     field_menu_call_and_return_at_008640_uint32 \
     field_menu_call_and_return_at_008658_uint32 \
     field_menu_call_and_return_at_008808_uint32 \
     field_menu_call_and_return_at_009f2c_uint32 \
-    field_menu_call_sequence_at_009f48_uint32 \
+    field_menu_update_layout_visibility_and_input_listener \
     field_menu_call_and_return_at_009f98_uint32 \
     field_menu_call_and_return_at_00adfc_uint32 \
     field_menu_call_and_return_at_00bd3c_uint32 \
     field_menu_call_and_return_at_00bdd0_uint32))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_routines_armcc,armcc, \
-    field_ro_call_and_return_at_0069dc_uint32 \
+    field_ro_unload_and_finalize_animation_packs \
     field_ro_bound_reference_at_00aa88_uint32 \
-    field_ro_bound_reference_at_00aca8_uint32 \
-    field_ro_indirect_dispatch_at_00b51c_uint32 \
-    field_ro_bound_reference_at_00cbb4_uint32 \
-    field_ro_bound_reference_at_010570_uint32 \
-    field_ro_call_and_return_at_010f44_uint32 \
+    field_ro_check_music_effect_playing \
+    field_ro_save_play_time_and_start_save \
+    field_ro_get_public_random_value \
+    field_ro_initialize_motion_blur_update \
+    field_ro_get_wild_battle_event_result \
     field_ro_bound_reference_at_011aa4_uint32 \
-    field_ro_bound_reference_at_01398c_uint32 \
+    field_ro_check_blend_control_ended \
     field_ro_call_and_return_at_013b34_uint32 \
     field_ro_bound_reference_at_013d44_uint32 \
     field_ro_bound_reference_at_0140c0_uint32 \
-    field_ro_bound_reference_at_01492c_uint32 \
-    field_ro_bound_reference_at_015950_uint32 \
-    field_ro_bound_reference_at_01599c_uint32 \
-    field_ro_bound_reference_at_015e30_uint32 \
+    field_ro_check_color_filter_ended \
+    field_ro_check_nursery_compatibility \
+    field_ro_get_nursery_pokemon_count \
+    field_ro_get_regulation_battle_rule \
     field_ro_bound_reference_at_015e48_uint32 \
-    field_ro_bound_reference_at_015fac_uint32 \
-    field_ro_bound_reference_at_016030_uint32 \
-    field_ro_bound_reference_at_01605c_uint32 \
-    field_ro_bound_reference_at_016078_uint32 \
-    field_ro_call_and_return_at_016094_uint32 \
-    field_ro_bound_reference_at_01633c_uint32 \
+    field_ro_get_facility_character_id \
+    field_ro_get_facility_maximum_win_count \
+    field_ro_get_prize_win_count \
+    field_ro_get_battle_royal_win_count \
+    field_ro_set_prize_win_count \
+    field_ro_get_unlocked_battle_royal_rank \
     field_ro_call_and_return_at_0165d0_uint32 \
     field_ro_call_and_return_at_01663c_uint32 \
-    field_ro_bound_reference_at_016668_uint32 \
+    field_ro_check_scout_trainer_data_full \
     field_ro_call_and_return_at_0166a0_uint32 \
-    field_ro_bound_reference_at_0166d4_uint32 \
+    field_ro_get_facility_battle_start_message_id \
     field_ro_call_and_return_at_01da4c_uint32 \
-    field_ro_call_sequence_at_01f410_uint32 \
-    field_ro_call_sequence_at_01f4b4_uint32 \
+    field_ro_main_render_path_prepare_camera_and_reuse_draw_command \
+    field_ro_main_render_path_update_camera_and_drawable_node \
     field_ro_call_and_return_at_01f4d4_uint32 \
-    field_ro_call_sequence_at_0239ec_uint32 \
-    field_ro_call_sequence_at_0241f0_uint32 \
-    field_ro_call_sequence_at_024238_uint32 \
+    field_ro_ortho_render_path_update_camera_and_drawable_node \
+    field_ro_sky_box_render_path_traverse_and_reuse_draw_command \
+    field_ro_sky_box_render_path_update_camera_and_drawable_node \
     field_ro_call_sequence_at_024258_uint32 \
     field_ro_indirect_dispatch_at_02b5bc_uint32 \
-    field_ro_call_sequence_at_02b67c_uint32 \
+    field_ro_weather_board_render_path_update_camera_and_drawable_node \
     field_ro_indirect_dispatch_at_02f9a4_uint32 \
     field_ro_indirect_dispatch_at_031a60_uint32 \
     field_ro_indirect_dispatch_at_03d178_uint32 \
     field_ro_call_and_return_at_03df80_uint32 \
-    field_ro_call_and_return_at_04232c_uint32 \
-    field_ro_call_and_return_at_0457ec_uint32 \
-    field_ro_call_and_return_at_046478_uint32 \
+    field_ro_effect_lens_flare_update_visibility \
+    field_ro_effect_fishing_buoy_update_visibility \
+    field_ro_effect_dummy_polygon_update_visibility \
     field_ro_call_sequence_at_04bdb4_uint32 \
     field_ro_call_sequence_at_04c9d8_void \
     field_ro_call_sequence_at_04ca18_void \
     field_ro_call_sequence_at_04ca88_void \
     field_ro_call_sequence_at_04d3a0_void \
-    field_ro_call_sequence_at_04ed1c_uint32 \
-    field_ro_call_and_return_at_058118_uint32 \
+    field_ro_check_game_manager_button_trigger \
+    field_ro_effect_ballon_icon_update_visibility \
     field_ro_call_and_return_at_058140_uint32 \
     field_ro_call_sequence_at_059658_uint32 \
     field_ro_call_sequence_at_061100_uint32 \
     field_ro_bound_reference_at_0641ac_uint32 \
-    field_ro_call_and_return_at_06501c_uint32 \
+    field_ro_get_selected_move_model_slot_or_assert \
     field_ro_call_sequence_at_07f3a4_uint32 \
     field_ro_call_sequence_at_080e3c_uint32 \
     field_ro_call_and_return_at_084410_uint32 \
     field_ro_call_and_return_at_084448_uint32 \
-    field_ro_call_sequence_at_0898f4_uint32))
+    field_ro_check_game_manager_button_held))
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_routines_gcc,armcc, \
     field_ro_call_and_return_at_059420_uint32))
 
 $(eval $(call register_cpp_branch,Finder,finder_routines_armcc,armcc, \
-    finder_call_and_return_at_00089c_uint32 \
+    finder_get_animation_max_frame \
     finder_call_sequence_at_0009e0_uint32 \
     finder_call_and_return_at_005e64_uint32 \
-    finder_call_and_return_at_005efc_uint32 \
+    finder_is_view_animation_finished \
     finder_call_and_return_at_00900c_uint32))
 
 $(eval $(call register_cpp_branch,FinderMenu,finder_menu_routines_armcc,armcc, \
-    finder_menu_call_and_return_at_0006f8_uint32 \
-    finder_menu_call_and_return_at_004bbc_uint32 \
-    finder_menu_call_sequence_at_006390_uint32 \
+    finder_menu_stop_view_animation \
+    finder_menu_is_view_animation_finished \
+    finder_menu_update_renderer_and_draw_frame \
     finder_menu_call_and_return_at_006744_uint32))
 
 $(eval $(call register_cpp_branch,GTS,gts_routines_armcc,armcc, \
@@ -81058,23 +81058,23 @@ $(eval $(call register_cpp_branch,GTS,gts_routines_armcc,armcc, \
     gts_call_and_return_at_000f48_uint32 \
     gts_call_and_return_at_000f60_uint32 \
     gts_call_and_return_at_000f70_uint32 \
-    gts_call_sequence_at_002768_uint32 \
-    gts_call_and_return_at_003b0c_uint32 \
-    gts_call_and_return_at_003b3c_uint32 \
+    gts_scroll_menu_lower_view_update \
+    gts_state_confirm_frame_show_message_2_and_enable_input \
+    gts_state_confirm_frame_show_message_4_and_enable_input \
     gts_call_sequence_at_003b8c_uint32 \
     gts_call_and_return_at_003e9c_uint32 \
     gts_call_sequence_at_003ecc_uint32 \
-    gts_call_and_return_at_007080_uint32 \
-    gts_call_and_return_at_00e12c_uint32 \
+    gts_upload_message_select_lower_view_update \
+    gts_application_system_remove_models \
     gts_call_sequence_at_00e308_uint32 \
-    gts_call_and_return_at_00e968_uint32 \
+    gts_application_system_draw_view_tree \
     gts_bound_reference_at_00ed2c_uint32 \
     gts_call_and_return_at_00f034_uint32 \
-    gts_call_and_return_at_014f7c_uint32 \
+    gts_trade_person_select_lower_view_update \
     gts_call_and_return_at_0181a0_uint32 \
     gts_bound_reference_at_018428_uint32 \
     gts_call_sequence_at_0184e0_uint32 \
-    gts_call_and_return_at_01855c_uint32 \
+    gts_request_info_window_upper_view_update \
     gts_bound_reference_at_018b84_uint32 \
     gts_call_sequence_at_018cc4_uint32 \
     gts_call_and_return_at_01a5f0_uint32))
@@ -81083,116 +81083,116 @@ $(eval $(call register_cpp_branch,GameClearSave,game_clear_save_routines_armcc,a
     game_clear_save_call_and_return_at_001548_uint32))
 
 $(eval $(call register_cpp_branch,GameSync,game_sync_routines_armcc,armcc, \
-    game_sync_call_sequence_at_0032b0_uint32 \
-    game_sync_call_and_return_at_0039dc_uint32 \
+    game_sync_get_picture_pane \
+    game_sync_push_and_enable_second_subview \
     game_sync_call_sequence_at_003ac4_uint32 \
     game_sync_bound_reference_at_003f30_uint32))
 
 $(eval $(call register_cpp_branch,HeroSelect,hero_select_routines_armcc,armcc, \
-    hero_select_call_sequence_at_00276c_uint32))
+    hero_select_update_renderer_and_draw_frame))
 
 $(eval $(call register_cpp_branch,JoinFesta,join_festa_routines_armcc,armcc, \
-    join_festa_bound_reference_at_000cf8_uint32 \
-    join_festa_bound_reference_at_000d14_uint32 \
-    join_festa_call_and_return_at_000d30_uint32 \
-    join_festa_bound_reference_at_000dd0_uint32 \
-    join_festa_bound_reference_at_002364_uint32 \
-    join_festa_bound_reference_at_002f04_uint32 \
-    join_festa_bound_reference_at_003580_uint32 \
-    join_festa_bound_reference_at_004b4c_uint32 \
-    join_festa_call_and_return_at_005d98_uint32 \
-    join_festa_bound_reference_at_006bc8_uint32 \
+    join_festa_get_festival_coins \
+    join_festa_get_festival_rank \
+    join_festa_set_festival_rank \
+    join_festa_get_festival_theme \
+    join_festa_get_total_festival_coins \
+    join_festa_get_reward_state \
+    join_festa_get_temporary_theme \
+    join_festa_get_record_category_count \
+    join_festa_check_attraction_error_retirement \
+    join_festa_check_fortune_result_for_action \
     join_festa_call_and_return_at_00e03c_uint32))
 
 $(eval $(call register_cpp_branch,JoinFestaAttractionListSelect,join_festa_attraction_list_select_routines_armcc,armcc, \
-    join_festa_attraction_list_select_call_and_return_at_001040_uint32 \
+    join_festa_attraction_list_select_remove_personal_packet_listener \
     join_festa_attraction_list_select_call_and_return_at_001600_uint32 \
     join_festa_attraction_list_select_call_and_return_at_001624_uint32 \
     join_festa_attraction_list_select_call_and_return_at_001648_uint32 \
-    join_festa_attraction_list_select_call_and_return_at_001c24_uint32 \
-    join_festa_attraction_list_select_call_and_return_at_0021f4_uint32 \
-    join_festa_attraction_list_select_call_and_return_at_0024b0_uint32 \
-    join_festa_attraction_list_select_call_sequence_at_002518_uint32))
+    join_festa_attraction_list_select_update_both_view_trees \
+    join_festa_attraction_list_select_application_system_update_entry_time_limit \
+    join_festa_attraction_list_select_push_and_enable_second_subview \
+    join_festa_attraction_list_select_set_view_inputs_enabled))
 
 $(eval $(call register_cpp_branch,JoinFestaAttractionResult,join_festa_attraction_result_routines_armcc,armcc, \
-    join_festa_attraction_result_call_sequence_at_000e08_uint32 \
+    join_festa_attraction_result_set_text_box_pane_string \
     join_festa_attraction_result_call_sequence_at_000e50_uint32 \
-    join_festa_attraction_result_call_sequence_at_00209c_uint32 \
-    join_festa_attraction_result_call_and_return_at_0020e4_uint32))
+    join_festa_attraction_result_disable_input_for_five_views \
+    join_festa_attraction_result_push_and_enable_second_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaBeacon,join_festa_beacon_routines_armcc,armcc, \
-    join_festa_beacon_call_sequence_at_00360c_uint32 \
-    join_festa_beacon_bound_reference_at_0036f4_uint32 \
-    join_festa_beacon_call_sequence_at_003700_uint32 \
+    join_festa_beacon_application_system_update_view_tree \
+    join_festa_beacon_store_context_and_build_application \
+    join_festa_beacon_application_system_draw_view_tree \
     join_festa_beacon_call_and_return_at_003a1c_uint32))
 
 $(eval $(call register_cpp_branch,JoinFestaGlobalAttraction,join_festa_global_attraction_routines_armcc,armcc, \
-    join_festa_global_attraction_call_and_return_at_001bbc_uint32 \
-    join_festa_global_attraction_call_and_return_at_003570_uint32 \
-    join_festa_global_attraction_call_sequence_at_003674_uint32))
+    join_festa_global_attraction_select_list_lower_view_update \
+    join_festa_global_attraction_push_and_enable_second_subview \
+    join_festa_global_attraction_set_view_inputs_enabled))
 
 $(eval $(call register_cpp_branch,JoinFestaOpenList,join_festa_open_list_routines_armcc,armcc, \
-    join_festa_open_list_call_and_return_at_00072c_uint32 \
+    join_festa_open_list_remove_personal_packet_listener \
     join_festa_open_list_call_and_return_at_0008fc_uint32 \
     join_festa_open_list_call_and_return_at_000bd0_uint32 \
     join_festa_open_list_call_and_return_at_000bf4_uint32 \
-    join_festa_open_list_call_and_return_at_001414_uint32 \
-    join_festa_open_list_call_and_return_at_0019e0_uint32 \
-    join_festa_open_list_call_and_return_at_001ea4_uint32 \
-    join_festa_open_list_call_sequence_at_001f0c_uint32))
+    join_festa_open_list_update_both_view_trees \
+    join_festa_open_list_application_system_update_entry_time_limit \
+    join_festa_open_list_push_and_enable_second_subview \
+    join_festa_open_list_set_view_inputs_enabled))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerDetail,join_festa_player_detail_routines_armcc,armcc, \
-    join_festa_player_detail_call_sequence_at_001c74_uint32 \
-    join_festa_player_detail_call_and_return_at_001cc8_uint32))
+    join_festa_player_detail_set_view_inputs_enabled \
+    join_festa_player_detail_push_and_enable_second_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelect,join_festa_player_list_select_routines_armcc,armcc, \
-    join_festa_player_list_select_call_and_return_at_0006bc_uint32 \
+    join_festa_player_list_select_remove_personal_packet_listener \
     join_festa_player_list_select_call_and_return_at_000a98_uint32 \
     join_festa_player_list_select_call_and_return_at_000abc_uint32 \
     join_festa_player_list_select_call_and_return_at_000ae0_uint32 \
-    join_festa_player_list_select_call_sequence_at_001aa0_uint32 \
-    join_festa_player_list_select_call_sequence_at_001b28_uint32 \
-    join_festa_player_list_select_call_and_return_at_001cc4_uint32))
+    join_festa_player_list_select_detach_five_views \
+    join_festa_player_list_select_disable_input_for_five_views \
+    join_festa_player_list_select_push_and_enable_second_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelectForScript,join_festa_player_list_select_for_script_routines_armcc,armcc, \
-    join_festa_player_list_select_for_script_call_and_return_at_001ea0_uint32 \
-    join_festa_player_list_select_for_script_call_sequence_at_001f08_uint32))
+    join_festa_player_list_select_for_script_push_and_enable_second_subview \
+    join_festa_player_list_select_for_script_set_view_inputs_enabled))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelectMulti,join_festa_player_list_select_multi_routines_armcc,armcc, \
     join_festa_player_list_select_multi_call_and_return_at_000ad0_uint32 \
     join_festa_player_list_select_multi_call_and_return_at_000fc8_uint32 \
     join_festa_player_list_select_multi_call_and_return_at_000fec_uint32 \
     join_festa_player_list_select_multi_call_and_return_at_001010_uint32 \
-    join_festa_player_list_select_multi_call_sequence_at_001cd8_uint32 \
-    join_festa_player_list_select_multi_call_sequence_at_001d60_uint32 \
-    join_festa_player_list_select_multi_call_and_return_at_002194_uint32))
+    join_festa_player_list_select_multi_detach_five_views \
+    join_festa_player_list_select_multi_disable_input_for_five_views \
+    join_festa_player_list_select_multi_push_and_enable_second_subview))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListShow,join_festa_player_list_show_routines_armcc,armcc, \
-    join_festa_player_list_show_call_and_return_at_000b68_uint32 \
+    join_festa_player_list_show_remove_personal_packet_listener \
     join_festa_player_list_show_call_and_return_at_001264_uint32 \
     join_festa_player_list_show_call_and_return_at_001294_uint32 \
-    join_festa_player_list_show_call_and_return_at_002564_uint32 \
-    join_festa_player_list_show_call_sequence_at_0025cc_uint32))
+    join_festa_player_list_show_push_and_enable_second_subview \
+    join_festa_player_list_show_set_view_inputs_enabled))
 
 $(eval $(call register_cpp_branch,JoinFestaProfile,join_festa_profile_routines_armcc,armcc, \
-    join_festa_profile_call_and_return_at_001310_uint32 \
-    join_festa_profile_call_and_return_at_002bd8_uint32 \
-    join_festa_profile_call_sequence_at_0032a8_uint32))
+    join_festa_profile_lower_view_update \
+    join_festa_profile_push_and_enable_second_subview \
+    join_festa_profile_disable_input_for_five_views))
 
 $(eval $(call register_cpp_branch,JoinFestaSelectWord,join_festa_select_word_routines_armcc,armcc, \
-    join_festa_select_word_call_and_return_at_000e14_uint32 \
-    join_festa_select_word_call_sequence_at_001dfc_uint32 \
-    join_festa_select_word_call_and_return_at_001fb4_uint32 \
+    join_festa_select_word_lower_view_update \
+    join_festa_select_word_setup_from_resource_buffers \
+    join_festa_select_word_push_and_enable_second_subview \
     join_festa_select_word_call_sequence_at_002cd4_uint32))
 
 $(eval $(call register_cpp_branch,JoinFestaSubScreen,join_festa_sub_screen_routines_armcc,armcc, \
-    join_festa_sub_screen_call_sequence_at_004bf0_uint32 \
-    join_festa_sub_screen_call_sequence_at_0051c0_uint32 \
+    join_festa_sub_screen_attraction_frame_set_view_and_button_input \
+    join_festa_sub_screen_invitation_frame_set_view_and_button_input \
     join_festa_sub_screen_call_sequence_at_005878_uint32 \
     join_festa_sub_screen_indirect_dispatch_at_006404_uint32))
 
 $(eval $(call register_cpp_branch,Kawaigari,kawaigari_routines_armcc,armcc, \
-    kawaigari_call_sequence_at_004f64_uint32 \
+    kawaigari_check_touch_released \
     kawaigari_call_sequence_at_00d6f4_uint32 \
     kawaigari_call_sequence_at_00d9f0_uint32 \
     kawaigari_call_and_return_at_00dfe8_uint32 \
@@ -81200,35 +81200,35 @@ $(eval $(call register_cpp_branch,Kawaigari,kawaigari_routines_armcc,armcc, \
     kawaigari_call_and_return_at_01069c_void \
     kawaigari_call_and_return_at_011a2c_uint32 \
     kawaigari_call_and_return_at_0168c4_uint32 \
-    kawaigari_call_sequence_at_01e27c_uint32))
+    kawaigari_edge_id_render_path_update_camera_and_drawable_node))
 
 $(eval $(call register_cpp_branch,Kisekae,kisekae_routines_armcc,armcc, \
-    kisekae_call_sequence_at_001acc_uint32 \
+    kisekae_hide_message_and_set_button_visibility \
     kisekae_call_and_return_at_005834_uint32 \
     kisekae_call_sequence_at_005e9c_uint32 \
     kisekae_call_and_return_at_005f68_uint32 \
-    kisekae_call_and_return_at_006554_uint32 \
+    kisekae_attach_subview_and_enable_input \
     kisekae_call_and_return_at_007340_uint32 \
     kisekae_call_and_return_at_007af4_uint32 \
     kisekae_call_and_return_at_007b70_uint32 \
     kisekae_call_and_return_at_009294_uint32 \
-    kisekae_call_and_return_at_0092b8_uint32 \
+    kisekae_update_both_view_trees \
     kisekae_call_and_return_at_00a038_uint32 \
     kisekae_call_and_return_at_00a05c_uint32 \
     kisekae_call_and_return_at_00a080_uint32))
 
 $(eval $(call register_cpp_branch,LangSelect,lang_select_routines_armcc,armcc, \
-    lang_select_call_and_return_at_0005e0_uint32 \
-    lang_select_call_and_return_at_00227c_uint32 \
-    lang_select_call_and_return_at_002554_uint32 \
-    lang_select_call_sequence_at_003974_uint32))
+    lang_select_stop_view_animation \
+    lang_select_get_animation_frame \
+    lang_select_is_view_animation_finished \
+    lang_select_update_renderer_and_draw_frame))
 
 $(eval $(call register_cpp_branch,Live,live_routines_armcc,armcc, \
-    live_call_and_return_at_001de4_uint32 \
+    live_upper_view_main_update_and_invoke_on_update \
     live_bound_reference_at_0029d4_uint32 \
-    live_call_and_return_at_002c44_uint32 \
-    live_call_and_return_at_004604_uint32 \
-    live_call_sequence_at_00715c_uint32 \
+    live_application_system_load_from_resource_buffer \
+    live_lower_view_selection_update_and_invoke_on_update \
+    live_set_view_inputs_enabled \
     live_call_and_return_at_008434_uint32 \
     live_call_and_return_at_008684_uint32 \
     live_call_and_return_at_008698_uint32 \
@@ -81248,15 +81248,15 @@ $(eval $(call register_cpp_branch,Live,live_routines_gcc,armcc, \
 
 $(eval $(call register_cpp_branch,MiracleTrade,miracle_trade_routines_armcc,armcc, \
     miracle_trade_call_sequence_at_000878_uint32 \
-    miracle_trade_call_and_return_at_000a84_uint32 \
-    miracle_trade_call_sequence_at_001ff4_uint32 \
-    miracle_trade_call_and_return_at_002460_uint32 \
+    miracle_trade_update_network_cursor_and_message_window \
+    miracle_trade_detach_five_views \
+    miracle_trade_application_system_remove_models \
     miracle_trade_call_and_return_at_002610_uint32 \
-    miracle_trade_call_and_return_at_002b14_uint32 \
+    miracle_trade_application_system_draw_view_tree \
     miracle_trade_call_sequence_at_002f00_uint32 \
-    miracle_trade_call_and_return_at_0033d4_uint32 \
-    miracle_trade_call_sequence_at_003cbc_uint32 \
-    miracle_trade_call_and_return_at_003f08_uint32 \
+    miracle_trade_player_info_lower_view_update_window \
+    miracle_trade_disable_input_for_five_views \
+    miracle_trade_matching_wait_lower_view_update_window \
     miracle_trade_call_and_return_at_004324_uint32))
 
 $(eval $(call register_cpp_branch,MovieLib,movie_lib_routines_armcc,armcc, \
@@ -81264,7 +81264,7 @@ $(eval $(call register_cpp_branch,MovieLib,movie_lib_routines_armcc,armcc, \
     movie_lib_call_and_return_at_006028_uint32))
 
 $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_routines_armcc,armcc, \
-    mystery_gift_call_and_return_at_001368_uint32 \
+    mystery_gift_frame_album_delete_gift_data \
     mystery_gift_call_and_return_at_002050_uint32 \
     mystery_gift_call_sequence_at_006100_uint32 \
     mystery_gift_call_and_return_at_00a7dc_uint32 \
@@ -81274,7 +81274,7 @@ $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_routines_armcc,armcc,
     mystery_gift_call_and_return_at_00cff4_uint32 \
     mystery_gift_call_and_return_at_00e29c_uint32 \
     mystery_gift_call_and_return_at_00e2c0_uint32 \
-    mystery_gift_call_and_return_at_00ee30_uint32 \
+    mystery_gift_frame_album_query_gift_count \
     mystery_gift_call_and_return_at_00f140_uint32 \
     mystery_gift_call_and_return_at_00f488_uint32 \
     mystery_gift_call_and_return_at_00f4f8_uint32 \
@@ -81292,7 +81292,7 @@ $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_routines_armcc,armcc,
     mystery_gift_call_and_return_at_00ff40_uint32 \
     mystery_gift_call_and_return_at_00ff88_uint32 \
     mystery_gift_call_and_return_at_00ffe8_uint32 \
-    mystery_gift_call_and_return_at_010034_uint32 \
+    mystery_gift_frame_album_delete_gift_data_from_secondary_base \
     mystery_gift_call_and_return_at_010180_uint32 \
     mystery_gift_call_and_return_at_01034c_uint32 \
     mystery_gift_call_and_return_at_01050c_uint32 \
@@ -81303,38 +81303,38 @@ $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_routines_armcc,armcc,
     mystery_gift_call_and_return_at_0108e8_uint32))
 
 $(eval $(call register_cpp_branch,NBR,nbr_routines_armcc,armcc, \
-    nbr_call_sequence_at_003c5c_void \
-    nbr_call_sequence_at_0040f4_void \
+    nbr_continue_frame_register_receive_listener_and_commands \
+    nbr_team_select_frame_register_receive_listener_and_commands \
     nbr_call_sequence_at_004c08_uint32 \
-    nbr_call_and_return_at_004c94_uint32 \
-    nbr_call_and_return_at_004cb8_uint32 \
+    nbr_register_receive_listener_for_command_51 \
+    nbr_unregister_receive_listener_and_clear_commands \
     nbr_call_sequence_at_005044_uint32 \
-    nbr_call_sequence_at_005110_void \
+    nbr_rule_select_wait_frame_register_receive_listener_and_commands \
     nbr_call_sequence_at_005588_uint32 \
-    nbr_call_sequence_at_005884_void \
+    nbr_team_select_wait_frame_register_receive_listener_and_commands \
     nbr_call_and_return_at_005b2c_uint32 \
-    nbr_call_sequence_at_005eb8_void \
+    nbr_multi_parent_wait_frame_register_receive_listener_and_commands \
     nbr_call_sequence_at_0060f8_uint32 \
-    nbr_call_sequence_at_0061bc_void \
+    nbr_rule_select_app_end_frame_register_receive_listener_and_commands \
     nbr_call_sequence_at_006c94_uint32 \
     nbr_call_sequence_at_006e94_uint32 \
     nbr_call_and_return_at_006f7c_uint32 \
-    nbr_call_sequence_at_007bc0_uint32 \
-    nbr_call_sequence_at_008dd0_void \
+    nbr_set_text_message_and_pane_visibility \
+    nbr_rule_selector_decide_frame_register_receive_listener_and_commands \
     nbr_call_sequence_at_0093bc_uint32 \
     nbr_call_sequence_at_0095a4_uint32 \
     nbr_bound_reference_at_00a6d0_uint32 \
     nbr_call_and_return_at_00aa38_uint32))
 
 $(eval $(call register_cpp_branch,Object,object_routines_armcc,armcc, \
-    object_indirect_dispatch_at_00116c_uint32 \
-    object_indirect_dispatch_at_001718_uint32))
+    object_clean_model_color_shader_if_ready \
+    object_apply_pending_animation_on_last_frame))
 
 $(eval $(call register_cpp_branch,P2PTrade,p2_p_trade_routines_armcc,armcc, \
     p2_p_trade_call_sequence_at_0029e8_uint32))
 
 $(eval $(call register_cpp_branch,ParurePokeList,parure_poke_list_routines_armcc,armcc, \
-    parure_poke_list_call_and_return_at_001928_uint32))
+    parure_poke_list_draw_frame_then_renderer))
 
 $(eval $(call register_cpp_branch,QRReader,qr_reader_routines_armcc,armcc, \
     qr_reader_call_sequence_at_0061f8_uint32 \
@@ -81357,27 +81357,27 @@ $(eval $(call register_cpp_branch,QRReader,qr_reader_routines_armcc,armcc, \
     qr_reader_call_and_return_at_009974_uint32))
 
 $(eval $(call register_cpp_branch,QuickMatch,quick_match_routines_armcc,armcc, \
-    quick_match_call_and_return_at_000e50_uint32 \
-    quick_match_bound_reference_at_002408_uint32 \
-    quick_match_call_and_return_at_00325c_uint32 \
-    quick_match_bound_reference_at_003314_uint32 \
-    quick_match_call_and_return_at_003320_uint32 \
+    quick_match_lower_view_update \
+    quick_match_battle_tree_frame_set_input_enabled \
+    quick_match_application_system_update_view_tree \
+    quick_match_store_context_and_build_application \
+    quick_match_application_system_draw_view_tree \
     quick_match_call_and_return_at_0035a0_uint32 \
     quick_match_bound_reference_at_0035d4_uint32))
 
 $(eval $(call register_cpp_branch,RegulationSelect,regulation_select_routines_armcc,armcc, \
-    regulation_select_call_and_return_at_00174c_uint32 \
-    regulation_select_call_and_return_at_001b1c_uint32 \
-    regulation_select_call_and_return_at_0029b0_uint32 \
-    regulation_select_call_and_return_at_003444_uint32 \
+    regulation_select_application_system_update_view_tree \
+    regulation_select_application_system_draw_view_tree \
+    regulation_select_main_lower_view_update \
+    regulation_select_regulation_dl_load_frame_update_view_input \
     regulation_select_call_sequence_at_003494_uint32 \
     regulation_select_indirect_dispatch_at_004318_uint32 \
     regulation_select_bound_reference_at_00491c_uint32 \
     regulation_select_bound_reference_at_004d88_uint32 \
-    regulation_select_call_and_return_at_005334_uint32 \
+    regulation_select_load_frame_update_view_input \
     regulation_select_call_sequence_at_005384_uint32 \
-    regulation_select_call_sequence_at_005ff8_uint32 \
-    regulation_select_call_sequence_at_0062e8_uint32 \
+    regulation_select_disable_input_for_five_views \
+    regulation_select_detach_five_views \
     regulation_select_bound_reference_at_0064b4_uint32 \
     regulation_select_call_and_return_at_007d08_uint32))
 
@@ -81392,10 +81392,10 @@ $(eval $(call register_cpp_branch,Resort,resort_routines_armcc,armcc, \
     resort_call_and_return_at_00541c_uint32 \
     resort_call_sequence_at_00a4bc_uint32 \
     resort_call_sequence_at_00b0b4_uint32 \
-    resort_call_sequence_at_00c374_uint32 \
-    resort_call_and_return_at_00f98c_uint32 \
+    resort_spend_beans_and_set_bottle_service_time \
+    resort_stop_view_animation \
     resort_indirect_dispatch_at_0144c0_uint32 \
-    resort_indirect_dispatch_at_014540_uint32 \
+    resort_create_graphics_and_bind_input_listener \
     resort_indirect_dispatch_at_01ac54_uint32 \
     resort_indirect_dispatch_at_01b0a8_uint32 \
     resort_indirect_dispatch_at_01e7f4_uint32 \
@@ -81403,74 +81403,74 @@ $(eval $(call register_cpp_branch,Resort,resort_routines_armcc,armcc, \
     resort_call_sequence_at_01fa44_uint32))
 
 $(eval $(call register_cpp_branch,SequencePlayer,sequence_player_routines_armcc,armcc, \
-    sequence_player_call_and_return_at_00d7a0_uint32 \
+    sequence_player_get_name_string \
     sequence_player_call_and_return_at_01939c_uint32))
 
 $(eval $(call register_cpp_branch,Shop,shop_routines_armcc,armcc, \
-    shop_call_sequence_at_000b50_uint32 \
-    shop_call_sequence_at_000d3c_uint32 \
+    shop_set_panes_visible \
+    shop_expand_registered_item_name \
     shop_call_and_return_at_001f90_uint32))
 
 $(eval $(call register_cpp_branch,Staffroll,staffroll_routines_armcc,armcc, \
     staffroll_call_and_return_at_000cc0_uint32 \
-    staffroll_call_and_return_at_0030c8_uint32))
+    staffroll_update_both_view_trees))
 
 $(eval $(call register_cpp_branch,Status,status_routines_armcc,armcc, \
-    status_call_and_return_at_004ee4_uint32 \
-    status_call_and_return_at_0050f4_uint32 \
+    status_lower_main_draw_setup_numeric_layout_font \
+    status_lower_main_draw_update_button_input \
     status_call_sequence_at_0054d8_uint32 \
-    status_call_and_return_at_005b74_uint32 \
+    status_is_view_animation_finished \
     status_bound_reference_at_005e60_uint32 \
     status_call_and_return_at_0060e0_uint32 \
-    status_call_and_return_at_0066b8_uint32 \
+    status_stop_view_animation \
     status_call_sequence_at_008118_uint32 \
     status_call_sequence_at_008a74_uint32 \
-    status_call_and_return_at_008cec_uint32 \
+    status_copy_party_member_data \
     status_call_and_return_at_008d0c_uint32 \
-    status_call_sequence_at_008f74_uint32 \
-    status_call_and_return_at_00ac18_uint32 \
+    status_update_renderer_and_draw_frame \
+    status_get_layout_resource \
     status_call_and_return_at_00af3c_uint32 \
     status_call_and_return_at_00afb4_uint32))
 
 $(eval $(call register_cpp_branch,StrInput,str_input_routines_armcc,armcc, \
     str_input_bound_reference_at_006888_uint32 \
-    str_input_call_sequence_at_0070b8_uint32))
+    str_input_update_renderer_and_draw_frame))
 
 $(eval $(call register_cpp_branch,SuperTraining,super_training_routines_armcc,armcc, \
     super_training_call_and_return_at_000d00_uint32 \
     super_training_call_and_return_at_000d5c_uint32 \
-    super_training_call_and_return_at_001f40_uint32 \
-    super_training_call_and_return_at_003188_uint32 \
+    super_training_set_view_inputs_enabled \
+    super_training_attach_subview_and_enable_input \
     super_training_call_and_return_at_00366c_uint32))
 
 $(eval $(call register_cpp_branch,Title,title_routines_armcc,armcc, \
-    title_call_and_return_at_000fa4_uint32 \
-    title_call_and_return_at_001a50_uint32 \
-    title_call_and_return_at_001d30_uint32))
+    title_update_lower_view \
+    title_update_upper_view \
+    title_draw_frame_then_renderer))
 
 $(eval $(call register_cpp_branch,TitleMenu,title_menu_routines_armcc,armcc, \
-    title_menu_call_sequence_at_003108_uint32))
+    title_menu_update_renderer_and_draw_frame))
 
 $(eval $(call register_cpp_branch,TownMap,town_map_routines_armcc,armcc, \
-    town_map_call_and_return_at_000ec0_uint32 \
-    town_map_call_and_return_at_00129c_uint32))
+    town_map_bind_embedded_input_listener \
+    town_map_draw_frame_then_renderer))
 
 $(eval $(call register_cpp_branch,TrainerPass,trainer_pass_routines_armcc,armcc, \
-    trainer_pass_indirect_dispatch_at_000520_uint32 \
-    trainer_pass_call_and_return_at_001528_uint32))
+    trainer_pass_draw_check_trigger_and_play_sound \
+    trainer_pass_proc_draw))
 
 $(eval $(call register_cpp_branch,WazaOmoidasi,waza_omoidasi_routines_armcc,armcc, \
-    waza_omoidasi_call_and_return_at_002af8_uint32 \
+    waza_omoidasi_draw_frame_then_renderer \
     waza_omoidasi_bound_reference_at_004388_uint32))
 
 $(eval $(call register_cpp_branch,WazaOshie,waza_oshie_routines_armcc,armcc, \
-    waza_oshie_call_and_return_at_003a00_uint32 \
-    waza_oshie_call_sequence_at_0044e8_uint32 \
+    waza_oshie_lower_draw_update_view_input \
+    waza_oshie_update_renderer_and_draw_frame \
     waza_oshie_call_and_return_at_0048bc_uint32))
 
 $(eval $(call register_cpp_branch,Zukan,zukan_routines_armcc,armcc, \
     zukan_bound_reference_at_0123c8_uint32 \
-    zukan_call_and_return_at_019dbc_uint32))
+    zukan_check_event_flag))
 
 $(eval $(call register_cpp_branch,Zukan,zukan_routines_gcc,armcc, \
     zukan_bound_reference_at_0123b8_uint32))
@@ -81479,14 +81479,14 @@ $(eval $(call register_cpp_branch,Zukan,zukan_routines_gcc,armcc, \
 # Conditional paths and shared returns.
 
 $(eval $(call register_cpp_branch,Background,background_control_flow_armcc,armcc, \
-    background_bound_reference_at_000420_uint32))
+    background_set_drawable_visibility_if_present))
 
 $(eval $(call register_cpp_branch,Bag,bag_control_flow_armcc,armcc, \
     bag_bound_reference_at_0012a8_void \
-    bag_call_sequence_at_001a40_uint32 \
+    bag_check_hp_gauge_animations \
     bag_bound_reference_at_0025ac_uint32 \
-    bag_call_and_return_at_0036cc_uint32 \
-    bag_call_sequence_at_004b00_uint32))
+    bag_reset_and_delete_number_font \
+    bag_check_active_button))
 
 $(eval $(call register_cpp_branch,Battle,battle_control_flow_armcc,armcc, \
     battle_bound_reference_at_005c04_uint32 \
@@ -81502,16 +81502,16 @@ $(eval $(call register_cpp_branch,Battle,battle_control_flow_armcc,armcc, \
     battle_call_sequence_at_02fa1c_uint32 \
     battle_call_sequence_at_02fdd8_uint32 \
     battle_bound_reference_at_035720_uint32 \
-    battle_indirect_dispatch_at_0397c0_uint32 \
+    battle_check_button_or_touch_trigger \
     battle_bound_reference_at_047428_uint32 \
-    battle_call_sequence_at_04d04c_uint32 \
-    battle_call_sequence_at_04d8b4_uint32 \
-    battle_call_sequence_at_04dbd0_uint32 \
+    battle_add_draw_environments \
+    battle_rendering_pipeline_add_edge_target_and_nodes \
+    battle_rendering_pipeline_remove_edge_target_and_nodes \
     battle_call_and_return_at_0532b8_uint32 \
     battle_call_sequence_at_0532d4_uint32 \
     battle_call_sequence_at_05b060_uint32 \
-    battle_bound_reference_at_05d3c0_uint32 \
-    battle_bound_reference_at_05d3e8_uint32 \
+    battle_check_primal_reversion \
+    battle_check_mega_form \
     battle_call_sequence_at_05eb70_uint32 \
     battle_call_sequence_at_05f4f8_uint32 \
     battle_bound_reference_at_061ed4_uint32 \
@@ -81520,14 +81520,14 @@ $(eval $(call register_cpp_branch,Battle,battle_control_flow_armcc,armcc, \
     battle_call_sequence_at_06a708_uint32 \
     battle_call_and_return_at_06b8e4_uint32 \
     battle_call_and_return_at_06bdd8_uint32 \
-    battle_call_and_return_at_06c50c_uint32 \
+    battle_set_button_visibility \
     battle_indirect_dispatch_at_074580_uint32 \
-    battle_bound_reference_at_075544_uint32 \
+    battle_get_motion_collision_bounds \
     battle_bound_reference_at_076c0c_uint32 \
-    battle_bound_reference_at_07a980_uint32 \
+    battle_read_zukan_capture_count \
     battle_bound_reference_at_0803fc_uint32 \
-    battle_bound_reference_at_087ca0_uint32 \
-    battle_bound_reference_at_089e20_uint32 \
+    battle_add_to_save_record \
+    battle_increment_save_record \
     battle_bound_reference_at_08e54c_uint32 \
     battle_call_sequence_at_0905e4_uint32 \
     battle_bound_reference_at_0909b0_uint32 \
@@ -81537,7 +81537,7 @@ $(eval $(call register_cpp_branch,Battle,battle_control_flow_armcc,armcc, \
     battle_call_and_return_at_09a558_uint32 \
     battle_bound_reference_at_09b350_uint32 \
     battle_call_and_return_at_09b554_uint32 \
-    battle_indirect_dispatch_at_0a180c_uint32 \
+    battle_ui_skill_status_lower_draw_handle_touch_release_sound \
     battle_indirect_dispatch_at_0a3810_uint32 \
     battle_call_sequence_at_0a5390_uint32 \
     battle_bound_reference_at_0a54bc_uint32 \
@@ -81841,10 +81841,10 @@ $(eval $(call register_cpp_branch,Battle,battle_control_flow_armcc,armcc, \
     battle_call_sequence_at_0d9e48_uint32 \
     battle_call_sequence_at_0da2d8_uint32 \
     battle_call_sequence_at_0da544_uint32 \
-    battle_call_and_return_at_0dba14_uint32 \
-    battle_bound_reference_at_0dcb04_uint32 \
-    battle_bound_reference_at_0dd5d0_uint32 \
-    battle_call_sequence_at_0ddbfc_uint32 \
+    battle_play_sound_effect_if_not_playing \
+    battle_free_heap_block_if_present \
+    battle_check_zukan_capture_flag \
+    battle_check_party_species_capture_flag \
     battle_bound_reference_at_0dddd8_uint32 \
     battle_bound_reference_at_0dddf4_uint32 \
     battle_indirect_dispatch_at_0deb00_uint32 \
@@ -81858,34 +81858,34 @@ $(eval $(call register_cpp_branch,Battle,battle_control_flow_armcc,armcc, \
     battle_call_sequence_at_0df248_uint32))
 
 $(eval $(call register_cpp_branch,BattleSpot,battle_spot_control_flow_armcc,armcc, \
-    battle_spot_call_sequence_at_00b4b0_uint32 \
+    battle_spot_set_poke_parties \
     battle_spot_indirect_dispatch_at_01469c_uint32 \
-    battle_spot_indirect_dispatch_at_0146e4_uint32))
+    battle_spot_lower_view_selection_check_drawing))
 
 $(eval $(call register_cpp_branch,BattleVideoPlayer,battle_video_player_control_flow_armcc,armcc, \
     battle_video_player_bound_reference_at_0027d4_uint32 \
     battle_video_player_call_sequence_at_007c6c_uint32))
 
 $(eval $(call register_cpp_branch,Box,box_control_flow_armcc,armcc, \
-    box_call_and_return_at_00ad00_uint32 \
+    box_low_cht_draw_update \
     box_call_sequence_at_00ba68_uint32 \
-    box_bound_reference_at_0110e8_uint32 \
-    box_indirect_dispatch_at_014ec4_uint32 \
+    box_set_gym_and_hot_spring_pokemon \
+    box_set_input_and_bind_listeners \
     box_call_and_return_at_018e98_uint32 \
     box_bound_reference_at_01c354_uint32 \
-    box_call_and_return_at_0238c0_uint32))
+    box_upp_poke_status_frame_draw_view_tree))
 
 $(eval $(call register_cpp_branch,Box,box_control_flow_gcc,armcc, \
-    box_bound_reference_at_01c404_uint32))
+    box_p2p_trade_state_draw_view_tree))
 
 $(eval $(call register_cpp_branch,BoxSearch,box_search_control_flow_armcc,armcc, \
-    box_search_call_and_return_at_004b4c_uint32))
+    box_search_set_pane_visible))
 
 $(eval $(call register_cpp_branch,CaptureTutorial,capture_tutorial_control_flow_armcc,armcc, \
     capture_tutorial_call_sequence_at_00138c_uint32))
 
 $(eval $(call register_cpp_branch,Config,config_control_flow_armcc,armcc, \
-    config_call_sequence_at_003550_uint32))
+    config_set_button_input_and_visibility))
 
 $(eval $(call register_cpp_branch,DendouDemo,dendou_demo_control_flow_armcc,armcc, \
     dendou_demo_call_sequence_at_002cf8_uint32))
@@ -81894,22 +81894,22 @@ $(eval $(call register_cpp_branch,EggHatching,egg_hatching_control_flow_armcc,ar
     egg_hatching_call_and_return_at_000590_uint32))
 
 $(eval $(call register_cpp_branch,FieldDemo,field_demo_control_flow_armcc,armcc, \
-    field_demo_bound_reference_at_000408_uint32 \
-    field_demo_bound_reference_at_0005c4_uint32))
+    field_demo_prepare_sequence_for_draw \
+    field_demo_draw_sequence))
 
 $(eval $(call register_cpp_branch,FieldGimmickBattleInst,field_gimmick_battle_inst_control_flow_armcc,armcc, \
-    field_gimmick_battle_inst_call_and_return_at_00084c_uint32))
+    field_gimmick_battle_inst_poll_selected_move_model_step))
 
 $(eval $(call register_cpp_branch,FieldGimmickJoinFesta,field_gimmick_join_festa_control_flow_armcc,armcc, \
-    field_gimmick_join_festa_call_and_return_at_000434_uint32))
+    field_gimmick_join_festa_refresh_component_parent_links_after_ready))
 
 $(eval $(call register_cpp_branch,FieldGimmickJoinFesta,field_gimmick_join_festa_control_flow_gcc,armcc, \
-    field_gimmick_join_festa_call_sequence_at_000338_uint32))
+    field_gimmick_join_festa_update_components_after_ready))
 
 $(eval $(call register_cpp_branch,FieldMenu,field_menu_control_flow_armcc,armcc, \
-    field_menu_call_and_return_at_006234_uint32 \
+    field_menu_delete_message_window \
     field_menu_call_sequence_at_008288_uint32 \
-    field_menu_call_sequence_at_008828_uint32 \
+    field_menu_get_current_event_detail_byte_or_invalid \
     field_menu_call_sequence_at_00d188_uint32 \
     field_menu_call_and_return_at_00d1bc_uint32 \
     field_menu_call_and_return_at_00d1f4_uint32 \
@@ -81917,15 +81917,15 @@ $(eval $(call register_cpp_branch,FieldMenu,field_menu_control_flow_armcc,armcc,
 
 $(eval $(call register_cpp_branch,FieldRo,field_ro_control_flow_armcc,armcc, \
     field_ro_call_and_return_at_002500_uint32 \
-    field_ro_bound_reference_at_0052f0_uint32 \
-    field_ro_call_sequence_at_00ad40_uint32 \
-    field_ro_call_sequence_at_00b3f8_uint32 \
+    field_ro_free_heap_block_if_present \
+    field_ro_poll_save_and_suspend_field_script \
+    field_ro_poll_touch_and_button_triggers \
     field_ro_call_sequence_at_00cea8_uint32 \
     field_ro_call_sequence_at_00d788_uint32 \
     field_ro_call_sequence_at_00e588_uint32 \
     field_ro_call_and_return_at_00e750_uint32 \
     field_ro_call_sequence_at_014a80_uint32 \
-    field_ro_call_and_return_at_016114_uint32 \
+    field_ro_get_facility_battle_bgm \
     field_ro_indirect_dispatch_at_0180f8_uint32 \
     field_ro_call_and_return_at_01dd70_uint32 \
     field_ro_call_and_return_at_021aac_uint32 \
@@ -81937,15 +81937,15 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_control_flow_armcc,armcc, \
     field_ro_call_sequence_at_02b484_uint32 \
     field_ro_call_sequence_at_02b4b0_uint32 \
     field_ro_call_and_return_at_033158_uint32 \
-    field_ro_call_and_return_at_03a5f8_uint32 \
+    field_ro_effect_rain_update_animation \
     field_ro_call_sequence_at_03ab48_uint32 \
     field_ro_call_sequence_at_03ae68_uint32 \
-    field_ro_bound_reference_at_03b430_uint32 \
+    field_ro_effect_snow_update_animation \
     field_ro_bound_reference_at_03b794_uint32 \
     field_ro_call_and_return_at_03bb68_uint32 \
     field_ro_call_and_return_at_03c224_uint32 \
     field_ro_call_sequence_at_03eaac_uint32 \
-    field_ro_indirect_dispatch_at_03fd50_uint32 \
+    field_ro_effect_foot_land_check_last_animation_frame \
     field_ro_call_sequence_at_0404f4_uint32 \
     field_ro_call_sequence_at_041cf4_uint32 \
     field_ro_indirect_dispatch_at_044db0_uint32 \
@@ -81955,37 +81955,37 @@ $(eval $(call register_cpp_branch,FieldRo,field_ro_control_flow_armcc,armcc, \
     field_ro_call_sequence_at_046f9c_uint32 \
     field_ro_bound_reference_at_047548_uint32 \
     field_ro_bound_reference_at_047564_uint32 \
-    field_ro_indirect_dispatch_at_047f34_uint32 \
+    field_ro_effect_foot_ride_kenta_check_last_animation_frame \
     field_ro_call_sequence_at_048654_uint32 \
     field_ro_call_and_return_at_048a78_uint32 \
     field_ro_call_sequence_at_048b90_uint32 \
     field_ro_call_sequence_at_048cec_uint32 \
-    field_ro_indirect_dispatch_at_0495f4_uint32 \
-    field_ro_indirect_dispatch_at_04a1f4_uint32 \
-    field_ro_indirect_dispatch_at_04adf4_uint32 \
+    field_ro_effect_foot_ride_kairiky_check_last_animation_frame \
+    field_ro_effect_foot_ride_murando_check_last_animation_frame \
+    field_ro_effect_foot_ride_zimenba_check_last_animation_frame \
     field_ro_call_sequence_at_04b4e4_uint32 \
-    field_ro_call_and_return_at_04c560_uint32 \
-    field_ro_indirect_dispatch_at_04c598_uint32 \
+    field_ro_stop_playing_sound_effect \
+    field_ro_get_model_animation_id \
     field_ro_call_sequence_at_0541fc_uint32 \
-    field_ro_call_and_return_at_054234_void \
+    field_ro_kill_emitter_set \
     field_ro_call_sequence_at_054404_uint32 \
     field_ro_call_sequence_at_054734_uint32 \
     field_ro_indirect_dispatch_at_05d230_uint32 \
     field_ro_call_and_return_at_065a94_uint32 \
     field_ro_bound_reference_at_066d74_uint32 \
-    field_ro_bound_reference_at_06fbf4_uint32 \
-    field_ro_bound_reference_at_06fe9c_uint32 \
+    field_ro_remove_edge_render_target_if_present \
+    field_ro_add_edge_render_target_if_present \
     field_ro_call_sequence_at_076eb4_uint32 \
-    field_ro_bound_reference_at_0776a8_uint32 \
-    field_ro_bound_reference_at_078160_uint32 \
-    field_ro_bound_reference_at_078b70_uint32 \
+    field_ro_rain_play_sound_effect \
+    field_ro_snow_play_sound_effect \
+    field_ro_sand_storm_play_sound_effect \
     field_ro_bound_reference_at_078b98_uint32 \
     field_ro_bound_reference_at_078c90_uint32 \
-    field_ro_call_and_return_at_07bac8_uint32 \
+    field_ro_request_dynamic_move_model_resource \
     field_ro_indirect_dispatch_at_08e718_uint32))
 
 $(eval $(call register_cpp_branch,Finder,finder_control_flow_armcc,armcc, \
-    finder_indirect_dispatch_at_0023a8_uint32 \
+    finder_lower_draw_set_input_enabled \
     finder_indirect_dispatch_at_0033f0_uint32 \
     finder_call_and_return_at_005ebc_uint32 \
     finder_call_sequence_at_008cbc_uint32 \
@@ -81994,32 +81994,32 @@ $(eval $(call register_cpp_branch,Finder,finder_control_flow_armcc,armcc, \
 $(eval $(call register_cpp_branch,FinderMenu,finder_menu_control_flow_armcc,armcc, \
     finder_menu_bound_reference_at_003e50_uint32 \
     finder_menu_bound_reference_at_004344_uint32 \
-    finder_menu_call_and_return_at_0049dc_uint32 \
+    finder_menu_set_pane_visible \
     finder_menu_call_and_return_at_006768_uint32))
 
 $(eval $(call register_cpp_branch,GTS,gts_control_flow_armcc,armcc, \
-    gts_call_sequence_at_00d984_uint32 \
+    gts_detach_subviews \
     gts_call_sequence_at_0125b0_uint32 \
     gts_call_sequence_at_0125d8_uint32 \
-    gts_bound_reference_at_014cec_uint32))
+    gts_trade_person_select_lower_view_set_input_enabled))
 
 $(eval $(call register_cpp_branch,GameClearSave,game_clear_save_control_flow_armcc,armcc, \
-    game_clear_save_call_and_return_at_000a64_uint32))
+    game_clear_save_draw_view_tree_then_renderer))
 
 $(eval $(call register_cpp_branch,GameSync,game_sync_control_flow_armcc,armcc, \
-    game_sync_call_sequence_at_0032d4_uint32))
+    game_sync_pop_second_subview_if_parent_present))
 
 $(eval $(call register_cpp_branch,HeroSelect,hero_select_control_flow_armcc,armcc, \
     hero_select_bound_reference_at_001f08_uint32 \
-    hero_select_call_and_return_at_001f30_uint32))
+    hero_select_set_pane_visible))
 
 $(eval $(call register_cpp_branch,JoinFesta,join_festa_control_flow_armcc,armcc, \
     join_festa_call_sequence_at_00231c_uint32 \
     join_festa_call_sequence_at_002ebc_uint32 \
     join_festa_call_sequence_at_006464_uint32 \
-    join_festa_call_sequence_at_0067fc_void \
+    join_festa_check_ride_score_bonus \
     join_festa_call_sequence_at_006870_uint32 \
-    join_festa_call_sequence_at_0069bc_uint32 \
+    join_festa_get_attraction_appearance_state \
     join_festa_call_and_return_at_009e94_uint32 \
     join_festa_indirect_dispatch_at_00a168_uint32 \
     join_festa_call_sequence_at_00aa6c_uint32 \
@@ -82029,71 +82029,71 @@ $(eval $(call register_cpp_branch,JoinFesta,join_festa_control_flow_armcc,armcc,
     join_festa_call_and_return_at_00d2b8_uint32))
 
 $(eval $(call register_cpp_branch,JoinFestaAttractionListSelect,join_festa_attraction_list_select_control_flow_armcc,armcc, \
-    join_festa_attraction_list_select_call_sequence_at_0024d8_uint32))
+    join_festa_attraction_list_select_pop_second_subview_if_parent_present))
 
 $(eval $(call register_cpp_branch,JoinFestaAttractionResult,join_festa_attraction_result_control_flow_armcc,armcc, \
-    join_festa_attraction_result_call_sequence_at_001b24_uint32))
+    join_festa_attraction_result_pop_second_subview_if_parent_present))
 
 $(eval $(call register_cpp_branch,JoinFestaOpenList,join_festa_open_list_control_flow_armcc,armcc, \
-    join_festa_open_list_call_sequence_at_001ecc_uint32))
+    join_festa_open_list_pop_second_subview_if_parent_present))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerDetail,join_festa_player_detail_control_flow_armcc,armcc, \
-    join_festa_player_detail_call_sequence_at_001cf0_uint32))
+    join_festa_player_detail_pop_second_subview_if_parent_present))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelect,join_festa_player_list_select_control_flow_armcc,armcc, \
-    join_festa_player_list_select_call_sequence_at_001b70_uint32))
+    join_festa_player_list_select_pop_second_subview_if_parent_present))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelectForScript,join_festa_player_list_select_for_script_control_flow_armcc,armcc, \
-    join_festa_player_list_select_for_script_call_sequence_at_001ec8_uint32))
+    join_festa_player_list_select_for_script_pop_second_subview_if_parent_present))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListSelectMulti,join_festa_player_list_select_multi_control_flow_armcc,armcc, \
-    join_festa_player_list_select_multi_call_sequence_at_001da8_uint32))
+    join_festa_player_list_select_multi_pop_second_subview_if_parent_present))
 
 $(eval $(call register_cpp_branch,JoinFestaPlayerListShow,join_festa_player_list_show_control_flow_armcc,armcc, \
-    join_festa_player_list_show_call_sequence_at_00258c_uint32))
+    join_festa_player_list_show_pop_second_subview_if_parent_present))
 
 $(eval $(call register_cpp_branch,JoinFestaProfile,join_festa_profile_control_flow_armcc,armcc, \
-    join_festa_profile_call_and_return_at_0011f8_uint32 \
-    join_festa_profile_call_sequence_at_002bb0_uint32))
+    join_festa_profile_set_text_box_pane_string \
+    join_festa_profile_pop_second_subview_if_parent_present))
 
 $(eval $(call register_cpp_branch,JoinFestaSubScreen,join_festa_sub_screen_control_flow_armcc,armcc, \
     join_festa_sub_screen_call_and_return_at_000b38_uint32 \
-    join_festa_sub_screen_call_sequence_at_001d64_uint32 \
+    join_festa_sub_screen_set_pane_visibility_and_input \
     join_festa_sub_screen_call_sequence_at_001db4_uint32 \
     join_festa_sub_screen_call_sequence_at_001de8_uint32 \
     join_festa_sub_screen_call_sequence_at_002b7c_uint32 \
-    join_festa_sub_screen_indirect_dispatch_at_002bd4_uint32 \
+    join_festa_sub_screen_select_lower_view_update_window \
     join_festa_sub_screen_call_sequence_at_002c08_uint32 \
     join_festa_sub_screen_call_sequence_at_00313c_uint32 \
     join_festa_sub_screen_call_sequence_at_0032fc_uint32 \
     join_festa_sub_screen_call_sequence_at_003818_uint32 \
     join_festa_sub_screen_call_sequence_at_0038ec_uint32 \
     join_festa_sub_screen_indirect_dispatch_at_00403c_uint32 \
-    join_festa_sub_screen_indirect_dispatch_at_0040c8_uint32 \
-    join_festa_sub_screen_indirect_dispatch_at_00431c_uint32 \
+    join_festa_sub_screen_main_frame_check_wlan_switch \
+    join_festa_sub_screen_alert_frame_check_wlan_switch \
     join_festa_sub_screen_indirect_dispatch_at_004944_uint32 \
     join_festa_sub_screen_indirect_dispatch_at_004c60_uint32 \
     join_festa_sub_screen_indirect_dispatch_at_004d28_uint32))
 
 $(eval $(call register_cpp_branch,Kawaigari,kawaigari_control_flow_armcc,armcc, \
-    kawaigari_bound_reference_at_001cf0_uint32 \
-    kawaigari_bound_reference_at_0021f0_uint32 \
+    kawaigari_cure_status_condition \
+    kawaigari_remove_dirt_position \
     kawaigari_call_sequence_at_00e960_uint32 \
     kawaigari_bound_reference_at_00fee8_uint32 \
     kawaigari_call_sequence_at_011c8c_uint32 \
     kawaigari_call_sequence_at_011ebc_uint32 \
-    kawaigari_bound_reference_at_02198c_uint32))
+    kawaigari_free_heap_block_if_present))
 
 $(eval $(call register_cpp_branch,Kisekae,kisekae_control_flow_armcc,armcc, \
     kisekae_bound_reference_at_006df0_uint32))
 
 $(eval $(call register_cpp_branch,LangSelect,lang_select_control_flow_armcc,armcc, \
     lang_select_bound_reference_at_00252c_uint32 \
-    lang_select_call_and_return_at_00263c_uint32))
+    lang_select_set_pane_visible))
 
 $(eval $(call register_cpp_branch,MiracleTrade,miracle_trade_control_flow_armcc,armcc, \
     miracle_trade_bound_reference_at_003074_uint32 \
-    miracle_trade_call_sequence_at_003b14_uint32))
+    miracle_trade_detach_from_superview))
 
 $(eval $(call register_cpp_branch,MysteryGift,mystery_gift_control_flow_armcc,armcc, \
     mystery_gift_bound_reference_at_002484_void \
@@ -82112,33 +82112,33 @@ $(eval $(call register_cpp_branch,NBR,nbr_control_flow_armcc,armcc, \
     nbr_call_sequence_at_008f7c_uint32))
 
 $(eval $(call register_cpp_branch,NumberInput,number_input_control_flow_armcc,armcc, \
-    number_input_call_sequence_at_0003f0_uint32 \
-    number_input_bound_reference_at_000538_uint32 \
-    number_input_bound_reference_at_0010fc_uint32))
+    number_input_is_either_layout_animation_running \
+    number_input_update_layout_if_enabled \
+    number_input_set_digit_text))
 
 $(eval $(call register_cpp_branch,Object,object_control_flow_armcc,armcc, \
-    object_indirect_dispatch_at_001378_uint32 \
+    object_create_model_with_optional_color_shader \
     object_indirect_dispatch_at_001b98_uint32 \
-    object_bound_reference_at_004ed0_uint32 \
-    object_call_and_return_at_005134_uint32))
+    object_draw_view_tree_if_enabled \
+    object_set_pane_alpha_if_enabled))
 
 $(eval $(call register_cpp_branch,P2PTrade,p2_p_trade_control_flow_armcc,armcc, \
     p2_p_trade_indirect_dispatch_at_001010_uint32))
 
 $(eval $(call register_cpp_branch,QuickMatch,quick_match_control_flow_armcc,armcc, \
-    quick_match_call_sequence_at_0027e0_uint32))
+    quick_match_set_panes_visible))
 
 $(eval $(call register_cpp_branch,RegulationSelect,regulation_select_control_flow_armcc,armcc, \
-    regulation_select_call_sequence_at_0030c0_uint32 \
-    regulation_select_call_sequence_at_005cb8_uint32))
+    regulation_select_message_menu_lower_view_queue_layout_for_one_frame \
+    regulation_select_detach_from_superview))
 
 $(eval $(call register_cpp_branch,Resort,resort_control_flow_armcc,armcc, \
     resort_bound_reference_at_007ae4_uint32 \
     resort_bound_reference_at_009244_uint32 \
-    resort_bound_reference_at_00fcd0_uint32 \
-    resort_indirect_dispatch_at_00fdd0_uint32 \
+    resort_mark_update_and_set_adventure_time \
+    resort_get_resort_progress \
     resort_call_and_return_at_0152a4_uint32 \
-    resort_call_and_return_at_01709c_uint32 \
+    resort_get_string_window_result \
     resort_call_sequence_at_01a58c_uint32 \
     resort_call_and_return_at_01b4fc_uint32 \
     resort_bound_reference_at_01cef0_uint32 \
@@ -82148,10 +82148,10 @@ $(eval $(call register_cpp_branch,Resort,resort_control_flow_armcc,armcc, \
     resort_bound_reference_at_0225ec_uint32))
 
 $(eval $(call register_cpp_branch,SequencePlayer,sequence_player_control_flow_armcc,armcc, \
-    sequence_player_bound_reference_at_000fa8_uint32 \
-    sequence_player_bound_reference_at_003be0_uint32 \
-    sequence_player_bound_reference_at_00d3e8_uint32 \
-    sequence_player_call_and_return_at_011f18_uint32 \
+    sequence_player_free_heap_block_if_present \
+    sequence_player_set_message_cursor_visibility \
+    sequence_player_set_alpha_mask_texture \
+    sequence_player_end_application_bgm_if_pushed \
     sequence_player_bound_reference_at_012628_uint32))
 
 $(eval $(call register_cpp_branch,Status,status_control_flow_armcc,armcc, \
@@ -82160,7 +82160,7 @@ $(eval $(call register_cpp_branch,Status,status_control_flow_armcc,armcc, \
     status_bound_reference_at_001a54_uint32 \
     status_call_and_return_at_001dc4_uint32 \
     status_call_and_return_at_001f2c_uint32 \
-    status_call_and_return_at_004f00_uint32 \
+    status_lower_main_draw_update_active_and_passive_buttons \
     status_bound_reference_at_0064e0_uint32 \
     status_call_and_return_at_006f9c_uint32 \
     status_bound_reference_at_006fe0_uint32 \
@@ -82172,7 +82172,7 @@ $(eval $(call register_cpp_branch,Status,status_control_flow_armcc,armcc, \
     status_call_and_return_at_00b068_uint32))
 
 $(eval $(call register_cpp_branch,StatusUpper,status_upper_control_flow_armcc,armcc, \
-    status_upper_call_and_return_at_000474_uint32))
+    status_upper_update_view_and_poll_chart_load))
 
 $(eval $(call register_cpp_branch,StrInput,str_input_control_flow_armcc,armcc, \
     str_input_call_sequence_at_000958_uint32 \
@@ -82183,19 +82183,19 @@ $(eval $(call register_cpp_branch,SuperTraining,super_training_control_flow_armc
     super_training_call_sequence_at_000b1c_uint32))
 
 $(eval $(call register_cpp_branch,TeamSelect,team_select_control_flow_armcc,armcc, \
-    team_select_call_sequence_at_002634_uint32 \
-    team_select_call_sequence_at_0026bc_uint32 \
+    team_select_low_root_view_handle_selection_trigger \
+    team_select_update_pane_visibility \
     team_select_call_sequence_at_0031e8_uint32 \
     team_select_bound_reference_at_003f5c_uint32 \
-    team_select_call_and_return_at_005e7c_uint32))
+    team_select_set_button_visibility))
 
 $(eval $(call register_cpp_branch,TitleMenu,title_menu_control_flow_armcc,armcc, \
     title_menu_bound_reference_at_0006f4_uint32 \
-    title_menu_bound_reference_at_000b54_uint32 \
-    title_menu_call_and_return_at_0025b8_uint32))
+    title_menu_check_module_free \
+    title_menu_set_pane_visible))
 
 $(eval $(call register_cpp_branch,TrainerPass,trainer_pass_control_flow_armcc,armcc, \
-    trainer_pass_call_sequence_at_001864_uint32))
+    trainer_pass_start_layout_animations))
 
 $(eval $(call register_cpp_branch,TrainerPhoto,trainer_photo_control_flow_armcc,armcc, \
     trainer_photo_call_sequence_at_0016dc_uint32 \
@@ -82203,15 +82203,15 @@ $(eval $(call register_cpp_branch,TrainerPhoto,trainer_photo_control_flow_armcc,
 
 $(eval $(call register_cpp_branch,WazaOshie,waza_oshie_control_flow_armcc,armcc, \
     waza_oshie_bound_reference_at_002e44_uint32 \
-    waza_oshie_call_and_return_at_003430_uint32 \
-    waza_oshie_call_sequence_at_003818_uint32 \
+    waza_oshie_set_pane_visible \
+    waza_oshie_create_graphics_and_set_input_listener \
     waza_oshie_call_and_return_at_003ecc_uint32))
 
 $(eval $(call register_cpp_branch,Zukan,zukan_control_flow_armcc,armcc, \
     zukan_call_and_return_at_00ca5c_uint32 \
     zukan_indirect_dispatch_at_018390_uint32 \
     zukan_bound_reference_at_0189e8_uint32 \
-    zukan_indirect_dispatch_at_018f5c_uint32 \
+    zukan_release_scrollbar_and_detach_pane_list \
     zukan_bound_reference_at_01fdb8_uint32 \
     zukan_bound_reference_at_0218b8_uint32 \
     zukan_bound_reference_at_0218fc_uint32 \
@@ -82222,7 +82222,7 @@ $(eval $(call register_cpp_branch,Zukan,zukan_control_flow_armcc,armcc, \
 $(eval $(call register_cpp_branch,Zukan,zukan_control_flow_gcc,armcc, \
     zukan_call_sequence_at_021880_uint32))
 
-$(eval $(call register_cpp_branch,FieldGimmickLift,field_gimmick_lift_routines_armcc,armcc, field_gimmick_lift_advance_ready_state))
+$(eval $(call register_cpp_branch,FieldGimmickLift,field_gimmick_lift_routines_armcc,armcc, field_gimmick_lift_advance_ready_state_or_assert))
 
 # Battle compound conditions, field transfers, and conversions.
 
@@ -82233,7 +82233,7 @@ $(eval $(call register_cpp_branch,Battle,battle_compound_armcc,armcc, \
     battle_call_sequence_at_00a0a0_uint32 \
     battle_call_sequence_at_00b20c_uint32 \
     battle_call_sequence_at_00c17c_uint32 \
-    battle_indirect_dispatch_at_069674_uint32 \
+    battle_get_ball_throw_type \
     battle_bound_reference_at_08a2bc_void \
     battle_call_sequence_at_09bb20_uint32 \
     battle_call_sequence_at_0b058c_uint32 \
@@ -82394,14 +82394,14 @@ $(eval $(call register_cpp_fallthrough,Battle,battle_local_fallthrough_gcc,armcc
 # Battle calls with VFP arguments and return values.
 
 $(eval $(call register_cpp_branch,Battle,battle_vfp_calls_armcc,armcc, \
-    battle_pop_saved_bgm_at_0dba78 \
+    battle_pop_bgm_only \
     battle_start_bgm_ducking_at_0dbae4 \
     battle_start_bgm_fade_at_0dbb24 \
     battle_clear_bgm_ducking_at_0dbb58 \
     battle_clear_bgm_interruption_at_0dbb98 \
     battle_start_secondary_fade_at_0dbc0c \
     battle_reset_secondary_fade_at_0dbc40 \
-    battle_service_pending_audio_at_0dbc74 \
+    battle_start_pending_bgm_after_fade \
     battle_reset_bgm_fade_at_0dbbd8 \
     battle_vfp_call_and_return_at_03e46c_uint32 \
     battle_vfp_indirect_dispatch_at_069e18_uint32))
@@ -82411,7 +82411,7 @@ $(eval $(call register_cpp_branch,Battle,battle_vfp_calls_armcc,armcc, \
 
 $(eval $(call register_cpp_branch,Battle,battle_callbacks_armcc,armcc, \
     battle_call_sequence_at_012228_uint32 \
-    battle_call_and_return_at_03072c_uint32 \
+    battle_ui_bg_frame_set_input_enabled \
     battle_call_sequence_at_070c7c_uint32 \
     battle_call_and_return_at_07ab40_uint32 \
     battle_call_sequence_at_07ad60_uint32 \
@@ -82450,12 +82450,12 @@ $(eval $(call register_cpp_branch,Battle,battle_predicates_armcc,armcc, \
     battle_call_sequence_at_00dc30_uint32 \
     battle_call_and_return_at_00e920_uint32 \
     battle_call_and_return_at_02e438_uint32 \
-    battle_call_and_return_at_02e548_uint32 \
+    battle_random_byte_above_threshold \
     battle_call_sequence_at_02e5a8_uint32 \
     battle_call_sequence_at_02e65c_uint32 \
-    battle_call_and_return_at_02e7c4_uint32 \
-    battle_call_and_return_at_02e7ec_uint32 \
-    battle_call_and_return_at_02e8fc_uint32 \
+    battle_random_byte_equals_value \
+    battle_random_byte_below_threshold \
+    battle_random_byte_differs_from_value \
     battle_call_and_return_at_02f4a0_uint32 \
     battle_call_and_return_at_02f520_uint32 \
     battle_call_and_return_at_02f53c_uint32 \
@@ -82506,16 +82506,16 @@ $(eval $(call register_cpp_branch,Battle,battle_local_entries_armcc,armcc, \
 # Battle routines with recovered call arguments.
 
 $(eval $(call register_cpp_branch,Battle,battle_import_calls_armcc,armcc, \
-    battle_draw_view_at_030858 \
-    battle_draw_view_at_044758 \
-    battle_draw_view_at_049400 \
-    battle_draw_view_at_04b220 \
-    battle_draw_view_at_04fc7c \
-    battle_draw_view_at_051aa8 \
-    battle_draw_view_at_0527e0 \
-    battle_draw_view_at_052dd8 \
-    battle_draw_view_at_0559f8 \
-    battle_draw_view_at_05a908 \
+    battle_ui_bg_frame_draw_view_tree \
+    battle_ui_yes_no_frame_draw_view_tree \
+    battle_ui_poke_list_frame_draw_view_tree \
+    battle_ui_act_select_frame_draw_view_tree \
+    battle_ui_poke_status_frame_draw_view_tree \
+    battle_ui_item_confirm_frame_draw_view_tree \
+    battle_ui_skill_select_frame_draw_view_tree \
+    battle_ui_skill_status_frame_draw_view_tree \
+    battle_ui_target_select_frame_draw_view_tree \
+    battle_ui_poke_entry_confirm_frame_draw_view_tree \
     battle_call_sequence_at_09b284_uint32 \
     battle_call_and_return_at_09f648_uint32))
 
@@ -82549,8 +82549,8 @@ $(eval $(call register_cpp_branch,Battle,battle_interface_callbacks_armcc,armcc,
     battle_forward_object_input_at_03f8d4 \
     battle_read_and_update_view_flag_at_05b1a8 \
     battle_update_interface_mode_at_0e0bc8 \
-    battle_apply_interface_event_at_0e08b8 \
-    battle_apply_interface_event_at_0e09e0 \
+    battle_rendering_pipeline_add_edge_target_and_nodes_from_secondary_base \
+    battle_rendering_pipeline_remove_edge_target_and_nodes_from_secondary_base \
     battle_change_slot_display_at_074668))
 
 $(eval $(call register_cpp_branch,Battle,battle_slot_history_armcc,armcc, \
@@ -82747,7 +82747,7 @@ $(eval $(call register_cpp_branch,Battle,battle_event_state_machines_armcc,armcc
     battle_poll_scene_event_at_0052b0))
 
 $(eval $(call register_cpp_branch,Battle,battle_packet_lifecycle_armcc,armcc, \
-    battle_initialize_packet_at_0ab65c))
+    battle_initialize_packet_with_payload))
 
 $(eval $(call register_cpp_branch,Battle,battle_local_callbacks_armcc,armcc, \
     battle_report_invalid_command_at_002d34 \
@@ -82762,18 +82762,18 @@ $(eval $(call register_cpp_fallthrough,Battle,battle_local_callbacks_armcc,armcc
 $(eval $(call register_cpp_branch,Battle,battle_checked_state_armcc,armcc, \
     battle_select_previous_state_at_0a3df8 \
     battle_clear_slot_code_at_0b3fb8 \
-    battle_can_intrude_at_0dd4fc \
-    battle_can_reinforce_at_0dd59c))
+    battle_check_intrusion_enabled \
+    battle_check_reinforcement_enabled))
 
 $(eval $(call register_cpp_branch,Battle,battle_resource_tables_armcc,armcc, \
     battle_check_evolution_level_at_0acacc))
 
 $(eval $(call register_cpp_branch,Battle,battle_event_families_armcc,armcc, \
     battle_schedule_view_at_098d80 \
-    battle_schedule_view_at_09d6d0 \
-    battle_schedule_view_at_0a187c \
+    battle_ui_poke_list_lower_draw_queue_layout_for_one_frame \
+    battle_ui_skill_status_lower_draw_queue_layout_for_one_frame \
     battle_schedule_view_at_0a4c60 \
-    battle_schedule_view_at_0a5d10 \
+    battle_ui_poke_entry_confirm_lower_draw_queue_layout_for_one_frame \
     battle_submit_flagged_action_at_0bb070 \
     battle_submit_flagged_action_at_0bb190 \
     battle_submit_flagged_action_at_0bb364 \
@@ -83407,10 +83407,10 @@ $(eval $(call register_cpp_branch,Battle,battle_guarded_queries_armcc,armcc, \
     battle_forward_interest_position_at_0704ec))
 
 $(eval $(call register_cpp_branch,Battle,battle_scene_checks_armcc,armcc, \
-    battle_check_scene_button_input_at_0a1778 \
-    battle_check_scene_button_input_at_0e0eec \
+    battle_ui_skill_status_lower_draw_check_trigger_and_play_sound \
+    battle_ui_skill_status_lower_draw_check_trigger_and_play_sound_from_secondary_base \
     battle_check_scene_touch_input_at_0e0f88 \
-    battle_enqueue_layout_draw_at_0982cc \
+    battle_btlv_ui_msg_win_queue_layout_for_one_frame \
     battle_create_item_manager_at_09a39c \
     battle_release_cursor_when_idle_at_09f91c \
     battle_release_cursor_when_idle_at_0a1418 \
@@ -83433,10 +83433,10 @@ $(eval $(call register_cpp_branch,Battle,battle_request_checks_armcc,armcc, \
     battle_process_found_items_at_050f64 \
     battle_choose_alternate_slot_at_05d548 \
     battle_get_output_pair_at_0627b4 \
-    battle_append_record_pointer_at_0627f0))
+    battle_append_record_to_six_slot_list))
 
 $(eval $(call register_cpp_branch,Battle,battle_event_filters_armcc,armcc, \
-    battle_finish_scene_update_at_0af910 \
+    battle_delete_battle_data_pair \
     battle_refresh_scene_icon_at_0af944 \
     battle_dispatch_scene_event_at_0b8cfc \
     battle_filter_scene_event_at_0baf34 \
@@ -83483,8 +83483,8 @@ $(eval $(call register_cpp_branch,Battle,battle_widget_callbacks_armcc,armcc, \
     battle_update_widget_scalar_at_097844 \
     battle_start_widget_animation_at_098df8 \
     battle_start_first_child_at_0613d8 \
-    battle_is_animation_idle_at_09d094 \
-    battle_enable_animated_panel_at_098c08))
+    battle_check_button_animation \
+    battle_set_input_and_start_animation))
 
 $(eval $(call register_cpp_branch,Battle,battle_child_queries_armcc,armcc, \
     battle_read_record_fields_at_0de1dc \
@@ -184776,7 +184776,7 @@ $(eval $(call register_cpp_branch,Battle,battle_controller_slot_finalize_armcc,a
 $(eval $(call register_cpp_branch,Battle,battle_action_effect_commands_qualified_armcc,armcc, \
     battle_volatile_fields_background_plane_animate_at_0c9f5c))
 
-$(BUILD_DIR)/cpp/battle_damage_result_homes_armcc.o: src/Battle/damage/damage_resolution_armcc.cpp
+$(BUILD_DIR)/cpp/battle_damage_result_homes_armcc.o: src/battle_and_model_sequences/Battle/damage/damage_resolution_armcc.cpp
 
 $(eval $(call register_cpp_branch,Battle,battle_vfp_live_call_windows_armcc,armcc, \
     battle_vfp_call_window_at_04b72c_0_fields_at_002250 \
@@ -185222,7 +185222,7 @@ $(eval $(call register_cpp_branch,Battle,battle_move_queries_armcc,armcc, \
     battle_dispatch_registered_event_at_0dbf5c \
     battle_dispatch_registered_event_at_0dbf68))
 
-$(BUILD_DIR)/cpp/battle_camera_rotation_live_armcc.o: src/Battle/camera/camera_update_armcc.cpp
+$(BUILD_DIR)/cpp/battle_camera_rotation_live_armcc.o: src/battle_and_model_sequences/Battle/camera/camera_update_armcc.cpp
 
 $(eval $(call register_cpp_branch,Battle,battle_record_initialization_windows_armcc,armcc, \
     battle_record_fields_at_00419c_0_fields_staged_at_0041a4 \
@@ -185587,7 +185587,7 @@ $(eval $(call register_cpp_branch,Battle,battle_camera_placement_table_armcc,arm
     battle_lookup_camera_placement_vector_assignment_at_09fe6c \
     battle_lookup_camera_placement_vector_assignment_at_0b260c))
 
-$(BUILD_DIR)/cpp/battle_camera_placement_table_armcc.o: src/Battle/presentation/scene_geometry_armcc.cpp
+$(BUILD_DIR)/cpp/battle_camera_placement_table_armcc.o: src/battle_and_model_sequences/Battle/presentation/scene_geometry_armcc.cpp
 
 $(eval $(call register_cpp_branch,Battle,battle_generalized_check_continuations_armcc,armcc, \
     battle_resume_general_condition_at_00215c_fall_first_at_00215c \
@@ -188190,43 +188190,43 @@ $(eval $(call register_cpp_branch,Battle,battle_switch_tables_armcc,armcc, \
     battle_switch_table_word_at_083ae0 \
     battle_switch_table_word_at_083ae4))
 
-$(BUILD_DIR)/cpp/battle_camera_quaternion_helpers_armcc.o: src/Battle/camera/camera_rotation_live_armcc.cpp src/Battle/camera/camera_update_armcc.cpp
-$(BUILD_DIR)/cpp/battle_move_choice_animation_ids_armcc.o: src/Battle/moves/move_choice_layout_requests_armcc.cpp
-$(BUILD_DIR)/cpp/battle_skill_view_draw_frame_armcc.o: src/Battle/interface/skill_view_draw_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_action_camera_notices_armcc.o: src/Battle/camera/action_camera_notices_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_action_effect_commands_armcc.o: src/Battle/commands/action_effect_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_actor_model_commands_armcc.o: src/Battle/participants/actor_model_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_actor_script_commands_armcc.o: src/Battle/participants/actor_script_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_controller_phases_armcc.o: src/Battle/commands/controller_phases_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_controller_teardown_armcc.o: src/Battle/commands/controller_teardown_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_controller_updates_armcc.o: src/Battle/commands/controller_updates_armcc.cpp
+$(BUILD_DIR)/cpp/battle_camera_quaternion_helpers_armcc.o: src/battle_and_model_sequences/Battle/camera/camera_rotation_live_armcc.cpp src/battle_and_model_sequences/Battle/camera/camera_update_armcc.cpp
+$(BUILD_DIR)/cpp/battle_move_choice_animation_ids_armcc.o: src/battle_and_model_sequences/Battle/moves/move_choice_layout_requests_armcc.cpp
+$(BUILD_DIR)/cpp/battle_skill_view_draw_frame_armcc.o: src/battle_and_model_sequences/Battle/interface/skill_view_draw_records_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_action_camera_notices_armcc.o: src/battle_and_model_sequences/Battle/camera/action_camera_notices_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_action_effect_commands_armcc.o: src/battle_and_model_sequences/Battle/commands/action_effect_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_actor_model_commands_armcc.o: src/battle_and_model_sequences/Battle/participants/actor_model_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_actor_script_commands_armcc.o: src/battle_and_model_sequences/Battle/participants/actor_script_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_controller_phases_armcc.o: src/battle_and_model_sequences/Battle/commands/controller_phases_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_controller_teardown_armcc.o: src/battle_and_model_sequences/Battle/commands/controller_teardown_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_controller_updates_armcc.o: src/battle_and_model_sequences/Battle/commands/controller_updates_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_damage_dispatch_armcc.o: src/Battle/damage/damage_dispatch_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_damage_resolution_armcc.o: src/Battle/damage/damage_resolution_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_geometry_bounds_armcc.o: src/Battle/math/geometry_bounds_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_damage_resolution_armcc.o: src/battle_and_model_sequences/Battle/damage/damage_resolution_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_geometry_bounds_armcc.o: src/battle_and_model_sequences/Battle/math/geometry_bounds_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_guarded_queries_armcc.o: src/Battle/core/guarded_queries_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_item_effects_armcc.o: src/Battle/effects/item_effects_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_item_effects_armcc.o: src/battle_and_model_sequences/Battle/effects/item_effects_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_local_records_armcc.o: src/Battle/records/local_records_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_message_widget_armcc.o: src/Battle/interface/message_widget_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_move_effect_resolution_armcc.o: src/Battle/moves/move_effect_resolution_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_move_effect_resolution_armcc.o: src/battle_and_model_sequences/Battle/moves/move_effect_resolution_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_move_queries_armcc.o: src/Battle/moves/move_queries_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_notification_presentation_armcc.o: src/Battle/notifications/notification_presentation_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_participant_effects_armcc.o: src/Battle/participants/participant_effects_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_participant_views_armcc.o: src/Battle/participants/participant_views_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_notification_presentation_armcc.o: src/battle_and_model_sequences/Battle/notifications/notification_presentation_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_participant_effects_armcc.o: src/battle_and_model_sequences/Battle/participants/participant_effects_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_participant_views_armcc.o: src/battle_and_model_sequences/Battle/participants/participant_views_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_queued_events_armcc.o: src/Battle/moves/queued_events_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_resource_pair_armcc.o: src/Battle/presentation/resource_pair_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_resource_pair_armcc.o: src/battle_and_model_sequences/Battle/presentation/resource_pair_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_responder_view_armcc.o: src/Battle/notifications/responder_view_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_scene_actions_armcc.o: src/Battle/presentation/scene_actions_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_scene_actor_callbacks_armcc.o: src/Battle/presentation/scene_actor_callbacks_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_scene_camera_workers_armcc.o: src/Battle/camera/scene_camera_workers_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_scene_actor_callbacks_armcc.o: src/battle_and_model_sequences/Battle/presentation/scene_actor_callbacks_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_scene_camera_workers_armcc.o: src/battle_and_model_sequences/Battle/camera/scene_camera_workers_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_scene_handoffs_armcc.o: src/Battle/presentation/scene_handoffs_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_scene_intro_phases_armcc.o: src/Battle/presentation/scene_intro_phases_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_scene_intro_phases_armcc.o: src/battle_and_model_sequences/Battle/presentation/scene_intro_phases_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_scene_panel_armcc.o: src/Battle/presentation/scene_panel_armcc.cpp
 $(BUILD_DIR)/cpp/battle_small_refine_scene_records_armcc.o: src/Battle/presentation/scene_records_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_skill_selection_frames_armcc.o: src/Battle/interface/skill_selection_frames_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_status_frame_commands_armcc.o: src/Battle/damage/status_frame_commands_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_target_message_resources_armcc.o: src/Battle/moves/target_message_resources_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_timed_scene_armcc.o: src/Battle/presentation/timed_scene_armcc.cpp
-$(BUILD_DIR)/cpp/battle_small_refine_turn_checks_armcc.o: src/Battle/moves/turn_checks_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_skill_selection_frames_armcc.o: src/battle_and_model_sequences/Battle/interface/skill_selection_frames_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_status_frame_commands_armcc.o: src/battle_and_model_sequences/Battle/damage/status_frame_commands_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_target_message_resources_armcc.o: src/battle_and_model_sequences/Battle/moves/target_message_resources_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_timed_scene_armcc.o: src/battle_and_model_sequences/Battle/presentation/timed_scene_armcc.cpp
+$(BUILD_DIR)/cpp/battle_small_refine_turn_checks_armcc.o: src/battle_and_model_sequences/Battle/moves/turn_checks_armcc.cpp
 
 $(eval $(call register_cpp_branch,Battle,battle_executable_data_armcc,armcc, \
     battle_executable_data_at_0093ec \

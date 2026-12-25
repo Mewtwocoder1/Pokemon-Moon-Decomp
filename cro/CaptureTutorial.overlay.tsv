@@ -2259,7 +2259,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x003c5c	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_0128f0	0x0	-	-	-
 0x003c60	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x2e5c	-	-
 0x003c64	0x3c	synthetic-pool	capturetutorial_records	.rodata.capturetutorial_records_synthetic_pool	0x90	-	-	-
-0x003ca0	0x8	provider	capture_tutorial_forward_loaded_at_003ca0		0x0	-	-	-
+0x003ca0	0x8	provider	capture_tutorial_register_pokemon_name_number		0x0	-	-	-
 0x003ca8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
 0x003cac	0x8	code	field_ro_animation_loading_windows	i.field_ro_initialize_animation_resources	0x30	0x530	-	-
 0x003cb4	0xc	code	field_ro_scalar_predicates_002f10_windows	i.field_ro_scalar_predicate_at_02172c	0x0	-	-	-

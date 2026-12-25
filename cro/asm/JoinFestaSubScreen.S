@@ -2403,7 +2403,7 @@ sub_001444:
 .type sub_00147c, %function
 sub_00147c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_forward_at_00147c, 0x4
+    cpp_body join_festa_sub_screen_bg_lower_view_update, 0x4
 #else
     b import_veneer_000238
 #endif
@@ -3193,7 +3193,7 @@ sub_001d2c:
 .type sub_001d64, %function
 sub_001d64:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_call_sequence_at_001d64_uint32, 0x50
+    cpp_body join_festa_sub_screen_set_pane_visibility_and_input, 0x50
     .set .Lloc_001db0, sub_001d64 + 0x4c
 #else
     push {r4, lr}
@@ -4425,7 +4425,7 @@ sub_002b7c:
 .type sub_002bd4, %function
 sub_002bd4:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_indirect_dispatch_at_002bd4_uint32, 0x34
+    cpp_body join_festa_sub_screen_select_lower_view_update_window, 0x34
     .set .Lloc_002c04, sub_002bd4 + 0x30
 #else
     push {r4, lr}
@@ -6163,7 +6163,7 @@ sub_003fd4:
 .type sub_003fe8, %function
 sub_003fe8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_call_sequence_void_at_003fe8, 0x40
+    cpp_body join_festa_sub_screen_main_frame_set_view_and_button_input, 0x40
 #else
     push {r4, lr}
     mov r4, r0
@@ -6259,7 +6259,7 @@ sub_00403c:
 .type sub_0040c8, %function
 sub_0040c8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_indirect_dispatch_at_0040c8_uint32, 0x54
+    cpp_body join_festa_sub_screen_main_frame_check_wlan_switch, 0x54
     .set .Lloc_0040f4, sub_0040c8 + 0x2c
 #else
     push {r4, lr}
@@ -6469,7 +6469,7 @@ sub_0042c8:
 .type sub_0042dc, %function
 sub_0042dc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_call_sequence_void_at_0042dc, 0x40
+    cpp_body join_festa_sub_screen_alert_frame_set_view_and_button_input, 0x40
 #else
     push {r4, lr}
     mov r4, r0
@@ -6493,7 +6493,7 @@ sub_0042dc:
 .type sub_00431c, %function
 sub_00431c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_indirect_dispatch_at_00431c_uint32, 0x40
+    cpp_body join_festa_sub_screen_alert_frame_check_wlan_switch, 0x40
     .set .Lloc_004358, sub_00431c + 0x3c
 #else
     push {r4, lr}
@@ -6750,7 +6750,7 @@ sub_0044a4:
 .type sub_0045b0, %function
 sub_0045b0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_call_sequence_void_at_0045b0, 0x40
+    cpp_body join_festa_sub_screen_trade_frame_set_view_and_button_input, 0x40
 #else
     push {r4, lr}
     mov r4, r0
@@ -6889,7 +6889,7 @@ sub_0046c4:
 .type sub_0046dc, %function
 sub_0046dc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_call_sequence_void_at_0046dc, 0x40
+    cpp_body join_festa_sub_screen_ask_end_frame_set_view_and_button_input, 0x40
 #else
     push {r4, lr}
     mov r4, r0
@@ -7054,7 +7054,7 @@ sub_0047f4:
 .type sub_004838, %function
 sub_004838:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_call_sequence_void_at_004838, 0x40
+    cpp_body join_festa_sub_screen_battle_frame_set_view_and_button_input, 0x40
 #else
     push {r4, lr}
     mov r4, r0
@@ -7504,7 +7504,7 @@ sub_004bd8:
 .type sub_004bf0, %function
 sub_004bf0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_call_sequence_at_004bf0_uint32, 0x70
+    cpp_body join_festa_sub_screen_attraction_frame_set_view_and_button_input, 0x70
 #else
     push {r4, lr}
     mov r4, r0
@@ -7845,7 +7845,7 @@ sub_004f10:
 .type sub_004fb8, %function
 sub_004fb8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_call_sequence_void_at_004fb8, 0x40
+    cpp_body join_festa_sub_screen_battle_rule_frame_set_view_and_button_input, 0x40
 #else
     push {r4, lr}
     mov r4, r0
@@ -8047,7 +8047,7 @@ sub_0050e0:
 .type sub_0051c0, %function
 sub_0051c0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_sub_screen_call_sequence_at_0051c0_uint32, 0x70
+    cpp_body join_festa_sub_screen_invitation_frame_set_view_and_button_input, 0x70
 #else
     push {r4, lr}
     mov r4, r0

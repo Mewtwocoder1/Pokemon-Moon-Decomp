@@ -1581,7 +1581,7 @@ sub_000b04:
 .type sub_000fb8, %function
 sub_000fb8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_multi_forward_loaded_at_000fb8, 0x10
+    cpp_body join_festa_player_list_select_multi_hide_player_list_update_button, 0x10
 #else
     ldr r0, [r0, #44]
     mov r1, #0
@@ -1886,7 +1886,7 @@ sub_0012a0:
 .type sub_001318, %function
 sub_001318:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_multi_call_and_return_at_001318_uint32, 0x34
+    cpp_body join_festa_player_list_select_multi_initialize_network_frame_from_work, 0x34
     .set .Lloc_001348, sub_001318 + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -2363,7 +2363,7 @@ sub_001734:
 .type sub_001738, %function
 sub_001738:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_multi_call_sequence_value_at_001738, 0x24
+    cpp_body join_festa_player_list_select_multi_reset_both_subview_roots, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -2907,7 +2907,7 @@ sub_001c54:
 .type sub_001cd8, %function
 sub_001cd8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_multi_call_sequence_at_001cd8_uint32, 0x34
+    cpp_body join_festa_player_list_select_multi_detach_five_views, 0x34
 #else
     push {r4, lr}
     mov r4, r0
@@ -2937,7 +2937,7 @@ sub_001d0c:
 .type sub_001d10, %function
 sub_001d10:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_multi_call_and_return_value_at_001d10, 0x1c
+    cpp_body join_festa_player_list_select_multi_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -2952,7 +2952,7 @@ sub_001d10:
 .type sub_001d2c, %function
 sub_001d2c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_multi_call_and_return_value_at_001d2c, 0x1c
+    cpp_body join_festa_player_list_select_multi_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -2977,7 +2977,7 @@ sub_001d48:
 .type sub_001d60, %function
 sub_001d60:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_multi_call_sequence_at_001d60_uint32, 0x48
+    cpp_body join_festa_player_list_select_multi_disable_input_for_five_views, 0x48
 #else
     push {r4, lr}
     mov r4, r0
@@ -3003,7 +3003,7 @@ sub_001d60:
 .type sub_001da8, %function
 sub_001da8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_multi_call_sequence_at_001da8_uint32, 0x28
+    cpp_body join_festa_player_list_select_multi_pop_second_subview_if_parent_present, 0x28
     .set .Lloc_001dcc, sub_001da8 + 0x24
 #else
     push {r4, r5, r6, lr}
@@ -3361,7 +3361,7 @@ sub_002068:
 .type sub_002194, %function
 sub_002194:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_multi_call_and_return_at_002194_uint32, 0x28
+    cpp_body join_festa_player_list_select_multi_push_and_enable_second_subview, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3418,7 +3418,7 @@ sub_0021bc:
 .type sub_00223c, %function
 sub_00223c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_multi_write_fields_return_at_00223c, 0x2c
+    cpp_body join_festa_player_list_select_multi_initialize_network_application_system, 0x2c
     .set .Lloc_002264, sub_00223c + 0x28
 #else
     push {r4, lr}

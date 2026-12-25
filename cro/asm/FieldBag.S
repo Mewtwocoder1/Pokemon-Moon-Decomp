@@ -981,7 +981,7 @@ sub_0006dc:
 .type sub_0008d4, %function
 sub_0008d4:
 #ifdef CRO_USE_CPP
-    cpp_body field_bag_forward_at_0008d4, 0x4
+    cpp_body field_bag_bag_info_field_update, 0x4
 #else
     b import_veneer_000220
 #endif
@@ -2929,7 +2929,7 @@ sub_002028:
 .type sub_00202c, %function
 sub_00202c:
 #ifdef CRO_USE_CPP
-    cpp_body field_bag_call_sequence_value_at_00202c, 0x2c
+    cpp_body field_bag_run_frame_and_update_renderer, 0x2c
     .set .Lloc_002054, sub_00202c + 0x28
 #else
     push {r4, lr}
@@ -2952,7 +2952,7 @@ sub_00202c:
 .type sub_002058, %function
 sub_002058:
 #ifdef CRO_USE_CPP
-    cpp_body field_bag_forward_loaded_at_002058, 0x8
+    cpp_body field_bag_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #76]
     b import_veneer_0003f0
@@ -3105,7 +3105,7 @@ sub_00215c:
 .type sub_002208, %function
 sub_002208:
 #ifdef CRO_USE_CPP
-    cpp_body field_bag_call_and_return_at_002208_uint32, 0x28
+    cpp_body field_bag_draw_frame_then_renderer, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

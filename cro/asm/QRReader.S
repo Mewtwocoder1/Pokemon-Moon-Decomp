@@ -3536,7 +3536,7 @@ sub_001fbc:
 .type sub_002118, %function
 sub_002118:
 #ifdef CRO_USE_CPP
-    cpp_body qr_reader_write_fields_return_at_002118, 0x2c
+    cpp_body qr_reader_initialize_game_process, 0x2c
     .set .Lloc_002140, sub_002118 + 0x28
 #else
     push {r4, lr}
@@ -4337,7 +4337,7 @@ sub_0028b4:
 .type sub_0028d0, %function
 sub_0028d0:
 #ifdef CRO_USE_CPP
-    cpp_body qr_reader_forward_loaded_at_0028d0, 0x8
+    cpp_body qr_reader_lower_view_main_set_input_enabled, 0x8
 #else
     ldr r0, [r0, #196]
     b import_veneer_000338
@@ -9201,7 +9201,7 @@ sub_005e88:
 .type sub_005f28, %function
 sub_005f28:
 #ifdef CRO_USE_CPP
-    cpp_body qr_reader_call_sequence_value_at_005f28, 0x24
+    cpp_body qr_reader_start_layout_animation, 0x24
 #else
     push {r3, lr}
     bl import_veneer_000308
@@ -13557,7 +13557,7 @@ sub_008f64:
 .type sub_008f6c, %function
 sub_008f6c:
 #ifdef CRO_USE_CPP
-    cpp_body qr_reader_forward_adjusted_at_008f6c, 0x8
+    cpp_body qr_reader_get_current_date_into_member, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000498
@@ -13892,7 +13892,7 @@ sub_0090e0:
 .type sub_0090e8, %function
 sub_0090e8:
 #ifdef CRO_USE_CPP
-    cpp_body qr_reader_forward_adjusted_at_0090e8, 0x8
+    cpp_body qr_reader_get_date_millisecond, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000828
@@ -13902,7 +13902,7 @@ sub_0090e8:
 .type sub_0090f0, %function
 sub_0090f0:
 #ifdef CRO_USE_CPP
-    cpp_body qr_reader_forward_adjusted_at_0090f0, 0x8
+    cpp_body qr_reader_get_date_hour, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000830
@@ -13912,7 +13912,7 @@ sub_0090f0:
 .type sub_0090f8, %function
 sub_0090f8:
 #ifdef CRO_USE_CPP
-    cpp_body qr_reader_forward_adjusted_at_0090f8, 0x8
+    cpp_body qr_reader_get_date_minute, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000838
@@ -13922,7 +13922,7 @@ sub_0090f8:
 .type sub_009100, %function
 sub_009100:
 #ifdef CRO_USE_CPP
-    cpp_body qr_reader_forward_adjusted_at_009100, 0x8
+    cpp_body qr_reader_get_date_second, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000840

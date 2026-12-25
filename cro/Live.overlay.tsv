@@ -1197,7 +1197,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001dd0	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_007868	0x0	-	-	-
 0x001dd4	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_007640	0xc	0x3b0	-	-
 0x001ddc	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x001de4	0x18	provider	live_call_and_return_at_001de4_uint32		0x0	-	-	-
+0x001de4	0x18	provider	live_upper_view_main_update_and_invoke_on_update		0x0	-	-	-
 0x001dfc	0x4	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_00388c	0x0	-	-	-
 0x001e00	0x4	code	field_ro_argument_frames_windows	i.field_ro_argument_frame_at_072290	0x8	-	-	-
 0x001e04	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_000fd8	0x0	-	-	-
@@ -1871,7 +1871,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002c38	0x4	provider	live_empty_callback_at_0007c8		0x0	-	-	-
 0x002c3c	0x4	provider	live_empty_callback_at_0007c8		0x0	-	-	-
 0x002c40	0x4	provider	live_empty_callback_at_0007c8		0x0	-	-	-
-0x002c44	0x30	provider	live_call_and_return_at_002c44_uint32		0x0	-	-	-
+0x002c44	0x30	provider	live_application_system_load_from_resource_buffer		0x0	-	-	-
 0x002c74	0x8	code	field_ro_dispatch_requests_windows	i.field_ro_dispatch_requests_create_053534	0x0	-	-	-
 0x002c7c	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_022110	0x0	-	-	-
 0x002c80	0x4	code	field_ro_scalar_stack_records_4_5_windows	i.field_ro_prepare_stack_record_at_05a878	0x0	-	-	-
@@ -2845,7 +2845,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0043a8	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00ca34	0x0	-	-	-
 0x0043ac	0x8	code	field_ro_model_commands_windows	i.field_ro_model_mask_64	0x70	-	-	-
 0x0043b4	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
-0x0043b8	0x8	provider	live_forward_loaded_at_0043b8		0x0	-	-	-
+0x0043b8	0x8	provider	live_lower_view_selection_set_input_enabled		0x0	-	-	-
 0x0043c0	0x4	code	live_scalar	i.gts_sub_0151f0	0x0	-	-	-
 0x0043c4	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
 0x0043c8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
@@ -2954,7 +2954,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0045f0	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x18	-	-	-
 0x0045f4	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0207b0	0xc	-	-	-
 0x0045fc	0x8	code	field_ro_direct_exit_frames_windows	i.field_ro_pass_state_at_0312b0	0x24	0x550	-	-
-0x004604	0x18	provider	live_call_and_return_at_004604_uint32		0x0	-	-	-
+0x004604	0x18	provider	live_lower_view_selection_update_and_invoke_on_update		0x0	-	-	-
 0x00461c	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_003154	0x0	-	-	-
 0x004620	0x4	code	field_ro_call_frames_2_windows	i.field_ro_preserve_return_at_019ba8	0x10	-	-	-
 0x004624	0x8	code	field_ro_field_operations_windows	i.field_ro_detach_edge_target	0xc	0x560	-	-
@@ -4822,7 +4822,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00714c	0x8	code	field_ro_object_transitions_windows	i.field_ro_disable_model_edges	0x50	-	-	-
 0x007154	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
 0x007158	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
-0x00715c	0x30	provider	live_call_sequence_at_00715c_uint32		0x0	-	-	-
+0x00715c	0x30	provider	live_set_view_inputs_enabled		0x0	-	-	-
 0x00718c	0x10	provider	live_release_result_at_00718c		0x0	-	-	-
 0x00719c	0xc	provider	live_forward_loaded_at_00719c		0x0	-	-	-
 0x0071a8	0x4	provider	live_empty_callback_at_0007c8		0x0	-	-	-
@@ -5062,7 +5062,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0076e8	0x4	code	live_scalar	i.battlespot_ldrsb_00f2f8	0x0	-	-	-
 0x0076ec	0x4	code	zukan_frame_exits_windows	i.zukan_snapshot_9_words_0_components	0x14	-	-	-
 0x0076f0	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
-0x0076f4	0x40	provider	live_call_and_return_value_at_0076f4		0x0	-	-	-
+0x0076f4	0x40	provider	live_deserialize_regulation_in_state_three		0x0	-	-	-
 0x007734	0x4	provider	live_empty_callback_at_0007c8		0x0	-	-	-
 0x007738	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x007740	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x0	-	-	-

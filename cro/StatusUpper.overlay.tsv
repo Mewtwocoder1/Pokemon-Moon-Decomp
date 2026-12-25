@@ -96,7 +96,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000460	0x4	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_0078d0	0x4	-	-	-
 0x000464	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_007640	0xc	0x188	-	-
 0x00046c	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x000474	0x24	provider	status_upper_call_and_return_at_000474_uint32		0x0	-	-	-
+0x000474	0x24	provider	status_upper_update_view_and_poll_chart_load		0x0	-	-	-
 0x000498	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x0004a0	0x4	code	field_ro_live_member_queries_arguments_windows	i.field_ro_read_members_at_01e3f8	0x0	-	-	-
 0x0004a4	0xc	code	field_ro_child_links_windows	i.field_ro_release_pair_025f24	0x2c	0x4dc	-	-

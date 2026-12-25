@@ -1657,7 +1657,7 @@ sub_000e64:
 .type sub_000ea8, %function
 sub_000ea8:
 #ifdef CRO_USE_CPP
-    cpp_body connection_call_and_return_at_000ea8_uint32, 0x18
+    cpp_body connection_update_network_cursor_and_message_window, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -4481,7 +4481,7 @@ sub_0029fc:
 .type sub_002a7c, %function
 sub_002a7c:
 #ifdef CRO_USE_CPP
-    cpp_body connection_write_fields_return_at_002a7c, 0x2c
+    cpp_body connection_initialize_network_application_system, 0x2c
     .set .Lloc_002aa4, sub_002a7c + 0x28
 #else
     push {r4, lr}
@@ -5347,7 +5347,7 @@ sub_00302c:
 .type sub_00318c, %function
 sub_00318c:
 #ifdef CRO_USE_CPP
-    cpp_body connection_call_sequence_at_00318c_uint32, 0x1c
+    cpp_body connection_get_picture_pane, 0x1c
 #else
     push {r4, lr}
     bl import_veneer_000238
@@ -5525,7 +5525,7 @@ sub_003368:
 .type sub_00336c, %function
 sub_00336c:
 #ifdef CRO_USE_CPP
-    cpp_body connection_call_and_return_at_00336c_uint32, 0x34
+    cpp_body connection_initialize_network_frame_from_work, 0x34
     .set .Lloc_00339c, sub_00336c + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -5550,7 +5550,7 @@ sub_00336c:
 .type sub_0033a0, %function
 sub_0033a0:
 #ifdef CRO_USE_CPP
-    cpp_body connection_call_and_return_value_at_0033a0, 0x1c
+    cpp_body connection_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -5565,7 +5565,7 @@ sub_0033a0:
 .type sub_0033bc, %function
 sub_0033bc:
 #ifdef CRO_USE_CPP
-    cpp_body connection_call_and_return_value_at_0033bc, 0x1c
+    cpp_body connection_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -5580,7 +5580,7 @@ sub_0033bc:
 .type sub_0033d8, %function
 sub_0033d8:
 #ifdef CRO_USE_CPP
-    cpp_body connection_call_sequence_value_at_0033d8, 0x24
+    cpp_body connection_reset_both_subview_roots, 0x24
 #else
     push {r4, lr}
     mov r4, r0

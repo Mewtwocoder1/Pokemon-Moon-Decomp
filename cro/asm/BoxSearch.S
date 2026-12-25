@@ -4291,7 +4291,7 @@ sub_002850:
 .type sub_002a30, %function
 sub_002a30:
 #ifdef CRO_USE_CPP
-    cpp_body box_search_forward_present_member_at_002a30, 0x14
+    cpp_body box_search_frame_draw_view_tree, 0x14
     .set .Lloc_002a40, sub_002a30 + 0x10
 #else
     ldr r0, [r0, #132]
@@ -4706,7 +4706,7 @@ sub_002eb4:
 .type sub_002eec, %function
 sub_002eec:
 #ifdef CRO_USE_CPP
-    cpp_body box_search_forward_at_002eec, 0x4
+    cpp_body box_search_bg_draw_update, 0x4
 #else
     b import_veneer_000390
 #endif
@@ -5256,7 +5256,7 @@ sub_0033dc:
 .type sub_003510, %function
 sub_003510:
 #ifdef CRO_USE_CPP
-    cpp_body box_search_call_and_return_at_003510_uint32, 0x1c
+    cpp_body box_search_lower_draw_setup_numeric_layout_font, 0x1c
 #else
     push {r4, lr}
     ldr r0, [r0, #136]
@@ -5966,7 +5966,7 @@ sub_003c10:
 .type sub_003d84, %function
 sub_003d84:
 #ifdef CRO_USE_CPP
-    cpp_body box_search_forward_at_003d84, 0x4
+    cpp_body box_search_upper_draw_update, 0x4
 #else
     b import_veneer_000390
 #endif
@@ -6172,7 +6172,7 @@ sub_003e1c:
 .type sub_003f58, %function
 sub_003f58:
 #ifdef CRO_USE_CPP
-    cpp_body box_search_forward_present_member_at_003f58, 0x14
+    cpp_body box_search_update_menu_cursor_if_present, 0x14
     .set .Lloc_003f68, sub_003f58 + 0x10
 #else
     ldr r0, [r0, #8]
@@ -6418,7 +6418,7 @@ sub_0041ac:
 .type sub_004210, %function
 sub_004210:
 #ifdef CRO_USE_CPP
-    cpp_body box_search_forward_loaded_at_004210, 0x8
+    cpp_body box_search_get_view_button_manager, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_0003e0
@@ -6785,7 +6785,7 @@ sub_0044e8:
 .type sub_00451c, %function
 sub_00451c:
 #ifdef CRO_USE_CPP
-    cpp_body box_search_forward_loaded_at_00451c, 0x8
+    cpp_body box_search_get_view_g2d_util, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_000380
@@ -7359,7 +7359,7 @@ sub_004aa8:
 .type sub_004b4c, %function
 sub_004b4c:
 #ifdef CRO_USE_CPP
-    cpp_body box_search_call_and_return_at_004b4c_uint32, 0x40
+    cpp_body box_search_set_pane_visible, 0x40
     .set .Lloc_004b74, sub_004b4c + 0x28
 #else
     push {r4, r5, r6, lr}
@@ -7473,7 +7473,7 @@ sub_004c68:
 .type sub_004c74, %function
 sub_004c74:
 #ifdef CRO_USE_CPP
-    cpp_body box_search_call_sequence_at_004c74_uint32, 0x30
+    cpp_body box_search_update_renderer_and_draw_frame, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

@@ -433,7 +433,8 @@ def main() -> int:
         action="append",
         type=Path,
         default=[REPO_ROOT / "cro/include", REPO_ROOT / "cro/src",
-                 *sorted(path for path in (REPO_ROOT / "cro/src/Battle").glob("*") if path.is_dir())],
+                 *sorted(path for root in ("cro/src/battle_and_model_sequences/Battle", "cro/src/Battle")
+                         for path in (REPO_ROOT / root).glob("*") if path.is_dir())],
     )
     args = parser.parse_args()
 

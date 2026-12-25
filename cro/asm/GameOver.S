@@ -1204,7 +1204,7 @@ sub_000b28:
 .type sub_000b60, %function
 sub_000b60:
 #ifdef CRO_USE_CPP
-    cpp_body game_over_forward_at_000b60, 0x4
+    cpp_body game_over_update_view, 0x4
 #else
     b import_veneer_000258
 #endif
@@ -1511,7 +1511,7 @@ sub_000e8c:
 .type sub_000e9c, %function
 sub_000e9c:
 #ifdef CRO_USE_CPP
-    cpp_body game_over_call_and_return_value_at_000e9c, 0x20
+    cpp_body game_over_disable_frame_view_input, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -1557,7 +1557,7 @@ sub_000ed8:
 .type sub_000f08, %function
 sub_000f08:
 #ifdef CRO_USE_CPP
-    cpp_body game_over_forward_loaded_at_000f08, 0x8
+    cpp_body game_over_draw_frame_cell_view_tree, 0x8
 #else
     ldr r0, [r0, #68]
     b import_veneer_0002e0
@@ -1677,7 +1677,7 @@ sub_001034:
 .type sub_001038, %function
 sub_001038:
 #ifdef CRO_USE_CPP
-    cpp_body game_over_conditionally_set_byte_c, 20
+    cpp_body game_over_advance_shutdown_state, 20
 #else
     ldrb r1, [r0, #12]
     cmp r1, #1
@@ -2118,7 +2118,7 @@ sub_0014c0:
 .type sub_0014c4, %function
 sub_0014c4:
 #ifdef CRO_USE_CPP
-    cpp_body game_over_write_fields_return_at_0014c4, 0x10
+    cpp_body game_over_initialize_frame_listener, 0x10
     .set .Lloc_0014d0, sub_0014c4 + 0xc
 #else
     ldr r1, .Lloc_0014d0
@@ -2227,7 +2227,7 @@ sub_001550:
 .type sub_001558, %function
 sub_001558:
 #ifdef CRO_USE_CPP
-    cpp_body game_over_test_byte_c, 20
+    cpp_body game_over_is_shutdown_complete, 20
 #else
     ldrb r0, [r0, #12]
     cmp r0, #3

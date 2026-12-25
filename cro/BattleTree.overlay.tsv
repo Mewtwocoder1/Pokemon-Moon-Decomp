@@ -150,7 +150,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000648	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_014afc	0x4	-	-	-
 0x00064c	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x14	-	-	-
 0x000650	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
-0x000658	0x2c	provider	battle_tree_write_fields_return_at_000658		0x0	-	-	-
+0x000658	0x2c	provider	battle_tree_initialize_game_process		0x0	-	-	-
 0x000684	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x00068c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x6b8	-	-
 0x000690	0x14	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_00527c	0xc	0x6ac,0x198	-	-
@@ -851,7 +851,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0016c8	0x4	code	battletree_scalar	i.kawaigari_str_005634	0x0	-	-	-
 0x0016cc	0xc	code	field_ro_event_factories_windows	i.field_ro_create_event_188	0x1d4	0x1f0	-	-
 0x0016d8	0x4	synthetic-pool	battletree_records	.rodata.battletree_records_synthetic_pool	0x44	-	-	-
-0x0016dc	0x3c	provider	battle_tree_call_sequence_value_at_0016dc		0x0	-	-	-
+0x0016dc	0x3c	provider	battle_tree_lower_npc_trainer_list_view_handle_selection_trigger		0x0	-	-	-
 0x001718	0xc	code	field_ro_model_service_calls_windows	i.field_ro_select_available_animation	0x0	-	-	-
 0x001724	0x8	code	field_ro_continuation_inputs_00e90c_windows	i.field_ro_pass_inputs_at_02e9bc	0x4	-	-	-
 0x00172c	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_013170	0x0	-	-	-
@@ -1476,7 +1476,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002588	0x4	synthetic-pool	battletree_records	.rodata.battletree_records_synthetic_pool	0x68	-	-	-
 0x00258c	0x10	provider	battle_tree_release_result_at_00258c		0x0	-	-	-
 0x00259c	0x4	provider	battle_tree_forward_at_00259c		0x0	-	-	-
-0x0025a0	0x3c	provider	battle_tree_call_sequence_at_0025a0_uint32		0x0	-	-	-
+0x0025a0	0x3c	provider	battle_tree_set_view_inputs_enabled		0x0	-	-	-
 0x0025dc	0x10	code	field_ro_field_operations_windows	i.field_ro_finish_inactive_emitter	0x0	-	-	-
 0x0025ec	0x8	code	field_ro_field_operations_windows	i.field_ro_is_model_animation_finished	0x30	0x2614	-	-
 0x0025f4	0xc	code	field_ro_field_transition_dispatch_windows	i.field_ro_update_field_transition	0xcc	0xa3c	-	-
@@ -1711,7 +1711,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002c7c	0x8	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0x14	0x2618	-	-
 0x002c84	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_023b30	0x4	-	-	-
 0x002c88	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x10	-	-	-
-0x002c90	0x8	provider	battle_tree_forward_loaded_at_002c90		0x0	-	-	-
+0x002c90	0x8	provider	battle_tree_add_subview_to_second_view		0x0	-	-	-
 0x002c98	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
 0x002c9c	0x4	code	battletree_scalar	i.battlevideoplayer_strb_00a8b4	0x0	-	-	-
 0x002ca0	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_01dd5c	0x8	0x378	-	-
@@ -1876,8 +1876,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00319c	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0062b4	0x0	-	-	-
 0x0031a0	0xc	code	field_ro_event_factories_windows	i.field_ro_create_event_188	0x1d4	0x480	-	-
 0x0031ac	0x4	synthetic-pool	battletree_records	.rodata.battletree_records_synthetic_pool	0x8c	-	-	-
-0x0031b0	0x8	provider	battle_tree_forward_loaded_at_0031b0		0x0	-	-	-
-0x0031b8	0x24	provider	battle_tree_call_sequence_value_at_0031b8		0x0	-	-	-
+0x0031b0	0x8	provider	battle_tree_add_subview_to_first_view		0x0	-	-	-
+0x0031b8	0x24	provider	battle_tree_reset_both_subview_roots		0x0	-	-	-
 0x0031dc	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_013220	0x4	-	-	-
 0x0031e0	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
 0x0031e4	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-

@@ -5,7 +5,7 @@ extern "C" uint32_t cro_target_TownMap_four_0002e0(uint32_t, uint32_t, uint32_t,
 extern "C" uint32_t cro_target_TownMap_one_0002e8(uint32_t);
 
 // CRO file offset 0x10b8.
-extern "C" uint32_t town_map_call_sequence_value_at_0010b8(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
+extern "C" uint32_t town_map_run_frame_and_update_renderer(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
 {
     uint32_t loaded_2 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x50);
     uint32_t result_3 = cro_target_TownMap_four_0002e0(loaded_2, word_1, word_2, word_3);

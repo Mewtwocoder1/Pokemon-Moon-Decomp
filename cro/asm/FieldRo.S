@@ -16766,7 +16766,7 @@ sub_0052ec:
 .type sub_0052f0, %function
 sub_0052f0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_0052f0_uint32, 0x10
+    cpp_body field_ro_free_heap_block_if_present, 0x10
     .set .Lloc_0052fc, sub_0052f0 + 0xc
 #else
     movs r0, r1
@@ -16782,7 +16782,7 @@ sub_0052f0:
 .type sub_005300, %function
 sub_005300:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_005300, 0x8
+    cpp_body field_ro_allocate_aligned_heap_block, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_0001cc
@@ -20493,7 +20493,7 @@ sub_006164:
 .type sub_00616c, %function
 sub_00616c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_model_can_delete, 0x18
+    cpp_body field_ro_can_delete_poke_model, 0x18
 #else
     push {r4, lr}
     ldr r0, [r0, #32]
@@ -20859,7 +20859,7 @@ sub_0062d4:
 .type sub_006328, %function
 sub_006328:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_store_vector_212, 0x1c
+    cpp_body field_ro_copy_three_word_vector, 0x1c
 #else
     ldr r2, [r1]
     str r2, [r0, #212]
@@ -22442,7 +22442,7 @@ sub_006984:
 .type sub_0069dc, %function
 sub_0069dc:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_0069dc_uint32, 0x1c
+    cpp_body field_ro_unload_and_finalize_animation_packs, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -22580,7 +22580,7 @@ sub_006a5c:
 .type sub_006a94, %function
 sub_006a94:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_present_member_at_006a94, 0x14
+    cpp_body field_ro_set_model_ambient_color, 0x14
     .set .Lloc_006aa4, sub_006a94 + 0x10
 #else
     ldr r0, [r0, #32]
@@ -22606,7 +22606,7 @@ sub_006aa8:
 .type sub_006aac, %function
 sub_006aac:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_model_last_frame, 0x20
+    cpp_body field_ro_check_model_animation_last_frame, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #32]
@@ -22622,7 +22622,7 @@ sub_006aac:
 .type sub_006acc, %function
 sub_006acc:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_006acc, 0x20
+    cpp_body field_ro_check_model_ambient_color_enabled, 0x20
     .set .Lloc_006ae8, sub_006acc + 0x1c
 #else
     push {r4, lr}
@@ -22691,7 +22691,7 @@ sub_006b10:
 .type sub_006b14, %function
 sub_006b14:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_ambient, 20
+    cpp_body field_ro_set_ambient_color_enabled_if_model_present, 20
 #else
     ldr r0, [r0, #32]
     cmp r0, #0
@@ -22725,7 +22725,7 @@ sub_006b2c:
 .type sub_006b30, %function
 sub_006b30:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_model_finished_load, 0x18
+    cpp_body field_ro_is_poke_model_load_complete, 0x18
 #else
     push {r4, lr}
     ldr r0, [r0, #32]
@@ -23510,7 +23510,7 @@ sub_006da8:
 .type sub_006e0c, %function
 sub_006e0c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_initialized, 20
+    cpp_body field_ro_is_model_system_initialization_complete, 20
 #else
     ldr r0, [r0]
     cmp r0, #0
@@ -29113,7 +29113,7 @@ sub_0081bc:
 .type sub_00829c, %function
 sub_00829c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_terminated, 24
+    cpp_body field_ro_is_model_system_termination_complete, 24
 #else
     ldr r0, [r0]
     cmp r0, #0
@@ -38061,7 +38061,7 @@ sub_00a454:
 .type sub_00a45c, %function
 sub_00a45c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_value_at_00a45c, 0x24
+    cpp_body field_ro_call_child_field_script, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -39927,7 +39927,7 @@ sub_00ac44:
 .type sub_00aca8, %function
 sub_00aca8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_00aca8_uint32, 0x18
+    cpp_body field_ro_check_music_effect_playing, 0x18
 #else
     ldr r0, [r0, #68]
     ldr r1, [r1, #4]
@@ -40022,7 +40022,7 @@ sub_00ad00:
 .type sub_00ad40, %function
 sub_00ad40:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_at_00ad40_uint32, 0x58
+    cpp_body field_ro_poll_save_and_suspend_field_script, 0x58
     .set .Lloc_00ad84, sub_00ad40 + 0x44
     .set .Lloc_00ad88, sub_00ad40 + 0x48
 #else
@@ -40060,7 +40060,7 @@ sub_00ad40:
 .type sub_00ad98, %function
 sub_00ad98:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_00ad98, 0xc
+    cpp_body field_ro_check_sound_effect_playing, 0xc
 #else
     ldr r0, [r1, #4]
     mvn r1, #0
@@ -40833,7 +40833,7 @@ sub_00afb8:
 .type sub_00b084, %function
 sub_00b084:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_music_playing, 24
+    cpp_body field_ro_check_current_bgm, 24
 #else
     ldr r0, [r1, #4]
     cmp r0, #0
@@ -41390,7 +41390,7 @@ sub_00b3d8:
 .type sub_00b3f8, %function
 sub_00b3f8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_at_00b3f8_uint32, 0x5c
+    cpp_body field_ro_poll_touch_and_button_triggers, 0x5c
     .set .Lloc_00b44c, sub_00b3f8 + 0x54
     .set .Lloc_00b450, sub_00b3f8 + 0x58
 #else
@@ -41567,7 +41567,7 @@ sub_00b4bc:
 .type sub_00b51c, %function
 sub_00b51c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_indirect_dispatch_at_00b51c_uint32, 0x5c
+    cpp_body field_ro_save_play_time_and_start_save, 0x5c
 #else
     push {r4, r5, r6, lr}
     ldr r0, [r0, #68]
@@ -45011,7 +45011,7 @@ sub_00c440:
 .type sub_00c498, %function
 sub_00c498:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_00c498, 0x28
+    cpp_body field_ro_disable_motion_blur_rendering, 0x28
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -45029,7 +45029,7 @@ sub_00c498:
 .type sub_00c4c0, %function
 sub_00c4c0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_00c4c0, 0x14
+    cpp_body field_ro_query_player_sound_form, 0x14
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -46483,7 +46483,7 @@ sub_00cb48:
 .type sub_00cbb4, %function
 sub_00cbb4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_00cbb4_uint32, 0xc
+    cpp_body field_ro_get_public_random_value, 0xc
     .set .Lliteral_00cbbc, sub_00cbb4 + 0x8
 #else
     ldr r0, .Lliteral_00cbbc
@@ -47525,7 +47525,7 @@ sub_00cff4:
 .type sub_00d044, %function
 sub_00d044:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_voice_active, 0x20
+    cpp_body field_ro_check_voice_finished, 0x20
 #else
     push {r4, lr}
     ldr r0, [r1, #4]
@@ -47541,7 +47541,7 @@ sub_00d044:
 .type sub_00d064, %function
 sub_00d064:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_change_field_bgm, 0x2c
+    cpp_body field_ro_change_bgm_for_current_map, 0x2c
 #else
     push {r4, lr}
     ldrd r2, [r1, #4]
@@ -47560,7 +47560,7 @@ sub_00d064:
 .type sub_00d090, %function
 sub_00d090:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_change_bgm_volume, 0x30
+    cpp_body field_ro_change_field_bgm_volume, 0x30
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -49204,7 +49204,7 @@ sub_00d580:
 .type sub_00d700, %function
 sub_00d700:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_query_species, 0x38
+    cpp_body field_ro_get_pokemon_species, 0x38
 #else
     push {r4, r5, r6, lr}
     ldrd r0, [r1, #4]
@@ -49525,7 +49525,7 @@ sub_00d848:
 .type sub_00d8a8, %function
 sub_00d8a8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_00d8a8, 0x10
+    cpp_body field_ro_check_message_update_finished, 0x10
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -51582,7 +51582,7 @@ sub_00e080:
 .type sub_00e190, %function
 sub_00e190:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_value_at_00e190, 0x28
+    cpp_body field_ro_request_escape_map_jump_and_suspend, 0x28
 #else
     push {r4, lr}
     bl import_veneer_0004ec
@@ -52775,7 +52775,7 @@ sub_00e78c:
 .type sub_00e7e4, %function
 sub_00e7e4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_query_move_number, 0x44
+    cpp_body field_ro_get_move_number, 0x44
 #else
     add r1, r1, #4
     push {r4, r5, r6, lr}
@@ -54002,7 +54002,7 @@ sub_00e828:
 .type sub_00ecb4, %function
 sub_00ecb4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_button_triggered, 0x40
+    cpp_body field_ro_poll_device_button_trigger, 0x40
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -57766,7 +57766,7 @@ sub_00fac0:
 .type sub_00fc38, %function
 sub_00fc38:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_query_egg, 0x3c
+    cpp_body field_ro_check_pokemon_is_egg, 0x3c
 #else
     push {r4, r5, r6, lr}
     ldrd r0, [r1, #4]
@@ -59753,7 +59753,7 @@ sub_010414:
 .type sub_010488, %function
 sub_010488:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_010488, 0x14
+    cpp_body field_ro_check_party_for_pokerus, 0x14
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -59921,7 +59921,7 @@ sub_0104e0:
 .type sub_010570, %function
 sub_010570:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_010570_uint32, 0x1c
+    cpp_body field_ro_initialize_motion_blur_update, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -61835,7 +61835,7 @@ sub_010e0c:
 .type sub_010f44, %function
 sub_010f44:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_010f44_uint32, 0x1c
+    cpp_body field_ro_get_wild_battle_event_result, 0x1c
 #else
     push {r4, lr}
     bl import_veneer_0004ec
@@ -61850,7 +61850,7 @@ sub_010f44:
 .type sub_010f60, %function
 sub_010f60:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_010f60, 0x10
+    cpp_body field_ro_get_child_script_parameter, 0x10
 #else
     ldr r0, [r0, #68]
     ldr r1, [r1, #4]
@@ -61862,7 +61862,7 @@ sub_010f60:
 .type sub_010f70, %function
 sub_010f70:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_set_child_param, 0x24
+    cpp_body field_ro_set_child_script_parameter, 0x24
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -61879,7 +61879,7 @@ sub_010f70:
 .type sub_010f94, %function
 sub_010f94:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_010f94, 0x28
+    cpp_body field_ro_deactivate_field_scan, 0x28
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -61897,7 +61897,7 @@ sub_010f94:
 .type sub_010fbc, %function
 sub_010fbc:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_value_at_010fbc, 0x34
+    cpp_body field_ro_set_up_encounter_effect_wait, 0x34
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -63216,7 +63216,7 @@ sub_0114c4:
 .type sub_01154c, %function
 sub_01154c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_01154c, 0x10
+    cpp_body field_ro_check_alola_other_world, 0x10
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -64210,7 +64210,7 @@ sub_011958:
 .type sub_011960, %function
 sub_011960:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_fix_alola_time, 0x40
+    cpp_body field_ro_set_alola_fake_time, 0x40
 #else
     push {r4, r5, lr}
     sub sp, sp, #28
@@ -64234,7 +64234,7 @@ sub_011960:
 .type sub_0119a0, %function
 sub_0119a0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_0119a0, 0x28
+    cpp_body field_ro_get_camera_version, 0x28
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -64252,7 +64252,7 @@ sub_0119a0:
 .type sub_0119c8, %function
 sub_0119c8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_query_nature, 0x38
+    cpp_body field_ro_get_pokemon_nature, 0x38
 #else
     push {r4, r5, r6, lr}
     ldrd r0, [r1, #4]
@@ -64277,7 +64277,7 @@ sub_0119c8:
 .type sub_011a00, %function
 sub_011a00:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_query_move_count, 0x38
+    cpp_body field_ro_get_pokemon_move_count, 0x38
 #else
     push {r4, r5, r6, lr}
     ldrd r0, [r1, #4]
@@ -64302,7 +64302,7 @@ sub_011a00:
 .type sub_011a38, %function
 sub_011a38:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_011a38, 0x10
+    cpp_body field_ro_get_parent_script_parameter, 0x10
 #else
     ldr r0, [r0, #68]
     ldr r1, [r1, #4]
@@ -64314,7 +64314,7 @@ sub_011a38:
 .type sub_011a48, %function
 sub_011a48:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_set_parent_param, 0x24
+    cpp_body field_ro_set_parent_script_parameter, 0x24
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -64331,7 +64331,7 @@ sub_011a48:
 .type sub_011a6c, %function
 sub_011a6c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_value_at_011a6c, 0x38
+    cpp_body field_ro_clear_terrain_control_position, 0x38
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -71145,7 +71145,7 @@ sub_013950:
 .type sub_01398c, %function
 sub_01398c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_01398c_uint32, 0x1c
+    cpp_body field_ro_check_blend_control_ended, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -71324,7 +71324,7 @@ sub_013a24:
 .type sub_013a98, %function
 sub_013a98:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_clear_alola_time, 0x34
+    cpp_body field_ro_clear_alola_fake_time, 0x34
 #else
     push {lr}
     sub sp, sp, #28
@@ -71807,7 +71807,7 @@ sub_013cec:
 .type sub_013cfc, %function
 sub_013cfc:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_request_encount_capture, 0x48
+    cpp_body field_ro_request_encounter_field_capture_if_needed, 0x48
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -74251,7 +74251,7 @@ sub_0148d4:
 .type sub_01492c, %function
 sub_01492c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_01492c_uint32, 0x1c
+    cpp_body field_ro_check_color_filter_ended, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -76367,7 +76367,7 @@ sub_0150f0:
 .type sub_015224, %function
 sub_015224:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_015224, 0x24
+    cpp_body field_ro_play_field_music_effect, 0x24
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -76514,7 +76514,7 @@ sub_015248:
 .type sub_0152b0, %function
 sub_0152b0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_0152b0, 0x1c
+    cpp_body field_ro_stop_field_sound_effect, 0x1c
 #else
     push {r4, lr}
     ldr r0, [r1, #4]
@@ -77458,7 +77458,7 @@ sub_015674:
 .type sub_01567c, %function
 sub_01567c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_01567c, 0x24
+    cpp_body field_ro_delete_script_effect, 0x24
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -78145,7 +78145,7 @@ sub_015860:
 .type sub_015920, %function
 sub_015920:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_015920, 0x30
+    cpp_body field_ro_clear_nursery_egg, 0x30
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -78165,7 +78165,7 @@ sub_015920:
 .type sub_015950, %function
 sub_015950:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_015950_uint32, 0x1c
+    cpp_body field_ro_check_nursery_compatibility, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r1, [r1, #4]
@@ -78200,7 +78200,7 @@ sub_01596c:
 .type sub_01599c, %function
 sub_01599c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_01599c_uint32, 0x24
+    cpp_body field_ro_get_nursery_pokemon_count, 0x24
 #else
     ldr r0, [r0, #68]
     ldr r1, [r1, #4]
@@ -78217,7 +78217,7 @@ sub_01599c:
 .type sub_0159c0, %function
 sub_0159c0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_daycare_takeback, 0x30
+    cpp_body field_ro_take_back_nursery_pokemon, 0x30
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79023,7 +79023,7 @@ sub_015c34:
 .type sub_015cf0, %function
 sub_015cf0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_015cf0, 0x20
+    cpp_body field_ro_add_battle_facility_win, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79068,7 +79068,7 @@ sub_015d10:
 .type sub_015d58, %function
 sub_015d58:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_015d58, 0x14
+    cpp_body field_ro_check_royal_boss, 0x14
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -79081,7 +79081,7 @@ sub_015d58:
 .type sub_015d6c, %function
 sub_015d6c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_start_battle_instance, 0x44
+    cpp_body field_ro_start_facility_battle, 0x44
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79128,7 +79128,7 @@ sub_015db0:
 .type sub_015de8, %function
 sub_015de8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_clear_saved_win_count, 0x48
+    cpp_body field_ro_clear_facility_wins_for_current_type_and_rank, 0x48
 #else
     push {r4, r5, r6, lr}
     ldr r0, [r0, #68]
@@ -79154,7 +79154,7 @@ sub_015de8:
 .type sub_015e30, %function
 sub_015e30:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_015e30_uint32, 0x18
+    cpp_body field_ro_get_regulation_battle_rule, 0x18
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -79187,7 +79187,7 @@ sub_015e48:
 .type sub_015e74, %function
 sub_015e74:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_set_instance_rule, 0x54
+    cpp_body field_ro_set_facility_rule_from_regulation, 0x54
 #else
     push {r4, r5, r6, lr}
     ldr r0, [r0, #68]
@@ -79302,7 +79302,7 @@ sub_015ec8:
 .type sub_015f10, %function
 sub_015f10:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_015f10, 0x14
+    cpp_body field_ro_wait_for_facility_models, 0x14
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -79315,7 +79315,7 @@ sub_015f10:
 .type sub_015f24, %function
 sub_015f24:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_015f24, 0x28
+    cpp_body field_ro_reset_facility_battle_type_and_rank, 0x28
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79333,7 +79333,7 @@ sub_015f24:
 .type sub_015f4c, %function
 sub_015f4c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_015f4c, 0x20
+    cpp_body field_ro_clear_facility_model_data, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79349,7 +79349,7 @@ sub_015f4c:
 .type sub_015f6c, %function
 sub_015f6c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_015f6c, 0x20
+    cpp_body field_ro_create_battle_royal_context, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79365,7 +79365,7 @@ sub_015f6c:
 .type sub_015f8c, %function
 sub_015f8c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_015f8c, 0x20
+    cpp_body field_ro_delete_battle_royal_context, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79381,7 +79381,7 @@ sub_015f8c:
 .type sub_015fac, %function
 sub_015fac:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_015fac_uint32, 0x1c
+    cpp_body field_ro_get_facility_character_id, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r1, [r1, #4]
@@ -79412,7 +79412,7 @@ sub_015fc8:
 .type sub_015fe8, %function
 sub_015fe8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_015fe8, 0x20
+    cpp_body field_ro_create_facility_ai_partner, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79428,7 +79428,7 @@ sub_015fe8:
 .type sub_016008, %function
 sub_016008:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_016008, 0x28
+    cpp_body field_ro_add_battle_royal_win, 0x28
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79446,7 +79446,7 @@ sub_016008:
 .type sub_016030, %function
 sub_016030:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_016030_uint32, 0x2c
+    cpp_body field_ro_get_facility_maximum_win_count, 0x2c
 #else
     ldr r0, [r0, #68]
     ldr r2, [r1, #4]
@@ -79465,7 +79465,7 @@ sub_016030:
 .type sub_01605c, %function
 sub_01605c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_01605c_uint32, 0x1c
+    cpp_body field_ro_get_prize_win_count, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -79480,7 +79480,7 @@ sub_01605c:
 .type sub_016078, %function
 sub_016078:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_016078_uint32, 0x1c
+    cpp_body field_ro_get_battle_royal_win_count, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -79495,7 +79495,7 @@ sub_016078:
 .type sub_016094, %function
 sub_016094:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_016094_uint32, 0x30
+    cpp_body field_ro_set_prize_win_count, 0x30
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79515,7 +79515,7 @@ sub_016094:
 .type sub_0160c4, %function
 sub_0160c4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_value_at_0160c4, 0x30
+    cpp_body field_ro_start_battle_royal_and_suspend_script, 0x30
 #else
     push {r4, r5, r6, lr}
     ldr r0, [r0, #68]
@@ -79551,7 +79551,7 @@ sub_0160f4:
 .type sub_016114, %function
 sub_016114:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_016114_uint32, 0x38
+    cpp_body field_ro_get_facility_battle_bgm, 0x38
     .set .Lloc_016144, sub_016114 + 0x30
     .set .Lloc_016148, sub_016114 + 0x34
 #else
@@ -79949,7 +79949,7 @@ sub_0161d4:
 .type sub_0162c0, %function
 sub_0162c0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_0162c0, 0x28
+    cpp_body field_ro_reset_prize_win_count, 0x28
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79967,7 +79967,7 @@ sub_0162c0:
 .type sub_0162e8, %function
 sub_0162e8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_0162e8, 0x28
+    cpp_body field_ro_clear_battle_royal_win_count, 0x28
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -79985,7 +79985,7 @@ sub_0162e8:
 .type sub_016310, %function
 sub_016310:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_016310, 0x14
+    cpp_body field_ro_get_selected_battle_royal_rank, 0x14
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -80012,7 +80012,7 @@ sub_016324:
 .type sub_01633c, %function
 sub_01633c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_01633c_uint32, 0x1c
+    cpp_body field_ro_get_unlocked_battle_royal_rank, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -80079,7 +80079,7 @@ sub_0163a8:
 .type sub_0163c8, %function
 sub_0163c8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_create_battle_manager, 0x40
+    cpp_body field_ro_create_battle_facility_manager, 0x40
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -80135,7 +80135,7 @@ sub_016408:
 .type sub_016458, %function
 sub_016458:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_016458, 0x28
+    cpp_body field_ro_unlock_next_battle_royal_rank, 0x28
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -80168,7 +80168,7 @@ sub_016480:
 .type sub_01649c, %function
 sub_01649c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_01649c, 0x14
+    cpp_body field_ro_get_facility_partner_character_id, 0x14
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -80538,7 +80538,7 @@ sub_01664c:
 .type sub_016668, %function
 sub_016668:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_016668_uint32, 0x1c
+    cpp_body field_ro_check_scout_trainer_data_full, 0x1c
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -80589,7 +80589,7 @@ sub_0166a0:
 .type sub_0166d4, %function
 sub_0166d4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_0166d4_uint32, 0x18
+    cpp_body field_ro_get_facility_battle_start_message_id, 0x18
 #else
     ldr r0, [r0, #68]
     ldr r1, [r1, #4]
@@ -80731,7 +80731,7 @@ sub_016760:
 .type sub_016770, %function
 sub_016770:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_has_scout_trainer, 0x3c
+    cpp_body field_ro_check_trainer_already_scouted, 0x3c
 #else
     push {r4, lr}
     ldr r0, [r0, #68]
@@ -80754,7 +80754,7 @@ sub_016770:
 .type sub_0167ac, %function
 sub_0167ac:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_set_trainer_name, 0x2c
+    cpp_body field_ro_register_facility_trainer_name, 0x2c
 #else
     push {r4, lr}
     ldrd r2, [r1, #4]
@@ -80773,7 +80773,7 @@ sub_0167ac:
 .type sub_0167d8, %function
 sub_0167d8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_set_trainer_type, 0x2c
+    cpp_body field_ro_register_facility_trainer_type_name, 0x2c
 #else
     push {r4, lr}
     ldrd r2, [r1, #4]
@@ -80868,7 +80868,7 @@ sub_016804:
 .type sub_016844, %function
 sub_016844:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_016844, 0x14
+    cpp_body field_ro_check_facility_battle_won, 0x14
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -80881,7 +80881,7 @@ sub_016844:
 .type sub_016858, %function
 sub_016858:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_016858, 0x14
+    cpp_body field_ro_check_facility_boss, 0x14
 #else
     ldr r0, [r0, #68]
     ldr r0, [r0, #148]
@@ -81064,7 +81064,7 @@ sub_016898:
 .type sub_016924, %function
 sub_016924:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_value_at_016924, 0x24
+    cpp_body field_ro_read_stick_trigger, 0x24
 #else
     push {r4, lr}
     ldr r0, [r0, #28]
@@ -81081,7 +81081,7 @@ sub_016924:
 .type sub_016948, %function
 sub_016948:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_value_at_016948, 0x38
+    cpp_body field_ro_set_up_loaded_move_model, 0x38
     .set .Lloc_01697c, sub_016948 + 0x34
 #else
     push {r4, r5, r6, lr}
@@ -81412,7 +81412,7 @@ sub_016ac4:
 .type sub_016ae0, %function
 sub_016ae0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_set_window_message, 0x58
+    cpp_body field_ro_set_message_and_open_talk_window, 0x58
 #else
     push {r4, lr}
     mov r4, r0
@@ -114982,7 +114982,7 @@ sub_01f40c:
 .type sub_01f410, %function
 sub_01f410:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_at_01f410_uint32, 0x30
+    cpp_body field_ro_main_render_path_prepare_camera_and_reuse_draw_command, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -115132,7 +115132,7 @@ sub_01f448:
 .type sub_01f4b4, %function
 sub_01f4b4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_at_01f4b4_uint32, 0x20
+    cpp_body field_ro_main_render_path_update_camera_and_drawable_node, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -132936,7 +132936,7 @@ sub_0239dc:
 .type sub_0239ec, %function
 sub_0239ec:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_at_0239ec_uint32, 0x20
+    cpp_body field_ro_ortho_render_path_update_camera_and_drawable_node, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -134955,7 +134955,7 @@ sub_0241e8:
 .type sub_0241f0, %function
 sub_0241f0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_at_0241f0_uint32, 0x40
+    cpp_body field_ro_sky_box_render_path_traverse_and_reuse_draw_command, 0x40
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -134989,7 +134989,7 @@ sub_024230:
 .type sub_024238, %function
 sub_024238:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_at_024238_uint32, 0x20
+    cpp_body field_ro_sky_box_render_path_update_camera_and_drawable_node, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -140663,7 +140663,7 @@ sub_025dc8:
 .type sub_025e48, %function
 sub_025e48:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_indirect_dispatch_at_025e48_uint32, 0x60
+    cpp_body field_ro_dispatch_berry_point_event, 0x60
     .set .Lloc_025ea0, sub_025e48 + 0x58
     .set .Lloc_025ea4, sub_025e48 + 0x5c
 #else
@@ -145042,7 +145042,7 @@ sub_026f98:
 .type sub_026ff0, %function
 sub_026ff0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_find_slot_by_word_36, 0x38
+    cpp_body field_ro_find_record_in_three_slots, 0x38
 #else
     mov r3, r0
     mov r2, #0
@@ -161112,7 +161112,7 @@ sub_02b674:
 .type sub_02b67c, %function
 sub_02b67c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_at_02b67c_uint32, 0x20
+    cpp_body field_ro_weather_board_render_path_update_camera_and_drawable_node, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -167082,7 +167082,7 @@ sub_02cd64:
 .type sub_02cd78, %function
 sub_02cd78:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_deactivate_scene, 0x14
+    cpp_body field_ro_deactivate_actor_and_notify, 0x14
 #else
     mov r1, #0
     strb r1, [r0, #16]
@@ -167151,7 +167151,7 @@ sub_02cd8c:
 .type sub_02cdc0, %function
 sub_02cdc0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_indirect_dispatch_value_at_02cdc0, 0x3c
+    cpp_body field_ro_terminate_move_model_work_if_active, 0x3c
     .set .Lloc_02cdf8, sub_02cdc0 + 0x38
 #else
     push {r4, lr}
@@ -219953,7 +219953,7 @@ sub_03a370:
 .type sub_03a384, %function
 sub_03a384:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_03a384, 0x8
+    cpp_body field_ro_effect_fade_detach_from_superview, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_0010c4
@@ -220549,7 +220549,7 @@ sub_03a5b8:
 .type sub_03a5f8, %function
 sub_03a5f8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_03a5f8_uint32, 0x34
+    cpp_body field_ro_effect_rain_update_animation, 0x34
     .set .Lloc_03a628, sub_03a5f8 + 0x30
 #else
     push {r4, lr}
@@ -223853,7 +223853,7 @@ sub_03b320:
 .type sub_03b430, %function
 sub_03b430:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_03b430_uint32, 0x1c
+    cpp_body field_ro_effect_snow_update_animation, 0x1c
     .set .Lloc_03b448, sub_03b430 + 0x18
 #else
     ldrb r1, [r0, #13]
@@ -225634,7 +225634,7 @@ sub_03bb68:
 .type sub_03bb94, %function
 sub_03bb94:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_03bb94, 0x8
+    cpp_body field_ro_effect_rotom_detach_from_superview, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_0010c4
@@ -225903,7 +225903,7 @@ sub_03bc98:
 .type sub_03bcec, %function
 sub_03bcec:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_at_03bcec, 0x4
+    cpp_body field_ro_effect_layout_update, 0x4
 #else
     b import_veneer_001944
 #endif
@@ -227241,7 +227241,7 @@ sub_03c268:
 .type sub_03c2b8, %function
 sub_03c2b8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_03c2b8, 0x8
+    cpp_body field_ro_effect_report_detach_from_superview, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_0010c4
@@ -239796,7 +239796,7 @@ sub_03f704:
 .type sub_03f738, %function
 sub_03f738:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_03f738, 0x8
+    cpp_body field_ro_effect_fade_spot_detach_from_superview, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_0010c4
@@ -241023,7 +241023,7 @@ sub_03fc48:
 .type sub_03fd50, %function
 sub_03fd50:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_indirect_dispatch_at_03fd50_uint32, 0x44
+    cpp_body field_ro_effect_foot_land_check_last_animation_frame, 0x44
     .set .Lloc_03fd7c, sub_03fd50 + 0x2c
 #else
     push {r4, lr}
@@ -249632,7 +249632,7 @@ sub_0421f8:
 .type sub_042300, %function
 sub_042300:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_adjusted_at_042300, 0xc
+    cpp_body field_ro_effect_lens_flare_update_animation, 0xc
 #else
     mov r1, #31
     add r0, r0, #16
@@ -249659,7 +249659,7 @@ sub_04230c:
 .type sub_04232c, %function
 sub_04232c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_04232c_uint32, 0x24
+    cpp_body field_ro_effect_lens_flare_update_visibility, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -250696,7 +250696,7 @@ sub_04269c:
 .type sub_04284c, %function
 sub_04284c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_04284c, 0x8
+    cpp_body field_ro_effect_place_name_detach_from_superview, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_0010c4
@@ -251568,7 +251568,7 @@ sub_042b18:
 .type sub_042c28, %function
 sub_042c28:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_adjusted_at_042c28, 0xc
+    cpp_body field_ro_effect_sand_storm_update_animation, 0xc
 #else
     mov r1, #31
     add r0, r0, #36
@@ -253784,7 +253784,7 @@ sub_0436b0:
 .type sub_0436c0, %function
 sub_0436c0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_uniform_scale, 16
+    cpp_body field_ro_set_uniform_model_scale, 16
 #else
     vmov.f32 s2, s0
     vmov.f32 s1, s0
@@ -254008,7 +254008,7 @@ sub_0437f4:
 .type sub_043804, %function
 sub_043804:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_register_name, 8
+    cpp_body field_ro_register_species_name_in_word_set, 8
 #else
     ldr r0, [r0, #68]
     b import_veneer_0009bc
@@ -256525,7 +256525,7 @@ sub_04425c:
 .type sub_044290, %function
 sub_044290:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_044290, 0x8
+    cpp_body field_ro_effect_trial_start_detach_from_superview, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_0010c4
@@ -261551,7 +261551,7 @@ sub_0457cc:
 .type sub_0457ec, %function
 sub_0457ec:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_0457ec_uint32, 0x24
+    cpp_body field_ro_effect_fishing_buoy_update_visibility, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -263313,7 +263313,7 @@ sub_0460dc:
 .type sub_0460e0, %function
 sub_0460e0:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_0460e0, 0x8
+    cpp_body field_ro_effect_action_button_detach_from_superview, 0x8
 #else
     ldr r0, [r0, #56]
     b import_veneer_0010c4
@@ -264014,7 +264014,7 @@ sub_046474:
 .type sub_046478, %function
 sub_046478:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_046478_uint32, 0x24
+    cpp_body field_ro_effect_dummy_polygon_update_visibility, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -266772,7 +266772,7 @@ sub_047268:
 .type sub_047270, %function
 sub_047270:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_047270, 0x8
+    cpp_body field_ro_effect_trainer_focus_detach_from_superview, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_0010c4
@@ -269431,7 +269431,7 @@ sub_047e2c:
 .type sub_047f34, %function
 sub_047f34:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_indirect_dispatch_at_047f34_uint32, 0x44
+    cpp_body field_ro_effect_foot_ride_kenta_check_last_animation_frame, 0x44
     .set .Lloc_047f60, sub_047f34 + 0x2c
 #else
     push {r4, lr}
@@ -273183,7 +273183,7 @@ sub_048fa8:
 .type sub_048fdc, %function
 sub_048fdc:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_048fdc, 0x8
+    cpp_body field_ro_effect_trainer_encount_detach_from_superview, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_0010c4
@@ -274410,7 +274410,7 @@ sub_0494ec:
 .type sub_0495f4, %function
 sub_0495f4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_indirect_dispatch_at_0495f4_uint32, 0x44
+    cpp_body field_ro_effect_foot_ride_kairiky_check_last_animation_frame, 0x44
     .set .Lloc_049620, sub_0495f4 + 0x2c
 #else
     push {r4, lr}
@@ -277038,7 +277038,7 @@ sub_04a0ec:
 .type sub_04a1f4, %function
 sub_04a1f4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_indirect_dispatch_at_04a1f4_uint32, 0x44
+    cpp_body field_ro_effect_foot_ride_murando_check_last_animation_frame, 0x44
     .set .Lloc_04a220, sub_04a1f4 + 0x2c
 #else
     push {r4, lr}
@@ -279666,7 +279666,7 @@ sub_04acec:
 .type sub_04adf4, %function
 sub_04adf4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_indirect_dispatch_at_04adf4_uint32, 0x44
+    cpp_body field_ro_effect_foot_ride_zimenba_check_last_animation_frame, 0x44
     .set .Lloc_04ae20, sub_04adf4 + 0x2c
 #else
     push {r4, lr}
@@ -285358,7 +285358,7 @@ sub_04c3d0:
 .type sub_04c560, %function
 sub_04c560:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_04c560_uint32, 0x38
+    cpp_body field_ro_stop_playing_sound_effect, 0x38
     .set .Lloc_04c594, sub_04c560 + 0x34
 #else
     cmp r0, #0
@@ -285384,7 +285384,7 @@ sub_04c560:
 .type sub_04c598, %function
 sub_04c598:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_indirect_dispatch_at_04c598_uint32, 0x44
+    cpp_body field_ro_get_model_animation_id, 0x44
     .set .Lloc_04c5d8, sub_04c598 + 0x40
 #else
     push {r4, r5, r6, lr}
@@ -294926,7 +294926,7 @@ sub_04e770:
 .type sub_04ed1c, %function
 sub_04ed1c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_at_04ed1c_uint32, 0x24
+    cpp_body field_ro_check_game_manager_button_trigger, 0x24
 #else
     push {r4, lr}
     bl import_veneer_00048c
@@ -316336,7 +316336,7 @@ sub_0541fc:
 .type sub_054234, %function
 sub_054234:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_054234_void, 0x28
+    cpp_body field_ro_kill_emitter_set, 0x28
     .set .Lloc_054258, sub_054234 + 0x24
 #else
     push {r4, lr}
@@ -332829,7 +332829,7 @@ sub_058114:
 .type sub_058118, %function
 sub_058118:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_058118_uint32, 0x24
+    cpp_body field_ro_effect_ballon_icon_update_visibility, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -371045,7 +371045,7 @@ sub_06201c:
 .type sub_062100, %function
 sub_062100:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_062100_uint32, 0x3c
+    cpp_body field_ro_initialize_move_model_actor, 0x3c
     .set .Lloc_062138, sub_062100 + 0x38
 #else
     push {r4, lr}
@@ -371072,7 +371072,7 @@ sub_062100:
 .type sub_06213c, %function
 sub_06213c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_get_record_stride_120, 0x28
+    cpp_body field_ro_get_move_model_record_or_null, 0x28
 #else
     ldr r0, [r0, #4]
     ldr r2, [r0]
@@ -371093,7 +371093,7 @@ sub_06213c:
 .type sub_062164, %function
 sub_062164:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_get_indirect_word_0_via_4_at_062164, 12
+    cpp_body field_ro_get_move_model_record_count, 12
 #else
     ldr r0, [r0, #4]
     ldr r0, [r0]
@@ -371104,7 +371104,7 @@ sub_062164:
 .type sub_062170, %function
 sub_062170:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_write_fields_return_at_062170, 0x14
+    cpp_body field_ro_initialize_move_model_accessor, 0x14
     .set .Lloc_062180, sub_062170 + 0x10
 #else
     ldr r1, .Lloc_062180
@@ -372479,7 +372479,7 @@ sub_062710:
 .type sub_062760, %function
 sub_062760:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_write_fields_return_at_062760, 0x14
+    cpp_body field_ro_initialize_stop_event_animation_handler, 0x14
     .set .Lloc_062770, sub_062760 + 0x10
 #else
     ldr r2, .Lloc_062770
@@ -382587,7 +382587,7 @@ sub_064fd8:
 .type sub_065008, %function
 sub_065008:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_065008, 0x14
+    cpp_body field_ro_get_move_model_manager, 0x14
 #else
     push {r4, lr}
     bl import_veneer_00048c
@@ -382600,7 +382600,7 @@ sub_065008:
 .type sub_06501c, %function
 sub_06501c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_06501c_uint32, 0x3c
+    cpp_body field_ro_get_selected_move_model_slot_or_assert, 0x3c
     .set .Lloc_065054, sub_06501c + 0x38
 #else
     push {r4, lr}
@@ -387567,7 +387567,7 @@ sub_06631c:
 .type sub_066378, %function
 sub_066378:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_value_at_066378, 0x3c
+    cpp_body field_ro_create_field_heap, 0x3c
 #else
     push {r4, lr}
     mov r4, r0
@@ -394893,7 +394893,7 @@ sub_068034:
 .type sub_068210, %function
 sub_068210:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_068210, 0x8
+    cpp_body field_ro_remove_scene_graph_child, 0x8
 #else
     ldr r0, [r0, #12]
     b import_veneer_001194
@@ -417767,7 +417767,7 @@ sub_06d504:
 .type sub_06db4c, %function
 sub_06db4c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_present_member_at_06db4c, 0x14
+    cpp_body field_ro_set_timer_icon_visibility, 0x14
     .set .Lloc_06db5c, sub_06db4c + 0x10
 #else
     ldr r0, [r0, #36]
@@ -420014,7 +420014,7 @@ sub_06e40c:
 .type sub_06e428, %function
 sub_06e428:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_forward_loaded_at_06e428, 0xc
+    cpp_body field_ro_set_interest_speed, 0xc
 #else
     ldr r0, [r0, #32]
     mov r1, #0
@@ -426771,7 +426771,7 @@ sub_06fbc8:
 .type sub_06fbf4, %function
 sub_06fbf4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_06fbf4_uint32, 0x14
+    cpp_body field_ro_remove_edge_render_target_if_present, 0x14
     .set .Lloc_06fc04, sub_06fbf4 + 0x10
 #else
     cmp r1, #0
@@ -427466,7 +427466,7 @@ sub_06fe50:
 .type sub_06fe6c, %function
 sub_06fe6c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_release_matching_slots, 0x30
+    cpp_body field_ro_release_all_matching_slots, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r5, r0
@@ -427489,7 +427489,7 @@ sub_06fe6c:
 .type sub_06fe9c, %function
 sub_06fe9c:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_06fe9c_uint32, 0x14
+    cpp_body field_ro_add_edge_render_target_if_present, 0x14
     .set .Lloc_06feac, sub_06fe9c + 0x10
 #else
     cmp r1, #0
@@ -457327,7 +457327,7 @@ sub_0775cc:
 .type sub_0776a8, %function
 sub_0776a8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_0776a8_uint32, 0x68
+    cpp_body field_ro_rain_play_sound_effect, 0x68
     .set .Lloc_0776d8, sub_0776a8 + 0x30
     .set .Lloc_0776ec, sub_0776a8 + 0x44
     .set .Lloc_077700, sub_0776a8 + 0x58
@@ -459907,7 +459907,7 @@ sub_077fd4:
 .type sub_078160, %function
 sub_078160:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_078160_uint32, 0x68
+    cpp_body field_ro_snow_play_sound_effect, 0x68
     .set .Lloc_078190, sub_078160 + 0x30
     .set .Lloc_0781a4, sub_078160 + 0x44
     .set .Lloc_0781b8, sub_078160 + 0x58
@@ -462514,7 +462514,7 @@ sub_078b30:
 .type sub_078b70, %function
 sub_078b70:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_bound_reference_at_078b70_uint32, 0x28
+    cpp_body field_ro_sand_storm_play_sound_effect, 0x28
     .set .Lloc_078b90, sub_078b70 + 0x20
     .set .Lliteral_078b94, sub_078b70 + 0x24
 #else
@@ -472808,7 +472808,7 @@ sub_07b27c:
 .type sub_07b3b8, %function
 sub_07b3b8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_value_at_07b3b8, 0x38
+    cpp_body field_ro_release_footstep_sounds_and_reset_reverb, 0x38
 #else
     push {r4, lr}
     mov r4, r0
@@ -474453,7 +474453,7 @@ sub_07b6b8:
 .type sub_07bac8, %function
 sub_07bac8:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_and_return_at_07bac8_uint32, 0x34
+    cpp_body field_ro_request_dynamic_move_model_resource, 0x34
     .set .Lloc_07baf8, sub_07bac8 + 0x30
 #else
     push {r4, lr}
@@ -528493,7 +528493,7 @@ sub_0898c8:
 .type sub_0898f4, %function
 sub_0898f4:
 #ifdef CRO_USE_CPP
-    cpp_body field_ro_call_sequence_at_0898f4_uint32, 0x24
+    cpp_body field_ro_check_game_manager_button_held, 0x24
 #else
     push {r4, lr}
     bl import_veneer_00048c

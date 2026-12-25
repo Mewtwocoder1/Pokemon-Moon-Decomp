@@ -325,7 +325,7 @@ import_veneer_000338:
 .type sub_000340, %function
 sub_000340:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_indirect_dispatch_value_at_000340, 0x20
+    cpp_body end_roll_update_application_system, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #40]
@@ -341,7 +341,7 @@ sub_000340:
 .type sub_000360, %function
 sub_000360:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_indirect_dispatch_value_at_000360, 0x10
+    cpp_body end_roll_prepare_application_system_for_draw, 0x10
 #else
     ldr r0, [r0, #40]
     ldr r1, [r0]
@@ -392,7 +392,7 @@ sub_000370:
 .type sub_0003d8, %function
 sub_0003d8:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_indirect_dispatch_value_at_0003d8, 0x14
+    cpp_body end_roll_draw_application_system, 0x14
 #else
     ldr r0, [r0, #40]
     mov r1, r2
@@ -467,7 +467,7 @@ sub_0003ec:
 .type sub_0004b0, %function
 sub_0004b0:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_write_fields_return_at_0004b0, 0x2c
+    cpp_body end_roll_initialize_game_process, 0x2c
     .set .Lloc_0004d8, sub_0004b0 + 0x28
 #else
     push {r4, lr}
@@ -738,7 +738,7 @@ sub_00070c:
 .type sub_0007d8, %function
 sub_0007d8:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_forward_at_0007d8, 0x4
+    cpp_body end_roll_update_the_end_view, 0x4
 #else
     b import_veneer_000200
 #endif
@@ -1198,7 +1198,7 @@ sub_000c44:
 .type sub_000c48, %function
 sub_000c48:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_get_word_4, 8
+    cpp_body end_roll_get_builder_work, 8
 #else
     ldr r0, [r0, #4]
     bx lr
@@ -1270,7 +1270,7 @@ sub_000c94:
 .type sub_000cc4, %function
 sub_000cc4:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_write_fields_return_at_000cc4, 0x14
+    cpp_body end_roll_initialize_builder_with_work, 0x14
     .set .Lloc_000cd4, sub_000cc4 + 0x10
 #else
     ldr r2, .Lloc_000cd4
@@ -1305,7 +1305,7 @@ sub_000cdc:
 .type sub_000ce0, %function
 sub_000ce0:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_forward_loaded_at_000ce0, 0x8
+    cpp_body end_roll_add_subview_to_first_view, 0x8
 #else
     ldr r0, [r0, #12]
     b import_veneer_0002b8
@@ -1315,7 +1315,7 @@ sub_000ce0:
 .type sub_000ce8, %function
 sub_000ce8:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_call_sequence_value_at_000ce8, 0x24
+    cpp_body end_roll_reset_both_subview_roots, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -1573,7 +1573,7 @@ sub_000f80:
 .type sub_000fa8, %function
 sub_000fa8:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_write_fields_return_at_000fa8, 0x20
+    cpp_body end_roll_initialize_view_objects, 0x20
     .set .Lloc_000fc4, sub_000fa8 + 0x1c
 #else
     ldr r1, .Lloc_000fc4
@@ -2830,7 +2830,7 @@ sub_0016bc:
 .type sub_00197c, %function
 sub_00197c:
 #ifdef CRO_USE_CPP
-    cpp_body end_roll_call_sequence_at_00197c_uint32, 0x28
+    cpp_body end_roll_is_layout_animation_running, 0x28
     .set .Lloc_0019a0, sub_00197c + 0x24
 #else
     push {r4, lr}

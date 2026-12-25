@@ -2121,7 +2121,7 @@ sub_00173c:
 .type sub_001740, %function
 sub_001740:
 #ifdef CRO_USE_CPP
-    cpp_body parure_poke_list_call_sequence_value_at_001740, 0x2c
+    cpp_body parure_poke_list_run_frame_and_update_renderer, 0x2c
     .set .Lloc_001768, sub_001740 + 0x28
 #else
     push {r4, lr}
@@ -2144,7 +2144,7 @@ sub_001740:
 .type sub_00176c, %function
 sub_00176c:
 #ifdef CRO_USE_CPP
-    cpp_body parure_poke_list_forward_loaded_at_00176c, 0x8
+    cpp_body parure_poke_list_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #76]
     b import_veneer_000390
@@ -2292,7 +2292,7 @@ sub_001870:
 .type sub_001928, %function
 sub_001928:
 #ifdef CRO_USE_CPP
-    cpp_body parure_poke_list_call_and_return_at_001928_uint32, 0x28
+    cpp_body parure_poke_list_draw_frame_then_renderer, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -2821,7 +2821,7 @@ sub_001e64:
 .type sub_001ecc, %function
 sub_001ecc:
 #ifdef CRO_USE_CPP
-    cpp_body parure_poke_list_forward_loaded_at_001ecc, 0x8
+    cpp_body parure_poke_list_draw_member_view_tree, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_000510
@@ -3030,7 +3030,7 @@ sub_002100:
 .type sub_00211c, %function
 sub_00211c:
 #ifdef CRO_USE_CPP
-    cpp_body parure_poke_list_bound_reference_at_00211c_uint32, 0x48
+    cpp_body parure_poke_list_initialize_frame, 0x48
     .set .Lloc_002160, sub_00211c + 0x44
 #else
     ldr r2, .Lloc_002160

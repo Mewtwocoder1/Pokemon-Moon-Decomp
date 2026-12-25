@@ -231,7 +231,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0006b4	0xc	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x30	0x200	-	-
 0x0006c0	0x4	synthetic-pool	fieldbattleinstevent_records	.rodata.fieldbattleinstevent_records_synthetic_pool	0x1c	-	-	-
 0x0006c4	0x8	provider	field_battle_inst_event_return_constant		0x0	-	-	-
-0x0006cc	0x2c	provider	field_battle_inst_event_indirect_dispatch_value_at_0006cc		0x0	-	-	-
+0x0006cc	0x2c	provider	field_battle_inst_event_release_connect_event_member		0x0	-	-	-
 0x0006f8	0xc	code	field_ro_conditional_arithmetic_windows	i.field_ro_choose_neg_at_03efe4	0x0	-	-	-
 0x000704	0xc	code	field_ro_script_transition_models_windows	i.field_ro_apply_model_transition_a	0x58	0x210	-	-
 0x000710	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_014a74	0x0	-	-	-
@@ -408,7 +408,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000b10	0x4	synthetic-pool	fieldbattleinstevent_records	.rodata.fieldbattleinstevent_records_synthetic_pool	0x3c	-	-	-
 0x000b14	0x8	provider	field_battle_inst_event_return_1_at_000b14		0x0	-	-	-
 0x000b1c	0x4	provider	field_battle_inst_event_empty_callback_at_000b1c		0x0	-	-	-
-0x000b20	0x10	provider	field_battle_inst_event_field_access_at_000b20_uint32		0x0	-	-	-
+0x000b20	0x10	provider	field_battle_inst_event_bind_disconnect_context		0x0	-	-	-
 0x000b30	0x8	code	zukan_call_frames_5_windows	i.zukan_preserve_forward_at_00d94c	0x0	-	-	-
 0x000b38	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_003608	0xc	0x228	-	-
 0x000b40	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_018088	0x0	-	-	-

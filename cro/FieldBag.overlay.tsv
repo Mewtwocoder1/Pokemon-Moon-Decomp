@@ -281,7 +281,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0008c8	0x4	code	zukan_preserved_components_windows	i.zukan_ldr_sp_slot_16_with_1_keep_0	0x24	-	-	-
 0x0008cc	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
 0x0008d0	0x4	synthetic-pool	fieldbag_records	.rodata.fieldbag_records_synthetic_pool	0x4	-	-	-
-0x0008d4	0x4	provider	field_bag_forward_at_0008d4		0x0	-	-	-
+0x0008d4	0x4	provider	field_bag_bag_info_field_update		0x0	-	-	-
 0x0008d8	0x8	code	field_ro_member_table_setup_windows	i.field_ro_initialize_view_allocator_05a1b4	0x0	-	-	-
 0x0008e0	0x8	code	field_ro_iterated_components_windows	i.field_ro_repeat_scale_at_066efc_forward	0xc	-	-	-
 0x0008e8	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0xc	-	-	-
@@ -1257,8 +1257,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002014	0x4	synthetic-pool	fieldbag_records	.rodata.fieldbag_records_synthetic_pool	0x68	-	-	-
 0x002018	0x10	provider	field_bag_release_result_at_002018		0x0	-	-	-
 0x002028	0x4	provider	field_bag_forward_at_002028		0x0	-	-	-
-0x00202c	0x2c	provider	field_bag_call_sequence_value_at_00202c		0x0	-	-	-
-0x002058	0x8	provider	field_bag_forward_loaded_at_002058		0x0	-	-	-
+0x00202c	0x2c	provider	field_bag_run_frame_and_update_renderer		0x0	-	-	-
+0x002058	0x8	provider	field_bag_prepare_renderer_for_draw		0x0	-	-	-
 0x002060	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_003154	0x0	-	-	-
 0x002064	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00652c	0xc	-	-	-
 0x002068	0x4	code	zukan_argument_workspace_windows	i.zukan_argument_workspace	0x4	-	-	-
@@ -1323,7 +1323,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0021f0	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x438	-	-
 0x0021f8	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_action_counter	0x40	-	-	-
 0x002200	0x8	code	field_ro_action_commands_windows	i.field_ro_move_ready	0x30	-	-	-
-0x002208	0x28	provider	field_bag_call_and_return_at_002208_uint32		0x0	-	-	-
+0x002208	0x28	provider	field_bag_draw_frame_then_renderer		0x0	-	-	-
 0x002230	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x00223c	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x4	-	-	-
 0x002240	0x14	code	field_ro_group_lifetimes_windows	i.field_ro_advance_resource_shutdown	0x10	0x2254,0x2378,0x22e4	-	-

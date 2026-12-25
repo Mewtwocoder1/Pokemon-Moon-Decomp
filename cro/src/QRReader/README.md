@@ -2,8 +2,32 @@
 
 **QR code scanning**
 
-The default build matches all 98,304 bytes. The C++ providers use ARMCC 4.1 b1049 and GNU Arm GCC 5.4.1. The remaining code and container layout come from [QRReader.S](../../asm/QRReader.S). The routine census counts 287 assembly-backed entries.
+Battle matchmaking and trade · [`cro/src/battle_matchmaking_and_trade/QRReader/`](../battle_matchmaking_and_trade/QRReader/)
 
-Key C++ sources include [qr_reader.cpp](../qr_reader.cpp), [qr_reader_calls_armcc.cpp](../qr_reader_calls_armcc.cpp), [qr_reader_routines_gcc.cpp](../qr_reader_routines_gcc.cpp). See the [provider manifests](../../README.md#providers) for section placement.
+## Current coverage
 
-Run `make -C cro verify-QRReader` from the repository root to compare the image with the [RomFS reference](../../README.md#verification).
+The isolated build matches all **98,304 bytes** with **0 assembly bytes**.
+All 371 compilation units use [ARMCC 4.1 b1049](../../../docs/COMPILER_EVIDENCE.md).
+Legacy b902 overrides are retired (0 active). Byte equivalence was verified with this build of ARMCC 4.1.
+
+| Measure | Verified count |
+| --- | ---: |
+| Switch tables / ordered destinations | 24 / 197 |
+| Import / internal patches | 604 / 734 |
+| Total patches | 1,338 |
+| Entries | 680 |
+| `T1-whole` | 99 |
+| `T2-split` | 361 |
+| `T3-shim` | 220 |
+| `synthetic-pool` ranges | 111 |
+| `raw-rodata-blob` ranges | 1 |
+
+Only T1 entries count as whole functions. Both data tags mark
+[quarantined ranges](../../../docs/CRO_PROVENANCE.md) excluded from naming.
+
+Image SHA-256 `8902d244b2f2f67dd0bcebddb6de728b2aacb0ba20e995910e3836e9016e133d`
+
+From the repository root, run `make -C cro verify-QRReader` to check this image
+or `make -C cro verify-no-asm` for a fresh isolated build of all overlays.
+
+Source examples include [qr_reader.cpp](../battle_matchmaking_and_trade/QRReader/qr_reader.cpp), [qr_reader_calls_armcc.cpp](../battle_matchmaking_and_trade/QRReader/qr_reader_calls_armcc.cpp), [qr_reader_routines_gcc.cpp](../battle_matchmaking_and_trade/QRReader/qr_reader_routines_gcc.cpp).

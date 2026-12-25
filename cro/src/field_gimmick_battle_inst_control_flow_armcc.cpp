@@ -4,7 +4,7 @@
 extern "C" uint32_t cro_target_FieldGimmickBattleInst_four_0017d0(uint32_t, uint32_t, uint32_t, uint32_t);
 
 // CRO file offset 0x84c.
-extern "C" uint32_t field_gimmick_battle_inst_call_and_return_at_00084c_uint32(uint32_t word_0, uint32_t word_1, uint32_t, uint32_t word_3)
+extern "C" uint32_t field_gimmick_battle_inst_poll_selected_move_model_step(uint32_t word_0, uint32_t word_1, uint32_t, uint32_t word_3)
 {
     uint32_t loaded_2 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x20);
     uint32_t loaded_3 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x28);

@@ -84,7 +84,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000408	0x8	provider	cro_import_veneer		0x0	-	-	-
 0x000410	0x8	provider	cro_import_veneer		0x0	-	-	-
 0x000418	0x8	provider	cro_import_veneer		0x0	-	-	-
-0x000420	0x18	provider	background_bound_reference_at_000420_uint32		0x0	-	-	-
+0x000420	0x18	provider	background_set_drawable_visibility_if_present		0x0	-	-	-
 0x000438	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00c624	0x10	-	-	-
 0x00043c	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004d20	0x0	0x460	-	-
 0x000444	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0xc	-	-	-
@@ -956,7 +956,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001960	0xc	code	field_ro_field_operations_windows	i.field_ro_visit_two_groups	0x30	0x464	-	-
 0x00196c	0x4	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_005f1c	0x4	0x1954	-	-
 0x001970	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
-0x001974	0xc	provider	background_get_signed_byte_20c		0x0	-	-	-
+0x001974	0xc	provider	background_get_part_load_flag		0x0	-	-	-
 0x001980	0x10	code	field_ro_conditional_arithmetic_windows	i.field_ro_choose_neg_at_03efe4	0x0	-	-	-
 0x001990	0x4	code	zukan_component_arithmetic_windows	i.zukan_preserved_quotient_0_1_1_2	0x10	-	-	-
 0x001994	0x8	code	field_ro_field_operations_windows	i.field_ro_read_required_member	0x8	-	-	-
@@ -1002,7 +1002,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001a74	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01b5e0	0x0	-	-	-
 0x001a78	0x8	code	background_scalar	i.background_ldrsb_001a78	0x0	-	-	-
 0x001a80	0x4	synthetic-pool	background_records	.rodata.background_records_synthetic_pool	0x168	-	-	-
-0x001a84	0x44	provider	background_call_and_return_at_001a84_uint32		0x0	-	-	-
+0x001a84	0x44	provider	background_check_material_slot_flag		0x0	-	-	-
 0x001ac8	0x4	code	zukan_call_frames_7_windows	i.zukan_preserve_forward_at_00b5c4	0x0	-	-	-
 0x001acc	0x8	code	field_ro_call_frames_1_windows	i.field_ro_preserve_return_at_024cec	0x4	-	-	-
 0x001ad4	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001458	0x0	-	-	-
@@ -1106,7 +1106,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001d84	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x1918	-	-
 0x001d88	0x8	code	field_ro_call_frames_7_windows	i.field_ro_preserve_return_at_013668	0x24	-	-	-
 0x001d90	0xc	synthetic-pool	background_records	.rodata.background_records_synthetic_pool	0x16c	-	-	-
-0x001d9c	0x10	provider	background_set_word_24_and_byte_20		0x0	-	-	-
+0x001d9c	0x10	provider	background_reset_teardown_state		0x0	-	-	-
 0x001dac	0x8	code	zukan_call_frames_7_windows	i.zukan_preserve_forward_at_00b5c4	0x0	-	-	-
 0x001db4	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_00ff48	0x0	-	-	-
 0x001db8	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_009a80	0x0	-	-	-

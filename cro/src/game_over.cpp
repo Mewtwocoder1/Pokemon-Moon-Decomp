@@ -7,7 +7,7 @@ extern "C" uint32_t game_over_return_constant()
 }
 
 // CRO file offset 0x1038.
-extern "C" void game_over_conditionally_set_byte_c(void *object)
+extern "C" void game_over_advance_shutdown_state(void *object)
 {
     if (cro::field<uint8_t>(object, 0xc) == 1) {
         cro::field<uint8_t>(object, 0xc) = 2;
@@ -15,7 +15,7 @@ extern "C" void game_over_conditionally_set_byte_c(void *object)
 }
 
 // CRO file offset 0x1558.
-extern "C" uint32_t game_over_test_byte_c(const void *object)
+extern "C" uint32_t game_over_is_shutdown_complete(const void *object)
 {
     return (cro::field<uint8_t>(object, 0xc) == 3);
 }

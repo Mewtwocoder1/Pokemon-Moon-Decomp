@@ -310,7 +310,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000954	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x0	-	-	-
 0x000958	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_action_counter	0x3c	0x8cc	-	-
 0x000960	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x1c	-	-	-
-0x000964	0x2c	provider	field_gimmick_lift_advance_ready_state		0x0	-	-	-
+0x000964	0x2c	provider	field_gimmick_lift_advance_ready_state_or_assert		0x0	-	-	-
 0x000990	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
 0x000994	0x4	code	fieldgimmicklift_retained	i.fieldgimmicklift_retained_000994_0_1	0x8	-	-	-
 0x000998	0x4	code	zukan_frame_addresses_windows	i.zukan_local_word_0_in_2	0x4	-	-	-

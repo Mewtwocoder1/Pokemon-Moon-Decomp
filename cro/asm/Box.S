@@ -2374,7 +2374,7 @@ sub_0010d8:
 .type sub_0010e8, %function
 sub_0010e8:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_0010e8, 0x8
+    cpp_body box_exit_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_00021c
@@ -3971,7 +3971,7 @@ sub_0021e4:
 .type sub_002264, %function
 sub_002264:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_002264, 0x8
+    cpp_body box_item_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_00021c
@@ -6594,7 +6594,7 @@ sub_00403c:
 .type sub_0040cc, %function
 sub_0040cc:
 #ifdef CRO_USE_CPP
-    cpp_body box_call_and_return_at_0040cc_uint32, 0x1c
+    cpp_body box_low_bg_draw_get_parts_pane_from_256, 0x1c
 #else
     push {r4, lr}
     mov r4, r1
@@ -7887,7 +7887,7 @@ sub_004eac:
 .type sub_004fd4, %function
 sub_004fd4:
 #ifdef CRO_USE_CPP
-    cpp_body box_call_and_return_at_004fd4_uint32, 0x20
+    cpp_body box_low_bg_draw_get_parts_pane_from_298, 0x20
 #else
     push {r4, lr}
     mov r4, r1
@@ -9734,7 +9734,7 @@ sub_00658c:
 .type sub_0065c0, %function
 sub_0065c0:
 #ifdef CRO_USE_CPP
-    cpp_body box_call_sequence_at_0065c0_uint32, 0x68
+    cpp_body box_set_four_buttons_passive, 0x68
     .set .Lloc_006624, sub_0065c0 + 0x64
 #else
     push {r4, r5, r6, lr}
@@ -11081,7 +11081,7 @@ sub_007540:
 .type sub_007574, %function
 sub_007574:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_007574, 0x8
+    cpp_body box_mark_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_00021c
@@ -11333,7 +11333,7 @@ sub_007764:
 .type sub_00779c, %function
 sub_00779c:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_at_00779c, 0x4
+    cpp_body box_upp_bg_draw_update, 0x4
 #else
     b import_veneer_0002e4
 #endif
@@ -15092,7 +15092,7 @@ sub_009d50:
 .type sub_009f94, %function
 sub_009f94:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_009f94, 0x8
+    cpp_body box_low_bg_frame_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #76]
     b import_veneer_00021c
@@ -16256,7 +16256,7 @@ sub_00ab6c:
 .type sub_00ad00, %function
 sub_00ad00:
 #ifdef CRO_USE_CPP
-    cpp_body box_call_and_return_at_00ad00_uint32, 0x24
+    cpp_body box_low_cht_draw_update, 0x24
     .set .Lloc_00ad20, sub_00ad00 + 0x20
 #else
     push {r4, lr}
@@ -17852,7 +17852,7 @@ sub_00be4c:
 .type sub_00bea0, %function
 sub_00bea0:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_00bea0, 0x8
+    cpp_body box_all_box_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #112]
     b import_veneer_00021c
@@ -18619,7 +18619,7 @@ sub_00c640:
 .type sub_00c68c, %function
 sub_00c68c:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_00c68c, 0x8
+    cpp_body box_escape_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_00021c
@@ -20702,7 +20702,7 @@ sub_00d9f8:
 .type sub_00da54, %function
 sub_00da54:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_00da54, 0x8
+    cpp_body box_normal_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_00021c
@@ -23469,7 +23469,7 @@ sub_00f404:
 .type sub_00f460, %function
 sub_00f460:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_00f460, 0x8
+    cpp_body box_resort_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_00021c
@@ -24483,7 +24483,7 @@ sub_00fdd8:
 .type sub_00fdf8, %function
 sub_00fdf8:
 #ifdef CRO_USE_CPP
-    cpp_body box_call_and_return_at_00fdf8_uint32, 0x20
+    cpp_body box_register_species_name, 0x20
 #else
     push {r4, r5, r6, lr}
     mov r5, r1
@@ -26059,7 +26059,7 @@ sub_01107c:
 .type sub_0110e8, %function
 sub_0110e8:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_0110e8_uint32, 0x2c
+    cpp_body box_set_gym_and_hot_spring_pokemon, 0x2c
     .set .Lloc_011108, sub_0110e8 + 0x20
 #else
     ldr r0, [r0]
@@ -29861,7 +29861,7 @@ sub_013dac:
 .type sub_013e40, %function
 sub_013e40:
 #ifdef CRO_USE_CPP
-    cpp_body box_call_sequence_at_013e40_uint32, 0x58
+    cpp_body box_force_three_buttons_active, 0x58
     .set .Lloc_013e94, sub_013e40 + 0x54
 #else
     push {r4, r5, r6, lr}
@@ -31283,7 +31283,7 @@ sub_014e74:
 .type sub_014ec4, %function
 sub_014ec4:
 #ifdef CRO_USE_CPP
-    cpp_body box_indirect_dispatch_at_014ec4_uint32, 0x4c
+    cpp_body box_set_input_and_bind_listeners, 0x4c
     .set .Lloc_014f00, sub_014ec4 + 0x3c
 #else
     push {r4, lr}
@@ -32046,7 +32046,7 @@ sub_015690:
 .type sub_0156b4, %function
 sub_0156b4:
 #ifdef CRO_USE_CPP
-    cpp_body box_call_sequence_at_0156b4_uint32, 0x4c
+    cpp_body box_bind_automatic_layout_animation, 0x4c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -41388,7 +41388,7 @@ sub_01c378:
 .type sub_01c404, %function
 sub_01c404:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_01c404_uint32, 0x1c
+    cpp_body box_p2p_trade_state_draw_view_tree, 0x1c
     .set .Lloc_01c418, sub_01c404 + 0x14
 #else
     ldr r2, [r0, #172]
@@ -42312,7 +42312,7 @@ sub_01cd48:
 .type sub_01cd58, %function
 sub_01cd58:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_01cd58, 0x8
+    cpp_body box_team_name_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_00021c
@@ -45474,7 +45474,7 @@ sub_01f060:
 .type sub_01f0ac, %function
 sub_01f0ac:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_01f0ac, 0x8
+    cpp_body box_wallpaper_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_00021c
@@ -47660,7 +47660,7 @@ sub_02056c:
 .type sub_0205ec, %function
 sub_0205ec:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_0205ec, 0x8
+    cpp_body box_battle_team_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_00021c
@@ -52134,7 +52134,7 @@ sub_023724:
 .type sub_0238c0, %function
 sub_0238c0:
 #ifdef CRO_USE_CPP
-    cpp_body box_call_and_return_at_0238c0_uint32, 0x58
+    cpp_body box_upp_poke_status_frame_draw_view_tree, 0x58
     .set .Lloc_0238fc, sub_0238c0 + 0x3c
     .set .Lloc_023908, sub_0238c0 + 0x48
 #else
@@ -55370,7 +55370,7 @@ sub_025e60:
 .type sub_025e94, %function
 sub_025e94:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_025e94, 0x8
+    cpp_body box_warrning_message_state_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_00021c
@@ -55733,7 +55733,7 @@ sub_02612c:
 .type sub_02614c, %function
 sub_02614c:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_02614c, 0x8
+    cpp_body box_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #36]
     b import_veneer_000cc4
@@ -56629,7 +56629,7 @@ sub_026764:
 .type sub_026b38, %function
 sub_026b38:
 #ifdef CRO_USE_CPP
-    cpp_body box_call_sequence_at_026b38_uint32, 0x34
+    cpp_body box_proc_draw, 0x34
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -58129,7 +58129,7 @@ sub_02789c:
 .type sub_0278b0, %function
 sub_0278b0:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_0278b0_uint32, 0x8
+    cpp_body box_exit_state_draw_view_tree_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #-44]
     b import_veneer_00021c
@@ -58236,7 +58236,7 @@ sub_027914:
 .type sub_027998, %function
 sub_027998:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_027998_uint32, 0x8
+    cpp_body box_item_state_draw_view_tree_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #-44]
     b import_veneer_00021c
@@ -58331,7 +58331,7 @@ sub_027a40:
 .type sub_027a78, %function
 sub_027a78:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_027a78_uint32, 0x8
+    cpp_body box_mark_state_draw_view_tree_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #-44]
     b import_veneer_00021c
@@ -58432,7 +58432,7 @@ sub_027b18:
 .type sub_027b70, %function
 sub_027b70:
 #ifdef CRO_USE_CPP
-    cpp_body box_forward_loaded_at_027b70, 0x8
+    cpp_body box_draw_member_view_tree, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_00021c
@@ -58540,7 +58540,7 @@ sub_027c28:
 .type sub_027c78, %function
 sub_027c78:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_027c78_uint32, 0x8
+    cpp_body box_escape_state_draw_view_tree_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #-44]
     b import_veneer_00021c
@@ -58660,7 +58660,7 @@ sub_027d44:
 .type sub_027da4, %function
 sub_027da4:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_027da4_uint32, 0x8
+    cpp_body box_normal_state_draw_view_tree_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #-44]
     b import_veneer_00021c
@@ -58773,7 +58773,7 @@ sub_027e60:
 .type sub_027ec0, %function
 sub_027ec0:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_027ec0_uint32, 0x8
+    cpp_body box_resort_state_draw_view_tree_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #-44]
     b import_veneer_00021c
@@ -59001,7 +59001,7 @@ sub_0280ec:
 .type sub_028100, %function
 sub_028100:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_028100_uint32, 0x8
+    cpp_body box_team_name_state_draw_view_tree_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #-44]
     b import_veneer_00021c
@@ -59088,7 +59088,7 @@ sub_028164:
 .type sub_0281b0, %function
 sub_0281b0:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_0281b0_uint32, 0x8
+    cpp_body box_wallpaper_state_draw_view_tree_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #-44]
     b import_veneer_00021c
@@ -59206,7 +59206,7 @@ sub_028250:
 .type sub_0282d4, %function
 sub_0282d4:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_0282d4_uint32, 0x8
+    cpp_body box_battle_team_state_draw_view_tree_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #-44]
     b import_veneer_00021c
@@ -59299,7 +59299,7 @@ sub_028374:
 .type sub_0283ac, %function
 sub_0283ac:
 #ifdef CRO_USE_CPP
-    cpp_body box_bound_reference_at_0283ac_uint32, 0x8
+    cpp_body box_warrning_message_state_draw_view_tree_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #-44]
     b import_veneer_00021c

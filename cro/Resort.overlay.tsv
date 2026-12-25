@@ -3360,7 +3360,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0058e4	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_022d84	0x0	-	-	-
 0x0058e8	0x8	code	field_ro_call_frames_4_windows	i.field_ro_preserve_return_at_015860	0x24	-	-	-
 0x0058f0	0x4	synthetic-pool	resort_records	.rodata.resort_records_synthetic_pool	0x3bc	-	-	-
-0x0058f4	0x14	provider	resort_forward_present_member_at_0058f4		0x0	-	-	-
+0x0058f4	0x14	provider	resort_proc_prepare_draw		0x0	-	-	-
 0x005908	0x4	code	resort_scalar	i.resort_str_005908	0x0	-	-	-
 0x00590c	0x4	code	resort_scalar	i.resort_ldr_00590c	0x0	-	-	-
 0x005910	0x8	code	zukan_member_writes_01059c_windows	i.zukan_write_at_0167dc	0x0	-	-	-
@@ -5426,7 +5426,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0087fc	0x4	code	field_ro_live_member_queries_arguments_windows	i.field_ro_read_members_at_01e3f8	0x0	-	-	-
 0x008800	0xc	code	field_ro_action_commands_windows	i.field_ro_move_ready	0x24	0x8810	-	-
 0x00880c	0x8	code	field_ro_actor_helpers_windows	i.field_ro_switch_effect_03c680	0x28	0x1150	-	-
-0x008814	0x14	provider	resort_forward_present_member_at_008814		0x0	-	-	-
+0x008814	0x14	provider	resort_frame_set_input_enabled		0x0	-	-	-
 0x008828	0xc	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_01c7d0	0x0	-	-	-
 0x008834	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0061cc	0xc	0x558	-	-
 0x00883c	0x8	code	field_ro_scalar_stack_records_arguments_windows	i.field_ro_prepare_stack_record_at_00e884	0x0	-	-	-
@@ -7268,7 +7268,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00b458	0x4	code	resort_scalar	i.resort_ldr_020944	0x0	-	-	-
 0x00b45c	0x10	code	field_ro_resource_queries_windows	i.field_ro_apply_selected_pair	0x38	0x4a0	-	-
 0x00b46c	0x4	synthetic-pool	resort_records	.rodata.resort_records_synthetic_pool	0x5fc	-	-	-
-0x00b470	0x38	provider	resort_indirect_dispatch_value_at_00b470		0x0	-	-	-
+0x00b470	0x38	provider	resort_lower_farm_draw_update_view_input		0x0	-	-	-
 0x00b4a8	0x10	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0x0	0x14cfc,0xb4e0	-	-
 0x00b4b8	0x4	code	resort_scalar	i.resort_add_01fe20	0x0	-	-	-
 0x00b4bc	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_006238	0x0	-	-	-
@@ -7793,7 +7793,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00c0a0	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_003dfc	0x4	-	-	-
 0x00c0a4	0x4	code	resort_scalar	i.resort_moveq_00c0a4	0x4	-	-	-
 0x00c0a8	0x4	code	zukan_call_frames_7_windows	i.zukan_preserve_return_at_002238	0x28	-	-	-
-0x00c0ac	0x8	provider	resort_forward_loaded_at_00c0ac		0x0	-	-	-
+0x00c0ac	0x8	provider	resort_get_bonus_level		0x0	-	-	-
 0x00c0b4	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x8	-	-	-
 0x00c0b8	0x4	code	resort_scalar	i.resort_add_00c0b8	0x0	-	-	-
 0x00c0bc	0x4	code	resort_retained	i.resort_retained_00c0bc_0_1	0x8	-	-	-
@@ -7955,7 +7955,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00c354	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0x40	0x758	-	-
 0x00c35c	0xc	code	field_ro_field_transition_dispatch_windows	i.field_ro_update_field_transition	0xe0	0x760	-	-
 0x00c368	0xc	synthetic-pool	resort_records	.rodata.resort_records_synthetic_pool	0x648	-	-	-
-0x00c374	0x40	provider	resort_call_sequence_at_00c374_uint32		0x0	-	-	-
+0x00c374	0x40	provider	resort_spend_beans_and_set_bottle_service_time		0x0	-	-	-
 0x00c3b4	0xc	code	field_ro_retained_sample_scales_windows	i.field_ro_scale_sample_component_at_059a84	0x0	-	-	-
 0x00c3c0	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_021d54	0x8	-	-	-
 0x00c3c4	0x8	code	field_ro_continuation_inputs_03da8c_windows	i.field_ro_pass_inputs_at_071464	0x0	-	-	-
@@ -10273,7 +10273,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00f974	0xc	code	field_ro_comparison_paths_5_0029cc_windows	i.field_ro_compare_at_00e60c	0x0	0xf924,0xf908	-	-
 0x00f980	0x4	code	zukan_call_frames_7_windows	i.zukan_preserve_return_at_002238	0x28	-	-	-
 0x00f984	0x8	synthetic-pool	resort_records	.rodata.resort_records_synthetic_pool	0x7ac	-	-	-
-0x00f98c	0x2c	provider	resort_call_and_return_at_00f98c_uint32		0x0	-	-	-
+0x00f98c	0x2c	provider	resort_stop_view_animation		0x0	-	-	-
 0x00f9b8	0x10	code	field_ro_conditional_arithmetic_windows	i.field_ro_choose_neg_at_03efe4	0x0	-	-	-
 0x00f9c8	0x4	code	zukan_component_arithmetic_windows	i.zukan_preserved_quotient_0_1_1_2	0x10	-	-	-
 0x00f9cc	0x8	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_01eaf0	0xc	0x188	-	-
@@ -10429,7 +10429,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00fc9c	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_001028	0x28	-	-	-
 0x00fca0	0x4	synthetic-pool	resort_records	.rodata.resort_records_synthetic_pool	0x7bc	-	-	-
 0x00fca4	0x2c	provider	resort_indirect_dispatch_value_at_00fca4		0x0	-	-	-
-0x00fcd0	0x38	provider	resort_bound_reference_at_00fcd0_uint32		0x0	-	-	-
+0x00fcd0	0x38	provider	resort_mark_update_and_set_adventure_time		0x0	-	-	-
 0x00fd08	0x10	provider	resort_indirect_dispatch_value_at_00fd08		0x0	-	-	-
 0x00fd18	0x8	code	field_ro_actor_helpers_windows	i.field_ro_create_owned_05c180	0x0	-	-	-
 0x00fd20	0x4	code	resort_scalar	i.resort_eor_00fd20	0x0	-	-	-
@@ -10458,7 +10458,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00fdb0	0xc	code	field_ro_call_context_4_windows	i.field_ro_call_at_04d620	0x8	0x958	-	-
 0x00fdbc	0xc	code	field_ro_animation_loading_windows	i.field_ro_load_animation_resource	0xe0	0xfdcc	-	-
 0x00fdc8	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_action_counter	0x40	-	-	-
-0x00fdd0	0x54	provider	resort_indirect_dispatch_at_00fdd0_uint32		0x0	-	-	-
+0x00fdd0	0x54	provider	resort_get_resort_progress		0x0	-	-	-
 0x00fe24	0x8	code	field_ro_actor_helpers_windows	i.field_ro_create_owned_05c180	0x0	-	-	-
 0x00fe2c	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_01c654	0x0	-	-	-
 0x00fe30	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0xc	-	-	-
@@ -10522,7 +10522,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x010000	0xc	code	field_ro_member_update_field_source_r4_destination_r4_windows	i.field_ro_update_member_at_0434ac	0x0	-	-	-
 0x01000c	0x10	code	field_ro_object_transitions_windows	i.field_ro_activate_group_slot	0x5c	-	-	-
 0x01001c	0x1c	provider	resort_indirect_dispatch_value_at_01001c		0x0	-	-	-
-0x010038	0x3c	provider	resort_call_sequence_value_at_010038		0x0	-	-	-
+0x010038	0x3c	provider	resort_release_scrollbar_and_pane_list		0x0	-	-	-
 0x010074	0x8	code	zukan_call_frames_5_windows	i.zukan_preserve_forward_at_00d94c	0x0	-	-	-
 0x01007c	0x4	code	zukan_conditional_frames_windows	i.zukan_select_slot_007518_slot	0x0	-	-	-
 0x010080	0x8	code	field_ro_field_operations_windows	i.field_ro_get_nonempty_index	0x8	-	-	-
@@ -13547,7 +13547,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0144b0	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x1b8	-	-
 0x0144b8	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_action_counter	0x40	-	-	-
 0x0144c0	0x80	provider	resort_indirect_dispatch_at_0144c0_uint32		0x0	-	-	-
-0x014540	0x7c	provider	resort_indirect_dispatch_at_014540_uint32		0x0	-	-	-
+0x014540	0x7c	provider	resort_create_graphics_and_bind_input_listener		0x0	-	-	-
 0x0145bc	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x0145c4	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_003664	0x8	-	-	-
 0x0145c8	0x4	code	zukan_frame_transfers_windows	i.zukan_frame_write_at_002648	0x8	-	-	-
@@ -14147,7 +14147,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0153b0	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x24	-	-	-
 0x0153b4	0x4	code	zukan_frame_exits_windows	i.zukan_snapshot_6_words_0_components	0x1c	-	-	-
 0x0153b8	0x8	code	field_ro_call_transfers_windows	i.field_ro_forward_receiver	0x8	0xdb8	-	-
-0x0153c0	0x8	provider	resort_forward_loaded_at_0153c0		0x0	-	-	-
+0x0153c0	0x8	provider	resort_get_view_button_manager		0x0	-	-	-
 0x0153c8	0x4	code	zukan_comparison_paths_arguments_0205c8_windows	i.zukan_compare_at_024188	0x0	-	-	-
 0x0153cc	0x8	code	field_ro_compound_guard_arguments_windows	i.field_ro_compound_guard_at_05da00_return_to_05da44	0x4	0x153dc	-	-
 0x0153d4	0x4	code	resort_scalar	i.resort_ldr_0226cc	0x0	-	-	-
@@ -15444,7 +15444,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x017088	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_002d54	0x0	-	-	-
 0x01708c	0x8	code	field_ro_continuation_inputs_002e98_windows	i.field_ro_pass_inputs_at_005744	0x0	0x16c48	-	-
 0x017094	0x8	code	zukan_frame_exits_windows	i.zukan_preserve_2_in_2_words	0x1c	-	-	-
-0x01709c	0x30	provider	resort_call_and_return_at_01709c_uint32		0x0	-	-	-
+0x01709c	0x30	provider	resort_get_string_window_result		0x0	-	-	-
 0x0170cc	0x8	code	field_ro_internal_arguments_windows	i.field_ro_internal_arguments_create_0179e8	0x0	-	-	-
 0x0170d4	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x8	-	-	-
 0x0170d8	0x4	code	resort_scalar	i.gts_strb_0060d4	0x0	-	-	-
@@ -20645,7 +20645,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x01e7e0	0xc	code	field_ro_model_initialization_windows	i.field_ro_initialize_model_with_extras	0xdc	0x1e148	-	-
 0x01e7ec	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_frame_counter	0x64	-	-	-
 0x01e7f4	0x48	provider	resort_indirect_dispatch_at_01e7f4_uint32		0x0	-	-	-
-0x01e83c	0x28	provider	resort_indirect_dispatch_value_at_01e83c		0x0	-	-	-
+0x01e83c	0x28	provider	resort_lower_beans_select_draw_set_input_enabled		0x0	-	-	-
 0x01e864	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x01e86c	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_01475c	0x10	-	-	-
 0x01e870	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x8	-	-	-
@@ -21700,7 +21700,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x02010c	0x4	code	zukan_conditional_tests_windows	i.zukan_test_at_011b88	0x0	-	-	-
 0x020110	0x8	code	field_ro_resource_controls_windows	i.field_ro_dispatch_resource_key	0x38	0x200f0	-	-
 0x020118	0x4	synthetic-pool	resort_records	.rodata.resort_records_synthetic_pool	0xe74	-	-	-
-0x02011c	0x4	provider	resort_forward_at_02011c		0x0	-	-	-
+0x02011c	0x4	provider	resort_get_display_sex		0x0	-	-	-
 0x020120	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x2017c	-	-
 0x020124	0x8	code	zukan_frame_exits_windows	i.zukan_preserve_0_in_10_words	0x0	-	-	-
 0x02012c	0x4	code	resort_scalar	i.resort_add_02012c	0x0	-	-	-
@@ -23036,7 +23036,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x021cc8	0x4	code	resort_scalar	i.resort_ldr_021cc8	0x0	-	-	-
 0x021ccc	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x14	-	-	-
 0x021cd0	0x8	code	field_ro_conditional_updates_00272c_windows	i.field_ro_conditional_update_at_0047cc	0x4	0x152a4	-	-
-0x021cd8	0x4	provider	resort_forward_at_021cd8		0x0	-	-	-
+0x021cd8	0x4	provider	resort_upper_draw_update		0x0	-	-	-
 0x021cdc	0xc	code	field_ro_actor_helpers_windows	i.field_ro_construct_effect_040984	0x0	0x142e0,0x21d5c	-	-
 0x021ce8	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_008744	0x0	-	-	-
 0x021cec	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_006640	0x0	-	-	-
@@ -23105,7 +23105,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x021ea4	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
 0x021ea8	0x4	synthetic-pool	resort_records	.rodata.resort_records_synthetic_pool	0xf10	-	-	-
 0x021eac	0x8	provider	resort_return_0_at_021eac		0x0	-	-	-
-0x021eb4	0x8	provider	resort_forward_adjusted_at_021eb4		0x0	-	-	-
+0x021eb4	0x8	provider	resort_get_current_date_into_member		0x0	-	-	-
 0x021ebc	0x20	provider	resort_initialize_and_forward_write_at_021ebc		0x0	-	-	-
 0x021edc	0x1c	provider	resort_write_fields_return_at_021edc		0x0	-	-	-
 0x021ef8	0x20	provider	resort_clear_fields_at_021ef8		0x0	-	-	-
@@ -23152,10 +23152,10 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x022014	0x4	code	zukan_predicated_calls_windows	i.zukan_call_if_ne_at_00494c	0x8	0x22000	-	-
 0x022018	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x1c	-	-	-
 0x02201c	0x8	provider	resort_add_constant		0x0	-	-	-
-0x022024	0x8	provider	resort_forward_adjusted_at_022024		0x0	-	-	-
-0x02202c	0x8	provider	resort_forward_adjusted_at_02202c		0x0	-	-	-
-0x022034	0x8	provider	resort_forward_adjusted_at_022034		0x0	-	-	-
-0x02203c	0x8	provider	resort_forward_adjusted_at_02203c		0x0	-	-	-
+0x022024	0x8	provider	resort_get_date_millisecond		0x0	-	-	-
+0x02202c	0x8	provider	resort_get_date_hour		0x0	-	-	-
+0x022034	0x8	provider	resort_get_date_minute		0x0	-	-	-
+0x02203c	0x8	provider	resort_get_date_second		0x0	-	-	-
 0x022044	0x8	provider	resort_return_1_at_0079d0		0x0	-	-	-
 0x02204c	0x8	provider	resort_return_1_at_0079d0		0x0	-	-	-
 0x022054	0x8	provider	resort_return_1_at_0079d0		0x0	-	-	-
@@ -23388,7 +23388,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0225c0	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00d630	0x4	-	-	-
 0x0225c4	0xc	code	field_ro_action_commands_windows	i.field_ro_move_ready	0x24	0x225d4	-	-
 0x0225d0	0x8	code	field_ro_actor_helpers_windows	i.field_ro_switch_effect_03c680	0x28	0x1150	-	-
-0x0225d8	0x14	provider	resort_forward_present_member_at_0225d8		0x0	-	-	-
+0x0225d8	0x14	provider	resort_frame_set_input_enabled_from_secondary_base		0x0	-	-	-
 0x0225ec	0x28	provider	resort_bound_reference_at_0225ec_uint32		0x0	-	-	-
 0x022614	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_001028	0x0	-	-	-
 0x022618	0x4	code	field_ro_method_table_members_windows	i.field_ro_release_node_attachments_08e8bc	0x4	-	-	-

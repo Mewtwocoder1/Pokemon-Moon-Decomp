@@ -10,7 +10,7 @@ extern "C" uint32_t cro_target_EndRoll_words_0001a0(uint32_t, uint32_t, uint32_t
 extern "C" uint32_t cro_target_EndRoll_words_0002b8(uint32_t, uint32_t, uint32_t, uint32_t);
 
 // CRO file offset 0x7d8.
-extern "C" uint32_t end_roll_forward_at_0007d8(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
+extern "C" uint32_t end_roll_update_the_end_view(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
     return cro_target_EndRoll_words_000200(first, second, third, fourth);
 }
@@ -46,7 +46,7 @@ extern "C" uint32_t end_roll_forward_at_000cd8(uint32_t first, uint32_t second, 
 }
 
 // CRO file offset 0xce0.
-extern "C" uint32_t end_roll_forward_loaded_at_000ce0(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
+extern "C" uint32_t end_roll_add_subview_to_first_view(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
     return cro_target_EndRoll_words_0002b8(cro::field<uint32_t>(reinterpret_cast<const void *>(first), 0xc), second, third, fourth);
 }

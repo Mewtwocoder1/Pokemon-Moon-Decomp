@@ -307,7 +307,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000840	0x4	code	fieldgimmickbattleinst_scalar	i.box_sub_0276e8	0x0	-	-	-
 0x000844	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
 0x000848	0x4	synthetic-pool	fieldgimmickbattleinst_records	.rodata.fieldgimmickbattleinst_records_synthetic_pool	0x8	-	-	-
-0x00084c	0x3c	provider	field_gimmick_battle_inst_call_and_return_at_00084c_uint32		0x0	-	-	-
+0x00084c	0x3c	provider	field_gimmick_battle_inst_poll_selected_move_model_step		0x0	-	-	-
 0x000888	0x8	code	field_ro_actor_helpers_windows	i.field_ro_create_owned_05c180	0x0	-	-	-
 0x000890	0x4	code	field_ro_live_member_queries_arguments_windows	i.field_ro_read_members_at_05516c	0x0	-	-	-
 0x000894	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0xc	-	-	-

@@ -896,7 +896,7 @@ sub_0006c4:
 .type sub_00079c, %function
 sub_00079c:
 #ifdef CRO_USE_CPP
-    cpp_body evolution_write_fields_return_at_00079c, 0x2c
+    cpp_body evolution_initialize_game_process, 0x2c
     .set .Lloc_0007c4, sub_00079c + 0x28
 #else
     push {r4, lr}
@@ -1408,7 +1408,7 @@ sub_000d18:
 .type sub_000d50, %function
 sub_000d50:
 #ifdef CRO_USE_CPP
-    cpp_body evolution_call_and_return_at_000d50_uint32, 0x18
+    cpp_body evolution_upper_view_demo_update_window, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -2323,7 +2323,7 @@ sub_0015d0:
 .type sub_00162c, %function
 sub_00162c:
 #ifdef CRO_USE_CPP
-    cpp_body evolution_call_and_return_at_00162c_uint32, 0x30
+    cpp_body evolution_application_system_load_from_resource_buffer, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -4514,7 +4514,7 @@ sub_002870:
 .type sub_002934, %function
 sub_002934:
 #ifdef CRO_USE_CPP
-    cpp_body evolution_forward_loaded_at_002934, 0x8
+    cpp_body evolution_check_alola_species, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_000448

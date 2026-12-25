@@ -1056,7 +1056,7 @@ sub_000a64:
 .type sub_000ab8, %function
 sub_000ab8:
 #ifdef CRO_USE_CPP
-    cpp_body staffroll_forward_loaded_at_000ab8, 0x8
+    cpp_body staffroll_check_texture_replacement, 0x8
 #else
     ldr r0, [r0, #160]
     b import_veneer_000200
@@ -4605,7 +4605,7 @@ sub_00306c:
 .type sub_003070, %function
 sub_003070:
 #ifdef CRO_USE_CPP
-    cpp_body staffroll_forward_loaded_at_003070, 0x8
+    cpp_body staffroll_add_subview_to_first_view, 0x8
 #else
     ldr r0, [r0, #12]
     b import_veneer_000380
@@ -4615,7 +4615,7 @@ sub_003070:
 .type sub_003078, %function
 sub_003078:
 #ifdef CRO_USE_CPP
-    cpp_body staffroll_call_sequence_value_at_003078, 0x24
+    cpp_body staffroll_reset_both_subview_roots, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -4647,7 +4647,7 @@ sub_00309c:
 .type sub_0030c8, %function
 sub_0030c8:
 #ifdef CRO_USE_CPP
-    cpp_body staffroll_call_and_return_at_0030c8_uint32, 0x1c
+    cpp_body staffroll_update_both_view_trees, 0x1c
 #else
     push {r4, lr}
     mov r4, r0

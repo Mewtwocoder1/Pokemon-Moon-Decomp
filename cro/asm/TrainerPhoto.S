@@ -1184,7 +1184,7 @@ sub_0006f4:
 .type sub_000970, %function
 sub_000970:
 #ifdef CRO_USE_CPP
-    cpp_body trainer_photo_forward_loaded_at_000970, 0x8
+    cpp_body trainer_photo_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #56]
     b import_veneer_0001d8
@@ -3302,7 +3302,7 @@ sub_00230c:
 .type sub_002350, %function
 sub_002350:
 #ifdef CRO_USE_CPP
-    cpp_body trainer_photo_forward_at_002350, 0x4
+    cpp_body trainer_photo_upp_root_view_update, 0x4
 #else
     b import_veneer_000498
 #endif
@@ -3988,7 +3988,7 @@ sub_002b18:
 .type sub_002b48, %function
 sub_002b48:
 #ifdef CRO_USE_CPP
-    cpp_body trainer_photo_call_sequence_at_002b48_uint32, 0x28
+    cpp_body trainer_photo_check_animation_end, 0x28
     .set .Lloc_002b6c, sub_002b48 + 0x24
 #else
     push {r4, lr}
@@ -5307,7 +5307,7 @@ sub_003a4c:
 .type sub_003a84, %function
 sub_003a84:
 #ifdef CRO_USE_CPP
-    cpp_body trainer_photo_forward_loaded_at_003a84, 0x10
+    cpp_body trainer_photo_shoot_confirm_frame_draw_view_tree, 0x10
 #else
     ldr r0, [r0, #32]
     ldr r0, [r0, #16]
@@ -5498,7 +5498,7 @@ sub_003c20:
 .type sub_003c68, %function
 sub_003c68:
 #ifdef CRO_USE_CPP
-    cpp_body trainer_photo_forward_at_003c68, 0x4
+    cpp_body trainer_photo_upp_shoot_frame_view_update, 0x4
 #else
     b import_veneer_000498
 #endif

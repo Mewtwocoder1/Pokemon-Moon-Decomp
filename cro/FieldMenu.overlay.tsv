@@ -2036,7 +2036,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0034c0	0x4	code	field_ro_live_field_stores_4_windows	i.field_ro_write_live_fields_at_040c48	0x0	-	-	-
 0x0034c4	0x10	code	field_ro_call_context_4_windows	i.field_ro_call_at_077be8	0x4	0x9f2c	-	-
 0x0034d4	0x8	code	zukan_comparison_paths_10_005f1c_windows	i.zukan_compare_at_005f1c	0xc	0x3494	-	-
-0x0034dc	0x20	provider	field_menu_call_and_return_value_at_0034dc		0x0	-	-	-
+0x0034dc	0x20	provider	field_menu_frame_set_input_enabled		0x0	-	-	-
 0x0034fc	0x8	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x0	-	-	-
 0x003504	0xc	code	field_ro_resource_controls_windows	i.field_ro_release_attached_effect	0x8	0x351c	-	-
 0x003510	0xc	code	field_ro_block_conditions_002a9c_windows	i.field_ro_guard_at_008884_exit_0088a8	0x0	0x35d0,0x353c	-	-
@@ -2529,7 +2529,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x004158	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x520	-	-
 0x00415c	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
 0x004160	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
-0x004164	0x8	provider	field_menu_forward_loaded_at_004164		0x0	-	-	-
+0x004164	0x8	provider	field_menu_frame_draw_view_tree		0x0	-	-	-
 0x00416c	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x004174	0x4	code	field_ro_live_member_queries_4_windows	i.field_ro_read_members_at_024d14	0x10	-	-	-
 0x004178	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_00a3b8	0x0	-	-	-
@@ -3307,7 +3307,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x005454	0x4	code	fieldmenu_scalar	i.fieldmenu_strb_005454	0x0	-	-	-
 0x005458	0x4	code	field_ro_member_computations_4_5_8_windows	i.field_ro_compute_members_at_06472c	0x4	-	-	-
 0x00545c	0x8	code	field_ro_group_lifetimes_windows	i.field_ro_advance_resource_shutdown	0x80	-	-	-
-0x005464	0x8	provider	field_menu_forward_loaded_at_005464		0x0	-	-	-
+0x005464	0x8	provider	field_menu_sub_window_proc_prepare_draw		0x0	-	-	-
 0x00546c	0x4	code	fieldmenu_scalar	i.fieldmenu_ldrb_00546c	0x0	-	-	-
 0x005470	0x8	code	field_ro_conditional_updates_00272c_windows	i.field_ro_conditional_update_at_008d80	0x0	-	-	-
 0x005478	0x4	code	fieldmenu_scalar	i.fieldmenu_strbeq_005478	0x4	-	-	-
@@ -3398,7 +3398,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0056f0	0x8	code	field_ro_action_commands_windows	i.field_ro_move_ready	0x30	-	-	-
 0x0056f8	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_022110	0x0	-	-	-
 0x0056fc	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_01ddb8	0x8	0x7934	-	-
-0x005704	0x28	provider	field_menu_call_and_return_at_005704_uint32		0x0	-	-	-
+0x005704	0x28	provider	field_menu_sub_window_proc_draw		0x0	-	-	-
 0x00572c	0xc	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_00388c	0x0	-	-	-
 0x005738	0xc	code	field_ro_animation_unregistration_windows	i.field_ro_unregister_animation_dispatch	0x78	0x5750	-	-
 0x005744	0xc	code	field_ro_block_conditions_002a9c_windows	i.field_ro_guard_at_008884_exit_0088a8	0x0	0x58d8,0x5844	-	-
@@ -3645,12 +3645,12 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x005d54	0x4	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
 0x005d58	0x4	code	field_ro_continuation_inputs_03da8c_windows	i.field_ro_pass_inputs_at_03dcdc	0x0	-	-	-
 0x005d5c	0xc	code	field_ro_model_commands_windows	i.field_ro_model_mask_64	0x70	-	-	-
-0x005d68	0x24	provider	field_menu_call_sequence_value_at_005d68		0x0	-	-	-
-0x005d8c	0x14	provider	field_menu_call_and_return_at_005d8c_uint32		0x0	-	-	-
-0x005da0	0x18	provider	field_menu_bound_reference_at_005da0_uint32		0x0	-	-	-
-0x005db8	0x1c	provider	field_menu_call_and_return_at_005db8_uint32		0x0	-	-	-
-0x005dd4	0x1c	provider	field_menu_call_sequence_at_005dd4_uint32		0x0	-	-	-
-0x005df0	0x8	provider	field_menu_forward_arguments_at_005df0		0x0	-	-	-
+0x005d68	0x24	provider	field_menu_get_layout_resource_id		0x0	-	-	-
+0x005d8c	0x14	provider	field_menu_get_layout_work		0x0	-	-	-
+0x005da0	0x18	provider	field_menu_open_menu_file		0x0	-	-	-
+0x005db8	0x1c	provider	field_menu_set_layout_pane_alpha		0x0	-	-	-
+0x005dd4	0x1c	provider	field_menu_get_layout_pane		0x0	-	-	-
+0x005df0	0x8	provider	field_menu_check_menu_file_open		0x0	-	-	-
 0x005df8	0x8	code	field_ro_mesh_transform_windows	i.field_ro_transform_mesh_pose_047fa4	0x0	-	-	-
 0x005e00	0xc	code	field_ro_object_transitions_windows	i.field_ro_set_effect_config	0x10	0x5e8c,0x5ea8	-	-
 0x005e0c	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001af0	0x0	0x5ec4	-	-
@@ -3835,7 +3835,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x006228	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00a588	0x8	-	-	-
 0x00622c	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_005224	0x0	-	-	-
 0x006230	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_002314	0x20	-	-	-
-0x006234	0x1c	provider	field_menu_call_and_return_at_006234_uint32		0x0	-	-	-
+0x006234	0x1c	provider	field_menu_delete_message_window		0x0	-	-	-
 0x006250	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x006258	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_019b3c	0x0	-	-	-
 0x00625c	0x10	code	field_ro_model_service_calls_windows	i.field_ro_draw_view_for_frame	0x14	0x628c,0x1f8	-	-
@@ -5408,7 +5408,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0087fc	0x4	code	zukan_comparison_paths_4_0012d8_windows	i.zukan_compare_at_0039bc	0x0	-	-	-
 0x008800	0x8	code	field_ro_group_lifetimes_windows	i.field_ro_release_attached_model_pairs	0x98	0x8738	-	-
 0x008808	0x20	provider	field_menu_call_and_return_at_008808_uint32		0x0	-	-	-
-0x008828	0x30	provider	field_menu_call_sequence_at_008828_uint32		0x0	-	-	-
+0x008828	0x30	provider	field_menu_get_current_event_detail_byte_or_invalid		0x0	-	-	-
 0x008858	0x28	provider	field_menu_call_sequence_value_at_008858		0x0	-	-	-
 0x008880	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_023274	0x8	-	-	-
 0x008884	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_022110	0x0	-	-	-
@@ -6372,9 +6372,9 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x009f20	0x4	code	zukan_call_frames_2_windows	i.zukan_preserve_return_at_00639c	0x1c	-	-	-
 0x009f24	0x8	code	field_ro_resource_queries_windows	i.field_ro_get_resource_entry	0x58	-	-	-
 0x009f2c	0x1c	provider	field_menu_call_and_return_at_009f2c_uint32		0x0	-	-	-
-0x009f48	0x50	provider	field_menu_call_sequence_at_009f48_uint32		0x0	-	-	-
+0x009f48	0x50	provider	field_menu_update_layout_visibility_and_input_listener		0x0	-	-	-
 0x009f98	0x24	provider	field_menu_call_and_return_at_009f98_uint32		0x0	-	-	-
-0x009fbc	0x24	provider	field_menu_call_sequence_value_at_009fbc		0x0	-	-	-
+0x009fbc	0x24	provider	field_menu_start_layout_animation		0x0	-	-	-
 0x009fe0	0x8	code	zukan_frame_exits_windows	i.zukan_preserve_2_in_2_words_then_forward	0x0	-	-	-
 0x009fe8	0x8	code	field_ro_field_operations_windows	i.field_ro_detach_edge_target	0xc	0x1f8	-	-
 0x009ff0	0x8	code	field_ro_model_initialization_windows	i.field_ro_initialize_model_with_extras	0xc8	-	-	-
@@ -10073,14 +10073,14 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00f6dc	0x1c	provider	field_menu_clear_fields_at_00f6dc		0x0	-	-	-
 0x00f6f8	0x14	provider	field_menu_call_and_return_value_at_00f6f8		0x0	-	-	-
 0x00f70c	0x8	provider	field_menu_return_0_at_00f70c		0x0	-	-	-
-0x00f714	0x8	provider	field_menu_forward_adjusted_at_00f714		0x0	-	-	-
+0x00f714	0x8	provider	field_menu_get_current_date_into_member		0x0	-	-	-
 0x00f71c	0x20	provider	field_menu_initialize_and_forward_write_at_00f71c		0x0	-	-	-
 0x00f73c	0x1c	provider	field_menu_write_fields_return_at_00f73c		0x0	-	-	-
 0x00f758	0x8	provider	field_menu_add_constant_at_00f758		0x0	-	-	-
-0x00f760	0x8	provider	field_menu_forward_adjusted_at_00f760		0x0	-	-	-
-0x00f768	0x8	provider	field_menu_forward_adjusted_at_00f768		0x0	-	-	-
-0x00f770	0x8	provider	field_menu_forward_adjusted_at_00f770		0x0	-	-	-
-0x00f778	0x8	provider	field_menu_forward_adjusted_at_00f778		0x0	-	-	-
+0x00f760	0x8	provider	field_menu_get_date_millisecond		0x0	-	-	-
+0x00f768	0x8	provider	field_menu_get_date_hour		0x0	-	-	-
+0x00f770	0x8	provider	field_menu_get_date_minute		0x0	-	-	-
+0x00f778	0x8	provider	field_menu_get_date_second		0x0	-	-	-
 0x00f780	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
 0x00f784	0x4	code	fieldmenu_scalar	i.resort_sub_022244	0x0	-	-	-
 0x00f788	0x4	code	zukan_direct_requests_8_windows	i.zukan_direct_request_at_019adc	0x0	-	-	-

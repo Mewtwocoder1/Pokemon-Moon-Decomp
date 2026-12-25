@@ -56,8 +56,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000328	0x8	provider	cro_import_veneer		0x0	-	-	-
 0x000330	0x8	provider	cro_import_veneer		0x0	-	-	-
 0x000338	0x8	provider	cro_import_veneer		0x0	-	-	-
-0x000340	0x20	provider	end_roll_indirect_dispatch_value_at_000340		0x0	-	-	-
-0x000360	0x10	provider	end_roll_indirect_dispatch_value_at_000360		0x0	-	-	-
+0x000340	0x20	provider	end_roll_update_application_system		0x0	-	-	-
+0x000360	0x10	provider	end_roll_prepare_application_system_for_draw		0x0	-	-	-
 0x000370	0x10	code	field_ro_resource_lifetimes_windows	i.field_ro_reset_active_object	0x0	-	-	-
 0x000380	0xc	code	field_ro_field_operations_windows	i.field_ro_stop_base_process	0x2c	-	-	-
 0x00038c	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x3c	0x3d0	-	-
@@ -68,7 +68,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0003c8	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_022d94	0x0	-	-	-
 0x0003cc	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_003414	0x0	-	-	-
 0x0003d0	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
-0x0003d8	0x14	provider	end_roll_indirect_dispatch_value_at_0003d8		0x0	-	-	-
+0x0003d8	0x14	provider	end_roll_draw_application_system		0x0	-	-	-
 0x0003ec	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x0003f8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x4	-	-	-
 0x0003fc	0xc	code	field_ro_child_links_windows	i.field_ro_release_pair_025f24	0x2c	0x414	-	-
@@ -97,7 +97,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0004a0	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_014afc	0x4	-	-	-
 0x0004a4	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x14	-	-	-
 0x0004a8	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
-0x0004b0	0x2c	provider	end_roll_write_fields_return_at_0004b0		0x0	-	-	-
+0x0004b0	0x2c	provider	end_roll_initialize_game_process		0x0	-	-	-
 0x0004dc	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x0004e4	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x510	-	-
 0x0004e8	0x14	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_00527c	0xc	0x504,0x198	-	-
@@ -241,7 +241,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0007c4	0x8	code	field_ro_comparison_paths_4_002738_windows	i.field_ro_compare_at_017e88	0x0	0x74c	-	-
 0x0007cc	0x8	code	field_ro_call_frames_4_windows	i.field_ro_preserve_return_at_061b8c	0x24	-	-	-
 0x0007d4	0x4	synthetic-pool	endroll_records	.rodata.endroll_records_synthetic_pool	0x10	-	-	-
-0x0007d8	0x4	provider	end_roll_forward_at_0007d8		0x0	-	-	-
+0x0007d8	0x4	provider	end_roll_update_the_end_view		0x0	-	-	-
 0x0007dc	0x8	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x8	-	-	-
 0x0007e4	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0089c0	0x10	-	-	-
 0x0007e8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_011bf0	0x4	-	-	-
@@ -420,7 +420,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000c30	0x4	synthetic-pool	endroll_records	.rodata.endroll_records_synthetic_pool	0x44	-	-	-
 0x000c34	0x10	provider	end_roll_release_result_at_000c34		0x0	-	-	-
 0x000c44	0x4	provider	end_roll_forward_at_000c44		0x0	-	-	-
-0x000c48	0x8	provider	end_roll_get_word_4		0x0	-	-	-
+0x000c48	0x8	provider	end_roll_get_builder_work		0x0	-	-	-
 0x000c50	0x8	provider	end_roll_return_0_at_000c50		0x0	-	-	-
 0x000c58	0x8	provider	end_roll_return_2_at_000c58		0x0	-	-	-
 0x000c60	0xc	code	field_ro_field_operations_windows	i.field_ro_refresh_state_code	0x0	-	-	-
@@ -434,11 +434,11 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000cb4	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_resource_fields_0367cc	0x2c	0xcc0	-	-
 0x000cbc	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
 0x000cc0	0x4	synthetic-pool	endroll_records	.rodata.endroll_records_synthetic_pool	0x48	-	-	-
-0x000cc4	0x14	provider	end_roll_write_fields_return_at_000cc4		0x0	-	-	-
+0x000cc4	0x14	provider	end_roll_initialize_builder_with_work		0x0	-	-	-
 0x000cd8	0x4	provider	end_roll_forward_at_000cd8		0x0	-	-	-
 0x000cdc	0x4	provider	end_roll_empty_callback_at_0008b0		0x0	-	-	-
-0x000ce0	0x8	provider	end_roll_forward_loaded_at_000ce0		0x0	-	-	-
-0x000ce8	0x24	provider	end_roll_call_sequence_value_at_000ce8		0x0	-	-	-
+0x000ce0	0x8	provider	end_roll_add_subview_to_first_view		0x0	-	-	-
+0x000ce8	0x24	provider	end_roll_reset_both_subview_roots		0x0	-	-	-
 0x000d0c	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_013220	0x4	-	-	-
 0x000d10	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
 0x000d14	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
@@ -528,7 +528,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000f88	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0012d0	0x0	-	-	-
 0x000f8c	0xc	code	field_ro_method_lookups_arguments_windows	i.field_ro_lookup_method_at_007f38	0x4	-	-	-
 0x000f98	0x10	code	field_ro_script_services_windows	i.field_ro_button_held	0x30	-	-	-
-0x000fa8	0x20	provider	end_roll_write_fields_return_at_000fa8		0x0	-	-	-
+0x000fa8	0x20	provider	end_roll_initialize_view_objects		0x0	-	-	-
 0x000fc8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
 0x000fcc	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x1008	-	-
 0x000fd0	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_00d69c	0x8	-	-	-
@@ -793,7 +793,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0016ac	0x8	provider	end_roll_return_1_at_00161c		0x0	-	-	-
 0x0016b4	0x8	provider	end_roll_return_0_at_000c50		0x0	-	-	-
 0x0016bc	0x2c0	provider	end_roll_initialize_scenegraph_at_0016bc		0x0	-	-	-
-0x00197c	0x28	provider	end_roll_call_sequence_at_00197c_uint32		0x0	-	-	-
+0x00197c	0x28	provider	end_roll_is_layout_animation_running		0x0	-	-	-
 0x0019a4	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x0	-	-	-
 0x0019a8	0x8	code	zukan_record_pair_assignments_windows	i.zukan_assign_pair_other_1_0	0x4	0x1d8	-	-
 0x0019b0	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006504	0x0	-	-	-

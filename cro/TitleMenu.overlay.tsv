@@ -297,7 +297,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000a1c	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_005e2c	0x0	-	-	-
 0x000a20	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0x40	0x210	-	-
 0x000a28	0x8	code	field_ro_field_parameter_copies_windows	i.field_ro_visit_view_child	0x30	-	-	-
-0x000a30	0x14	provider	title_menu_forward_present_member_at_000a30		0x0	-	-	-
+0x000a30	0x14	provider	title_menu_update_menu_cursor_if_present		0x0	-	-	-
 0x000a44	0x4	code	zukan_direct_requests_11_windows	i.zukan_direct_request_at_00b868	0x0	-	-	-
 0x000a48	0x4	code	field_ro_action_tables_windows	i.field_ro_initialize_actions_07f250	0x14	-	-	-
 0x000a4c	0x4	code	zukan_intermediate_values_windows	i.zukan_intermediate_at_00374c	0x0	-	-	-
@@ -343,7 +343,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000b30	0x18	code	field_ro_asset_loader_groups_windows	i.field_ro_load_cached_resource_0475e4	0xa8	0xb48,0x190	-	-
 0x000b48	0x4	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_0132cc	0x4	-	-	-
 0x000b4c	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x34	0x230	-	-
-0x000b54	0x18	provider	title_menu_bound_reference_at_000b54_uint32		0x0	-	-	-
+0x000b54	0x18	provider	title_menu_check_module_free		0x0	-	-	-
 0x000b6c	0xc	code	field_ro_forwarding_frames_windows	i.field_ro_tail_values_forward_at_0546e8	0x0	-	-	-
 0x000b78	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0xc6c	-	-
 0x000b7c	0x4	code	zukan_local_records_5_windows	i.zukan_local_record_at_017e24	0x0	-	-	-
@@ -570,7 +570,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001160	0x8	code	field_ro_call_context_5_windows	i.field_ro_call_at_05c104	0x4	0x2c0	-	-
 0x001168	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
 0x00116c	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
-0x001170	0x14	provider	title_menu_forward_present_member_at_001170		0x0	-	-	-
+0x001170	0x14	provider	title_menu_frame_draw_view_tree		0x0	-	-	-
 0x001184	0xc	code	field_ro_field_transition_dispatch_windows	i.field_ro_update_field_transition	0x0	-	-	-
 0x001190	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_011bf0	0x4	-	-	-
 0x001194	0x8	code	zukan_conditional_tests_windows	i.zukan_test_at_001374	0x0	-	-	-
@@ -1390,7 +1390,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002444	0x4	code	titlemenu_scalar	i.resort_strb_022318	0x0	-	-	-
 0x002448	0x8	code	field_ro_component_access_local_windows	i.field_ro_component_access_at_003f10	0x20	-	-	-
 0x002450	0x8	synthetic-pool	titlemenu_records	.rodata.titlemenu_records_synthetic_pool	0x90	-	-	-
-0x002458	0x8	provider	title_menu_forward_loaded_at_002458		0x0	-	-	-
+0x002458	0x8	provider	title_menu_get_view_button_manager		0x0	-	-	-
 0x002460	0xc	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_collision_resources_037cac	0x0	-	-	-
 0x00246c	0x8	code	field_ro_asset_loader_groups_windows	i.field_ro_load_cached_resource_0475e4	0x10	-	-	-
 0x002474	0x4	code	titlemenu_scalar	i.status_ldrne_007b64	0x4	-	-	-
@@ -1455,7 +1455,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0025ac	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00ee30	0x0	-	-	-
 0x0025b0	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x14	-	-	-
 0x0025b4	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
-0x0025b8	0x40	provider	title_menu_call_and_return_at_0025b8_uint32		0x0	-	-	-
+0x0025b8	0x40	provider	title_menu_set_pane_visible		0x0	-	-	-
 0x0025f8	0xc	code	field_ro_script_wait_commands_windows	i.field_ro_wait_on_script_work_00c440	0x0	-	-	-
 0x002604	0x4	code	zukan_direct_requests_4_6_windows	i.zukan_direct_request_at_01eaf0	0xc	-	-	-
 0x002608	0x8	code	field_ro_retained_choices_windows	i.field_ro_select_le_19_into_0_in_4_keep_3_pass	0x8	-	-	-
@@ -1870,7 +1870,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002fec	0xc	code	field_ro_call_context_arguments_windows	i.field_ro_call_at_08215c	0x0	0x5c0	-	-
 0x002ff8	0xc	code	field_ro_scalar_predicates_002f10_windows	i.field_ro_scalar_predicate_at_0035cc	0x0	-	-	-
 0x003004	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
-0x003008	0x8	provider	title_menu_forward_loaded_at_003008		0x0	-	-	-
+0x003008	0x8	provider	title_menu_prepare_renderer_for_draw		0x0	-	-	-
 0x003010	0x8	provider	title_menu_set_word_38		0x0	-	-	-
 0x003018	0x14	provider	title_menu_conditionally_set_word_3c		0x0	-	-	-
 0x00302c	0x8	provider	title_menu_return_constant		0x0	-	-	-
@@ -1899,7 +1899,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0030f8	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0059bc	0x0	-	-	-
 0x0030fc	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_018620	0x0	-	-	-
 0x003100	0x8	code	field_ro_model_commands_windows	i.field_ro_model_byte_756	0x84	-	-	-
-0x003108	0x30	provider	title_menu_call_sequence_at_003108_uint32		0x0	-	-	-
+0x003108	0x30	provider	title_menu_update_renderer_and_draw_frame		0x0	-	-	-
 0x003138	0x4	code	titlemenu_scalar	i.gts_sub_00ca38	0x0	-	-	-
 0x00313c	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
 0x003140	0x8	code	field_ro_integral_sample_values_windows	i.field_ro_convert_unsigned_component_at_086e64	0x0	-	-	-
@@ -2052,7 +2052,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0034ec	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
 0x0034f0	0x4	synthetic-pool	titlemenu_records	.rodata.titlemenu_records_synthetic_pool	0x11c	-	-	-
 0x0034f4	0x8	provider	title_menu_return_0_at_0034f4		0x0	-	-	-
-0x0034fc	0x8	provider	title_menu_forward_loaded_at_0034fc		0x0	-	-	-
+0x0034fc	0x8	provider	title_menu_get_view_g2d_util		0x0	-	-	-
 0x003504	0x8	provider	title_menu_return_1_at_003418		0x0	-	-	-
 0x00350c	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
 0x003510	0x4	code	titlemenu_scalar	i.resort_sub_022244	0x0	-	-	-
@@ -2091,7 +2091,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0035d4	0x8	code	field_ro_method_lookups_arguments_windows	i.field_ro_lookup_method_at_036f54	0x0	-	-	-
 0x0035dc	0xc	code	field_ro_model_commands_windows	i.field_ro_script_model_animating	0x60	0x5c0	-	-
 0x0035e8	0x8	code	field_ro_sample_comparisons_windows	i.field_ro_compare_p2_equal_p0_in_3_0	0x28	-	-	-
-0x0035f0	0x8	provider	title_menu_forward_loaded_at_0035f0		0x0	-	-	-
+0x0035f0	0x8	provider	title_menu_prepare_renderer_for_draw_from_secondary_base		0x0	-	-	-
 0x0035f8	0x8	provider	title_menu_return_0_at_0034f4		0x0	-	-	-
 0x003600	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x8	-	-	-
 0x003604	0x4	code	titlemenu_scalar	i.gts_sub_01b3f0	0x0	-	-	-

@@ -1,0 +1,116 @@
+module	shard	subsystem	text_bytes	group_peer	group_score	top_peer	top_score	t1	shard_a	a_conflict	anchor	pattern	body	unchanged	unresolved	deferred
+AnaiTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+AppDemo.cro	C	-	7736	-	0.0000	FieldDemo.cro	28.6950	13	2	0	0	0	0	0	0	11
+ArakiTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+AriizumiTest.cro	C	-	904	-	0.0000	FieldDebug.cro	0.6404	0	0	0	0	0	0	0	0	0
+Background.cro	C	-	11156	-	0.0000	Object.cro	24.5514	4	0	0	0	0	0	0	0	4
+Bag.cro	B	Encyclopedia and party	85888	WazaOmoidasi.cro	31.0662	WazaOmoidasi.cro	31.0662	39	0	0	9	1	0	0	29	0
+Battle.cro	B	Battle and model sequences	1014724	SequencePlayer.cro	39.2549	SequencePlayer.cro	39.2549	2355	21	0	46	32	0	0	2256	0
+BattleRoyalResult.cro	B	Results and training	17388	BattleTree.cro	19.1651	EndRoll.cro	36.6522	28	4	0	1	0	0	0	23	0
+BattleSpot.cro	B	Battle matchmaking and trade	113644	Live.cro	29.2644	Live.cro	29.2644	147	2	0	1	10	0	0	134	0
+BattleTree.cro	B	Results and training	23496	SuperTraining.cro	30.6828	SuperTraining.cro	30.6828	33	4	0	1	1	0	0	27	0
+BattleVideoPlayer.cro	B	Recording and settings	59336	BattleVideoRecording.cro	32.5907	BattleVideoRecording.cro	32.5907	43	1	0	2	3	0	0	37	0
+BattleVideoRecording.cro	B	Recording and settings	13816	BattleVideoPlayer.cro	32.5907	BattleVideoPlayer.cro	32.5907	16	1	0	0	1	0	0	14	0
+Box.cro	B	Encyclopedia and party	183064	Status.cro	30.3107	Status.cro	30.3107	214	2	0	6	29	0	0	177	0
+BoxSearch.cro	B	Encyclopedia and party	34852	WazaOshie.cro	24.5924	FinderMenu.cro	26.7574	56	4	0	1	4	0	0	47	0
+CaptureTutorial.cro	B	Battle and model sequences	22584	Battle.cro	13.1780	Battle.cro	13.1780	60	0	0	1	0	0	0	59	0
+CharaViewer.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+Config.cro	B	Recording and settings	22032	BattleVideoRecording.cro	31.0342	BattleVideoRecording.cro	31.0342	16	0	0	2	1	0	0	13	0
+Connection.cro	B	Network sessions	26700	GameSync.cro	44.0030	GameSync.cro	44.0030	54	6	0	1	0	0	0	47	0
+DebugBattle.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+DebugItemMake.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+DebugKeyboard.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+DebugNumInput.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+DebugPokeMake.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+DebugWordSet.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+DendouDemo.cro	B	Battle and model sequences	20640	SequencePlayer.cro	20.5745	GameOver.cro	22.4509	23	0	0	1	0	0	0	22	0
+DrawUtilTextTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+EggHatching.cro	B	Evolution sequences	14776	Evolution.cro	63.1162	Evolution.cro	63.1162	23	2	0	0	3	0	0	18	0
+EndRoll.cro	C	-	12068	-	0.0000	BattleRoyalResult.cro	36.6522	22	3	0	0	0	0	0	0	19
+Evolution.cro	B	Evolution sequences	21392	EggHatching.cro	63.1162	EggHatching.cro	63.1162	40	1	0	1	2	0	0	36	0
+FieldBag.cro	B	Encyclopedia and party	12472	Shop.cro	27.4158	Shop.cro	27.4158	13	3	0	0	1	0	0	9	0
+FieldBattleInstEvent.cro	C	-	5952	-	0.0000	MiracleTrade.cro	14.9094	6	0	0	0	0	0	0	0	6
+FieldDebug.cro	C	-	1904	-	0.0000	JoinFesta.cro	5.0229	1	0	0	0	0	0	0	0	1
+FieldDemo.cro	C	-	2496	-	0.0000	AppDemo.cro	28.6950	7	0	0	0	0	0	0	0	7
+FieldGimmickBattleInst.cro	C	-	10616	-	0.0000	JoinFesta.cro	18.6666	10	0	0	0	0	0	0	0	10
+FieldGimmickJoinFesta.cro	C	-	3712	-	0.0000	FieldGimmickJoinFestaRoom.cro	83.8050	7	0	0	0	0	0	0	0	7
+FieldGimmickJoinFestaRoom.cro	C	-	3404	-	0.0000	FieldGimmickJoinFesta.cro	83.8050	7	0	0	0	0	0	0	0	7
+FieldGimmickLift.cro	C	-	3924	-	0.0000	FieldGimmickBattleInst.cro	12.4474	7	1	0	0	0	0	0	0	6
+FieldGimmickPokecen.cro	C	-	10624	-	0.0000	FieldRo.cro	15.8671	5	0	0	0	0	0	0	0	5
+FieldMenu.cro	B	Field and navigation	74884	TownMapParts.cro	28.5030	TownMapParts.cro	28.5030	62	6	0	9	4	0	0	43	0
+FieldRo.cro	B	Field and navigation	828352	JoinFesta.cro	16.2858	SequencePlayer.cro	21.6453	1060	28	0	93	32	0	0	907	0
+Finder.cro	B	Field and navigation	44372	FinderMenu.cro	24.4826	FinderMenu.cro	24.4826	48	7	0	2	2	0	0	37	0
+FinderMenu.cro	B	Field and navigation	35144	Finder.cro	24.4826	WazaOmoidasi.cro	31.1516	42	5	2	1	2	0	0	32	0
+FontViewer.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+FukushimaTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+GTS.cro	B	Battle matchmaking and trade	148096	MiracleTrade.cro	32.3790	MiracleTrade.cro	32.3790	236	2	2	1	27	0	0	204	0
+GameClearSave.cro	C	-	7388	-	0.0000	FieldMenu.cro	19.3492	17	5	0	0	0	0	0	0	12
+GameOver.cro	C	-	6724	-	0.0000	Title.cro	25.7184	12	0	0	0	0	0	0	0	12
+GameSync.cro	B	Network sessions	29484	Connection.cro	44.0030	Connection.cro	44.0030	50	6	0	1	2	0	0	41	0
+HeroSelect.cro	B	Trainer and title screens	15524	TitleMenu.cro	43.6757	TitleMenu.cro	43.6757	19	3	0	1	1	0	0	14	0
+IshiguroTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+IslandTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+JoinFesta.cro	B	Field and navigation	83008	FieldRo.cro	16.2858	FieldGimmickBattleInst.cro	18.6666	118	6	0	22	0	0	0	90	0
+JoinFestaAttractionListSelect.cro	B	Festival player lists	18192	JoinFestaOpenList.cro	81.7954	JoinFestaOpenList.cro	81.7954	41	9	0	1	4	0	0	27	0
+JoinFestaAttractionResult.cro	B	Festival player lists	16628	JoinFestaOpenList.cro	23.3296	JoinFestaOpenList.cro	23.3296	35	7	0	1	0	0	0	27	0
+JoinFestaBeacon.cro	B	Festival and regulation menus	23332	JoinFestaSubScreen.cro	22.5562	JoinFestaSubScreen.cro	22.5562	36	2	0	1	4	0	0	29	0
+JoinFestaGlobalAttraction.cro	B	Festival and regulation menus	31284	RegulationSelect.cro	42.0424	RegulationSelect.cro	42.0424	71	5	0	1	1	0	0	64	0
+JoinFestaOpenList.cro	B	Festival player lists	15360	JoinFestaAttractionListSelect.cro	81.7954	JoinFestaAttractionListSelect.cro	81.7954	38	8	0	1	4	0	0	25	0
+JoinFestaPlayerDetail.cro	B	Festival player lists	12904	JoinFestaPlayerListSelectForScript.cro	65.1621	JoinFestaPlayerListSelectForScript.cro	65.1621	31	6	0	1	0	0	0	24	0
+JoinFestaPlayerListSelect.cro	B	Festival player lists	12860	JoinFestaPlayerListSelectMulti.cro	77.5251	JoinFestaPlayerListSelectMulti.cro	77.5251	35	11	0	0	3	0	0	21	0
+JoinFestaPlayerListSelectForScript.cro	B	Festival player lists	15176	JoinFestaPlayerDetail.cro	65.1621	JoinFestaPlayerDetail.cro	65.1621	34	6	0	1	0	0	0	27	0
+JoinFestaPlayerListSelectMulti.cro	B	Festival player lists	16332	JoinFestaPlayerListSelect.cro	77.5251	JoinFestaPlayerListSelect.cro	77.5251	37	10	0	0	3	0	0	24	0
+JoinFestaPlayerListShow.cro	B	Festival player lists	18500	JoinFestaPlayerListSelectForScript.cro	61.7056	JoinFestaPlayerListSelectForScript.cro	61.7056	38	8	0	1	2	0	0	27	0
+JoinFestaProfile.cro	B	Festival and regulation menus	25420	JoinFestaSelectWord.cro	46.1334	JoinFestaSelectWord.cro	46.1334	36	7	0	1	1	0	0	27	0
+JoinFestaSelectWord.cro	B	Festival and regulation menus	23508	JoinFestaProfile.cro	46.1334	JoinFestaProfile.cro	46.1334	46	5	0	1	1	0	0	39	0
+JoinFestaSubScreen.cro	B	Festival and regulation menus	46716	JoinFestaBeacon.cro	22.5562	JoinFestaBeacon.cro	22.5562	94	0	0	1	12	0	0	81	0
+KawadaTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+Kawaigari.cro	B	Battle and model sequences	158760	SequencePlayer.cro	27.4279	SequencePlayer.cro	27.4279	149	2	0	4	1	0	0	142	0
+Kisekae.cro	B	Trainer and title screens	52952	TrainerPhoto.cro	31.2041	TrainerPhoto.cro	31.2041	71	6	0	3	1	0	0	61	0
+KisekaeData.cro	C	-	2180	-	0.0000	Kisekae.cro	5.1460	0	0	0	0	0	0	0	0	0
+LangSelect.cro	B	Trainer and title screens	20928	TitleMenu.cro	40.0561	TitleMenu.cro	40.0561	29	5	0	2	1	0	0	21	0
+LayoutArcTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+Live.cro	B	Battle matchmaking and trade	51248	BattleSpot.cro	29.2644	BattleSpot.cro	29.2644	68	1	0	1	4	0	0	62	0
+MenuFrameTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+MiracleTrade.cro	B	Battle matchmaking and trade	29740	GTS.cro	32.3790	GTS.cro	32.3790	53	3	2	1	4	0	0	43	0
+MovieLib.cro	B	Battle and model sequences	37488	Kawaigari.cro	7.0712	GameOver.cro	7.2571	79	0	0	5	22	0	0	52	0
+MutoTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+MysteryGift.cro	B	Battle matchmaking and trade	97052	BattleSpot.cro	19.1755	BattleSpot.cro	19.1755	227	1	0	1	8	0	0	217	0
+NBR.cro	B	Battle matchmaking and trade	70032	BattleSpot.cro	16.6068	BattleSpot.cro	16.6068	129	3	0	3	24	0	0	99	0
+NakahiroTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+NumberInput.cro	C	-	8504	-	0.0000	StrInput.cro	60.6273	12	0	0	0	0	0	0	0	12
+ObataTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+Object.cro	B	Battle and model sequences	60548	SequencePlayer.cro	31.7935	SequencePlayer.cro	31.7935	68	12	2	0	0	2	0	52	0
+P2PTrade.cro	B	Network sessions	19788	GameSync.cro	25.9651	GameSync.cro	25.9651	40	4	0	1	0	0	0	35	0
+ParurePokeList.cro	C	-	10860	-	0.0000	WazaOmoidasi.cro	23.9688	10	4	0	0	0	0	0	0	6
+PeteTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+PokeIconView.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+PokeViewer.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+QRReader.cro	B	Battle matchmaking and trade	52636	MysteryGift.cro	15.4850	MysteryGift.cro	15.4850	99	6	0	1	1	0	0	91	0
+QuickMatch.cro	B	Battle matchmaking and trade	22096	NBR.cro	12.8685	JoinFestaBeacon.cro	17.3932	32	2	0	1	5	0	0	24	0
+RaderChart.cro	C	-	10236	-	0.0000	FieldGimmickPokecen.cro	14.7906	11	1	0	0	0	0	0	0	10
+RegulationSelect.cro	B	Festival and regulation menus	49876	JoinFestaGlobalAttraction.cro	42.0424	JoinFestaGlobalAttraction.cro	42.0424	77	4	0	4	9	0	0	60	0
+Resort.cro	B	Encyclopedia and party	161424	Status.cro	17.7426	DendouDemo.cro	18.2327	156	7	0	8	6	0	0	135	0
+RoTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+SeqEditor.cro	C	-	2832	-	0.0000	Battle.cro	13.5212	2	1	0	0	0	0	0	0	1
+SequencePlayer.cro	B	Battle and model sequences	118696	Battle.cro	39.2549	Battle.cro	39.2549	108	4	0	4	2	0	0	98	0
+Shop.cro	B	Encyclopedia and party	17136	Bag.cro	28.9228	HeroSelect.cro	29.8185	10	0	0	2	1	0	0	7	0
+SimpleAppTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+SoundTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+Staffroll.cro	B	Results and training	23492	BattleRoyalResult.cro	11.9552	EndRoll.cro	22.4861	33	3	0	1	0	0	0	29	0
+Status.cro	B	Encyclopedia and party	58232	WazaOshie.cro	42.0341	WazaOshie.cro	42.0341	87	6	2	6	6	0	0	67	0
+StatusUpper.cro	C	-	8504	-	0.0000	WazaOmoidasi.cro	37.9918	4	0	0	0	0	0	0	0	4
+StrInput.cro	B	Trainer and title screens	35408	HeroSelect.cro	11.5271	NumberInput.cro	60.6273	32	1	2	6	0	0	0	23	0
+SuperTraining.cro	B	Results and training	20828	BattleTree.cro	30.6828	BattleTree.cro	30.6828	40	5	0	1	0	0	0	34	0
+TakedaTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+TeamSelect.cro	B	Recording and settings	46600	BattleVideoRecording.cro	23.6184	BattleVideoRecording.cro	23.6184	40	1	0	1	2	0	0	36	0
+Title.cro	C	-	11592	-	0.0000	GameOver.cro	25.7184	13	1	0	0	0	0	0	0	12
+TitleMenu.cro	B	Trainer and title screens	17344	HeroSelect.cro	43.6757	HeroSelect.cro	43.6757	25	4	2	2	1	0	0	16	0
+TownMap.cro	C	-	11388	-	0.0000	TitleMenu.cro	22.1315	11	3	0	0	0	0	0	0	8
+TownMapParts.cro	B	Field and navigation	18256	FieldMenu.cro	28.5030	FieldMenu.cro	28.5030	6	0	0	0	0	2	0	4	0
+TrainerPass.cro	B	Trainer and title screens	13116	TitleMenu.cro	34.4517	TitleMenu.cro	34.4517	13	1	0	1	3	0	0	8	0
+TrainerPhoto.cro	B	Trainer and title screens	22516	Kisekae.cro	31.2041	Kisekae.cro	31.2041	19	1	0	1	3	0	0	14	0
+UIUnitTest.cro	C	-	172	-	0.0000	-	0.0000	0	0	0	0	0	0	0	0	0
+WazaOmoidasi.cro	B	Encyclopedia and party	19880	WazaOshie.cro	34.4722	StatusUpper.cro	37.9918	15	3	0	2	1	0	0	9	0
+WazaOshie.cro	B	Encyclopedia and party	24328	Status.cro	42.0341	Status.cro	42.0341	27	4	0	2	2	0	0	19	0
+Zukan.cro	B	Encyclopedia and party	195192	Status.cro	20.7170	Status.cro	20.7170	152	0	0	6	12	0	0	134	0

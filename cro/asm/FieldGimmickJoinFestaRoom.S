@@ -387,7 +387,7 @@ sub_000304:
 .type sub_000308, %function
 sub_000308:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_join_festa_room_call_and_return_at_000308_uint32, 0x1c
+    cpp_body field_gimmick_join_festa_room_update_components, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -623,7 +623,7 @@ sub_0004c8:
 .type sub_0004d0, %function
 sub_0004d0:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_join_festa_room_forward_loaded_at_0004d0, 0x8
+    cpp_body field_gimmick_join_festa_room_suspend_component_update, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_0001e8
@@ -786,7 +786,7 @@ sub_000624:
 .type sub_0006c4, %function
 sub_0006c4:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_join_festa_room_call_sequence_value_at_0006c4, 0x48
+    cpp_body field_gimmick_join_festa_room_release_components_in_order, 0x48
     .set .Lloc_000708, sub_0006c4 + 0x44
 #else
     push {r4, lr}
@@ -816,7 +816,7 @@ sub_0006c4:
 .type sub_00070c, %function
 sub_00070c:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_join_festa_room_test_byte_4c, 20
+    cpp_body field_gimmick_join_festa_room_is_setup_complete, 20
 #else
     ldrb r0, [r0, #76]
     cmp r0, #6

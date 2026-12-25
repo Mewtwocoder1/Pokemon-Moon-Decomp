@@ -262,7 +262,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0009c0	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_014afc	0x4	-	-	-
 0x0009c4	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x14	-	-	-
 0x0009c8	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
-0x0009d0	0x2c	provider	kisekae_write_fields_return_at_0009d0		0x0	-	-	-
+0x0009d0	0x2c	provider	kisekae_initialize_game_process		0x0	-	-	-
 0x0009fc	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x000a04	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0xa30	-	-
 0x000a08	0x14	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_00527c	0xc	0xa24,0x198	-	-
@@ -889,7 +889,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001aa4	0x8	code	field_ro_call_frames_3_windows	i.field_ro_preserve_return_at_069bc8	0x34	-	-	-
 0x001aac	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x28	-	-	-
 0x001ab0	0x1c	synthetic-pool	kisekae_records	.rodata.kisekae_records_synthetic_pool	0x20	-	-	-
-0x001acc	0x3c	provider	kisekae_call_sequence_at_001acc_uint32		0x0	-	-	-
+0x001acc	0x3c	provider	kisekae_hide_message_and_set_button_visibility		0x0	-	-	-
 0x001b08	0x4	code	kisekae_scalar	i.kisekae_ldrb_00a00c	0x0	-	-	-
 0x001b0c	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004dd0	0x0	-	-	-
 0x001b10	0x4	code	zukan_calculation_flags_windows	i.zukan_test_copy_at_0010bc	0x4	-	-	-
@@ -2949,7 +2949,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x004d10	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x14	-	-	-
 0x004d14	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_003664	0x8	-	-	-
 0x004d18	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
-0x004d1c	0x8	provider	kisekae_forward_loaded_at_004d1c		0x0	-	-	-
+0x004d1c	0x8	provider	kisekae_get_dress_up_resource_manager_core		0x0	-	-	-
 0x004d24	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_005094	0x0	-	-	-
 0x004d28	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_00872c	0x8	-	-	-
 0x004d2c	0xc	code	field_ro_script_services_windows	i.field_ro_apply_required_effect	0x18	0x2e8,0x4d4c	-	-
@@ -3726,9 +3726,9 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x005e58	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_025fb0	0x24	-	-	-
 0x005e5c	0x4	code	zukan_argument_workspace_windows	i.zukan_argument_workspace	0x30	-	-	-
 0x005e60	0x8	synthetic-pool	kisekae_records	.rodata.kisekae_records_synthetic_pool	0xc0	-	-	-
-0x005e68	0x8	provider	kisekae_forward_loaded_at_005e68		0x0	-	-	-
-0x005e70	0x8	provider	kisekae_forward_loaded_at_005e70		0x0	-	-	-
-0x005e78	0x24	provider	kisekae_call_sequence_value_at_005e78		0x0	-	-	-
+0x005e68	0x8	provider	kisekae_add_subview_to_second_view		0x0	-	-	-
+0x005e70	0x8	provider	kisekae_add_subview_to_first_view		0x0	-	-	-
+0x005e78	0x24	provider	kisekae_reset_both_subview_roots		0x0	-	-	-
 0x005e9c	0x30	provider	kisekae_call_sequence_at_005e9c_uint32		0x0	-	-	-
 0x005ecc	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x005ed4	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00e12c	0x0	-	-	-
@@ -3744,7 +3744,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x005f08	0xc	code	field_ro_script_wait_commands_windows	i.field_ro_wait_on_script_work_00c440	0x44	0x590	-	-
 0x005f14	0x4	code	zukan_member_writes_0089e8_windows	i.zukan_write_at_00e05c	0x0	-	-	-
 0x005f18	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
-0x005f1c	0x8	provider	kisekae_forward_loaded_at_005f1c		0x0	-	-	-
+0x005f1c	0x8	provider	kisekae_check_dress_up_combination		0x0	-	-	-
 0x005f24	0x8	code	zukan_sample_history_windows	i.zukan_prepend_2_of_5_while_ready	0x0	-	-	-
 0x005f2c	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x4	-	-	-
 0x005f30	0x4	code	zukan_frame_exits_windows	i.zukan_preserve_7_with_3_arguments	0x8	-	-	-
@@ -3962,7 +3962,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x006548	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0067b4	0x0	-	-	-
 0x00654c	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x5d0	-	-
 0x006550	0x4	synthetic-pool	kisekae_records	.rodata.kisekae_records_synthetic_pool	0xdc	-	-	-
-0x006554	0x20	provider	kisekae_call_and_return_at_006554_uint32		0x0	-	-	-
+0x006554	0x20	provider	kisekae_attach_subview_and_enable_input		0x0	-	-	-
 0x006574	0xc	provider	kisekae_set_byte_665		0x0	-	-	-
 0x006580	0xc	code	field_ro_retained_sample_scales_windows	i.field_ro_scale_sample_component_at_059a84	0x0	-	-	-
 0x00658c	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_01f014	0x4	-	-	-
@@ -5287,7 +5287,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x008594	0x8	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0x14	0x7598	-	-
 0x00859c	0x4	code	field_ro_conditional_updates_005cb8_windows	i.field_ro_conditional_update_at_0292c4	0x4	-	-	-
 0x0085a0	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x10	-	-	-
-0x0085a8	0x14	provider	kisekae_forward_loaded_at_0085a8		0x0	-	-	-
+0x0085a8	0x14	provider	kisekae_application_system_set_camera		0x0	-	-	-
 0x0085bc	0x10	provider	kisekae_forward_loaded_at_0085bc		0x0	-	-	-
 0x0085cc	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x0085d4	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0xc	-	-	-
@@ -5767,7 +5767,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00928c	0x4	provider	kisekae_forward_at_00928c		0x0	-	-	-
 0x009290	0x4	provider	kisekae_empty_callback_at_001640		0x0	-	-	-
 0x009294	0x24	provider	kisekae_call_and_return_at_009294_uint32		0x0	-	-	-
-0x0092b8	0x1c	provider	kisekae_call_and_return_at_0092b8_uint32		0x0	-	-	-
+0x0092b8	0x1c	provider	kisekae_update_both_view_trees		0x0	-	-	-
 0x0092d4	0x10	code	field_ro_member_table_setup_windows	i.field_ro_set_indexed_actor_view_03c268	0x0	0x9360	-	-
 0x0092e4	0x18	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_member_array_01cc48	0xc	-	-	-
 0x0092fc	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_013b2c	0x4	-	-	-

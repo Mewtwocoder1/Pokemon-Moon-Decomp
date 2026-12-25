@@ -1554,7 +1554,7 @@ sub_000f70:
 .type sub_000fa4, %function
 sub_000fa4:
 #ifdef CRO_USE_CPP
-    cpp_body title_call_and_return_at_000fa4_uint32, 0x18
+    cpp_body title_update_lower_view, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -2427,7 +2427,7 @@ sub_001a1c:
 .type sub_001a50, %function
 sub_001a50:
 #ifdef CRO_USE_CPP
-    cpp_body title_call_and_return_at_001a50_uint32, 0x18
+    cpp_body title_update_upper_view, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -2572,7 +2572,7 @@ sub_001b8c:
 .type sub_001bb8, %function
 sub_001bb8:
 #ifdef CRO_USE_CPP
-    cpp_body title_call_sequence_value_at_001bb8, 0x2c
+    cpp_body title_run_frame_and_update_renderer, 0x2c
     .set .Lloc_001be0, sub_001bb8 + 0x28
 #else
     push {r4, lr}
@@ -2595,7 +2595,7 @@ sub_001bb8:
 .type sub_001be4, %function
 sub_001be4:
 #ifdef CRO_USE_CPP
-    cpp_body title_forward_loaded_at_001be4, 0x8
+    cpp_body title_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #48]
     b import_veneer_000368
@@ -2730,7 +2730,7 @@ sub_001c34:
 .type sub_001d30, %function
 sub_001d30:
 #ifdef CRO_USE_CPP
-    cpp_body title_call_and_return_at_001d30_uint32, 0x28
+    cpp_body title_draw_frame_then_renderer, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

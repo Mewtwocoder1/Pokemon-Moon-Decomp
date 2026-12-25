@@ -1300,7 +1300,7 @@ sub_000b98:
 .type sub_000bd4, %function
 sub_000bd4:
 #ifdef CRO_USE_CPP
-    cpp_body object_indirect_dispatch_value_at_000bd4, 0x40
+    cpp_body object_apply_and_cache_poke_model_flag, 0x40
     .set .Lloc_000c10, sub_000bd4 + 0x3c
 #else
     push {r4, r5, r6, lr}
@@ -1430,7 +1430,7 @@ sub_000d44:
 .type sub_000d74, %function
 sub_000d74:
 #ifdef CRO_USE_CPP
-    cpp_body object_forward_loaded_at_000d74, 0x8
+    cpp_body object_is_poke_model_load_complete, 0x8
 #else
     ldr r0, [r0, #160]
     b import_veneer_0001d0
@@ -1585,7 +1585,7 @@ sub_000ee0:
 .type sub_000f44, %function
 sub_000f44:
 #ifdef CRO_USE_CPP
-    cpp_body object_forward_present_member_at_000f44, 0x14
+    cpp_body object_set_shader_color_if_model_present, 0x14
     .set .Lloc_000f54, sub_000f44 + 0x10
 #else
     ldr r0, [r0, #160]
@@ -1694,7 +1694,7 @@ sub_001084:
 .type sub_001090, %function
 sub_001090:
 #ifdef CRO_USE_CPP
-    cpp_body object_forward_present_member_at_001090, 0x14
+    cpp_body object_get_effect_node_position_if_model_present, 0x14
     .set .Lloc_0010a0, sub_001090 + 0x10
 #else
     ldr r0, [r0, #160]
@@ -1786,7 +1786,7 @@ sub_001164:
 .type sub_00116c, %function
 sub_00116c:
 #ifdef CRO_USE_CPP
-    cpp_body object_indirect_dispatch_at_00116c_uint32, 0x64
+    cpp_body object_clean_model_color_shader_if_ready, 0x64
     .set .Lloc_0011cc, sub_00116c + 0x60
 #else
     push {r4, lr}
@@ -1910,7 +1910,7 @@ sub_001294:
 .type sub_00129c, %function
 sub_00129c:
 #ifdef CRO_USE_CPP
-    cpp_body object_forward_at_00129c, 0x4
+    cpp_body object_poke_model_traverse_scene_models_fast, 0x4
 #else
     b import_veneer_000230
 #endif
@@ -1997,7 +1997,7 @@ sub_00136c:
 .type sub_001378, %function
 sub_001378:
 #ifdef CRO_USE_CPP
-    cpp_body object_indirect_dispatch_at_001378_uint32, 0x64
+    cpp_body object_create_model_with_optional_color_shader, 0x64
     .set .Lloc_0013d8, sub_001378 + 0x60
 #else
     push {r4, r5, r6, lr}
@@ -2034,7 +2034,7 @@ sub_001378:
 .type sub_0013dc, %function
 sub_0013dc:
 #ifdef CRO_USE_CPP
-    cpp_body object_indirect_dispatch_value_at_0013dc, 0x48
+    cpp_body object_delete_model_and_clear_pointer, 0x48
     .set .Lloc_001420, sub_0013dc + 0x44
 #else
     push {r4, lr}
@@ -2317,7 +2317,7 @@ sub_0016ec:
 .type sub_001718, %function
 sub_001718:
 #ifdef CRO_USE_CPP
-    cpp_body object_indirect_dispatch_at_001718_uint32, 0x68
+    cpp_body object_apply_pending_animation_on_last_frame, 0x68
     .set .Lloc_00177c, sub_001718 + 0x64
 #else
     push {r4, lr}
@@ -3949,7 +3949,7 @@ sub_002b38:
 .type sub_002b48, %function
 sub_002b48:
 #ifdef CRO_USE_CPP
-    cpp_body object_indirect_dispatch_value_at_002b48, 0x40
+    cpp_body object_apply_and_cache_gfmdl_flag, 0x40
     .set .Lloc_002b84, sub_002b48 + 0x3c
 #else
     push {r4, r5, r6, lr}
@@ -5112,7 +5112,7 @@ sub_003798:
 .type sub_003930, %function
 sub_003930:
 #ifdef CRO_USE_CPP
-    cpp_body object_forward_at_003930, 0x4
+    cpp_body object_character_and_gfmdl_traverse_scene_models_fast, 0x4
 #else
     b import_veneer_000230
 #endif
@@ -6583,7 +6583,7 @@ sub_0049a0:
 .type sub_004a54, %function
 sub_004a54:
 #ifdef CRO_USE_CPP
-    cpp_body object_call_and_return_value_at_004a54, 0x20
+    cpp_body object_is_archive_data_load_complete, 0x20
 #else
     push {r4, lr}
     ldr r2, [r0, #148]
@@ -7008,7 +7008,7 @@ sub_004ecc:
 .type sub_004ed0, %function
 sub_004ed0:
 #ifdef CRO_USE_CPP
-    cpp_body object_bound_reference_at_004ed0_uint32, 0x18
+    cpp_body object_draw_view_tree_if_enabled, 0x18
     .set .Lloc_004ee4, sub_004ed0 + 0x14
 #else
     ldrb r2, [r0, #300]
@@ -7210,7 +7210,7 @@ sub_00501c:
 .type sub_005134, %function
 sub_005134:
 #ifdef CRO_USE_CPP
-    cpp_body object_call_and_return_at_005134_uint32, 0x38
+    cpp_body object_set_pane_alpha_if_enabled, 0x38
     .set .Lloc_005168, sub_005134 + 0x34
 #else
     push {r4, r5, r6, lr}
@@ -10440,7 +10440,7 @@ sub_007728:
 .type sub_00772c, %function
 sub_00772c:
 #ifdef CRO_USE_CPP
-    cpp_body object_call_sequence_at_00772c_uint32, 0x28
+    cpp_body object_destroy_gfmdl_animation_controllers, 0x28
     .set .Lloc_007750, sub_00772c + 0x24
 #else
     ldr r1, .Lloc_007750
@@ -14940,7 +14940,7 @@ sub_00aac0:
 .type sub_00aac4, %function
 sub_00aac4:
 #ifdef CRO_USE_CPP
-    cpp_body object_float_fields_at_00aac4_uint32, 0x70
+    cpp_body object_initialize_float_groups_and_flags, 0x70
     .set .Lliteral_00ab2c, sub_00aac4 + 0x68
     .set .Lliteral_00ab30, sub_00aac4 + 0x6c
 #else

@@ -52,7 +52,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0002e4	0x10	provider	field_gimmick_join_festa_room_initialize_and_forward_write_at_0002e4		0x0	-	-	-
 0x0002f4	0x10	provider	field_gimmick_join_festa_room_write_fields_return_at_0002f4		0x0	-	-	-
 0x000304	0x4	provider	field_gimmick_join_festa_room_empty_callback_at_0002a0		0x0	-	-	-
-0x000308	0x1c	provider	field_gimmick_join_festa_room_call_and_return_at_000308_uint32		0x0	-	-	-
+0x000308	0x1c	provider	field_gimmick_join_festa_room_update_components		0x0	-	-	-
 0x000324	0x8	code	zukan_call_frames_7_windows	i.zukan_preserve_forward_at_00b5c4	0x0	-	-	-
 0x00032c	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_01da08	0x0	-	-	-
 0x000330	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_006878	0x0	-	-	-
@@ -121,7 +121,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0004bc	0x4	provider	field_gimmick_join_festa_room_empty_callback_at_0002a0		0x0	-	-	-
 0x0004c0	0x8	provider	field_gimmick_join_festa_room_return_0_at_0002c0		0x0	-	-	-
 0x0004c8	0x8	provider	field_gimmick_join_festa_room_return_0_at_0002c0		0x0	-	-	-
-0x0004d0	0x8	provider	field_gimmick_join_festa_room_forward_loaded_at_0004d0		0x0	-	-	-
+0x0004d0	0x8	provider	field_gimmick_join_festa_room_suspend_component_update		0x0	-	-	-
 0x0004d8	0x10	code	field_ro_script_wait_commands_windows	i.field_ro_wait_for_script_resource_00d920	0x0	0x1f0	-	-
 0x0004e8	0x4	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_0122d4	0x4	-	-	-
 0x0004ec	0x4	code	field_ro_live_member_queries_5_windows	i.field_ro_read_members_at_022c2c	0x0	-	-	-
@@ -187,8 +187,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0006ac	0x8	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x10	0x240	-	-
 0x0006b4	0x4	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_021b34	0x8	-	-	-
 0x0006b8	0xc	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x1c	0x240	-	-
-0x0006c4	0x48	provider	field_gimmick_join_festa_room_call_sequence_value_at_0006c4		0x0	-	-	-
-0x00070c	0x14	provider	field_gimmick_join_festa_room_test_byte_4c		0x0	-	-	-
+0x0006c4	0x48	provider	field_gimmick_join_festa_room_release_components_in_order		0x0	-	-	-
+0x00070c	0x14	provider	field_gimmick_join_festa_room_is_setup_complete		0x0	-	-	-
 0x000720	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x0	-	-	-
 0x000724	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_009384	0x0	-	-	-
 0x000728	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x4	-	-	-

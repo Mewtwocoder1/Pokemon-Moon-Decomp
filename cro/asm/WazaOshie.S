@@ -1317,7 +1317,7 @@ sub_000a9c:
 .type sub_000adc, %function
 sub_000adc:
 #ifdef CRO_USE_CPP
-    cpp_body waza_oshie_forward_present_member_at_000adc, 0x14
+    cpp_body waza_oshie_update_menu_cursor_if_present, 0x14
     .set .Lloc_000aec, sub_000adc + 0x10
 #else
     ldr r0, [r0, #8]
@@ -1644,7 +1644,7 @@ sub_000d08:
 .type sub_000e2c, %function
 sub_000e2c:
 #ifdef CRO_USE_CPP
-    cpp_body waza_oshie_forward_present_member_at_000e2c, 0x14
+    cpp_body waza_oshie_frame_draw_view_tree, 0x14
     .set .Lloc_000e3c, sub_000e2c + 0x10
 #else
     ldr r0, [r0, #100]
@@ -4657,7 +4657,7 @@ sub_0032d8:
 .type sub_003324, %function
 sub_003324:
 #ifdef CRO_USE_CPP
-    cpp_body waza_oshie_forward_loaded_at_003324, 0x8
+    cpp_body waza_oshie_get_view_button_manager, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_000430
@@ -4667,7 +4667,7 @@ sub_003324:
 .type sub_00332c, %function
 sub_00332c:
 #ifdef CRO_USE_CPP
-    cpp_body waza_oshie_forward_loaded_at_00332c, 0x8
+    cpp_body waza_oshie_get_view_g2d_util, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_000490
@@ -4780,7 +4780,7 @@ sub_003420:
 .type sub_003430, %function
 sub_003430:
 #ifdef CRO_USE_CPP
-    cpp_body waza_oshie_call_and_return_at_003430_uint32, 0x40
+    cpp_body waza_oshie_set_pane_visible, 0x40
     .set .Lloc_003458, sub_003430 + 0x28
 #else
     push {r4, r5, r6, lr}
@@ -5119,7 +5119,7 @@ sub_003790:
 .type sub_003818, %function
 sub_003818:
 #ifdef CRO_USE_CPP
-    cpp_body waza_oshie_call_sequence_at_003818_uint32, 0x84
+    cpp_body waza_oshie_create_graphics_and_set_input_listener, 0x84
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -5286,7 +5286,7 @@ sub_00389c:
 .type sub_003a00, %function
 sub_003a00:
 #ifdef CRO_USE_CPP
-    cpp_body waza_oshie_call_and_return_at_003a00_uint32, 0x24
+    cpp_body waza_oshie_lower_draw_update_view_input, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -6243,7 +6243,7 @@ sub_0043e4:
 .type sub_0044e8, %function
 sub_0044e8:
 #ifdef CRO_USE_CPP
-    cpp_body waza_oshie_call_sequence_at_0044e8_uint32, 0x30
+    cpp_body waza_oshie_update_renderer_and_draw_frame, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

@@ -1328,7 +1328,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00210c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x18	-	-	-
 0x002110	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00aeb4	0x4	-	-	-
 0x002114	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_001028	0x28	-	-	-
-0x002118	0x2c	provider	qr_reader_write_fields_return_at_002118		0x0	-	-	-
+0x002118	0x2c	provider	qr_reader_initialize_game_process		0x0	-	-	-
 0x002144	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x00214c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x2178	-	-
 0x002150	0x14	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_00527c	0xc	0x216c,0x180	-	-
@@ -1637,7 +1637,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0028c4	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
 0x0028c8	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_003664	0x8	-	-	-
 0x0028cc	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
-0x0028d0	0x8	provider	qr_reader_forward_loaded_at_0028d0		0x0	-	-	-
+0x0028d0	0x8	provider	qr_reader_lower_view_main_set_input_enabled		0x0	-	-	-
 0x0028d8	0x10	provider	qr_reader_set_byte_0_and_byte_1		0x0	-	-	-
 0x0028e8	0x8	code	zukan_switch_dispatch_arguments_windows	i.zukan_dispatch_at_011b94	0x0	-	-	-
 0x0028f0	0x4	provider	qr_reader_empty_callback_at_000860		0x0	-	-	-
@@ -4080,7 +4080,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x005f18	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x14	-	-	-
 0x005f1c	0x4	code	zukan_forward_frames_windows	i.zukan_restore_2_words_1_locals_8_components	0x48	-	-	-
 0x005f20	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_01dd5c	0x8	0x6444	-	-
-0x005f28	0x24	provider	qr_reader_call_sequence_value_at_005f28		0x0	-	-	-
+0x005f28	0x24	provider	qr_reader_start_layout_animation		0x0	-	-	-
 0x005f4c	0x4	code	qrreader_scalar	i.box_sub_023b78	0x0	-	-	-
 0x005f50	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
 0x005f54	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x6010	-	-
@@ -6213,7 +6213,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x008f34	0x4	synthetic-pool	qrreader_records	.rodata.qrreader_records_synthetic_pool	0x50c	-	-	-
 0x008f38	0x2c	provider	qr_reader_call_sequence_at_008f38_uint32		0x0	-	-	-
 0x008f64	0x8	provider	qr_reader_return_0_at_008f64		0x0	-	-	-
-0x008f6c	0x8	provider	qr_reader_forward_adjusted_at_008f6c		0x0	-	-	-
+0x008f6c	0x8	provider	qr_reader_get_current_date_into_member		0x0	-	-	-
 0x008f74	0x20	provider	qr_reader_initialize_and_forward_write_at_008f74		0x0	-	-	-
 0x008f94	0x1c	provider	qr_reader_write_fields_return_at_008f94		0x0	-	-	-
 0x008fb0	0x4	provider	qr_reader_empty_callback_at_000860		0x0	-	-	-
@@ -6254,10 +6254,10 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x009084	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
 0x009088	0x58	provider	qr_reader_indirect_dispatch_at_009088_uint32		0x0	-	-	-
 0x0090e0	0x8	provider	qr_reader_add_constant		0x0	-	-	-
-0x0090e8	0x8	provider	qr_reader_forward_adjusted_at_0090e8		0x0	-	-	-
-0x0090f0	0x8	provider	qr_reader_forward_adjusted_at_0090f0		0x0	-	-	-
-0x0090f8	0x8	provider	qr_reader_forward_adjusted_at_0090f8		0x0	-	-	-
-0x009100	0x8	provider	qr_reader_forward_adjusted_at_009100		0x0	-	-	-
+0x0090e8	0x8	provider	qr_reader_get_date_millisecond		0x0	-	-	-
+0x0090f0	0x8	provider	qr_reader_get_date_hour		0x0	-	-	-
+0x0090f8	0x8	provider	qr_reader_get_date_minute		0x0	-	-	-
+0x009100	0x8	provider	qr_reader_get_date_second		0x0	-	-	-
 0x009108	0x8	provider	qr_reader_return_1_at_00086c		0x0	-	-	-
 0x009110	0x8	provider	qr_reader_return_0_at_008f64		0x0	-	-	-
 0x009118	0x14	provider	qr_reader_call_and_return_at_009118_uint32		0x0	-	-	-

@@ -1,12 +1,12 @@
 source	profile	evidence
 *	ARMCC 4.1 b1049	Project defaults unless a local optimization is specified below.
-src/FieldRo/core/field_ro_scale_b1049.cpp	ARMCC 4.1 b1049	Ospace keeps the conditional VFP load and multiply in 24 bytes at 0x5bbfc.
-src/FieldRo/core/field_ro_clear_children_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata preserves r5 and r6 in both 176-byte loops at 0x24a08 and 0x24f70.
-src/FieldRo/core/field_ro_attach_list_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata keeps the list and index registers at 0x62a38 and 0x64468, including both calls to 0x683f0.
-src/FieldRo/core/field_ro_scout_query_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata retains load order in the 60-byte query at 0x16770.
-src/FieldRo/core/field_ro_slot_cleanup_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata covers eight placements totaling 808 bytes. Only the paired loop at 0x2797c uses O2. At 0x28b4c read the indexed child directly and reload through its address after the callback.
-src/FieldRo/core/field_ro_grid_modes_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata keeps the register allocation for 208 bytes at 0x74e70 and 0x74f6c.
-src/FieldRo/core/field_ro_single_object_b1049.cpp	ARMCC 4.1 b1049	O2 retains the store order, loader slot and deleting tail call at 0x70ffc.
-src/FieldRo/core/field_ro_record_owner_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata preserves the owner register at 0x61354 and 0x64140.
-src/FieldRo/core/field_ro_selected_slot_b1049.cpp	ARMCC 4.1 b1049	Ospace and the in-range indexed return keep the zero assignment after the conditional load at 0x4fad0.
-src/FieldRo/core/field_ro_argument_presence_b1049.cpp	ARMCC 4.1 b1049	Only the flag-setting copy at section offset 0x8 is placed at 0xac1c. The guard separates the zero path.
+src/field_and_navigation/FieldRo/core/field_ro_scale_b1049.cpp	ARMCC 4.1 b1049	Ospace keeps the conditional VFP load and multiply in 24 bytes at 0x5bbfc.
+src/field_and_navigation/FieldRo/core/field_ro_clear_children_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata preserves r5 and r6 in both 176-byte loops at 0x24a08 and 0x24f70.
+src/field_and_navigation/FieldRo/core/field_ro_attach_list_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata keeps the list and index registers at 0x62a38 and 0x64468, including both calls to 0x683f0.
+src/field_and_navigation/FieldRo/core/field_ro_scout_query_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata retains load order in the 60-byte query at 0x16770.
+src/field_and_navigation/FieldRo/core/field_ro_slot_cleanup_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata covers eight placements totaling 808 bytes. Only the paired loop at 0x2797c uses O2. At 0x28b4c read the indexed child directly and reload through its address after the callback.
+src/field_and_navigation/FieldRo/core/field_ro_grid_modes_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata keeps the register allocation for 208 bytes at 0x74e70 and 0x74f6c.
+src/field_and_navigation/FieldRo/core/field_ro_single_object_b1049.cpp	ARMCC 4.1 b1049	O2 retains the store order, loader slot and deleting tail call at 0x70ffc.
+src/field_and_navigation/FieldRo/core/field_ro_record_owner_b1049.cpp	ARMCC 4.1 b1049	--allow_fpreg_for_nonfpdata preserves the owner register at 0x61354 and 0x64140.
+src/field_and_navigation/FieldRo/core/field_ro_selected_slot_b1049.cpp	ARMCC 4.1 b1049	Ospace and the in-range indexed return keep the zero assignment after the conditional load at 0x4fad0.
+src/field_and_navigation/FieldRo/core/field_ro_argument_presence_b1049.cpp	ARMCC 4.1 b1049	Only the flag-setting copy at section offset 0x8 is placed at 0xac1c. The guard separates the zero path.

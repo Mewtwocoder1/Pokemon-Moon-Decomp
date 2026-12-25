@@ -484,7 +484,7 @@ sub_00043c:
 .type sub_000474, %function
 sub_000474:
 #ifdef CRO_USE_CPP
-    cpp_body status_upper_call_and_return_at_000474_uint32, 0x24
+    cpp_body status_upper_update_view_and_poll_chart_load, 0x24
     .set .Lloc_000494, sub_000474 + 0x20
 #else
     push {r4, lr}

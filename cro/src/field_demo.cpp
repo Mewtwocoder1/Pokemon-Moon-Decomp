@@ -1,7 +1,7 @@
 #include "leaf_fields.hpp"
 
 // CRO file offset 0x0298.
-extern "C" uint32_t field_demo_set_word_c0(void *object)
+extern "C" uint32_t field_demo_reset_render_path_iteration(void *object)
 {
     cro::field<uint32_t>(object, 0xc0) = 0;
     return 1;

@@ -21,13 +21,13 @@ extern "C" uint32_t parure_poke_list_forward_at_00173c(uint32_t first, uint32_t 
 }
 
 // CRO file offset 0x176c.
-extern "C" uint32_t parure_poke_list_forward_loaded_at_00176c(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
+extern "C" uint32_t parure_poke_list_prepare_renderer_for_draw(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
     return cro_target_ParurePokeList_words_000390(cro::field<uint32_t>(reinterpret_cast<const void *>(first), 0x4c), second, third, fourth);
 }
 
 // CRO file offset 0x1ecc.
-extern "C" uint32_t parure_poke_list_forward_loaded_at_001ecc(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
+extern "C" uint32_t parure_poke_list_draw_member_view_tree(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
     return cro_target_ParurePokeList_words_000510(cro::field<uint32_t>(reinterpret_cast<const void *>(first), 0x34), second, third, fourth);
 }

@@ -782,7 +782,7 @@ sub_00080c:
 .type sub_000904, %function
 sub_000904:
 #ifdef CRO_USE_CPP
-    cpp_body rader_chart_add_constant_at_000904, 8
+    cpp_body rader_chart_get_render_path_matrix, 8
 #else
     add r0, r0, #100
     bx lr
@@ -926,7 +926,7 @@ sub_00090c:
 .type sub_000a90, %function
 sub_000a90:
 #ifdef CRO_USE_CPP
-    cpp_body rader_chart_add_constant_at_000a90, 8
+    cpp_body rader_chart_get_drawable_node_override, 8
 #else
     add r0, r0, #56
     bx lr
@@ -2518,7 +2518,7 @@ sub_001b84:
 .type sub_001ce8, %function
 sub_001ce8:
 #ifdef CRO_USE_CPP
-    cpp_body rader_chart_indirect_dispatch_value_at_001ce8, 0xc
+    cpp_body rader_chart_forward_render_path_execution, 0xc
 #else
     ldr r2, [r0]
     ldr r2, [r2, #12]
@@ -2770,7 +2770,7 @@ sub_001f2c:
 .type sub_001f38, %function
 sub_001f38:
 #ifdef CRO_USE_CPP
-    cpp_body rader_chart_test_byte_4, 20
+    cpp_body rader_chart_is_state_two, 20
 #else
     ldrb r0, [r0, #4]
     cmp r0, #2

@@ -824,7 +824,7 @@ sub_0006e4:
 .type sub_00072c, %function
 sub_00072c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_open_list_call_and_return_at_00072c_uint32, 0x34
+    cpp_body join_festa_open_list_remove_personal_packet_listener, 0x34
 #else
     push {r4, lr}
     mov r4, r0
@@ -2093,7 +2093,7 @@ sub_0013e8:
 .type sub_001414, %function
 sub_001414:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_open_list_call_and_return_at_001414_uint32, 0x1c
+    cpp_body join_festa_open_list_update_both_view_trees, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -2652,7 +2652,7 @@ sub_0019b8:
 .type sub_0019e0, %function
 sub_0019e0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_open_list_call_and_return_at_0019e0_uint32, 0x20
+    cpp_body join_festa_open_list_application_system_update_entry_time_limit, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -2783,7 +2783,7 @@ sub_001b10:
 .type sub_001b90, %function
 sub_001b90:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_open_list_write_fields_return_at_001b90, 0x2c
+    cpp_body join_festa_open_list_initialize_network_application_system, 0x2c
     .set .Lloc_001bb8, sub_001b90 + 0x28
 #else
     push {r4, lr}
@@ -3221,7 +3221,7 @@ sub_001da8:
 .type sub_001dac, %function
 sub_001dac:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_open_list_call_and_return_at_001dac_uint32, 0x34
+    cpp_body join_festa_open_list_initialize_network_frame_from_work, 0x34
     .set .Lloc_001ddc, sub_001dac + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -3246,7 +3246,7 @@ sub_001dac:
 .type sub_001de0, %function
 sub_001de0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_open_list_call_and_return_value_at_001de0, 0x1c
+    cpp_body join_festa_open_list_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3261,7 +3261,7 @@ sub_001de0:
 .type sub_001dfc, %function
 sub_001dfc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_open_list_call_and_return_value_at_001dfc, 0x1c
+    cpp_body join_festa_open_list_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3333,7 +3333,7 @@ sub_001e18:
 .type sub_001ea4, %function
 sub_001ea4:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_open_list_call_and_return_at_001ea4_uint32, 0x28
+    cpp_body join_festa_open_list_push_and_enable_second_subview, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3351,7 +3351,7 @@ sub_001ea4:
 .type sub_001ecc, %function
 sub_001ecc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_open_list_call_sequence_at_001ecc_uint32, 0x28
+    cpp_body join_festa_open_list_pop_second_subview_if_parent_present, 0x28
     .set .Lloc_001ef0, sub_001ecc + 0x24
 #else
     push {r4, r5, r6, lr}
@@ -3383,7 +3383,7 @@ sub_001ef4:
 .type sub_001f0c, %function
 sub_001f0c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_open_list_call_sequence_at_001f0c_uint32, 0x60
+    cpp_body join_festa_open_list_set_view_inputs_enabled, 0x60
 #else
     push {r4, lr}
     mov r4, r0

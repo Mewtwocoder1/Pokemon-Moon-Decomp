@@ -1011,7 +1011,7 @@ sub_000714:
 .type sub_0007d8, %function
 sub_0007d8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_beacon_write_fields_return_at_0007d8, 0x2c
+    cpp_body join_festa_beacon_initialize_game_process, 0x2c
     .set .Lloc_000800, sub_0007d8 + 0x28
 #else
     push {r4, lr}
@@ -3132,7 +3132,7 @@ sub_001fe8:
 .type sub_002020, %function
 sub_002020:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_beacon_forward_at_002020, 0x4
+    cpp_body join_festa_beacon_lower_view_update, 0x4
 #else
     b import_veneer_000408
 #endif
@@ -3351,7 +3351,7 @@ sub_002254:
 .type sub_00228c, %function
 sub_00228c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_beacon_forward_at_00228c, 0x4
+    cpp_body join_festa_beacon_upper_view_update, 0x4
 #else
     b import_veneer_000408
 #endif
@@ -4305,7 +4305,7 @@ sub_002b2c:
 .type sub_002bc8, %function
 sub_002bc8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_beacon_forward_loaded_at_002bc8, 0x14
+    cpp_body join_festa_beacon_set_pane_visible, 0x14
 #else
     mov r3, #0
     ldr r0, [r0, #96]
@@ -5367,7 +5367,7 @@ sub_003578:
 .type sub_00360c, %function
 sub_00360c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_beacon_call_sequence_at_00360c_uint32, 0x2c
+    cpp_body join_festa_beacon_application_system_update_view_tree, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -5441,7 +5441,7 @@ sub_003670:
 .type sub_0036f4, %function
 sub_0036f4:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_beacon_bound_reference_at_0036f4_uint32, 0xc
+    cpp_body join_festa_beacon_store_context_and_build_application, 0xc
 #else
     str r1, [r0, #80]
     mov r1, r2
@@ -5452,7 +5452,7 @@ sub_0036f4:
 .type sub_003700, %function
 sub_003700:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_beacon_call_sequence_at_003700_uint32, 0x3c
+    cpp_body join_festa_beacon_application_system_draw_view_tree, 0x3c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

@@ -1,0 +1,161 @@
+module	file_offset	size	decision	role	evidence
+EndRoll.cro	0x340	32	propose	update_application_system	Calls slot 4 on the system at +0x28 and normalizes its result to a boolean. The constructor at 0x136c installs the table with ApplicationSystemBase::Update at 0x4520.
+EndRoll.cro	0x360	16	propose	prepare_application_system_for_draw	Forwards the system at +0x28 to slot 5. The table installed at 0x136c imports ApplicationSystemBase::PreDraw at 0x4524.
+EndRoll.cro	0x3d8	20	propose	draw_application_system	Passes the display in r2 to slot 6 on the system at +0x28. The table installed at 0x136c imports ApplicationSystemBase::Draw at 0x4528.
+EndRoll.cro	0x7d8	4	propose	update_the_end_view	The candidate TheEndView update slot forwards its receiver to the imported view update.
+EndRoll.cro	0x89c	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+EndRoll.cro	0x8ac	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+EndRoll.cro	0xa88	8	constant	-	The return value alone does not establish the role of this slot.
+EndRoll.cro	0xc34	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+EndRoll.cro	0xc44	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+EndRoll.cro	0xc48	8	propose	get_builder_work	Returns the same +4 pointer stored by 0xcc4. The caller at 0x444 supplies the work allocated and initialized via 0xc0c.
+EndRoll.cro	0xc58	8	constant	-	The return value alone does not establish the role of this slot.
+EndRoll.cro	0xcc4	20	propose	initialize_builder_with_work	Installs the builder table and stores the work at +4. The caller passes the result of the ApplicationWorkBase constructor wrapper at 0xc0c.
+EndRoll.cro	0xcd8	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+EndRoll.cro	0xfa8	32	propose	initialize_view_objects	Installs the view objects table and zeroes the three remaining words of the 16-byte allocation at 0x1304.
+EndRoll.cro	0x109c	8	constant	-	The return value alone does not establish the role of this slot.
+EndRoll.cro	0x1528	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+EndRoll.cro	0x15ec	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+EndRoll.cro	0x15fc	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+EndRoll.cro	0x197c	40	propose	is_layout_animation_running	Indexes a table of animation IDs and inverts IsAnimeEnd for layout zero.
+Title.cro	0x408	8	constant	-	The return value alone does not establish the role of this slot.
+Title.cro	0xb80	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+Title.cro	0xd30	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+Title.cro	0xfa4	24	propose	update_lower_view	Calls the local lower view routine before forwarding the same receiver to UIView::Update.
+Title.cro	0x107c	52	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+Title.cro	0x10b0	48	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+Title.cro	0x1a50	24	propose	update_upper_view	Calls the local upper view routine before forwarding the same receiver to UIView::Update.
+Title.cro	0x1b28	52	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+Title.cro	0x1b5c	48	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+Title.cro	0x1bb8	44	propose	run_frame_and_update_renderer	Runs frame Main on +0x34 and updates the +0x30 renderer only for a nonzero result. Same operation as ParurePokeList.cro+0x1740.
+Title.cro	0x1d30	40	propose	draw_frame_then_renderer	Forwards the display to the frame manager and renderer in order. Same operation as ParurePokeList.cro+0x1928.
+Title.cro	0x2118	8	constant	-	The return value alone does not establish the role of this slot.
+TownMap.cro	0xec0	40	propose	bind_embedded_input_listener	After calling 0x710, passes the receiver plus 0x80 to SetInputListener.
+TownMap.cro	0xf8c	4	propose	update_view	The candidate TownMapDraw update slot forwards its receiver to UIView::Update.
+TownMap.cro	0x10a4	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+TownMap.cro	0x10b4	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+TownMap.cro	0x1ff8	8	propose	draw_member_view_tree	Loads the view at +0x3c and forwards the display to DrawTree. Compare ParurePokeList.cro+0x1ecc.
+TownMap.cro	0x2368	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+TownMap.cro	0x2370	8	constant	-	The return value alone does not establish the role of this slot.
+TownMap.cro	0x245c	8	constant	-	The return value alone does not establish the role of this slot.
+Background.cro	0x420	24	propose	set_drawable_visibility_if_present	Tests the word at +8 before forwarding the visibility argument to the drawable at +0xc.
+Background.cro	0x1974	12	propose	get_part_load_flag	The signed byte at +0x20c gates the archive load check after 0xfb0 and scene node removal after 0x1094.
+Background.cro	0x1a84	68	propose	check_material_slot_flag	Looks up the mapped material slot and tests its +0x16 byte when the slot has data at +0x2c. Missing data returns true.
+Background.cro	0x1d9c	16	propose	reset_teardown_state	Clears the +0x24 step and +0x20 byte. Battle.cro+0x37e0c resets this before polling Background.cro+0x1058, whose first step removes nodes.
+ParurePokeList.cro	0x528	8	constant	-	The return value alone does not establish the role of this slot.
+ParurePokeList.cro	0x172c	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+ParurePokeList.cro	0x173c	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+ParurePokeList.cro	0x211c	72	propose	initialize_frame	Installs the frame table and its secondary address point at +0x18. Clears the view pointer at +0x34 used by 0x1ecc and both trailing halfwords.
+ParurePokeList.cro	0x2164	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+ParurePokeList.cro	0x2258	8	constant	-	The return value alone does not establish the role of this slot.
+FieldGimmickPokecen.cro	0x3f8	8	constant	-	The return value alone does not establish the role of this slot.
+FieldGimmickPokecen.cro	0x424	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickPokecen.cro	0x434	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickPokecen.cro	0x1b34	48	propose	initialize_nested_bin_linker	Initializes the accessor at +0x18 from the pointer at +0x14, reads entry zero and initializes the same accessor from that entry.
+FieldGimmickPokecen.cro	0x2af4	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickBattleInst.cro	0x84c	60	propose	poll_selected_move_model_step	Indexes the entries set up by 0x888 and polls 0x17d0, which obtains the move model manager at FieldRo.cro+0x65008. On completion replaces the index with the count.
+FieldGimmickBattleInst.cro	0xc14	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickBattleInst.cro	0xc24	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickBattleInst.cro	0xc40	8	constant	-	The return value alone does not establish the role of this slot.
+FieldGimmickBattleInst.cro	0xc6c	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickBattleInst.cro	0xc7c	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickBattleInst.cro	0x1038	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickBattleInst.cro	0x1048	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickBattleInst.cro	0x1058	8	unknown-field	-	Adjacent slot getters expose +0x24 and +0x28. Neither field has an established role.
+FieldGimmickBattleInst.cro	0x10b8	8	unknown-field	-	Adjacent slot getters expose +0x24 and +0x28. Neither field has an established role.
+RaderChart.cro	0x608	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+RaderChart.cro	0x7d4	20	assert	-	Only an assertion with zero arguments is visible.
+RaderChart.cro	0x7e8	20	assert	-	Only an assertion with zero arguments is visible.
+RaderChart.cro	0x7fc	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+RaderChart.cro	0x904	8	propose	get_render_path_matrix	Returns +0x64. The render path uses this base at 0x1648 and writes sixteen words at 0x1750 through 0x17c8 before SceneRenderPath::Execute.
+RaderChart.cro	0xa90	8	propose	get_drawable_node_override	Returns the container initialized at +0x38 after SceneRenderPath construction at 0x1884. Corresponding slot 6 in SequencePlayer.cro at 0x1f1b8 imports DrawableNodeOverride.
+RaderChart.cro	0x1ce8	12	propose	forward_render_path_execution	Dispatches slot 3 on the same receiver. The candidate table at 0x3244 maps this to 0x15bc, which calls SceneRenderPath::Execute at 0x1848.
+RaderChart.cro	0x1cf8	8	constant	-	The return value alone does not establish the role of this slot.
+RaderChart.cro	0x1f2c	12	constant	-	The return value alone does not establish the role of this slot.
+RaderChart.cro	0x2968	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+NumberInput.cro	0x3f0	68	propose	is_either_layout_animation_running	Returns true if layout one animation 7 or 8 has not ended. The second query runs only when the first has ended.
+NumberInput.cro	0x538	24	propose	update_layout_if_enabled	Checks the byte at +0x10 and forwards the utility at +0xc to Update2D when the byte is clear.
+NumberInput.cro	0x940	20	propose	initialize_layout_context	Stores the context from +0x80 of the caller, the async file manager and the third parameter. Clears the byte tested at 0x538.
+NumberInput.cro	0x10fc	36	propose	set_digit_text	Indexes the text boxes at +0x54. Uses string 40 for minus one and the digit plus two otherwise.
+NumberInput.cro	0x1604	16	propose	set_pane_visible	Forwards the pane at +0x94 and the caller's visibility argument to the layout utility.
+NumberInput.cro	0x1614	60	propose	get_digit_character	Reads the string indexed by the digit plus two into temporary buffer zero and returns the first halfword. The caller at 0xa20 writes it to the output.
+NumberInput.cro	0x18f8	32	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+NumberInput.cro	0x1918	28	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+NumberInput.cro	0x1c3c	8	constant	-	The return value alone does not establish the role of this slot.
+NumberInput.cro	0x1c44	8	propose	get_cursor_id	Reads the cursor manager at +0x18. Its result is compared to the held button at 0xd34.
+NumberInput.cro	0x1c4c	8	propose	get_held_button_id	Reads the button manager at +0x14. The caller compares the returned ID with the cursor ID.
+NumberInput.cro	0x1c54	20	propose	clear_digit_group	Clears two words and one halfword. The loop at 0x9c4 clears four ten-byte groups and the digit loop at 0xa20 fills them with halfwords.
+StatusUpper.cro	0x474	36	propose	update_view_and_poll_chart_load	Runs UIView::Update then calls 0x1290 for a present member. That routine passes the chart to RaderChart.cro+0x500, which polls file open, load and close.
+StatusUpper.cro	0x8dc	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+StatusUpper.cro	0x8ec	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+StatusUpper.cro	0x199c	36	initializer	-	The four-float default does not distinguish position, rotation or another value.
+AppDemo.cro	0x36c	8	propose	get_sequence_selection	Returns the value at +0x24 initialized by 0x434. The matching secondary callback at 0x1298 supplies this value to SequencePlayer.cro+0x5094 via 0x7e8.
+AppDemo.cro	0x378	16	propose	request_sequence_stop	Sets the utility flag at +0x20 through the pointer at +0x28. The load at 0x7c8 tests it before SequencePlayer.cro+0x41d0 puts the player in state four.
+AppDemo.cro	0x954	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+AppDemo.cro	0xd4c	16	propose	configure_second_intro_sequence	Copies +0x30 to the player at +0x498 and returns +0x2c. The secondary entry at 0x16c0 uses the receiver adjusted by 0x20.
+AppDemo.cro	0xe1c	32	propose	configure_evolution_sequence	Supplies the member at +0x30 to player slot zero and returns 74. SequencePlayer.cro+0x3ba8 stores the supplied Pokemon and reads GetGetBall.
+AppDemo.cro	0x1254	8	propose	get_default_heap_profile	Returns zero from slot 10. The caller at 0x3c8 passes it to the utility initializer at 0x920. The byte at +4 indexes a table of three heap sizes in 0x624.
+AppDemo.cro	0x1278	8	propose	get_gift_heap_profile	Returns two for the Gift process in slot 10. The utility uses this index at 0x624 to obtain sizes for CreateHeap.
+AppDemo.cro	0x1280	8	propose	get_congrats_heap_profile	Returns three for the Congrats process in slot 10. The utility uses this index at 0x624 to obtain sizes for CreateHeap.
+AppDemo.cro	0x1298	8	propose	get_sequence_selection	Reads +4 on the secondary receiver installed at +0x20 by 0x434, matching the primary +0x24 getter at 0x36c. The result feeds sequence selection via 0x7e8.
+AppDemo.cro	0x12a0	16	propose	request_sequence_stop	Sets the utility flag at +0x20 through secondary receiver +8. The receiver adjustment at 0x420 makes this the same field as in 0x378.
+AppDemo.cro	0x16c0	16	propose	configure_second_intro_sequence	Copies +0x10 to player +0x498 and returns +0xc. The secondary receiver at +0x20 makes these the fields used at 0xd4c.
+GameClearSave.cro	0x5cc	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameClearSave.cro	0x5dc	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameClearSave.cro	0x61c	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameClearSave.cro	0xa64	56	propose	draw_view_tree_then_renderer	Forwards the display to DrawTree and then to the rendering manager at view +0x90 when present.
+GameClearSave.cro	0x13b0	36	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameClearSave.cro	0x13d4	32	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameClearSave.cro	0x14b8	32	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameClearSave.cro	0x14d8	28	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameClearSave.cro	0x1518	8	propose	get_member_date	Returns the member at +8. The wrappers at 0x14b0 and 0x1520 through 0x1538 use the same address for Date operations.
+GameClearSave.cro	0x1540	8	constant	-	The return value alone does not establish the role of this slot.
+GameClearSave.cro	0x1548	20	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameClearSave.cro	0x155c	8	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameOver.cro	0x358	8	constant	-	The return value alone does not establish the role of this slot.
+GameOver.cro	0x918	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameOver.cro	0xb60	4	propose	update_view	Forwards the candidate GameOverView update slot to UIView::Update.
+GameOver.cro	0xe9c	32	propose	disable_frame_view_input	Disables input on all views rooted at +0x44 and sets the byte at +0x48.
+GameOver.cro	0xf08	8	propose	draw_frame_cell_view_tree	Forwards the display to DrawTree on the member view of the candidate frame cell.
+GameOver.cro	0x1030	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameOver.cro	0x1038	20	propose	advance_shutdown_state	Moves state 1 to 2 at +0xc. The caller at 0x828 then polls 0x1558 before releasing the object.
+GameOver.cro	0x14b8	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameOver.cro	0x14c4	16	propose	initialize_frame_listener	Installs the frame listener table. The caller at 0x594 retains the pointer and sets the listener on its frame.
+GameOver.cro	0x14d4	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+GameOver.cro	0x1550	8	constant	-	The return value alone does not establish the role of this slot.
+GameOver.cro	0x1558	20	propose	is_shutdown_complete	Tests for state 3 at +0xc, written at 0x12e8. The caller at 0x83c waits for this before the virtual release.
+FieldBattleInstEvent.cro	0x6c4	8	constant	-	The return value alone does not establish the role of this slot.
+FieldBattleInstEvent.cro	0x6cc	44	propose	release_connect_event_member	Checks the member at +0x1c before calling slot 1 and clearing the pointer. The destructor path at 0x68c repeats the release.
+FieldBattleInstEvent.cro	0xb1c	4	empty	-	Empty virtual callback.
+FieldBattleInstEvent.cro	0xb20	16	propose	bind_disconnect_context	Stores the first pointer from argument +0x40 at +0x18. The state machine at 0xb6c reads its flag before calling DisconnectStart at 0xb88.
+FieldBattleInstEvent.cro	0xbec	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldBattleInstEvent.cro	0xbfc	4	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickLift.cro	0x208	24	initializer	-	Three zeroed floats alone do not identify the quantity or its owner.
+FieldGimmickLift.cro	0x238	8	constant	-	The return value alone does not establish the role of this slot.
+FieldGimmickLift.cro	0x240	8	constant	-	The return value alone does not establish the role of this slot.
+FieldGimmickLift.cro	0x264	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickLift.cro	0x9e8	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickLift.cro	0x9f8	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickJoinFesta.cro	0x2e8	8	constant	-	The return value alone does not establish the role of this slot.
+FieldGimmickJoinFesta.cro	0x314	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickJoinFesta.cro	0x324	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickJoinFesta.cro	0x338	48	propose	update_components_after_ready	Polls 0x780 before dispatching the first two component calls also used by FieldGimmickJoinFestaRoom.cro+0x308. Always updates the +0x1c component through JoinFesta.cro+0xc378.
+FieldGimmickJoinFesta.cro	0x434	36	propose	refresh_component_parent_links_after_ready	Polls 0x780 before forwarding +0x10 to JoinFesta.cro+0x8d7c. That path conditionally calls 0x73a8 and reaches ReSetParentNode or RemoveParentNode via 0xd5b4.
+FieldGimmickJoinFesta.cro	0x6a8	72	propose	release_components_in_order	Checks each of the first three component results before releasing the final data group. JoinFesta.cro+0x9210 clears child pointers and 0xbe88 loops over ReleaseData.
+FieldGimmickJoinFesta.cro	0x6f0	20	propose	is_setup_complete	The six-way setup switch at 0x370 uses +0x4c. The last step stores six at 0x428 after 0x780 succeeds.
+FieldGimmickJoinFestaRoom.cro	0x2b8	8	constant	-	The return value alone does not establish the role of this slot.
+FieldGimmickJoinFestaRoom.cro	0x2e4	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickJoinFestaRoom.cro	0x2f4	16	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldGimmickJoinFestaRoom.cro	0x308	28	propose	update_components	Dispatches the first two component calls in the same order as FieldGimmickJoinFesta.cro+0x338. JoinFesta.cro+0xad8c advances a state machine and 0x9738 returns immediately.
+FieldGimmickJoinFestaRoom.cro	0x4d0	8	propose	suspend_component_update	Forwards +0x10 to JoinFesta.cro+0x8df4, which sets the byte at +0x28 to one. The update at 0xad8c checks that value before dispatch.
+FieldGimmickJoinFestaRoom.cro	0x6c4	72	propose	release_components_in_order	Matches FieldGimmickJoinFesta.cro+0x6a8, including the three early exits and final call to JoinFesta.cro+0xbe88 for ReleaseData.
+FieldGimmickJoinFestaRoom.cro	0x70c	20	propose	is_setup_complete	Checks for the terminal value six in the setup switch at 0x334. The final transition at 0x4b0 stores this after the component checks.
+SeqEditor.cro	0xc78	24	initializer	-	Three cleared words and one byte also appear in Object. No distinct cursor or object role is proved.
+FieldDemo.cro	0x298	16	propose	reset_render_path_iteration	Clears the path index at +0xc0 and returns true. The getter at 0x268 selects the first path and 0x27c advances this index.
+FieldDemo.cro	0x2a8	36	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldDemo.cro	0x2cc	32	lifecycle	-	Destructor or release path. Keep the existing entry separate from normal operations.
+FieldDemo.cro	0x408	24	propose	prepare_sequence_for_draw	For state two, forwards the player at +0x34 to SequencePlayer.cro+0x5cac, which reaches PreDraw through 0x8b6c.
+FieldDemo.cro	0x420	8	constant	-	The return value alone does not establish the role of this slot.
+FieldDemo.cro	0x5c4	28	propose	draw_sequence	For state two, forwards the player and display to SequencePlayer.cro+0x595c. AppDemo.cro+0x76c forwards its display to the same target.
+FieldDemo.cro	0x7c8	8	constant	-	The return value alone does not establish the role of this slot.
+FieldDebug.cro	0x198	24	initializer	-	The existing provider writes a loader-bound float. No use proves the meaning of the constant.

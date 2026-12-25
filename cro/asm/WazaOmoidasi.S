@@ -1105,7 +1105,7 @@ import_veneer_000818:
 .type sub_000820, %function
 sub_000820:
 #ifdef CRO_USE_CPP
-    cpp_body waza_omoidasi_call_sequence_value_at_000820, 0x20
+    cpp_body waza_omoidasi_start_layout_animation, 0x20
 #else
     push {r3, lr}
     bl import_veneer_000180
@@ -2966,7 +2966,7 @@ sub_001edc:
 .type sub_001f84, %function
 sub_001f84:
 #ifdef CRO_USE_CPP
-    cpp_body waza_omoidasi_forward_loaded_at_001f84, 0x8
+    cpp_body waza_omoidasi_get_remembered_move_number, 0x8
 #else
     ldr r0, [r0, #196]
     b import_veneer_0003f0
@@ -3794,7 +3794,7 @@ sub_002910:
 .type sub_002914, %function
 sub_002914:
 #ifdef CRO_USE_CPP
-    cpp_body waza_omoidasi_call_sequence_value_at_002914, 0x2c
+    cpp_body waza_omoidasi_run_frame_and_update_renderer, 0x2c
     .set .Lloc_00293c, sub_002914 + 0x28
 #else
     push {r4, lr}
@@ -3817,7 +3817,7 @@ sub_002914:
 .type sub_002940, %function
 sub_002940:
 #ifdef CRO_USE_CPP
-    cpp_body waza_omoidasi_forward_loaded_at_002940, 0x8
+    cpp_body waza_omoidasi_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #76]
     b import_veneer_000558
@@ -3972,7 +3972,7 @@ sub_002a40:
 .type sub_002af8, %function
 sub_002af8:
 #ifdef CRO_USE_CPP
-    cpp_body waza_omoidasi_call_and_return_at_002af8_uint32, 0x28
+    cpp_body waza_omoidasi_draw_frame_then_renderer, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -5294,7 +5294,7 @@ sub_003860:
 .type sub_0039e0, %function
 sub_0039e0:
 #ifdef CRO_USE_CPP
-    cpp_body waza_omoidasi_forward_loaded_at_0039e0, 0x8
+    cpp_body waza_omoidasi_frame_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #68]
     b import_veneer_000780

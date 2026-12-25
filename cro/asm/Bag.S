@@ -3092,7 +3092,7 @@ sub_0019d8:
 .type sub_001a40, %function
 sub_001a40:
 #ifdef CRO_USE_CPP
-    cpp_body bag_call_sequence_at_001a40_uint32, 0x30
+    cpp_body bag_check_hp_gauge_animations, 0x30
     .set .Lloc_001a68, sub_001a40 + 0x28
     .set .Lloc_001a6c, sub_001a40 + 0x2c
 #else
@@ -3308,7 +3308,7 @@ sub_001c4c:
 .type sub_001c78, %function
 sub_001c78:
 #ifdef CRO_USE_CPP
-    cpp_body bag_call_and_return_at_001c78_uint32, 0x18
+    cpp_body bag_get_list_pokemon_held_item, 0x18
 #else
     push {r4, lr}
     ldr r0, [r0, #140]
@@ -4632,7 +4632,7 @@ sub_002b98:
 .type sub_002bac, %function
 sub_002bac:
 #ifdef CRO_USE_CPP
-    cpp_body bag_call_sequence_value_at_002bac, 0x3c
+    cpp_body bag_load_and_bind_number_font, 0x3c
     .set .Lloc_002be4, sub_002bac + 0x38
 #else
     push {r4, lr}
@@ -4687,7 +4687,7 @@ sub_002be8:
 .type sub_002c30, %function
 sub_002c30:
 #ifdef CRO_USE_CPP
-    cpp_body bag_call_sequence_at_002c30_uint32, 0x48
+    cpp_body bag_expand_message_with_move_name, 0x48
 #else
     push {r4, r5, r6, lr}
     mov r4, r1
@@ -5508,7 +5508,7 @@ sub_0036a0:
 .type sub_0036cc, %function
 sub_0036cc:
 #ifdef CRO_USE_CPP
-    cpp_body bag_call_and_return_at_0036cc_uint32, 0x20
+    cpp_body bag_reset_and_delete_number_font, 0x20
     .set .Lloc_0036e8, sub_0036cc + 0x1c
 #else
     push {r4, lr}
@@ -5847,7 +5847,7 @@ sub_003a94:
 .type sub_003acc, %function
 sub_003acc:
 #ifdef CRO_USE_CPP
-    cpp_body bag_call_and_return_at_003acc_uint32, 0x20
+    cpp_body bag_check_layout_animation_end, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -6284,7 +6284,7 @@ sub_003f90:
 .type sub_003fdc, %function
 sub_003fdc:
 #ifdef CRO_USE_CPP
-    cpp_body bag_call_sequence_value_at_003fdc, 0x34
+    cpp_body bag_get_layout_parts_pane, 0x34
 #else
     push {r4, lr}
     mov r4, r1
@@ -7266,7 +7266,7 @@ sub_004a6c:
 .type sub_004b00, %function
 sub_004b00:
 #ifdef CRO_USE_CPP
-    cpp_body bag_call_sequence_at_004b00_uint32, 0x48
+    cpp_body bag_check_active_button, 0x48
     .set .Lloc_004b2c, sub_004b00 + 0x2c
 #else
     push {r4, lr}
@@ -7928,7 +7928,7 @@ sub_0052c4:
 .type sub_00532c, %function
 sub_00532c:
 #ifdef CRO_USE_CPP
-    cpp_body bag_call_sequence_value_at_00532c, 0x38
+    cpp_body bag_get_string_in_temporary_buffer, 0x38
 #else
     push {r4, r5, r6, lr}
     mov r4, r1
@@ -25104,7 +25104,7 @@ sub_011e50:
 .type sub_012084, %function
 sub_012084:
 #ifdef CRO_USE_CPP
-    cpp_body bag_forward_loaded_at_012084, 0xc
+    cpp_body bag_frame_draw_view_tree, 0xc
 #else
     ldr r0, [r0, #112]
     add r0, r0, #4

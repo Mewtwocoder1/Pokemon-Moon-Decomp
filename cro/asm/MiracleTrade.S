@@ -1387,7 +1387,7 @@ sub_000a40:
 .type sub_000a84, %function
 sub_000a84:
 #ifdef CRO_USE_CPP
-    cpp_body miracle_trade_call_and_return_at_000a84_uint32, 0x18
+    cpp_body miracle_trade_update_network_cursor_and_message_window, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -3384,7 +3384,7 @@ sub_001f54:
 .type sub_001ff4, %function
 sub_001ff4:
 #ifdef CRO_USE_CPP
-    cpp_body miracle_trade_call_sequence_at_001ff4_uint32, 0x34
+    cpp_body miracle_trade_detach_five_views, 0x34
 #else
     push {r4, lr}
     mov r4, r0
@@ -3806,7 +3806,7 @@ sub_002404:
 .type sub_002460, %function
 sub_002460:
 #ifdef CRO_USE_CPP
-    cpp_body miracle_trade_call_and_return_at_002460_uint32, 0x34
+    cpp_body miracle_trade_application_system_remove_models, 0x34
 #else
     push {r4, lr}
     ldr r2, [r0, #108]
@@ -4322,7 +4322,7 @@ sub_0028a4:
 .type sub_002b14, %function
 sub_002b14:
 #ifdef CRO_USE_CPP
-    cpp_body miracle_trade_call_and_return_at_002b14_uint32, 0x24
+    cpp_body miracle_trade_application_system_draw_view_tree, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -5135,7 +5135,7 @@ sub_00339c:
 .type sub_0033d4, %function
 sub_0033d4:
 #ifdef CRO_USE_CPP
-    cpp_body miracle_trade_call_and_return_at_0033d4_uint32, 0x18
+    cpp_body miracle_trade_player_info_lower_view_update_window, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -5685,7 +5685,7 @@ sub_003800:
 .type sub_003b14, %function
 sub_003b14:
 #ifdef CRO_USE_CPP
-    cpp_body miracle_trade_call_sequence_at_003b14_uint32, 0x28
+    cpp_body miracle_trade_detach_from_superview, 0x28
     .set .Lloc_003b38, sub_003b14 + 0x24
 #else
     push {r4, r5, r6, lr}
@@ -5811,7 +5811,7 @@ sub_003c18:
 .type sub_003c4c, %function
 sub_003c4c:
 #ifdef CRO_USE_CPP
-    cpp_body miracle_trade_call_sequence_value_at_003c4c, 0x2c
+    cpp_body miracle_trade_disable_and_attach_subview_via_member_30, 0x2c
 #else
     push {r4, r5, r6, lr}
     mov r5, r1
@@ -5830,7 +5830,7 @@ sub_003c4c:
 .type sub_003c78, %function
 sub_003c78:
 #ifdef CRO_USE_CPP
-    cpp_body miracle_trade_call_sequence_value_at_003c78, 0x2c
+    cpp_body miracle_trade_disable_and_attach_subview_via_member_2c, 0x2c
 #else
     push {r4, r5, r6, lr}
     mov r5, r1
@@ -5859,7 +5859,7 @@ sub_003ca4:
 .type sub_003cbc, %function
 sub_003cbc:
 #ifdef CRO_USE_CPP
-    cpp_body miracle_trade_call_sequence_at_003cbc_uint32, 0x48
+    cpp_body miracle_trade_disable_input_for_five_views, 0x48
 #else
     push {r4, lr}
     mov r4, r0
@@ -6059,7 +6059,7 @@ sub_003ed0:
 .type sub_003f08, %function
 sub_003f08:
 #ifdef CRO_USE_CPP
-    cpp_body miracle_trade_call_and_return_at_003f08_uint32, 0x18
+    cpp_body miracle_trade_matching_wait_lower_view_update_window, 0x18
 #else
     push {r4, lr}
     mov r4, r0

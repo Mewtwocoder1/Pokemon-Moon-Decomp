@@ -1415,7 +1415,7 @@ sub_000de8:
 .type sub_000e08, %function
 sub_000e08:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_result_call_sequence_at_000e08_uint32, 0x48
+    cpp_body join_festa_attraction_result_set_text_box_pane_string, 0x48
     .set .Lliteral_000e4c, sub_000e08 + 0x44
 #else
     push {r4, r5, r6, lr}
@@ -2407,7 +2407,7 @@ sub_001958:
 .type sub_001978, %function
 sub_001978:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_result_call_and_return_at_001978_uint32, 0x34
+    cpp_body join_festa_attraction_result_initialize_network_frame_from_work, 0x34
     .set .Lloc_0019a8, sub_001978 + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -2646,7 +2646,7 @@ sub_001b04:
 .type sub_001b08, %function
 sub_001b08:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_result_call_and_return_value_at_001b08, 0x1c
+    cpp_body join_festa_attraction_result_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -2661,7 +2661,7 @@ sub_001b08:
 .type sub_001b24, %function
 sub_001b24:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_result_call_sequence_at_001b24_uint32, 0x28
+    cpp_body join_festa_attraction_result_pop_second_subview_if_parent_present, 0x28
     .set .Lloc_001b48, sub_001b24 + 0x24
 #else
     push {r4, r5, r6, lr}
@@ -3136,7 +3136,7 @@ sub_001fd8:
 .type sub_001fdc, %function
 sub_001fdc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_result_call_and_return_value_at_001fdc, 0x1c
+    cpp_body join_festa_attraction_result_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3218,7 +3218,7 @@ sub_002084:
 .type sub_00209c, %function
 sub_00209c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_result_call_sequence_at_00209c_uint32, 0x48
+    cpp_body join_festa_attraction_result_disable_input_for_five_views, 0x48
 #else
     push {r4, lr}
     mov r4, r0
@@ -3244,7 +3244,7 @@ sub_00209c:
 .type sub_0020e4, %function
 sub_0020e4:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_result_call_and_return_at_0020e4_uint32, 0x28
+    cpp_body join_festa_attraction_result_push_and_enable_second_subview, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3489,7 +3489,7 @@ sub_002348:
 .type sub_0023c8, %function
 sub_0023c8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_result_write_fields_return_at_0023c8, 0x2c
+    cpp_body join_festa_attraction_result_initialize_network_application_system, 0x2c
     .set .Lloc_0023f0, sub_0023c8 + 0x28
 #else
     push {r4, lr}

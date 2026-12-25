@@ -1,0 +1,117 @@
+scope	module	file_offset	name	evidence
+entry	Battle.cro	0xdb9c8	background_is_enabled	Signed byte at +0x20. Retain the original IsEnalbe spelling in loader records.
+entry	Battle.cro	0xdb9d0	background_is_visible	Signed byte at +0x21 distinguishes visibility from enablement.
+entry	Battle.cro	0x289dc	initialize_embedded_unit_w_vector	Writes (0, 0, 0, 1) at +0x1c0 and returns the enclosing object.
+entry	Battle.cro	0x627f0	append_record_to_six_slot_list	Checks the byte count at +0x18 against six before appending a pointer.
+entry	Battle.cro	0x62830	clear_six_slot_record_list	Clears six words and the count byte used by the paired append operation.
+entry	Battle.cro	0xdbc74	start_pending_bgm_after_fade	Tests the request byte and fade status before clearing the flag and starting the stored track.
+entry	Battle.cro	0xde7f0	has_child_in_mode_one_or_three	Requires a child and checks virtual slot 39 for mode 1 or 3.
+entry	Battle.cro	0x45a4c	initialize_zenryoku_waza_status	Installs the ZenryokuWazaStatus table, copies the source byte and clears its adjacent flag.
+entry	AppDemo.cro	0x125c	is_state_four	Tests the state word at +0x1c against four.
+entry	FieldGimmickLift.cro	0x964	advance_ready_state_or_assert	Moves state 1 to 2 and asserts on a different initial state.
+entry	FieldRo.cro	0x616c	can_delete_poke_model	Tests the model at +0x20 through CanDelete.
+entry	FieldRo.cro	0x6b14	set_ambient_color_enabled_if_model_present	Checks the model pointer before forwarding the enable argument.
+entry	FieldRo.cro	0x6b30	is_poke_model_load_complete	Checks IsFinishLoad on the model at +0x20.
+entry	FieldRo.cro	0x6e0c	is_model_system_initialization_complete	Returns false without a system and otherwise polls asynchronous initialization.
+entry	FieldRo.cro	0x829c	is_model_system_termination_complete	Returns true without a system and otherwise polls asynchronous termination.
+entry	FieldRo.cro	0x6328	copy_three_word_vector	Copies the three source coordinates into the vector at +0xd4.
+entry	FieldRo.cro	0x26ff0	find_record_in_three_slots	Skips null records and compares the key at +0x24.
+entry	FieldRo.cro	0x43804	register_species_name_in_word_set	Passes the word set at +0x44 and the supplied index and species number.
+entry	FieldRo.cro	0x6213c	get_move_model_record_or_null	Checks the leading count before selecting a 120-byte record following it.
+entry	FieldRo.cro	0x62164	get_move_model_record_count	Reads the count word used by the adjacent bounded record accessor.
+entry	FieldRo.cro	0x6501c	get_selected_move_model_slot_or_assert	Masks the selected index to a byte and requires an index below 32.
+entry	FieldRo.cro	0x68210	remove_scene_graph_child	Forwards the parent at +0xc and the supplied child to DagNode.
+entry	FieldRo.cro	0x6fbf4	remove_edge_render_target_if_present	Skips a null target and uses the edge map path at +0x84.
+entry	FieldRo.cro	0x6fe9c	add_edge_render_target_if_present	Skips a null target and uses the edge map path at +0x84.
+entry	FieldRo.cro	0x6fe6c	release_all_matching_slots	Scans all 44 positions and calls the release helper for each matching pointer.
+entry	Object.cro	0xd74	is_poke_model_load_complete	Forwards the model at +0xa0 to IsFinishLoad.
+entry	Object.cro	0xf44	set_shader_color_if_model_present	Checks the model pointer before the color setter.
+entry	Object.cro	0x1090	get_effect_node_position_if_model_present	Checks the model before forwarding the node and output position.
+entry	Object.cro	0x116c	clean_model_color_shader_if_ready	Two virtual checks guard shader cleanup and the subsequent callback.
+entry	Object.cro	0x129c	traverse_scene_models_fast	Direct tail transfer to the static scene graph traversal.
+entry	Object.cro	0x3930	traverse_scene_models_fast	A separate entry tail-transfers to the same scene graph traversal.
+entry	Object.cro	0x1378	create_model_with_optional_color_shader	Creates the model and conditionally sets up its color shader.
+entry	Object.cro	0x13dc	delete_model_and_clear_pointer	Calls the model system deleter and clears the model pointer at +0xa0.
+entry	Object.cro	0x4a54	is_archive_data_load_complete	Polls the asynchronous file manager with the destination slot at +0xa4.
+entry	Object.cro	0x4ed0	draw_view_tree_if_enabled	A byte at +0x12c guards rendering the embedded view.
+entry	Object.cro	0x5134	set_pane_alpha_if_enabled	The same byte guards the embedded view and its pane alpha setter.
+entry	Object.cro	0x772c	destroy_gfmdl_animation_controllers	Calls both controller destructors before local cleanup.
+entry	Object.cro	0xaac4	initialize_float_groups_and_flags	Initializes twelve zeros and six ones followed by a byte value of five and two cleared words.
+entry	RaderChart.cro	0x1f38	is_state_two	Compares the byte at +4 with two.
+entry	SeqEditor.cro	0x390	reset_cursor_after_header	Sets the cursor to base +16 and clears the read state.
+entry	SequencePlayer.cro	0x55c8	is_state_four	Compares the state word at +4 with four.
+entry	FieldRo.cro	0xad40	poll_save_and_suspend_field_script	Interprets SaveMain results and either suspends the script or restores play time on the corresponding paths.
+entry	FieldRo.cro	0xe190	request_escape_map_jump_and_suspend	Passes mode 2 to the escape jump and then suspends the script.
+entry	FieldRo.cro	0x10f44	get_wild_battle_event_result	Uses the script singleton and the event battle result conversion.
+entry	FieldRo.cro	0x25e48	dispatch_berry_point_event	Passes the event manager, berry data and position to the event dispatcher.
+entry	FieldMenu.cro	0x8828	get_current_event_detail_byte_or_invalid	Rejects an absent list and values outside the byte range with the all-ones sentinel.
+entry	Battle.cro	0xab65c	initialize_packet_with_payload	Copies payload after a six-byte header and stores the length in byte zero.
+entry	GTS.cro	0x9ad4	save_serialized_upload_key	Copies a 68-byte record and passes it to the saved upload key setter before state 7.
+entry	Live.cro	0x76f4	deserialize_regulation_in_state_three	Checks state 3 before passing the buffer and 8192 to the regulation decoder.
+entry	NBR.cro	0x4c94	register_receive_listener_for_command_51	Registers the embedded listener before enabling packet command 51.
+entry	NBR.cro	0x4cb8	unregister_receive_listener_and_clear_commands	Unregisters the listener and clears enabled receive commands.
+entry	JoinFestaAttractionListSelect.cro	0x1040	remove_personal_packet_listener	Uses the packet manager singleton to remove the embedded listener.
+entry	JoinFestaOpenList.cro	0x72c	remove_personal_packet_listener	Uses the packet manager singleton to remove the embedded listener.
+entry	Battle.cro	0x2e548	random_byte_above_threshold	Compares Random.Next(256) with the supplied word using unsigned greater than.
+entry	Battle.cro	0x2e7c4	random_byte_equals_value	Tests equality with Random.Next(256).
+entry	Battle.cro	0x2e7ec	random_byte_below_threshold	Compares Random.Next(256) with the supplied word using unsigned less than.
+entry	Battle.cro	0x2e8fc	random_byte_differs_from_value	Tests inequality with Random.Next(256).
+entry	Battle.cro	0x7f718	random_percent_below_threshold	Compares SFMTRandom.Next(100) with the supplied limit.
+entry	Battle.cro	0x82c00	next_bounded_sfmt_value	Passes the argument as the bound to the shared SFMT generator.
+entry	Battle.cro	0x89bf0	initialize_sfmt_generator	Forwards the seed to the shared SFMT generator.
+entry	JoinFesta.cro	0xe170	roll_one_to_seven	Adds one to Random.Next(7) and returns the low byte.
+entry	FieldRo.cro	0x436c0	set_uniform_model_scale	Copies one float to all three scale arguments for the embedded model.
+family	Connection.cro	0x2a7c	initialize_network_application_system	Calls the application system base constructor and clears four trailing words.
+family	Connection.cro	0x336c	initialize_network_frame_from_work	Calls the network frame constructor and stores work and two input fields.
+family	BattleRoyalResult.cro	0x538	initialize_game_process	Calls the game process base constructor and initializes the three words at +0x20.
+family	Connection.cro	0x33a0	push_second_subview	Adds a subview to the current view at +0x10 and replaces the current pointer.
+family	Connection.cro	0x33bc	push_first_subview	Adds a subview to the current view at +0xc and replaces the current pointer.
+family	GameSync.cro	0x39dc	push_and_enable_second_subview	Adds the child through +0x10, stores it there and enables its input.
+family	GameSync.cro	0x32d4	pop_second_subview_if_parent_present	Removes the current view at +0x10 only if its parent exists and restores that parent.
+family	BattleRoyalResult.cro	0x1cb8	reset_both_subview_roots	Clears children of both base views and copies the roots to the current view pair.
+family	BoxSearch.cro	0x4210	get_view_button_manager	Forwards the first view pointer to the responder button manager accessor.
+family	BoxSearch.cro	0x4c74	update_renderer_and_draw_frame	Updates the renderer before drawing the frame and then the renderer on the selected display.
+family	BoxSearch.cro	0x3f58	update_menu_cursor_if_present	Tests the cursor pointer at +8 before its update.
+family	BattleRoyalResult.cro	0x1cb0	add_subview_to_first_view	Forwards the view at +0xc without replacing it.
+family	BattleRoyalResult.cro	0x1ca8	add_subview_to_second_view	Forwards the view at +0x10 without replacing it.
+family	FieldMenu.cro	0xf714	get_current_date_into_member	Adjusts the receiver by eight bytes before Date.GetNow.
+family	FieldMenu.cro	0xf760	get_date_millisecond	Adjusts the receiver by eight bytes before the millisecond getter.
+family	FieldMenu.cro	0xf768	get_date_hour	Adjusts the receiver by eight bytes before the hour getter.
+family	FieldMenu.cro	0xf770	get_date_minute	Adjusts the receiver by eight bytes before the minute getter.
+family	FieldMenu.cro	0xf778	get_date_second	Adjusts the receiver by eight bytes before the second getter.
+family	JoinFestaAttractionResult.cro	0x209c	disable_input_for_five_views	Passes false to each of five consecutive view responders.
+family	Box.cro	0x2614c	prepare_renderer_for_draw	Forwards the renderer at +0x24 to PreDraw.
+family	BoxSearch.cro	0x451c	get_view_g2d_util	Forwards the first view pointer to the layout utility accessor.
+family	Battle.cro	0xdcb04	free_heap_block_if_present	Skips a null second argument and otherwise tail-calls heap release.
+family	Battle.cro	0xdcb14	allocate_aligned_heap_block	Uses the heap at +4 and forwards size and alignment.
+family	FieldBag.cro	0x202c	run_frame_and_update_renderer	Calls frame Main and conditionally updates the renderer based on that result.
+family	FieldBag.cro	0x2058	prepare_renderer_for_draw	Forwards the renderer at +0x4c to PreDraw.
+family	FieldBag.cro	0x2208	draw_frame_then_renderer	Forwards the display to the frame manager and renderer in order.
+family	Finder.cro	0x5efc	is_view_animation_finished	Obtains the layout utility before querying animation completion.
+family	FinderMenu.cro	0x6f8	stop_view_animation	Obtains the layout utility and forwards the animation and stop arguments.
+family	FinderMenu.cro	0x62b4	prepare_renderer_for_draw	Forwards the renderer at +0x28 to PreDraw.
+family	JoinFestaAttractionListSelect.cro	0x1c24	update_both_view_trees	Calls UpdateTree on consecutive view members at +4 and +8.
+family	JoinFestaPlayerListSelect.cro	0x1aa0	detach_five_views	Removes five consecutive child views from their parents.
+family	BattleSpot.cro	0x14b3c	get_network_resource_buffer	Loads the resource manager through the work pointer and forwards the buffer index.
+family	Box.cro	0x27b70	draw_member_view_tree	Loads the view pointer at +0x34 and forwards the display.
+family	GTS.cro	0x1296c	disable_and_attach_subview	Disables input before adding the child and storing it at +0x30.
+family	GTS.cro	0x11e74	disable_and_attach_subview	Disables input before adding the child and storing it at +0x2c.
+family	Battle.cro	0x6c50c	set_button_visibility	Gets the button manager and selects the visible or invisible call from the flag.
+family	Battle.cro	0xdbcc4	request_bgm_end_with_fade_10	Passes a fade of ten to the background music end request.
+family	BattleVideoPlayer.cro	0x9fd4	prepare_renderer_for_draw	Forwards the renderer at +0x30 to PreDraw.
+family	BattleVideoRecording.cro	0x1b28	prepare_renderer_for_draw	Forwards the renderer at +0x38 to PreDraw.
+family	Connection.cro	0xea8	update_network_cursor_and_message_window	Updates the cursor and the embedded message window manipulator in sequence.
+family	JoinFestaBeacon.cro	0x36f4	store_context_and_build_application	Saves the incoming argument at +0x50 and forwards the next argument to Build.
+family	JoinFestaPlayerListSelect.cro	0x6bc	remove_personal_packet_listener	Clears two fields before removing the embedded personal listener from the packet manager.
+family	Kisekae.cro	0x6554	attach_subview_and_enable_input	Adds the child through +0x10 before enabling input on the child.
+family	JoinFestaAttractionListSelect.cro	0x15f0	hide_player_list_update_button	Follows the view pointer at +0x14 and passes false to the button visibility setter.
+family	JoinFestaPlayerListSelect.cro	0xa88	hide_player_list_update_button	Follows the view pointer at +0x10 and passes false to the button visibility setter.
+entry	AppDemo.cro	0x920	initialize_utility	Stores the AppDemoUtility table, copies the byte and pointer arguments and clears state including +0x1c.
+entry	Battle.cro	0x3c468	destroy_view_system_bin_linker	Restores the BattleViewSystem table and calls the accessor destructor at +0x2c4.
+entry	FieldRo.cro	0x62100	initialize_move_model_actor	Calls the base initializer, installs the FieldMoveModelActor table and clears the trailing state.
+entry	FieldRo.cro	0x62170	initialize_move_model_accessor	Installs the FieldMoveModelAccessor table and clears the record pointer at +4.
+entry	FieldRo.cro	0x62760	initialize_stop_event_animation_handler	Installs the stop-event-animation table and stores the argument at +4.
+entry	FieldRo.cro	0x65008	get_move_model_manager	Loads the GameManager chain +0x24 then +0xcc. FieldGimmickLift passes the result to GetFieldMoveModelIndexFromEventId at 0x630.
+entry	FieldRo.cro	0x2cdc0	terminate_move_model_work_if_active	A virtual check guards resource termination and resetting the model identifier to 32.
+entry	FieldRo.cro	0x2cd78	deactivate_actor_and_notify	Clears the active byte at +0x10 before dispatching through virtual slot 16.
+entry	Object.cro	0x1718	apply_pending_animation_on_last_frame	Checks for a pending value and the last animation frame, dispatches it and restores the all-ones sentinel.

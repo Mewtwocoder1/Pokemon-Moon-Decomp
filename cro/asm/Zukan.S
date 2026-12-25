@@ -2498,7 +2498,7 @@ sub_000fd0:
 .type sub_001024, %function
 sub_001024:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_forward_at_001024, 0x4
+    cpp_body zukan_view_bg_update, 0x4
 #else
     b import_veneer_000190
 #endif
@@ -47337,7 +47337,7 @@ sub_00a748:
 .type sub_00a80c, %function
 sub_00a80c:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_call_and_return_value_at_00a80c, 0x28
+    cpp_body zukan_frame_map_cell_set_all_view_inputs_enabled, 0x28
 #else
     cmp r1, #0
     bxne lr
@@ -116028,7 +116028,7 @@ sub_018dfc:
 .type sub_018f5c, %function
 sub_018f5c:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_indirect_dispatch_at_018f5c_uint32, 0x40
+    cpp_body zukan_release_scrollbar_and_detach_pane_list, 0x40
     .set .Lloc_018f98, sub_018f5c + 0x3c
 #else
     push {r4, lr}
@@ -119775,7 +119775,7 @@ sub_019b34:
 .type sub_019bf4, %function
 sub_019bf4:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_forward_loaded_at_019bf4, 0x8
+    cpp_body zukan_delete_layout_work, 0x8
 #else
     ldr r0, [r0, #24]
     b import_veneer_000ba0
@@ -120295,7 +120295,7 @@ sub_019da4:
 .type sub_019dbc, %function
 sub_019dbc:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_call_and_return_at_019dbc_uint32, 0x28
+    cpp_body zukan_check_event_flag, 0x28
     .set .Lliteral_019de0, sub_019dbc + 0x24
 #else
     push {r4, lr}
@@ -130683,7 +130683,7 @@ sub_01bc94:
 .type sub_01c098, %function
 sub_01c098:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_forward_at_01c098, 0x4
+    cpp_body zukan_release_button_manager, 0x4
 #else
     b import_veneer_000ca8
 #endif
@@ -133532,7 +133532,7 @@ sub_01c9c4:
 .type sub_01ca30, %function
 sub_01ca30:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_forward_at_01ca30, 0x4
+    cpp_body zukan_check_button_visible, 0x4
 #else
     b import_veneer_000cd0
 #endif
@@ -138050,7 +138050,7 @@ sub_01d8c0:
 .type sub_01d95c, %function
 sub_01d95c:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_forward_loaded_at_01d95c, 0x8
+    cpp_body zukan_frame_poke_put_cell_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #64]
     b import_veneer_000d40
@@ -142440,7 +142440,7 @@ sub_01e830:
 .type sub_01e8cc, %function
 sub_01e8cc:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_forward_loaded_at_01e8cc, 0x8
+    cpp_body zukan_frame_poke_name_cell_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #64]
     b import_veneer_000d40
@@ -170019,7 +170019,7 @@ sub_024b94:
 .type sub_024b98, %function
 sub_024b98:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_forward_at_024b98, 0x4
+    cpp_body zukan_view_update, 0x4
 #else
     b import_veneer_000190
 #endif
@@ -173676,7 +173676,7 @@ sub_025768:
 .type sub_0257e4, %function
 sub_0257e4:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_call_and_return_value_at_0257e4, 0x14
+    cpp_body zukan_check_qr_texture_creation_busy, 0x14
 #else
     push {r4, lr}
     ldr r0, [r0, #8]
@@ -201933,7 +201933,7 @@ sub_02f130:
 .type sub_02f200, %function
 sub_02f200:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_call_and_return_value_at_02f200, 0x28
+    cpp_body zukan_frame_info_cell_set_all_view_inputs_enabled, 0x28
 #else
     cmp r1, #0
     bxne lr
@@ -202309,7 +202309,7 @@ sub_02f29c:
 .type sub_02f36c, %function
 sub_02f36c:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_call_and_return_value_at_02f36c, 0x28
+    cpp_body zukan_frame_launch_cell_set_all_view_inputs_enabled, 0x28
 #else
     cmp r1, #0
     bxne lr
@@ -202685,7 +202685,7 @@ sub_02f408:
 .type sub_02f4d8, %function
 sub_02f4d8:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_call_and_return_value_at_02f4d8, 0x28
+    cpp_body zukan_frame_search_cell_set_all_view_inputs_enabled, 0x28
 #else
     cmp r1, #0
     bxne lr
@@ -203081,7 +203081,7 @@ sub_02f578:
 .type sub_02f648, %function
 sub_02f648:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_call_and_return_value_at_02f648, 0x28
+    cpp_body zukan_frame_alola_top_cell_set_all_view_inputs_enabled, 0x28
 #else
     cmp r1, #0
     bxne lr
@@ -203457,7 +203457,7 @@ sub_02f6e4:
 .type sub_02f7b4, %function
 sub_02f7b4:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_call_and_return_value_at_02f7b4, 0x28
+    cpp_body zukan_frame_register_cell_set_all_view_inputs_enabled, 0x28
 #else
     cmp r1, #0
     bxne lr
@@ -203833,7 +203833,7 @@ sub_02f850:
 .type sub_02f920, %function
 sub_02f920:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_call_and_return_value_at_02f920, 0x28
+    cpp_body zukan_frame_island_top_cell_set_all_view_inputs_enabled, 0x28
 #else
     cmp r1, #0
     bxne lr
@@ -204238,7 +204238,7 @@ sub_02f9c4:
 .type sub_02fa94, %function
 sub_02fa94:
 #ifdef CRO_USE_CPP
-    cpp_body zukan_call_and_return_value_at_02fa94, 0x28
+    cpp_body zukan_frame_register_alola_top_cell_set_all_view_inputs_enabled, 0x28
 #else
     cmp r1, #0
     bxne lr

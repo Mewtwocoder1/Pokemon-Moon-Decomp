@@ -834,7 +834,7 @@ sub_000608:
 .type sub_00064c, %function
 sub_00064c:
 #ifdef CRO_USE_CPP
-    cpp_body config_forward_loaded_at_00064c, 0x8
+    cpp_body config_proc_prepare_draw, 0x8
 #else
     ldr r0, [r0, #44]
     b import_veneer_000198
@@ -4308,7 +4308,7 @@ sub_002df4:
 .type sub_002ee4, %function
 sub_002ee4:
 #ifdef CRO_USE_CPP
-    cpp_body config_call_sequence_value_at_002ee4, 0x1c
+    cpp_body config_start_selected_button_action, 0x1c
 #else
     push {r4, lr}
     mov r4, r1
@@ -4838,7 +4838,7 @@ sub_003478:
 .type sub_003550, %function
 sub_003550:
 #ifdef CRO_USE_CPP
-    cpp_body config_call_sequence_at_003550_uint32, 0x5c
+    cpp_body config_set_button_input_and_visibility, 0x5c
     .set .Lloc_003594, sub_003550 + 0x44
     .set .Lloc_0035a8, sub_003550 + 0x58
 #else

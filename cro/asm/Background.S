@@ -465,7 +465,7 @@ import_veneer_000418:
 .type sub_000420, %function
 sub_000420:
 #ifdef CRO_USE_CPP
-    cpp_body background_bound_reference_at_000420_uint32, 0x18
+    cpp_body background_set_drawable_visibility_if_present, 0x18
     .set .Lloc_000434, sub_000420 + 0x14
 #else
     ldr r2, [r0, #8]
@@ -2517,7 +2517,7 @@ sub_001918:
 .type sub_001974, %function
 sub_001974:
 #ifdef CRO_USE_CPP
-    cpp_body background_get_signed_byte_20c, 12
+    cpp_body background_get_part_load_flag, 12
 #else
     add r0, r0, #512
     ldrsb r0, [r0, #12]
@@ -2632,7 +2632,7 @@ sub_001a6c:
 .type sub_001a84, %function
 sub_001a84:
 #ifdef CRO_USE_CPP
-    cpp_body background_call_and_return_at_001a84_uint32, 0x44
+    cpp_body background_check_material_slot_flag, 0x44
     .set .Lloc_001abc, sub_001a84 + 0x38
     .set .Lloc_001ac0, sub_001a84 + 0x3c
     .set .Lloc_001ac4, sub_001a84 + 0x40
@@ -2899,7 +2899,7 @@ sub_001ac8:
 .type sub_001d9c, %function
 sub_001d9c:
 #ifdef CRO_USE_CPP
-    cpp_body background_set_word_24_and_byte_20, 16
+    cpp_body background_reset_teardown_state, 16
 #else
     mov r1, #0
     str r1, [r0, #36]

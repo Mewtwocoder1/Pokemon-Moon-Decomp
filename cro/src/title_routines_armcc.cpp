@@ -16,7 +16,7 @@ extern "C" uint32_t cro_target_Title_four_000380(uint32_t, uint32_t, uint32_t, u
 extern "C" uint32_t cro_target_Title_two_000388(uint32_t, uint32_t);
 
 // CRO file offset 0xfa4.
-extern "C" uint32_t title_call_and_return_at_000fa4_uint32(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
+extern "C" uint32_t title_update_lower_view(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
 {
     cro_target_Title_four_000de0(word_0, word_1, word_2, word_3);
     return cro_target_Title_one_0002a8(word_0);
@@ -42,7 +42,7 @@ extern "C" uint32_t title_call_sequence_at_0010b0_uint32(uint32_t word_0, uint32
 }
 
 // CRO file offset 0x1a50.
-extern "C" uint32_t title_call_and_return_at_001a50_uint32(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
+extern "C" uint32_t title_update_upper_view(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
 {
     cro_target_Title_four_001188(word_0, word_1, word_2, word_3);
     return cro_target_Title_one_0002a8(word_0);
@@ -68,7 +68,7 @@ extern "C" uint32_t title_call_sequence_at_001b5c_uint32(uint32_t word_0, uint32
 }
 
 // CRO file offset 0x1d30.
-extern "C" uint32_t title_call_and_return_at_001d30_uint32(uint32_t word_0, uint32_t, uint32_t word_2, uint32_t word_3)
+extern "C" uint32_t title_draw_frame_then_renderer(uint32_t word_0, uint32_t, uint32_t word_2, uint32_t word_3)
 {
     uint32_t loaded_2 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x34);
     cro_target_Title_four_000380(loaded_2, word_2, word_2, word_3);

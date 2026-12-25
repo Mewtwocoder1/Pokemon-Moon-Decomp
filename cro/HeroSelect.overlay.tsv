@@ -249,7 +249,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000898	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_005e2c	0x0	-	-	-
 0x00089c	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0x40	0x208	-	-
 0x0008a4	0x8	code	field_ro_field_parameter_copies_windows	i.field_ro_visit_view_child	0x30	-	-	-
-0x0008ac	0x14	provider	hero_select_forward_present_member_at_0008ac		0x0	-	-	-
+0x0008ac	0x14	provider	hero_select_update_menu_cursor_if_present		0x0	-	-	-
 0x0008c0	0x4	code	zukan_direct_requests_11_windows	i.zukan_direct_request_at_00b868	0x0	-	-	-
 0x0008c4	0x4	code	field_ro_action_tables_windows	i.field_ro_initialize_actions_07f250	0x14	-	-	-
 0x0008c8	0x4	code	zukan_intermediate_values_windows	i.zukan_intermediate_at_00374c	0x0	-	-	-
@@ -526,7 +526,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000fcc	0x8	code	field_ro_call_context_5_windows	i.field_ro_call_at_05c104	0x4	0x2c0	-	-
 0x000fd4	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
 0x000fd8	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
-0x000fdc	0x14	provider	hero_select_forward_present_member_at_000fdc		0x0	-	-	-
+0x000fdc	0x14	provider	hero_select_frame_draw_view_tree		0x0	-	-	-
 0x000ff0	0xc	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x0	-	-	-
 0x000ffc	0xc	code	field_ro_actor_setup_windows	i.field_ro_actor_setup_03a0d0	0x44	0xbec,0x10a0	-	-
 0x001008	0x4	code	heroselect_scalar	i.heroselect_ldrb_001090	0x0	-	-	-
@@ -1169,8 +1169,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001ef8	0x8	code	field_ro_component_access_local_windows	i.field_ro_component_access_at_003f10	0x20	-	-	-
 0x001f00	0x8	synthetic-pool	heroselect_records	.rodata.heroselect_records_synthetic_pool	0xd8	-	-	-
 0x001f08	0x28	provider	hero_select_bound_reference_at_001f08_uint32		0x0	-	-	-
-0x001f30	0x40	provider	hero_select_call_and_return_at_001f30_uint32		0x0	-	-	-
-0x001f70	0x8	provider	hero_select_forward_loaded_at_001f70		0x0	-	-	-
+0x001f30	0x40	provider	hero_select_set_pane_visible		0x0	-	-	-
+0x001f70	0x8	provider	hero_select_get_view_g2d_util		0x0	-	-	-
 0x001f78	0x4	code	zukan_frame_exits_windows	i.zukan_snapshot_6_words_0_components	0x0	-	-	-
 0x001f7c	0x4	code	zukan_live_member_updates_windows	i.zukan_member_read_at_01b9fc	0x0	-	-	-
 0x001f80	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0xc	-	-	-
@@ -1491,7 +1491,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00275c	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0059bc	0x0	-	-	-
 0x002760	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_018620	0x0	-	-	-
 0x002764	0x8	code	field_ro_model_commands_windows	i.field_ro_model_byte_756	0x84	-	-	-
-0x00276c	0x30	provider	hero_select_call_sequence_at_00276c_uint32		0x0	-	-	-
+0x00276c	0x30	provider	hero_select_update_renderer_and_draw_frame		0x0	-	-	-
 0x00279c	0x4	code	heroselect_scalar	i.gts_sub_00ca38	0x0	-	-	-
 0x0027a0	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
 0x0027a4	0x8	code	field_ro_integral_sample_values_windows	i.field_ro_convert_unsigned_component_at_086e64	0x0	-	-	-

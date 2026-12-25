@@ -212,7 +212,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000808	0x8	provider	cro_import_veneer		0x0	-	-	-
 0x000810	0x8	provider	cro_import_veneer		0x0	-	-	-
 0x000818	0x8	provider	cro_import_veneer		0x0	-	-	-
-0x000820	0x20	provider	waza_omoidasi_call_sequence_value_at_000820		0x0	-	-	-
+0x000820	0x20	provider	waza_omoidasi_start_layout_animation		0x0	-	-	-
 0x000840	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x8	-	-	-
 0x000844	0x4	code	zukan_calculation_flags_windows	i.zukan_test_copy_at_021038	0x0	-	-	-
 0x000848	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x4	-	-	-
@@ -1204,7 +1204,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001f70	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_011bf0	0x14	-	-	-
 0x001f74	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x34	0x3b0	-	-
 0x001f7c	0x8	code	field_ro_component_access_local_windows	i.field_ro_component_access_at_003f10	0x20	-	-	-
-0x001f84	0x8	provider	waza_omoidasi_forward_loaded_at_001f84		0x0	-	-	-
+0x001f84	0x8	provider	waza_omoidasi_get_remembered_move_number		0x0	-	-	-
 0x001f8c	0x34	provider	waza_omoidasi_call_sequence_value_at_001f8c		0x0	-	-	-
 0x001fc0	0x20	provider	waza_omoidasi_call_sequence_value_at_001fc0		0x0	-	-	-
 0x001fe0	0xc	code	field_ro_actor_helpers_windows	i.field_ro_update_resource_02ac58	0x0	0x180	-	-
@@ -1601,8 +1601,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0028fc	0x4	synthetic-pool	wazaomoidasi_records	.rodata.wazaomoidasi_records_synthetic_pool	0xb8	-	-	-
 0x002900	0x10	provider	waza_omoidasi_release_result_at_002900		0x0	-	-	-
 0x002910	0x4	provider	waza_omoidasi_forward_at_002910		0x0	-	-	-
-0x002914	0x2c	provider	waza_omoidasi_call_sequence_value_at_002914		0x0	-	-	-
-0x002940	0x8	provider	waza_omoidasi_forward_loaded_at_002940		0x0	-	-	-
+0x002914	0x2c	provider	waza_omoidasi_run_frame_and_update_renderer		0x0	-	-	-
+0x002940	0x8	provider	waza_omoidasi_prepare_renderer_for_draw		0x0	-	-	-
 0x002948	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_003154	0x0	-	-	-
 0x00294c	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00652c	0xc	-	-	-
 0x002950	0x4	code	zukan_argument_workspace_windows	i.zukan_argument_workspace	0x4	-	-	-
@@ -1667,7 +1667,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002ae0	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x590	-	-
 0x002ae8	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_action_counter	0x40	-	-	-
 0x002af0	0x8	code	field_ro_action_commands_windows	i.field_ro_move_ready	0x30	-	-	-
-0x002af8	0x28	provider	waza_omoidasi_call_and_return_at_002af8_uint32		0x0	-	-	-
+0x002af8	0x28	provider	waza_omoidasi_draw_frame_then_renderer		0x0	-	-	-
 0x002b20	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x002b2c	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x4	-	-	-
 0x002b30	0x14	code	field_ro_group_lifetimes_windows	i.field_ro_advance_resource_shutdown	0x10	0x2b44,0x2c3c,0x2ba8	-	-
@@ -2236,7 +2236,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0039c8	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x6a0	-	-
 0x0039d0	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
 0x0039d4	0xc	code	field_ro_object_transitions_windows	i.field_ro_activate_group_slot	0x60	-	-	-
-0x0039e0	0x8	provider	waza_omoidasi_forward_loaded_at_0039e0		0x0	-	-	-
+0x0039e0	0x8	provider	waza_omoidasi_frame_draw_view_tree		0x0	-	-	-
 0x0039e8	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x0039f4	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x4	-	-	-
 0x0039f8	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_003414	0x0	-	-	-

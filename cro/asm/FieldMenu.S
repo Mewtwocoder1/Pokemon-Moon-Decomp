@@ -5414,7 +5414,7 @@ sub_003478:
 .type sub_0034dc, %function
 sub_0034dc:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_call_and_return_value_at_0034dc, 0x20
+    cpp_body field_menu_frame_set_input_enabled, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -6457,7 +6457,7 @@ sub_003f4c:
 .type sub_004164, %function
 sub_004164:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_forward_loaded_at_004164, 0x8
+    cpp_body field_menu_frame_draw_view_tree, 0x8
 #else
     ldr r0, [r0, #80]
     b import_veneer_000528
@@ -8159,7 +8159,7 @@ sub_0052bc:
 .type sub_005464, %function
 sub_005464:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_forward_loaded_at_005464, 0x8
+    cpp_body field_menu_sub_window_proc_prepare_draw, 0x8
 #else
     ldr r0, [r0, #72]
     b import_veneer_000668
@@ -8428,7 +8428,7 @@ sub_0056f8:
 .type sub_005704, %function
 sub_005704:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_call_and_return_at_005704_uint32, 0x28
+    cpp_body field_menu_sub_window_proc_draw, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -8968,7 +8968,7 @@ sub_005be4:
 .type sub_005d68, %function
 sub_005d68:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_call_sequence_value_at_005d68, 0x24
+    cpp_body field_menu_get_layout_resource_id, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -8985,7 +8985,7 @@ sub_005d68:
 .type sub_005d8c, %function
 sub_005d8c:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_call_and_return_at_005d8c_uint32, 0x14
+    cpp_body field_menu_get_layout_work, 0x14
 #else
     push {r4, lr}
     bl import_veneer_0001f8
@@ -8998,7 +8998,7 @@ sub_005d8c:
 .type sub_005da0, %function
 sub_005da0:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_bound_reference_at_005da0_uint32, 0x18
+    cpp_body field_menu_open_menu_file, 0x18
 #else
     ldr r0, [r0, #132]
     mov r3, #255
@@ -9012,7 +9012,7 @@ sub_005da0:
 .type sub_005db8, %function
 sub_005db8:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_call_and_return_at_005db8_uint32, 0x1c
+    cpp_body field_menu_set_layout_pane_alpha, 0x1c
 #else
     push {r4, lr}
     bl import_veneer_0001f8
@@ -9027,7 +9027,7 @@ sub_005db8:
 .type sub_005dd4, %function
 sub_005dd4:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_call_sequence_at_005dd4_uint32, 0x1c
+    cpp_body field_menu_get_layout_pane, 0x1c
 #else
     push {r4, lr}
     bl import_veneer_0001f8
@@ -9042,7 +9042,7 @@ sub_005dd4:
 .type sub_005df0, %function
 sub_005df0:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_forward_arguments_at_005df0, 0x8
+    cpp_body field_menu_check_menu_file_open, 0x8
 #else
     mov r0, #101
     b import_veneer_000198
@@ -9423,7 +9423,7 @@ sub_006000:
 .type sub_006234, %function
 sub_006234:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_call_and_return_at_006234_uint32, 0x1c
+    cpp_body field_menu_delete_message_window, 0x1c
     .set .Lloc_00624c, sub_006234 + 0x18
 #else
     push {r4, lr}
@@ -12944,7 +12944,7 @@ sub_008808:
 .type sub_008828, %function
 sub_008828:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_call_sequence_at_008828_uint32, 0x30
+    cpp_body field_menu_get_current_event_detail_byte_or_invalid, 0x30
     .set .Lloc_008850, sub_008828 + 0x28
     .set .Lloc_008854, sub_008828 + 0x2c
 #else
@@ -14973,7 +14973,7 @@ sub_009f2c:
 .type sub_009f48, %function
 sub_009f48:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_call_sequence_at_009f48_uint32, 0x50
+    cpp_body field_menu_update_layout_visibility_and_input_listener, 0x50
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -15018,7 +15018,7 @@ sub_009f98:
 .type sub_009fbc, %function
 sub_009fbc:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_call_sequence_value_at_009fbc, 0x24
+    cpp_body field_menu_start_layout_animation, 0x24
 #else
     push {r3, lr}
     bl import_veneer_0001f8
@@ -22568,7 +22568,7 @@ sub_00f70c:
 .type sub_00f714, %function
 sub_00f714:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_forward_adjusted_at_00f714, 0x8
+    cpp_body field_menu_get_current_date_into_member, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000290
@@ -22627,7 +22627,7 @@ sub_00f758:
 .type sub_00f760, %function
 sub_00f760:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_forward_adjusted_at_00f760, 0x8
+    cpp_body field_menu_get_date_millisecond, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000ce8
@@ -22637,7 +22637,7 @@ sub_00f760:
 .type sub_00f768, %function
 sub_00f768:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_forward_adjusted_at_00f768, 0x8
+    cpp_body field_menu_get_date_hour, 0x8
 #else
     add r0, r0, #8
     b import_veneer_0002c8
@@ -22647,7 +22647,7 @@ sub_00f768:
 .type sub_00f770, %function
 sub_00f770:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_forward_adjusted_at_00f770, 0x8
+    cpp_body field_menu_get_date_minute, 0x8
 #else
     add r0, r0, #8
     b import_veneer_0002c0
@@ -22657,7 +22657,7 @@ sub_00f770:
 .type sub_00f778, %function
 sub_00f778:
 #ifdef CRO_USE_CPP
-    cpp_body field_menu_forward_adjusted_at_00f778, 0x8
+    cpp_body field_menu_get_date_second, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000cf0

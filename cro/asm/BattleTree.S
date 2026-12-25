@@ -732,7 +732,7 @@ sub_000594:
 .type sub_000658, %function
 sub_000658:
 #ifdef CRO_USE_CPP
-    cpp_body battle_tree_write_fields_return_at_000658, 0x2c
+    cpp_body battle_tree_initialize_game_process, 0x2c
     .set .Lloc_000680, sub_000658 + 0x28
 #else
     push {r4, lr}
@@ -2111,7 +2111,7 @@ sub_001654:
 .type sub_0016dc, %function
 sub_0016dc:
 #ifdef CRO_USE_CPP
-    cpp_body battle_tree_call_sequence_value_at_0016dc, 0x3c
+    cpp_body battle_tree_lower_npc_trainer_list_view_handle_selection_trigger, 0x3c
     .set .Lloc_001714, sub_0016dc + 0x38
 #else
     push {r4, lr}
@@ -3328,7 +3328,7 @@ sub_00259c:
 .type sub_0025a0, %function
 sub_0025a0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_tree_call_sequence_at_0025a0_uint32, 0x3c
+    cpp_body battle_tree_set_view_inputs_enabled, 0x3c
 #else
     push {r4, lr}
     mov r4, r0
@@ -4086,7 +4086,7 @@ sub_002c6c:
 .type sub_002c90, %function
 sub_002c90:
 #ifdef CRO_USE_CPP
-    cpp_body battle_tree_forward_loaded_at_002c90, 0x8
+    cpp_body battle_tree_add_subview_to_second_view, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_0003c8
@@ -4574,7 +4574,7 @@ sub_003138:
 .type sub_0031b0, %function
 sub_0031b0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_tree_forward_loaded_at_0031b0, 0x8
+    cpp_body battle_tree_add_subview_to_first_view, 0x8
 #else
     ldr r0, [r0, #12]
     b import_veneer_0003c8
@@ -4584,7 +4584,7 @@ sub_0031b0:
 .type sub_0031b8, %function
 sub_0031b8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_tree_call_sequence_value_at_0031b8, 0x24
+    cpp_body battle_tree_reset_both_subview_roots, 0x24
 #else
     push {r4, lr}
     mov r4, r0

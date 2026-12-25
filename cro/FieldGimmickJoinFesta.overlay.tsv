@@ -58,7 +58,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000314	0x10	provider	field_gimmick_join_festa_initialize_and_forward_write_at_000314		0x0	-	-	-
 0x000324	0x10	provider	field_gimmick_join_festa_write_fields_return_at_000324		0x0	-	-	-
 0x000334	0x4	provider	field_gimmick_join_festa_empty_callback_at_0002d0		0x0	-	-	-
-0x000338	0x30	provider	field_gimmick_join_festa_call_sequence_at_000338_uint32		0x0	-	-	-
+0x000338	0x30	provider	field_gimmick_join_festa_update_components_after_ready		0x0	-	-	-
 0x000368	0xc	code	field_ro_resource_controls_windows	i.field_ro_set_effect_activity	0x0	-	-	-
 0x000374	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_003394	0x0	-	-	-
 0x000378	0x8	code	zukan_switch_dispatch_arguments_windows	i.zukan_dispatch_at_00c5d8	0x0	-	-	-
@@ -89,7 +89,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000428	0x4	code	fieldgimmickjoinfesta_scalar	i.fieldgimmickjoinfesta_strbne_000428	0x4	-	-	-
 0x00042c	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
 0x000430	0x4	provider	field_gimmick_join_festa_empty_callback_at_0002d0		0x0	-	-	-
-0x000434	0x24	provider	field_gimmick_join_festa_call_and_return_at_000434_uint32		0x0	-	-	-
+0x000434	0x24	provider	field_gimmick_join_festa_refresh_component_parent_links_after_ready		0x0	-	-	-
 0x000458	0x8	provider	field_gimmick_join_festa_return_0_at_0002f0		0x0	-	-	-
 0x000460	0x8	provider	field_gimmick_join_festa_return_0_at_0002f0		0x0	-	-	-
 0x000468	0x4	provider	field_gimmick_join_festa_empty_callback_at_0002d0		0x0	-	-	-
@@ -170,8 +170,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000690	0x8	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x10	0x240	-	-
 0x000698	0x4	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_021b34	0x8	-	-	-
 0x00069c	0xc	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x1c	0x240	-	-
-0x0006a8	0x48	provider	field_gimmick_join_festa_call_sequence_value_at_0006a8		0x0	-	-	-
-0x0006f0	0x14	provider	field_gimmick_join_festa_test_byte_4c		0x0	-	-	-
+0x0006a8	0x48	provider	field_gimmick_join_festa_release_components_in_order		0x0	-	-	-
+0x0006f0	0x14	provider	field_gimmick_join_festa_is_setup_complete		0x0	-	-	-
 0x000704	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x0	-	-	-
 0x000708	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_009384	0x0	-	-	-
 0x00070c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x4	-	-	-

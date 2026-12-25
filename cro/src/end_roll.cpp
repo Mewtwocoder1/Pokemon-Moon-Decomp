@@ -7,7 +7,7 @@ extern "C" uint32_t end_roll_return_constant()
 }
 
 // CRO file offset 0x0c48.
-extern "C" uint32_t end_roll_get_word_4(const void *object)
+extern "C" uint32_t end_roll_get_builder_work(const void *object)
 {
     return cro::field<uint32_t>(object, 4);
 }

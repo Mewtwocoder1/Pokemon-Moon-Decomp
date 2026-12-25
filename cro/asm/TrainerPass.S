@@ -625,7 +625,7 @@ import_veneer_000518:
 .type sub_000520, %function
 sub_000520:
 #ifdef CRO_USE_CPP
-    cpp_body trainer_pass_indirect_dispatch_at_000520_uint32, 0x58
+    cpp_body trainer_pass_draw_check_trigger_and_play_sound, 0x58
     .set .Lloc_000570, sub_000520 + 0x50
     .set .Lliteral_000574, sub_000520 + 0x54
 #else
@@ -1763,7 +1763,7 @@ sub_001314:
 .type sub_001340, %function
 sub_001340:
 #ifdef CRO_USE_CPP
-    cpp_body trainer_pass_forward_loaded_at_001340, 0x8
+    cpp_body trainer_pass_proc_prepare_draw, 0x8
 #else
     ldr r0, [r0, #80]
     b import_veneer_0003b8
@@ -1933,7 +1933,7 @@ sub_001458:
 .type sub_001528, %function
 sub_001528:
 #ifdef CRO_USE_CPP
-    cpp_body trainer_pass_call_and_return_at_001528_uint32, 0x28
+    cpp_body trainer_pass_proc_draw, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -2187,7 +2187,7 @@ sub_001820:
 .type sub_001864, %function
 sub_001864:
 #ifdef CRO_USE_CPP
-    cpp_body trainer_pass_call_sequence_at_001864_uint32, 0x3c
+    cpp_body trainer_pass_start_layout_animations, 0x3c
     .set .Lloc_001890, sub_001864 + 0x2c
 #else
     push {r3, r4, r5, lr}
@@ -3299,7 +3299,7 @@ sub_002430:
 .type sub_00248c, %function
 sub_00248c:
 #ifdef CRO_USE_CPP
-    cpp_body trainer_pass_forward_loaded_at_00248c, 0x8
+    cpp_body trainer_pass_draw_member_view_tree, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_0004d0

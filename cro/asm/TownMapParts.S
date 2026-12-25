@@ -2380,7 +2380,7 @@ sub_0017e0:
 .type sub_001a04, %function
 sub_001a04:
 #ifdef CRO_USE_CPP
-    cpp_body town_map_parts_set_word_b4, 8
+    cpp_body town_map_parts_set_event_receiver, 8
 #else
     str r1, [r0, #180]
     bx lr
@@ -5713,7 +5713,7 @@ sub_004184:
 .type sub_004198, %function
 sub_004198:
 #ifdef CRO_USE_CPP
-    cpp_body town_map_parts_get_word_90, 8
+    cpp_body town_map_parts_get_map_selection_index, 8
 #else
     ldr r0, [r0, #144]
     bx lr

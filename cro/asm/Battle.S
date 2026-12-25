@@ -81720,7 +81720,7 @@ sub_016fe4:
 .type sub_017014, %function
 sub_017014:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_017014_uint32, 0x18
+    cpp_body battle_check_evolution_root, 0x18
 #else
     push {r4, lr}
     ldr r0, [r0, #8]
@@ -91548,7 +91548,7 @@ sub_0197a4:
 .type sub_0197bc, %function
 sub_0197bc:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_adjusted_at_0197bc, 0xc
+    cpp_body battle_is_mega_evolution_item, 0xc
 #else
     add r0, r0, #7168
     add r0, r0, #200
@@ -151638,7 +151638,7 @@ sub_02892c:
 .type sub_0289dc, %function
 sub_0289dc:
 #ifdef CRO_USE_CPP
-    cpp_body battle_initialize_embedded_vector_at_0289dc, 0x24
+    cpp_body battle_initialize_embedded_unit_w_vector, 0x24
     .set .Lliteral_0289f8, sub_0289dc + 0x1c
     .set .Lliteral_0289fc, sub_0289dc + 0x20
 #else
@@ -171971,7 +171971,7 @@ sub_02e52c:
 .type sub_02e548, %function
 sub_02e548:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_02e548_uint32, 0x28
+    cpp_body battle_random_byte_above_threshold, 0x28
 #else
     push {r4, lr}
     mov r4, r1
@@ -172385,7 +172385,7 @@ sub_02e794:
 .type sub_02e7c4, %function
 sub_02e7c4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_02e7c4_uint32, 0x28
+    cpp_body battle_random_byte_equals_value, 0x28
 #else
     push {r4, lr}
     mov r4, r1
@@ -172403,7 +172403,7 @@ sub_02e7c4:
 .type sub_02e7ec, %function
 sub_02e7ec:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_02e7ec_uint32, 0x28
+    cpp_body battle_random_byte_below_threshold, 0x28
 #else
     push {r4, lr}
     mov r4, r1
@@ -172600,7 +172600,7 @@ sub_02e864:
 .type sub_02e8fc, %function
 sub_02e8fc:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_02e8fc_uint32, 0x28
+    cpp_body battle_random_byte_differs_from_value, 0x28
 #else
     push {r4, lr}
     mov r4, r1
@@ -173706,7 +173706,7 @@ sub_02ee2c:
 .type sub_02ee40, %function
 sub_02ee40:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_02ee40_uint32, 0x18
+    cpp_body battle_query_hidden_power_type, 0x18
 #else
     push {r4, lr}
     ldr r1, [r1]
@@ -174657,7 +174657,7 @@ sub_02f168:
 .type sub_02f204, %function
 sub_02f204:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_02f204_uint32, 0xc
+    cpp_body battle_check_move_damage_class, 0xc
 #else
     ldr r0, [r1]
     uxth r0, r0
@@ -179376,7 +179376,7 @@ sub_0306f8:
 .type sub_03072c, %function
 sub_03072c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_03072c_uint32, 0x30
+    cpp_body battle_ui_bg_frame_set_input_enabled, 0x30
     .set .Lloc_030758, sub_03072c + 0x2c
 #else
     cmp r2, #0
@@ -179548,7 +179548,7 @@ sub_03075c:
 .type sub_030858, %function
 sub_030858:
 #ifdef CRO_USE_CPP
-    cpp_body battle_draw_view_at_030858, 0x20
+    cpp_body battle_ui_bg_frame_draw_view_tree, 0x20
     .set .Lloc_030874, sub_030858 + 0x1c
 #else
     and r2, r1, #255
@@ -211586,7 +211586,7 @@ sub_039718:
 .type sub_0397c0, %function
 sub_0397c0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_indirect_dispatch_at_0397c0_uint32, 0x84
+    cpp_body battle_check_button_or_touch_trigger, 0x84
     .set .Lloc_03983c, sub_0397c0 + 0x7c
     .set .Lloc_039840, sub_0397c0 + 0x80
 #else
@@ -217322,7 +217322,7 @@ sub_03b340:
 .type sub_03b430, %function
 sub_03b430:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_arguments_at_03b430, 0x10
+    cpp_body battle_stop_sound_effect, 0x10
 #else
     mov r0, r1
     mvn r2, #0
@@ -221033,7 +221033,7 @@ sub_03c448:
 .type sub_03c468, %function
 sub_03c468:
 #ifdef CRO_USE_CPP
-    cpp_body battle_write_fields_return_at_03c468, 0x1c
+    cpp_body battle_destroy_view_system_bin_linker, 0x1c
     .set .Lloc_03c480, sub_03c468 + 0x18
 #else
     ldr r1, .Lloc_03c480
@@ -223274,7 +223274,7 @@ sub_03ccb0:
 .type sub_03cd24, %function
 sub_03cd24:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_loaded_at_03cd24, 0x8
+    cpp_body battle_set_animation_step_frame, 0x8
 #else
     ldr r0, [r0, #52]
     b import_veneer_000ad8
@@ -251829,7 +251829,7 @@ sub_04467c:
 .type sub_044758, %function
 sub_044758:
 #ifdef CRO_USE_CPP
-    cpp_body battle_draw_view_at_044758, 0x20
+    cpp_body battle_ui_yes_no_frame_draw_view_tree, 0x20
     .set .Lloc_044774, sub_044758 + 0x1c
 #else
     and r2, r1, #255
@@ -257065,7 +257065,7 @@ sub_045a40:
 .type sub_045a4c, %function
 sub_045a4c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_initialize_choice_byte_at_045a4c, 0x20
+    cpp_body battle_initialize_zenryoku_waza_status, 0x20
     .set .Lloc_045a68, sub_045a4c + 0x1c
 #else
     ldr r3, .Lloc_045a68
@@ -269912,7 +269912,7 @@ sub_0492d0:
 .type sub_049400, %function
 sub_049400:
 #ifdef CRO_USE_CPP
-    cpp_body battle_draw_view_at_049400, 0x20
+    cpp_body battle_ui_poke_list_frame_draw_view_tree, 0x20
     .set .Lloc_04941c, sub_049400 + 0x1c
 #else
     and r2, r1, #255
@@ -271255,7 +271255,7 @@ sub_049a08:
 .type sub_049a4c, %function
 sub_049a4c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_049a4c_uint32, 0x34
+    cpp_body battle_btlv_loader_chara_shadow_setup_models, 0x34
 #else
     push {r4, lr}
     mov r4, r0
@@ -276538,7 +276538,7 @@ sub_04b150:
 .type sub_04b220, %function
 sub_04b220:
 #ifdef CRO_USE_CPP
-    cpp_body battle_draw_view_at_04b220, 0x24
+    cpp_body battle_ui_act_select_frame_draw_view_tree, 0x24
     .set .Lloc_04b240, sub_04b220 + 0x20
 #else
     and r2, r1, #255
@@ -284221,7 +284221,7 @@ sub_04d014:
 .type sub_04d04c, %function
 sub_04d04c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_04d04c_uint32, 0xb4
+    cpp_body battle_add_draw_environments, 0xb4
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -285850,7 +285850,7 @@ sub_04d860:
 .type sub_04d8b4, %function
 sub_04d8b4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_04d8b4_uint32, 0x44
+    cpp_body battle_rendering_pipeline_add_edge_target_and_nodes, 0x44
     .set .Lloc_04d8d4, sub_04d8b4 + 0x20
     .set .Lloc_04d8ec, sub_04d8b4 + 0x38
 #else
@@ -286602,7 +286602,7 @@ sub_04daec:
 .type sub_04dbd0, %function
 sub_04dbd0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_04dbd0_uint32, 0x44
+    cpp_body battle_rendering_pipeline_remove_edge_target_and_nodes, 0x44
     .set .Lloc_04dbf0, sub_04dbd0 + 0x20
     .set .Lloc_04dc08, sub_04dbd0 + 0x38
 #else
@@ -294917,7 +294917,7 @@ sub_04fb90:
 .type sub_04fc7c, %function
 sub_04fc7c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_draw_view_at_04fc7c, 0x20
+    cpp_body battle_ui_poke_status_frame_draw_view_tree, 0x20
     .set .Lloc_04fc98, sub_04fc7c + 0x1c
 #else
     and r2, r1, #255
@@ -301415,7 +301415,7 @@ sub_051a88:
 .type sub_051aa8, %function
 sub_051aa8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_draw_view_at_051aa8, 0x20
+    cpp_body battle_ui_item_confirm_frame_draw_view_tree, 0x20
     .set .Lloc_051ac4, sub_051aa8 + 0x1c
 #else
     and r2, r1, #255
@@ -304580,7 +304580,7 @@ sub_052714:
 .type sub_0527e0, %function
 sub_0527e0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_draw_view_at_0527e0, 0x20
+    cpp_body battle_ui_skill_select_frame_draw_view_tree, 0x20
     .set .Lloc_0527fc, sub_0527e0 + 0x1c
 #else
     and r2, r1, #255
@@ -305897,7 +305897,7 @@ sub_052d24:
 .type sub_052dd8, %function
 sub_052dd8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_draw_view_at_052dd8, 0x20
+    cpp_body battle_ui_skill_status_frame_draw_view_tree, 0x20
     .set .Lloc_052df4, sub_052dd8 + 0x1c
 #else
     and r2, r1, #255
@@ -316267,7 +316267,7 @@ sub_055918:
 .type sub_0559f8, %function
 sub_0559f8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_draw_view_at_0559f8, 0x20
+    cpp_body battle_ui_target_select_frame_draw_view_tree, 0x20
     .set .Lloc_055a14, sub_0559f8 + 0x1c
 #else
     and r2, r1, #255
@@ -335800,7 +335800,7 @@ sub_05a7a8:
 .type sub_05a908, %function
 sub_05a908:
 #ifdef CRO_USE_CPP
-    cpp_body battle_draw_view_at_05a908, 0x20
+    cpp_body battle_ui_poke_entry_confirm_frame_draw_view_tree, 0x20
     .set .Lloc_05a924, sub_05a908 + 0x1c
 #else
     and r2, r1, #255
@@ -346775,7 +346775,7 @@ sub_05cf30:
 .type sub_05d3c0, %function
 sub_05d3c0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_05d3c0_uint32, 0x28
+    cpp_body battle_check_primal_reversion, 0x28
     .set .Lloc_05d3e4, sub_05d3c0 + 0x24
 #else
     ldrh r1, [r0, #28]
@@ -346797,7 +346797,7 @@ sub_05d3c0:
 .type sub_05d3e8, %function
 sub_05d3e8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_05d3e8_uint32, 0x28
+    cpp_body battle_check_mega_form, 0x28
     .set .Lloc_05d40c, sub_05d3e8 + 0x24
 #else
     ldrh r1, [r0, #28]
@@ -363601,7 +363601,7 @@ sub_0627b4:
 .type sub_0627f0, %function
 sub_0627f0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_append_record_pointer_at_0627f0, 0x40
+    cpp_body battle_append_record_to_six_slot_list, 0x40
     .set .Lloc_06281c, sub_0627f0 + 0x2c
 #else
     push {r4, r5, r6, lr}
@@ -363629,7 +363629,7 @@ sub_0627f0:
 .type sub_062830, %function
 sub_062830:
 #ifdef CRO_USE_CPP
-    cpp_body battle_clear_fields_at_062830, 36
+    cpp_body battle_clear_six_slot_record_list, 36
 #else
     mov r1, #0
     str r1, [r0]
@@ -381337,7 +381337,7 @@ sub_067f74:
 .type sub_067fbc, %function
 sub_067fbc:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_067fbc_uint32, 0x34
+    cpp_body battle_set_picture_pane_alpha, 0x34
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -386127,7 +386127,7 @@ sub_06966c:
 .type sub_069674, %function
 sub_069674:
 #ifdef CRO_USE_CPP
-    cpp_body battle_indirect_dispatch_at_069674_uint32, 0x48
+    cpp_body battle_get_ball_throw_type, 0x48
     .set .Lloc_0696b8, sub_069674 + 0x44
 #else
     push {r4, lr}
@@ -394980,7 +394980,7 @@ sub_06be48:
 .type sub_06c50c, %function
 sub_06c50c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_06c50c_uint32, 0x34
+    cpp_body battle_set_button_visibility, 0x34
     .set .Lloc_06c534, sub_06c50c + 0x28
 #else
     push {r4, r5, r6, lr}
@@ -424781,7 +424781,7 @@ sub_075530:
 .type sub_075544, %function
 sub_075544:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_075544_uint32, 0x18
+    cpp_body battle_get_motion_collision_bounds, 0x18
     .set .Lloc_075558, sub_075544 + 0x14
 #else
     ldr r0, [r0, #160]
@@ -427594,7 +427594,7 @@ sub_0763d8:
 .type sub_076440, %function
 sub_076440:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_value_at_076440, 0x1c
+    cpp_body battle_check_sound_effect_finished, 0x1c
 #else
     mov r0, r1
     mov r1, r2
@@ -438472,7 +438472,7 @@ sub_0797bc:
 .type sub_0797d0, %function
 sub_0797d0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_loaded_at_0797d0, 0x8
+    cpp_body battle_check_mega_evolved_status, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_000548
@@ -442703,7 +442703,7 @@ sub_07a92c:
 .type sub_07a980, %function
 sub_07a980:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_07a980_uint32, 0x18
+    cpp_body battle_read_zukan_capture_count, 0x18
     .set .Lloc_07a994, sub_07a980 + 0x14
 #else
     ldr r0, [r0, #12]
@@ -447561,7 +447561,7 @@ sub_07bdb4:
 .type sub_07bee8, %function
 sub_07bee8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_07bee8_uint32, 0x20
+    cpp_body battle_load_personal_parameter, 0x20
 #else
     push {r4, lr}
     uxth r0, r0
@@ -452169,7 +452169,7 @@ sub_07d1d8:
 .type sub_07d204, %function
 sub_07d204:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_at_07d204, 0x4
+    cpp_body battle_multiply_type_affinities, 0x4
 #else
     b import_veneer_001808
 #endif
@@ -452178,7 +452178,7 @@ sub_07d204:
 .type sub_07d208, %function
 sub_07d208:
 #ifdef CRO_USE_CPP
-    cpp_body battle_initialize_and_forward_write_at_07d208, 0x10
+    cpp_body battle_calculate_type_affinity, 0x10
     .set .Lloc_07d214, sub_07d208 + 0xc
 #else
     ldr r2, .Lloc_07d214
@@ -461748,7 +461748,7 @@ sub_07f708:
 .type sub_07f718, %function
 sub_07f718:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_07f718_uint32, 0x2c
+    cpp_body battle_random_percent_below_threshold, 0x2c
     .set .Lloc_07f740, sub_07f718 + 0x28
 #else
     push {r4, lr}
@@ -470532,7 +470532,7 @@ sub_082014:
 .type sub_08201c, %function
 sub_08201c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_loaded_at_08201c, 0x8
+    cpp_body battle_get_setup_debug_flag, 0x8
 #else
     ldr r0, [r0, #12]
     b import_veneer_001818
@@ -473454,7 +473454,7 @@ sub_082bac:
 .type sub_082c00, %function
 sub_082c00:
 #ifdef CRO_USE_CPP
-    cpp_body battle_initialize_and_forward_write_at_082c00, 0x14
+    cpp_body battle_next_bounded_sfmt_value, 0x14
     .set .Lloc_082c10, sub_082c00 + 0x10
 #else
     mov r1, r0
@@ -493371,7 +493371,7 @@ sub_087c00:
 .type sub_087ca0, %function
 sub_087ca0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_087ca0_uint32, 0x24
+    cpp_body battle_add_to_save_record, 0x24
     .set .Lloc_087cc0, sub_087ca0 + 0x20
 #else
     ldr r0, [r0, #12]
@@ -499197,7 +499197,7 @@ sub_08987c:
 .type sub_08997c, %function
 sub_08997c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_08997c_uint32, 0x40
+    cpp_body battle_check_session_error_or_departure, 0x40
     .set .Lloc_0899b0, sub_08997c + 0x34
     .set .Lloc_0899b4, sub_08997c + 0x38
     .set .Lloc_0899b8, sub_08997c + 0x3c
@@ -499577,7 +499577,7 @@ sub_089b38:
 .type sub_089bf0, %function
 sub_089bf0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_initialize_and_forward_write_at_089bf0, 0x14
+    cpp_body battle_initialize_sfmt_generator, 0x14
     .set .Lloc_089c00, sub_089bf0 + 0x10
 #else
     mov r1, r0
@@ -500013,7 +500013,7 @@ sub_089e18:
 .type sub_089e20, %function
 sub_089e20:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_089e20_uint32, 0x1c
+    cpp_body battle_increment_save_record, 0x1c
     .set .Lloc_089e38, sub_089e20 + 0x18
 #else
     ldr r0, [r0, #12]
@@ -505573,7 +505573,7 @@ sub_08b540:
 .type sub_08b5cc, %function
 sub_08b5cc:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_at_08b5cc, 0x4
+    cpp_body battle_convert_type_affinity_category, 0x4
 #else
     b import_veneer_0018b8
 #endif
@@ -506904,7 +506904,7 @@ sub_08bbd8:
 .type sub_08bbec, %function
 sub_08bbec:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_loaded_at_08bbec, 0x8
+    cpp_body battle_check_mega_evolution_available, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_0018c0
@@ -515133,7 +515133,7 @@ sub_08e454:
 .type sub_08e46c, %function
 sub_08e46c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_08e46c_uint32, 0x8
+    cpp_body battle_request_bgm_fade_out, 0x8
 #else
     and r0, r1, #255
     b import_veneer_0018e0
@@ -519039,7 +519039,7 @@ sub_08f9dc:
 .type sub_08fa48, %function
 sub_08fa48:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_08fa48_uint32, 0x3c
+    cpp_body battle_check_touch_or_button_trigger, 0x3c
     .set .Lloc_08fa78, sub_08fa48 + 0x30
     .set .Lloc_08fa7c, sub_08fa48 + 0x34
     .set .Lloc_08fa80, sub_08fa48 + 0x38
@@ -523674,7 +523674,7 @@ sub_091100:
 .type sub_091140, %function
 sub_091140:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_value_at_091140, 0x18
+    cpp_body battle_check_music_effect_finished, 0x18
 #else
     mov r0, r1
     push {r4, lr}
@@ -523688,7 +523688,7 @@ sub_091140:
 .type sub_091158, %function
 sub_091158:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_void_at_091158, 0x20
+    cpp_body battle_start_music_effect, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -525286,7 +525286,7 @@ sub_091b60:
 .type sub_091b80, %function
 sub_091b80:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_value_at_091b80, 0x14
+    cpp_body battle_check_bgm_fade, 0x14
 #else
     push {r4, lr}
     bl import_veneer_001910
@@ -548859,7 +548859,7 @@ sub_098294:
 .type sub_0982cc, %function
 sub_0982cc:
 #ifdef CRO_USE_CPP
-    cpp_body battle_enqueue_layout_draw_at_0982cc, 0x40
+    cpp_body battle_btlv_ui_msg_win_queue_layout_for_one_frame, 0x40
     .set .Lloc_098304, sub_0982cc + 0x38
 #else
     push {r4, r5, lr}
@@ -550842,7 +550842,7 @@ sub_098bc0:
 .type sub_098c08, %function
 sub_098c08:
 #ifdef CRO_USE_CPP
-    cpp_body battle_enable_animated_panel_at_098c08, 0x58
+    cpp_body battle_set_input_and_start_animation, 0x58
     .set .Lloc_098c3c, sub_098c08 + 0x34
 #else
     push {r3, r4, r5, r6, r7, lr}
@@ -556958,7 +556958,7 @@ sub_09a990:
 .type sub_09a9f0, %function
 sub_09a9f0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_09a9f0_uint32, 0x20
+    cpp_body battle_ui_yes_no_lower_draw_update, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -565183,7 +565183,7 @@ sub_09cfac:
 .type sub_09d094, %function
 sub_09d094:
 #ifdef CRO_USE_CPP
-    cpp_body battle_is_animation_idle_at_09d094, 0x38
+    cpp_body battle_check_button_animation, 0x38
     .set .Lloc_09d0c8, sub_09d094 + 0x34
 #else
     push {r4, lr}
@@ -566693,7 +566693,7 @@ sub_09d6c0:
 .type sub_09d6d0, %function
 sub_09d6d0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_schedule_view_at_09d6d0, 0x34
+    cpp_body battle_ui_poke_list_lower_draw_queue_layout_for_one_frame, 0x34
 #else
     push {r4, r5, lr}
     sub sp, sp, #12
@@ -580507,7 +580507,7 @@ sub_0a1390:
 .type sub_0a13f0, %function
 sub_0a13f0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_0a13f0_uint32, 0x28
+    cpp_body battle_ui_skill_select_lower_draw_update, 0x28
 #else
     push {r4, lr}
     mov r4, r0
@@ -581146,7 +581146,7 @@ sub_0a16b8:
 .type sub_0a1778, %function
 sub_0a1778:
 #ifdef CRO_USE_CPP
-    cpp_body battle_check_scene_button_input_at_0a1778, 0x94
+    cpp_body battle_ui_skill_status_lower_draw_check_trigger_and_play_sound, 0x94
     .set .Lloc_0a17c0, sub_0a1778 + 0x48
     .set .Lloc_0a17e0, sub_0a1778 + 0x68
     .set .Lloc_0a1800, sub_0a1778 + 0x88
@@ -581207,7 +581207,7 @@ sub_0a1778:
 .type sub_0a180c, %function
 sub_0a180c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_indirect_dispatch_at_0a180c_uint32, 0x70
+    cpp_body battle_ui_skill_status_lower_draw_handle_touch_release_sound, 0x70
     .set .Lloc_0a1850, sub_0a180c + 0x44
     .set .Lloc_0a1870, sub_0a180c + 0x64
     .set .Lliteral_0a1878, sub_0a180c + 0x6c
@@ -581255,7 +581255,7 @@ sub_0a180c:
 .type sub_0a187c, %function
 sub_0a187c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_schedule_view_at_0a187c, 0x34
+    cpp_body battle_ui_skill_status_lower_draw_queue_layout_for_one_frame, 0x34
 #else
     push {r4, r5, lr}
     sub sp, sp, #12
@@ -593365,7 +593365,7 @@ sub_0a5238:
 .type sub_0a523c, %function
 sub_0a523c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_arguments_at_0a523c, 0x8
+    cpp_body battle_ui_poke_list_lower_sub_view_base_set_visible, 0x8
 #else
     mov r1, #0
     b import_veneer_001468
@@ -593471,7 +593471,7 @@ sub_0a52cc:
 .type sub_0a5304, %function
 sub_0a5304:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_0a5304_uint32, 0x1c
+    cpp_body battle_ui_poke_list_lower_sub_view_base_update, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -595241,7 +595241,7 @@ sub_0a5a04:
 .type sub_0a5d10, %function
 sub_0a5d10:
 #ifdef CRO_USE_CPP
-    cpp_body battle_schedule_view_at_0a5d10, 0x34
+    cpp_body battle_ui_poke_entry_confirm_lower_draw_queue_layout_for_one_frame, 0x34
 #else
     push {r4, r5, lr}
     sub sp, sp, #12
@@ -595262,7 +595262,7 @@ sub_0a5d10:
 .type sub_0a5d44, %function
 sub_0a5d44:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_0a5d44_uint32, 0x18
+    cpp_body battle_ui_poke_entry_confirm_lower_draw_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -599731,7 +599731,7 @@ sub_0a6d4c:
 .type sub_0a726c, %function
 sub_0a726c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_arguments_at_0a726c, 0x8
+    cpp_body battle_ui_poke_list_lower_detail_status_sub_view_set_visible, 0x8
 #else
     mov r1, #0
     b import_veneer_001468
@@ -599831,7 +599831,7 @@ sub_0a7274:
 .type sub_0a7300, %function
 sub_0a7300:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_0a7300_uint32, 0x2c
+    cpp_body battle_ui_poke_list_lower_detail_status_sub_view_update, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -602239,7 +602239,7 @@ sub_0a78e8:
 .type sub_0a7c90, %function
 sub_0a7c90:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_arguments_at_0a7c90, 0x8
+    cpp_body battle_ui_poke_list_lower_simple_status_sub_view_set_visible, 0x8
 #else
     mov r1, #0
     b import_veneer_001468
@@ -602387,7 +602387,7 @@ sub_0a7c98:
 .type sub_0a7d44, %function
 sub_0a7d44:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_0a7d44_uint32, 0x2c
+    cpp_body battle_ui_poke_list_lower_simple_status_sub_view_update, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -609598,7 +609598,7 @@ sub_0aa168:
 .type sub_0aa1a0, %function
 sub_0aa1a0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_0aa1a0_uint32, 0x2c
+    cpp_body battle_send_peer_data_command, 0x2c
     .set .Lloc_0aa1c4, sub_0aa1a0 + 0x24
     .set .Lloc_0aa1c8, sub_0aa1a0 + 0x28
 #else
@@ -609904,7 +609904,7 @@ sub_0aa26c:
 .type sub_0aa2f4, %function
 sub_0aa2f4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_0aa2f4_uint32, 0x58
+    cpp_body battle_register_network_migration_listeners, 0x58
     .set .Lloc_0aa330, sub_0aa2f4 + 0x3c
     .set .Lloc_0aa33c, sub_0aa2f4 + 0x48
     .set .Lloc_0aa340, sub_0aa2f4 + 0x4c
@@ -614517,7 +614517,7 @@ sub_0ab598:
 .type sub_0ab65c, %function
 sub_0ab65c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_initialize_packet_at_0ab65c, 0x5c
+    cpp_body battle_initialize_packet_with_payload, 0x5c
     .set .Lloc_0ab688, sub_0ab65c + 0x2c
 #else
     push {r4, r5, r6, lr}
@@ -618755,7 +618755,7 @@ sub_0ac9cc:
 .type sub_0aca24, %function
 sub_0aca24:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_0aca24_uint32, 0x20
+    cpp_body battle_load_growth_table_and_get_minimum_experience, 0x20
 #else
     push {r4, lr}
     uxth r0, r0
@@ -625898,7 +625898,7 @@ sub_0af8e0:
 .type sub_0af910, %function
 sub_0af910:
 #ifdef CRO_USE_CPP
-    cpp_body battle_finish_scene_update_at_0af910, 0x34
+    cpp_body battle_delete_battle_data_pair, 0x34
     .set .Lloc_0af93c, sub_0af910 + 0x2c
 #else
     push {r4, r5, r6, lr}
@@ -752835,7 +752835,7 @@ sub_0db8f4:
 .type sub_0db9c8, %function
 sub_0db9c8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_background_is_enabled_at_0db9c8, 0x8
+    cpp_body battle_background_is_enabled, 0x8
     .set .Lloc_0db9c8, sub_0db9c8
     .set _ZN3btl8BgSystem8IsEnalbeEv, sub_0db9c8
 #else
@@ -752851,7 +752851,7 @@ _ZN3btl8BgSystem8IsEnalbeEv:
 .type sub_0db9d0, %function
 sub_0db9d0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_background_is_visible_at_0db9d0, 0x8
+    cpp_body battle_background_is_visible, 0x8
     .set .Lloc_0db9d0, sub_0db9d0
     .set _ZN3btl8BgSystem9IsVisibleEv, sub_0db9d0
 #else
@@ -752904,7 +752904,7 @@ sub_0db9f8:
 .type sub_0dba14, %function
 sub_0dba14:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_at_0dba14_uint32, 0x48
+    cpp_body battle_play_sound_effect_if_not_playing, 0x48
     .set .Lloc_0dba54, sub_0dba14 + 0x40
     .set .Lliteral_0dba58, sub_0dba14 + 0x44
 #else
@@ -752938,7 +752938,7 @@ sub_0dba14:
 .type sub_0dba5c, %function
 sub_0dba5c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_void_at_0dba5c, 0x1c
+    cpp_body battle_start_base_bgm_from_music_effect, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -752953,7 +752953,7 @@ sub_0dba5c:
 .type sub_0dba78, %function
 sub_0dba78:
 #ifdef CRO_USE_CPP
-    cpp_body battle_pop_saved_bgm_at_0dba78, 0x4c
+    cpp_body battle_pop_bgm_only, 0x4c
     .set .Lloc_0dba8c, sub_0dba78 + 0x14
     .set .Lloc_0dbac0, sub_0dba78 + 0x48
 #else
@@ -752988,7 +752988,7 @@ sub_0dba78:
 .type sub_0dbac4, %function
 sub_0dbac4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_and_return_void_at_0dbac4, 0x20
+    cpp_body battle_start_new_bgm_from_music_effect, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -753199,7 +753199,7 @@ sub_0dbc40:
 .type sub_0dbc74, %function
 sub_0dbc74:
 #ifdef CRO_USE_CPP
-    cpp_body battle_service_pending_audio_at_0dbc74, 0x3c
+    cpp_body battle_start_pending_bgm_after_fade, 0x3c
     .set .Lloc_0dbcac, sub_0dbc74 + 0x38
 #else
     push {r4, lr}
@@ -753239,7 +753239,7 @@ sub_0dbcb0:
 .type sub_0dbcc4, %function
 sub_0dbcc4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_arguments_at_0dbcc4, 0x8
+    cpp_body battle_request_bgm_end_with_fade_10, 0x8
 #else
     mov r0, #10
     b import_veneer_001f10
@@ -753249,7 +753249,7 @@ sub_0dbcc4:
 .type sub_0dbccc, %function
 sub_0dbccc:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_0dbccc_uint32, 0x8
+    cpp_body battle_request_bgm_fade_in, 0x8
 #else
     and r0, r1, #255
     b import_veneer_001f18
@@ -753259,7 +753259,7 @@ sub_0dbccc:
 .type sub_0dbcd4, %function
 sub_0dbcd4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_at_0dbcd4, 0x4
+    cpp_body battle_stop_all_sound_effects, 0x4
 #else
     b import_veneer_001f20
 #endif
@@ -757034,7 +757034,7 @@ sub_0dcb00:
 .type sub_0dcb04, %function
 sub_0dcb04:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_0dcb04_uint32, 0x10
+    cpp_body battle_free_heap_block_if_present, 0x10
     .set .Lloc_0dcb10, sub_0dcb04 + 0xc
 #else
     movs r0, r1
@@ -757050,7 +757050,7 @@ sub_0dcb04:
 .type sub_0dcb14, %function
 sub_0dcb14:
 #ifdef CRO_USE_CPP
-    cpp_body battle_forward_loaded_at_0dcb14, 0x8
+    cpp_body battle_allocate_aligned_heap_block, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_001f30
@@ -759137,7 +759137,7 @@ sub_0dd4f4:
 .type sub_0dd4fc, %function
 sub_0dd4fc:
 #ifdef CRO_USE_CPP
-    cpp_body battle_can_intrude_at_0dd4fc, 0x34
+    cpp_body battle_check_intrusion_enabled, 0x34
     .set .Lloc_0dd52c, sub_0dd4fc + 0x30
 #else
     push {r4, lr}
@@ -759246,7 +759246,7 @@ sub_0dd564:
 .type sub_0dd59c, %function
 sub_0dd59c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_can_reinforce_at_0dd59c, 0x34
+    cpp_body battle_check_reinforcement_enabled, 0x34
     .set .Lloc_0dd5cc, sub_0dd59c + 0x30
 #else
     push {r4, lr}
@@ -759271,7 +759271,7 @@ sub_0dd59c:
 .type sub_0dd5d0, %function
 sub_0dd5d0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_bound_reference_at_0dd5d0_uint32, 0x18
+    cpp_body battle_check_zukan_capture_flag, 0x18
     .set .Lloc_0dd5e4, sub_0dd5d0 + 0x14
 #else
     ldr r0, [r0, #12]
@@ -760797,7 +760797,7 @@ sub_0ddbf0:
 .type sub_0ddbfc, %function
 sub_0ddbfc:
 #ifdef CRO_USE_CPP
-    cpp_body battle_call_sequence_at_0ddbfc_uint32, 0x64
+    cpp_body battle_check_party_species_capture_flag, 0x64
     .set .Lloc_0ddc40, sub_0ddbfc + 0x44
     .set .Lloc_0ddc44, sub_0ddbfc + 0x48
 #else
@@ -763066,7 +763066,7 @@ sub_0de7d0:
 .type sub_0de7f0, %function
 sub_0de7f0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_child_mode_matches_at_0de7f0, 0x54
+    cpp_body battle_has_child_in_mode_one_or_three, 0x54
     .set .Lloc_0de834, sub_0de7f0 + 0x44
     .set .Lloc_0de83c, sub_0de7f0 + 0x4c
 #else
@@ -769669,7 +769669,7 @@ sub_0e07ec:
 .type sub_0e08b8, %function
 sub_0e08b8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_apply_interface_event_at_0e08b8, 0x44
+    cpp_body battle_rendering_pipeline_add_edge_target_and_nodes_from_secondary_base, 0x44
     .set .Lloc_0e08d8, sub_0e08b8 + 0x20
     .set .Lloc_0e08f0, sub_0e08b8 + 0x38
 #else
@@ -769959,7 +769959,7 @@ sub_0e08fc:
 .type sub_0e09e0, %function
 sub_0e09e0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_apply_interface_event_at_0e09e0, 0x44
+    cpp_body battle_rendering_pipeline_remove_edge_target_and_nodes_from_secondary_base, 0x44
     .set .Lloc_0e0a00, sub_0e09e0 + 0x20
     .set .Lloc_0e0a18, sub_0e09e0 + 0x38
 #else
@@ -771184,7 +771184,7 @@ sub_0e0eb0:
 .type sub_0e0eec, %function
 sub_0e0eec:
 #ifdef CRO_USE_CPP
-    cpp_body battle_check_scene_button_input_at_0e0eec, 0x9c
+    cpp_body battle_ui_skill_status_lower_draw_check_trigger_and_play_sound_from_secondary_base, 0x9c
     .set .Lloc_0e0f20, sub_0e0eec + 0x34
     .set .Lloc_0e0f28, sub_0e0eec + 0x3c
     .set .Lloc_0e0f44, sub_0e0eec + 0x58

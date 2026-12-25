@@ -563,7 +563,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000ea4	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_006d00	0xc	0x2a0	-	-
 0x000eac	0xc	code	field_ro_resource_controls_windows	i.field_ro_remove_available_entry	0x4c	0xe94	-	-
 0x000eb8	0x8	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_00388c	0x24	-	-	-
-0x000ec0	0x28	provider	town_map_call_and_return_at_000ec0_uint32		0x0	-	-	-
+0x000ec0	0x28	provider	town_map_bind_embedded_input_listener		0x0	-	-	-
 0x000ee8	0x8	code	field_ro_script_wait_commands_windows	i.field_ro_setup_loaded_dressup_animation_0169dc	0x0	-	-	-
 0x000ef0	0x8	code	field_ro_scene_allocator_windows	i.field_ro_initialize_scene_allocator	0x60	0x180,0xf88	-	-
 0x000ef8	0x8	code	field_ro_scalar_arguments_4_6_7_windows	i.field_ro_save_inputs_at_018150	0x4	-	-	-
@@ -586,7 +586,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000f78	0x8	code	zukan_comparison_paths_4_0012d8_windows	i.zukan_compare_at_013a44	0x0	0xf04	-	-
 0x000f80	0x8	code	field_ro_script_wait_commands_windows	i.field_ro_setup_loaded_dressup_animation_0169dc	0x88	-	-	-
 0x000f88	0x4	synthetic-pool	townmap_records	.rodata.townmap_records_synthetic_pool	0x20	-	-	-
-0x000f8c	0x4	provider	town_map_forward_at_000f8c		0x0	-	-	-
+0x000f8c	0x4	provider	town_map_update_view		0x0	-	-	-
 0x000f90	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x000f98	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_003608	0xc	0x180	-	-
 0x000fa0	0xc	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_011a14	0x8	0x2b8	-	-
@@ -637,8 +637,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001098	0xc	synthetic-pool	townmap_records	.rodata.townmap_records_synthetic_pool	0x24	-	-	-
 0x0010a4	0x10	provider	town_map_release_result_at_0010a4		0x0	-	-	-
 0x0010b4	0x4	provider	town_map_forward_at_0010b4		0x0	-	-	-
-0x0010b8	0x2c	provider	town_map_call_sequence_value_at_0010b8		0x0	-	-	-
-0x0010e4	0x8	provider	town_map_forward_loaded_at_0010e4		0x0	-	-	-
+0x0010b8	0x2c	provider	town_map_run_frame_and_update_renderer		0x0	-	-	-
+0x0010e4	0x8	provider	town_map_prepare_renderer_for_draw		0x0	-	-	-
 0x0010ec	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_003154	0x0	-	-	-
 0x0010f0	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00652c	0xc	-	-	-
 0x0010f4	0x4	code	zukan_argument_workspace_windows	i.zukan_argument_workspace	0x4	-	-	-
@@ -704,7 +704,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001284	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x330	-	-
 0x00128c	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_action_counter	0x40	-	-	-
 0x001294	0x8	code	field_ro_action_commands_windows	i.field_ro_move_ready	0x30	-	-	-
-0x00129c	0x28	provider	town_map_call_and_return_at_00129c_uint32		0x0	-	-	-
+0x00129c	0x28	provider	town_map_draw_frame_then_renderer		0x0	-	-	-
 0x0012c4	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x0012d0	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x4	-	-	-
 0x0012d4	0x14	code	field_ro_group_lifetimes_windows	i.field_ro_advance_resource_shutdown	0x10	0x12e8,0x13e0,0x134c	-	-
@@ -1239,7 +1239,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001fe8	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x390	-	-
 0x001ff0	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
 0x001ff4	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
-0x001ff8	0x8	provider	town_map_forward_loaded_at_001ff8		0x0	-	-	-
+0x001ff8	0x8	provider	town_map_draw_member_view_tree		0x0	-	-	-
 0x002000	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x00200c	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_01750c	0x8	-	-	-
 0x002010	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001050	0x0	-	-	-

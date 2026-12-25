@@ -2478,7 +2478,7 @@ sub_00181c:
 .type sub_001860, %function
 sub_001860:
 #ifdef CRO_USE_CPP
-    cpp_body dendou_demo_call_and_return_at_001860_uint32, 0x24
+    cpp_body dendou_demo_create_graphics_system, 0x24
 #else
     push {r4, lr}
     mov r4, r0

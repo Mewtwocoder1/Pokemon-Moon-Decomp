@@ -3121,7 +3121,7 @@ sub_001dac:
 .type sub_001de4, %function
 sub_001de4:
 #ifdef CRO_USE_CPP
-    cpp_body live_call_and_return_at_001de4_uint32, 0x18
+    cpp_body live_upper_view_main_update_and_invoke_on_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -4296,7 +4296,7 @@ sub_002c40:
 .type sub_002c44, %function
 sub_002c44:
 #ifdef CRO_USE_CPP
-    cpp_body live_call_and_return_at_002c44_uint32, 0x30
+    cpp_body live_application_system_load_from_resource_buffer, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -6729,7 +6729,7 @@ sub_004388:
 .type sub_0043b8, %function
 sub_0043b8:
 #ifdef CRO_USE_CPP
-    cpp_body live_forward_loaded_at_0043b8, 0x8
+    cpp_body live_lower_view_selection_set_input_enabled, 0x8
 #else
     ldr r0, [r0, #388]
     b import_veneer_000548
@@ -6969,7 +6969,7 @@ sub_0045c0:
 .type sub_004604, %function
 sub_004604:
 #ifdef CRO_USE_CPP
-    cpp_body live_call_and_return_at_004604_uint32, 0x18
+    cpp_body live_lower_view_selection_update_and_invoke_on_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -10893,7 +10893,7 @@ sub_007140:
 .type sub_00715c, %function
 sub_00715c:
 #ifdef CRO_USE_CPP
-    cpp_body live_call_sequence_at_00715c_uint32, 0x30
+    cpp_body live_set_view_inputs_enabled, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -11497,7 +11497,7 @@ sub_0076e8:
 .type sub_0076f4, %function
 sub_0076f4:
 #ifdef CRO_USE_CPP
-    cpp_body live_call_and_return_value_at_0076f4, 0x40
+    cpp_body live_deserialize_regulation_in_state_three, 0x40
     .set .Lloc_007730, sub_0076f4 + 0x3c
 #else
     push {r4, lr}

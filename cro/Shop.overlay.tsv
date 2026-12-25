@@ -363,7 +363,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000b44	0x4	code	zukan_preserved_components_windows	i.zukan_ldr_sp_slot_16_with_1_keep_0	0x24	-	-	-
 0x000b48	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
 0x000b4c	0x4	synthetic-pool	shop_records	.rodata.shop_records_synthetic_pool	0x4	-	-	-
-0x000b50	0x34	provider	shop_call_sequence_at_000b50_uint32		0x0	-	-	-
+0x000b50	0x34	provider	shop_set_panes_visible		0x0	-	-	-
 0x000b84	0x8	code	zukan_frame_exits_windows	i.zukan_preserve_2_in_2_words_then_forward	0x0	-	-	-
 0x000b8c	0x8	code	field_ro_conditional_samples_windows	i.field_ro_negate_if_lower_at_02fefc	0x4	-	-	-
 0x000b94	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00428c	0xc	0x180	-	-
@@ -431,7 +431,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000d08	0x4	code	field_ro_live_field_stores_4_windows	i.field_ro_write_live_fields_at_01ba90	0x0	-	-	-
 0x000d0c	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
 0x000d10	0x2c	provider	shop_indirect_dispatch_value_at_000d10		0x0	-	-	-
-0x000d3c	0x4c	provider	shop_call_sequence_at_000d3c_uint32		0x0	-	-	-
+0x000d3c	0x4c	provider	shop_expand_registered_item_name		0x0	-	-	-
 0x000d88	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x8	-	-	-
 0x000d8c	0x8	code	field_ro_member_computations_4_5_windows	i.field_ro_compute_members_at_031c4c	0x0	-	-	-
 0x000d94	0x4	code	shop_scalar	i.shop_strb_000d94	0x0	-	-	-
@@ -2097,7 +2097,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00333c	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x520	-	-
 0x003344	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
 0x003348	0xc	code	field_ro_object_transitions_windows	i.field_ro_activate_group_slot	0x60	-	-	-
-0x003354	0x14	provider	shop_forward_present_member_at_003354		0x0	-	-	-
+0x003354	0x14	provider	shop_frame_draw_view_tree		0x0	-	-	-
 0x003368	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x003374	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_01750c	0x8	-	-	-
 0x003378	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0018ac	0x0	-	-	-

@@ -1069,7 +1069,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0019e8	0x8	code	field_ro_call_frames_4_windows	i.field_ro_preserve_return_at_008360	0x34	-	-	-
 0x0019f0	0x4	code	zukan_argument_workspace_windows	i.zukan_argument_workspace	0x30	-	-	-
 0x0019f4	0x10	synthetic-pool	townmapparts_records	.rodata.townmapparts_records_synthetic_pool	0xb0	-	-	-
-0x001a04	0x8	provider	town_map_parts_set_word_b4		0x0	-	-	-
+0x001a04	0x8	provider	town_map_parts_set_event_receiver		0x0	-	-	-
 0x001a0c	0x4	code	zukan_component_words_windows	i.zukan_send_extra_component_1	0x0	-	-	-
 0x001a10	0x4	code	townmapparts_scalar	i.gts_add_008e70	0x0	-	-	-
 0x001a14	0x8	code	zukan_convert_components_windows	i.zukan_float_to_int_direct_4	0x24	-	-	-
@@ -2878,7 +2878,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00417c	0x8	synthetic-pool	townmapparts_records	.rodata.townmapparts_records_synthetic_pool	0x210	-	-	-
 0x004184	0xc	code	zukan_direct_requests_9_windows	i.zukan_direct_request_at_019090	0x4	0x180	-	-
 0x004190	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_action_counter	0x40	-	-	-
-0x004198	0x8	provider	town_map_parts_get_word_90		0x0	-	-	-
+0x004198	0x8	provider	town_map_parts_get_map_selection_index		0x0	-	-	-
 0x0041a0	0x4	code	zukan_pool_components_windows	i.zukan_pool_components_at_0013cc	0x0	0x41d8	-	-
 0x0041a4	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001084	0x0	-	-	-
 0x0041a8	0x4	code	townmapparts_scalar	i.resort_addne_0067c8	0x4	-	-	-

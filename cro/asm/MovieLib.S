@@ -1872,7 +1872,7 @@ sub_00103c:
 .type sub_0010c0, %function
 sub_0010c0:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_call_and_return_value_at_0010c0, 0x2c
+    cpp_body movie_lib_create_deblocker, 0x2c
     .set .Lloc_0010e8, sub_0010c0 + 0x28
 #else
     push {r4, lr}
@@ -6096,7 +6096,7 @@ sub_003fa0:
 .type sub_004118, %function
 sub_004118:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_call_and_return_value_at_004118, 0x1c
+    cpp_body movie_lib_release_deblocker, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -8070,7 +8070,7 @@ sub_00567c:
 .type sub_0057ec, %function
 sub_0057ec:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_call_and_return_value_at_0057ec, 0x10
+    cpp_body movie_lib_check_y2r_conversion_busy, 0x10
 #else
     push {r4, lr}
     bl import_veneer_0003e0
@@ -8097,7 +8097,7 @@ sub_0057fc:
 .type sub_005808, %function
 sub_005808:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_005808, 0x8
+    cpp_body movie_lib_imaadpcm_decoder_unpack_frame, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000450
@@ -8107,7 +8107,7 @@ sub_005808:
 .type sub_005810, %function
 sub_005810:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_005810, 0x8
+    cpp_body movie_lib_imaadpcm_decoder_print_statistics, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000458
@@ -8117,7 +8117,7 @@ sub_005810:
 .type sub_005818, %function
 sub_005818:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_adjusted_at_005818, 0x8
+    cpp_body movie_lib_imaadpcm_decoder_create, 0x8
 #else
     add r0, r0, #4
     b import_veneer_000460
@@ -8127,7 +8127,7 @@ sub_005818:
 .type sub_005820, %function
 sub_005820:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_005820, 0x8
+    cpp_body movie_lib_imaadpcm_decoder_release, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000468
@@ -8137,7 +8137,7 @@ sub_005820:
 .type sub_005828, %function
 sub_005828:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_005828, 0x8
+    cpp_body movie_lib_imaadpcm_decoder_get_frame, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000470
@@ -8185,7 +8185,7 @@ sub_005858:
 .type sub_00587c, %function
 sub_00587c:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_00587c, 0x8
+    cpp_body movie_lib_mobiclip_decoder_unpack_frame, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000480
@@ -8195,7 +8195,7 @@ sub_00587c:
 .type sub_005884, %function
 sub_005884:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_005884, 0x8
+    cpp_body movie_lib_mobiclip_decoder_print_statistics, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000488
@@ -8205,7 +8205,7 @@ sub_005884:
 .type sub_00588c, %function
 sub_00588c:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_00588c, 0x8
+    cpp_body movie_lib_mobiclip_decoder_get_nb_pushed_frame, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000490
@@ -8215,7 +8215,7 @@ sub_00588c:
 .type sub_005894, %function
 sub_005894:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_005894, 0x8
+    cpp_body movie_lib_mobiclip_decoder_get_queue_capacity, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000498
@@ -8235,7 +8235,7 @@ sub_00589c:
 .type sub_0058a4, %function
 sub_0058a4:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_adjusted_at_0058a4, 0x8
+    cpp_body movie_lib_mobiclip_decoder_create, 0x8
 #else
     add r0, r0, #4
     b import_veneer_0004a0
@@ -8245,7 +8245,7 @@ sub_0058a4:
 .type sub_0058ac, %function
 sub_0058ac:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_0058ac, 0x8
+    cpp_body movie_lib_mobiclip_decoder_release, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_0004a8
@@ -8255,7 +8255,7 @@ sub_0058ac:
 .type sub_0058b4, %function
 sub_0058b4:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_0058b4, 0x8
+    cpp_body movie_lib_mobiclip_decoder_get_frame, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_0004b0
@@ -8265,7 +8265,7 @@ sub_0058b4:
 .type sub_0058bc, %function
 sub_0058bc:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_0058bc, 0x8
+    cpp_body movie_lib_mobiclip_decoder_pop_frame, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_0004b8
@@ -8313,7 +8313,7 @@ sub_0058ec:
 .type sub_005910, %function
 sub_005910:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_005910, 0x8
+    cpp_body movie_lib_fastaudio_decoder_unpack_frame, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_0004c0
@@ -8323,7 +8323,7 @@ sub_005910:
 .type sub_005918, %function
 sub_005918:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_005918, 0x8
+    cpp_body movie_lib_fastaudio_decoder_print_statistics, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_0004c8
@@ -8333,7 +8333,7 @@ sub_005918:
 .type sub_005920, %function
 sub_005920:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_adjusted_at_005920, 0x8
+    cpp_body movie_lib_fastaudio_decoder_create, 0x8
 #else
     add r0, r0, #4
     b import_veneer_0004d0
@@ -8343,7 +8343,7 @@ sub_005920:
 .type sub_005928, %function
 sub_005928:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_005928, 0x8
+    cpp_body movie_lib_fastaudio_decoder_release, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_0004d8
@@ -8353,7 +8353,7 @@ sub_005928:
 .type sub_005930, %function
 sub_005930:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_loaded_at_005930, 0x8
+    cpp_body movie_lib_fastaudio_decoder_get_frame, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_0004e0
@@ -8435,7 +8435,7 @@ sub_00598c:
 .type sub_0059b0, %function
 sub_0059b0:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_adjusted_at_0059b0, 0x8
+    cpp_body movie_lib_file_input_stream_try_set_position, 0x8
 #else
     add r0, r0, #4
     b import_veneer_0004e8
@@ -8478,7 +8478,7 @@ sub_0059e4:
 .type sub_005a10, %function
 sub_005a10:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_adjusted_at_005a10, 0x8
+    cpp_body movie_lib_file_input_stream_try_read, 0x8
 #else
     add r0, r0, #4
     b import_veneer_0004f8
@@ -8488,7 +8488,7 @@ sub_005a10:
 .type sub_005a18, %function
 sub_005a18:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_call_and_return_value_at_005a18, 0x18
+    cpp_body movie_lib_file_input_stream_try_seek, 0x18
 #else
     push {r3, lr}
     add r0, r0, #4
@@ -11240,7 +11240,7 @@ sub_0077cc:
 .type sub_007850, %function
 sub_007850:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_at_007850, 0x4
+    cpp_body movie_lib_free_heap_block, 0x4
 #else
     b import_veneer_000508
 #endif
@@ -11249,7 +11249,7 @@ sub_007850:
 .type sub_007854, %function
 sub_007854:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_initialize_and_forward_write_at_007854, 0x14
+    cpp_body movie_lib_allocate_heap_block, 0x14
     .set .Lloc_007864, sub_007854 + 0x10
 #else
     mov r1, r0
@@ -12591,7 +12591,7 @@ sub_008740:
 .type sub_008748, %function
 sub_008748:
 #ifdef CRO_USE_CPP
-    cpp_body movie_lib_forward_adjusted_at_008748, 0x8
+    cpp_body movie_lib_file_input_stream_try_get_size, 0x8
 #else
     add r0, r0, #4
     b import_veneer_000770

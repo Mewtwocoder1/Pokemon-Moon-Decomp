@@ -2792,7 +2792,7 @@ sub_001b78:
 .type sub_001bbc, %function
 sub_001bbc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_global_attraction_call_and_return_at_001bbc_uint32, 0x18
+    cpp_body join_festa_global_attraction_select_list_lower_view_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -3346,7 +3346,7 @@ sub_0021c8:
 .type sub_0021cc, %function
 sub_0021cc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_global_attraction_call_and_return_at_0021cc_uint32, 0x34
+    cpp_body join_festa_global_attraction_initialize_network_frame_from_work, 0x34
     .set .Lloc_0021fc, sub_0021cc + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -5250,7 +5250,7 @@ sub_003510:
 .type sub_003570, %function
 sub_003570:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_global_attraction_call_and_return_at_003570_uint32, 0x28
+    cpp_body join_festa_global_attraction_push_and_enable_second_subview, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -5268,7 +5268,7 @@ sub_003570:
 .type sub_003598, %function
 sub_003598:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_global_attraction_call_and_return_value_at_003598, 0x1c
+    cpp_body join_festa_global_attraction_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -5283,7 +5283,7 @@ sub_003598:
 .type sub_0035b4, %function
 sub_0035b4:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_global_attraction_call_and_return_value_at_0035b4, 0x1c
+    cpp_body join_festa_global_attraction_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -5365,7 +5365,7 @@ sub_00365c:
 .type sub_003674, %function
 sub_003674:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_global_attraction_call_sequence_at_003674_uint32, 0x54
+    cpp_body join_festa_global_attraction_set_view_inputs_enabled, 0x54
 #else
     push {r4, lr}
     mov r4, r0
@@ -6444,7 +6444,7 @@ sub_0041b0:
 .type sub_004230, %function
 sub_004230:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_global_attraction_write_fields_return_at_004230, 0x2c
+    cpp_body join_festa_global_attraction_initialize_network_application_system, 0x2c
     .set .Lloc_004258, sub_004230 + 0x28
 #else
     push {r4, lr}

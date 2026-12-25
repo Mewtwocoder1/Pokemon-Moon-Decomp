@@ -2010,7 +2010,7 @@ sub_0008e4:
 .type sub_001140, %function
 sub_001140:
 #ifdef CRO_USE_CPP
-    cpp_body team_select_forward_loaded_at_001140, 0x8
+    cpp_body team_select_proc_prepare_draw, 0x8
 #else
     ldr r0, [r0, #60]
     b import_veneer_000200
@@ -3720,7 +3720,7 @@ sub_0022a0:
 .type sub_002634, %function
 sub_002634:
 #ifdef CRO_USE_CPP
-    cpp_body team_select_call_sequence_at_002634_uint32, 0x50
+    cpp_body team_select_low_root_view_handle_selection_trigger, 0x50
     .set .Lloc_00267c, sub_002634 + 0x48
 #else
     push {r4, lr}
@@ -3773,7 +3773,7 @@ sub_002684:
 .type sub_0026bc, %function
 sub_0026bc:
 #ifdef CRO_USE_CPP
-    cpp_body team_select_call_sequence_at_0026bc_uint32, 0x38
+    cpp_body team_select_update_pane_visibility, 0x38
     .set .Lloc_0026f0, sub_0026bc + 0x34
 #else
     push {r4, r5, r6, lr}
@@ -8502,7 +8502,7 @@ sub_005e30:
 .type sub_005e7c, %function
 sub_005e7c:
 #ifdef CRO_USE_CPP
-    cpp_body team_select_call_and_return_at_005e7c_uint32, 0x34
+    cpp_body team_select_set_button_visibility, 0x34
     .set .Lloc_005ea4, sub_005e7c + 0x28
 #else
     push {r4, r5, r6, lr}

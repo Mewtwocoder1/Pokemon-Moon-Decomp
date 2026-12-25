@@ -10,7 +10,7 @@ extern "C" uint32_t cro_target_TownMap_words_000490(uint32_t, uint32_t, uint32_t
 extern "C" uint32_t cro_target_TownMap_words_000298(uint32_t, uint32_t, uint32_t, uint32_t);
 
 // CRO file offset 0xf8c.
-extern "C" uint32_t town_map_forward_at_000f8c(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
+extern "C" uint32_t town_map_update_view(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
     return cro_target_TownMap_words_0002b0(first, second, third, fourth);
 }
@@ -28,13 +28,13 @@ extern "C" uint32_t town_map_forward_at_0010b4(uint32_t first, uint32_t second, 
 }
 
 // CRO file offset 0x10e4.
-extern "C" uint32_t town_map_forward_loaded_at_0010e4(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
+extern "C" uint32_t town_map_prepare_renderer_for_draw(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
     return cro_target_TownMap_words_0002f0(cro::field<uint32_t>(reinterpret_cast<const void *>(first), 0x4c), second, third, fourth);
 }
 
 // CRO file offset 0x1ff8.
-extern "C" uint32_t town_map_forward_loaded_at_001ff8(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
+extern "C" uint32_t town_map_draw_member_view_tree(uint32_t first, uint32_t second, uint32_t third, uint32_t fourth)
 {
     return cro_target_TownMap_words_000490(cro::field<uint32_t>(reinterpret_cast<const void *>(first), 0x3c), second, third, fourth);
 }

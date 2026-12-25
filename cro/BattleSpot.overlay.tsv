@@ -697,7 +697,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0015f0	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_011bf0	0x14	-	-	-
 0x0015f4	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
 0x0015fc	0x4	synthetic-pool	battlespot_records	.rodata.battlespot_records_synthetic_pool	0x7c	-	-	-
-0x001600	0x2c	provider	battle_spot_write_fields_return_at_001600		0x0	-	-	-
+0x001600	0x2c	provider	battle_spot_initialize_game_process		0x0	-	-	-
 0x00162c	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x001634	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x1660	-	-
 0x001638	0x14	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_00527c	0xc	0x1654,0x194	-	-
@@ -971,7 +971,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001d30	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_007868	0x0	-	-	-
 0x001d34	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_007640	0xc	0x1c4	-	-
 0x001d3c	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x001d44	0x18	provider	battle_spot_call_and_return_at_001d44_uint32		0x0	-	-	-
+0x001d44	0x18	provider	battle_spot_lower_view_card_update_and_invoke_on_update		0x0	-	-	-
 0x001d5c	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_003154	0x0	-	-	-
 0x001d60	0x4	code	field_ro_call_frames_6_windows	i.field_ro_preserve_return_at_081530	0x10	-	-	-
 0x001d64	0x8	code	field_ro_field_operations_windows	i.field_ro_detach_edge_target	0xc	0x32c	-	-
@@ -2494,7 +2494,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x003e8c	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_01b988	0x0	0x3e68	-	-
 0x003e94	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_001eb4	0x4	-	-	-
 0x003e98	0x4	synthetic-pool	battlespot_records	.rodata.battlespot_records_synthetic_pool	0x1fc	-	-	-
-0x003e9c	0xc	provider	battle_spot_forward_loaded_at_003e9c		0x0	-	-	-
+0x003e9c	0xc	provider	battle_spot_lower_view_selection_get_resource_buffer		0x0	-	-	-
 0x003ea8	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x0	-	-	-
 0x003eb0	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0089c0	0x10	0x1cc	-	-
 0x003eb8	0x4	code	zukan_pool_saved_6_windows	i.zukan_pool_saved_6_at_00171c	0x0	0x3fa8	-	-
@@ -5616,7 +5616,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00850c	0x4	code	battlespot_scalar	i.battlespot_strb_00850c	0x0	-	-	-
 0x008510	0x8	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_003154	0x24	-	-	-
 0x008518	0x4	synthetic-pool	battlespot_records	.rodata.battlespot_records_synthetic_pool	0x488	-	-	-
-0x00851c	0x2c	provider	battle_spot_indirect_dispatch_value_at_00851c		0x0	-	-	-
+0x00851c	0x2c	provider	battle_spot_frame_free_battle_matching_dispatch_nex		0x0	-	-	-
 0x008548	0x4	code	zukan_convert_components_windows	i.zukan_float_to_int_direct_5	0x0	-	-	-
 0x00854c	0x8	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
 0x008554	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00810c	0x0	-	-	-
@@ -7651,7 +7651,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00b4a0	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x14	-	-	-
 0x00b4a4	0x8	code	field_ro_model_modes_windows	i.field_ro_set_model_mode	0x9c	0x224	-	-
 0x00b4ac	0x4	synthetic-pool	battlespot_records	.rodata.battlespot_records_synthetic_pool	0x608	-	-	-
-0x00b4b0	0x98	provider	battle_spot_call_sequence_at_00b4b0_uint32		0x0	-	-	-
+0x00b4b0	0x98	provider	battle_spot_set_poke_parties		0x0	-	-	-
 0x00b548	0x8	code	field_ro_call_frames_2_windows	i.field_ro_preserve_return_at_030198	0x0	-	-	-
 0x00b550	0x8	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x10	0x1bc	-	-
 0x00b558	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_019030	0xc	0x1dc	-	-
@@ -11564,7 +11564,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x010900	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_005094	0x20	-	-	-
 0x010904	0x4	synthetic-pool	battlespot_records	.rodata.battlespot_records_synthetic_pool	0x8ec	-	-	-
 0x010908	0xc	provider	battle_spot_set_word_7c4_at_010768		0x0	-	-	-
-0x010914	0x2c	provider	battle_spot_indirect_dispatch_value_at_010914		0x0	-	-	-
+0x010914	0x2c	provider	battle_spot_frame_friend_battle_matching_dispatch_nex		0x0	-	-	-
 0x010940	0x4	code	zukan_convert_components_windows	i.zukan_float_to_int_direct_5	0x0	-	-	-
 0x010944	0x8	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
 0x01094c	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00810c	0x0	-	-	-
@@ -12282,7 +12282,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0118dc	0x8	code	battlespot_scalar	i.battlespot_str_016564	0x0	-	-	-
 0x0118e4	0x4	synthetic-pool	battlespot_records	.rodata.battlespot_records_synthetic_pool	0x98c	-	-	-
 0x0118e8	0xc	provider	battle_spot_set_word_7b8_at_011898		0x0	-	-	-
-0x0118f4	0x2c	provider	battle_spot_indirect_dispatch_value_at_0118f4		0x0	-	-	-
+0x0118f4	0x2c	provider	battle_spot_frame_rating_battle_matching_dispatch_nex		0x0	-	-	-
 0x011920	0x4	code	zukan_convert_components_windows	i.zukan_float_to_int_direct_5	0x0	-	-	-
 0x011924	0x8	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
 0x01192c	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00810c	0x0	-	-	-
@@ -12665,7 +12665,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x01219c	0xc	code	field_ro_animation_mode_windows	i.field_ro_initialize_animation_mode	0x84	0xc1c	-	-
 0x0121a8	0x8	code	zukan_call_frames_2_windows	i.zukan_preserve_return_at_002cdc	0x1c	-	-	-
 0x0121b0	0x8	code	field_ro_resource_lifecycle_windows	i.field_ro_initialize_resource_selection	0x58	0x5bc	-	-
-0x0121b8	0x2c	provider	battle_spot_indirect_dispatch_value_at_0121b8		0x0	-	-	-
+0x0121b8	0x2c	provider	battle_spot_frame_rating_after_rule_select_dispatch_nex		0x0	-	-	-
 0x0121e4	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x0121ec	0xc	code	field_ro_resource_initialization_windows	i.field_ro_advance_effect_0185dc	0x18	0x12248	-	-
 0x0121f8	0x8	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0x14	0x8a4	-	-
@@ -12822,7 +12822,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0125c4	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
 0x0125c8	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_0147d0	0x0	-	-	-
 0x0125cc	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x0125d4	0x2c	provider	battle_spot_indirect_dispatch_value_at_0125d4		0x0	-	-	-
+0x0125d4	0x2c	provider	battle_spot_frame_update_disconnect_count_dispatch_nex		0x0	-	-	-
 0x012600	0xc	provider	battle_spot_set_word_38_at_012600		0x0	-	-	-
 0x01260c	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x012614	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_01a64c	0x0	-	-	-
@@ -13856,7 +13856,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x013cd8	0x8	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_013f1c	0x24	-	-	-
 0x013ce0	0x8	synthetic-pool	battlespot_records	.rodata.battlespot_records_synthetic_pool	0xa90	-	-	-
 0x013ce8	0xc	provider	battle_spot_set_word_7c4_at_010768		0x0	-	-	-
-0x013cf4	0x2c	provider	battle_spot_indirect_dispatch_value_at_013cf4		0x0	-	-	-
+0x013cf4	0x2c	provider	battle_spot_frame_internet_battle_matching_dispatch_nex		0x0	-	-	-
 0x013d20	0x4	code	zukan_convert_components_windows	i.zukan_float_to_int_direct_5	0x0	-	-	-
 0x013d24	0x8	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x0	-	-	-
 0x013d2c	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00810c	0x0	-	-	-
@@ -14219,7 +14219,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x014550	0x8	provider	battle_spot_return_0_at_003cd4		0x0	-	-	-
 0x014558	0x8	provider	battle_spot_get_word_c		0x0	-	-	-
 0x014560	0x8	provider	battle_spot_get_word_8_at_014560		0x0	-	-	-
-0x014568	0x4	provider	battle_spot_forward_at_014568		0x0	-	-	-
+0x014568	0x4	provider	battle_spot_lower_view_qr_check_drawing		0x0	-	-	-
 0x01456c	0x4	code	zukan_call_frames_7_windows	i.zukan_preserve_forward_at_00b5c4	0x0	-	-	-
 0x014570	0x4	code	battlespot_scalar	i.battlespot_ldr_014570	0x0	-	-	-
 0x014574	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_025190	0x0	-	-	-
@@ -14277,7 +14277,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x014690	0x4	code	zukan_call_frames_7_windows	i.zukan_preserve_return_at_002238	0x28	-	-	-
 0x014694	0x8	synthetic-pool	battlespot_records	.rodata.battlespot_records_synthetic_pool	0xaa8	-	-	-
 0x01469c	0x48	provider	battle_spot_indirect_dispatch_at_01469c_uint32		0x0	-	-	-
-0x0146e4	0x4c	provider	battle_spot_indirect_dispatch_at_0146e4_uint32		0x0	-	-	-
+0x0146e4	0x4c	provider	battle_spot_lower_view_selection_check_drawing		0x0	-	-	-
 0x014730	0x58	provider	battle_spot_indirect_dispatch_at_014730_uint32		0x0	-	-	-
 0x014788	0x8	provider	battle_spot_return_1_at_000d28		0x0	-	-	-
 0x014790	0x8	provider	battle_spot_return_0_at_003cd4		0x0	-	-	-
@@ -14429,7 +14429,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x014b1c	0x4	synthetic-pool	battlespot_records	.rodata.battlespot_records_synthetic_pool	0xacc	-	-	-
 0x014b20	0x14	provider	battle_spot_call_and_return_at_014b20_uint32		0x0	-	-	-
 0x014b34	0x8	provider	battle_spot_forward_adjusted_at_014b34		0x0	-	-	-
-0x014b3c	0xc	provider	battle_spot_forward_loaded_at_014b3c		0x0	-	-	-
+0x014b3c	0xc	provider	battle_spot_get_network_resource_buffer		0x0	-	-	-
 0x014b48	0x14	provider	battle_spot_call_and_return_at_014b48_uint32		0x0	-	-	-
 0x014b5c	0x8	provider	battle_spot_forward_adjusted_at_014b5c		0x0	-	-	-
 0x014b64	0x14	provider	battle_spot_call_and_return_at_014b64_uint32		0x0	-	-	-

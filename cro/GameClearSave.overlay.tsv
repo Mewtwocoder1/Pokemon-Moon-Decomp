@@ -338,7 +338,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000a58	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0059bc	0x0	-	-	-
 0x000a5c	0x4	code	field_ro_member_computations_5_7_windows	i.field_ro_compute_members_at_035ff0	0x0	-	-	-
 0x000a60	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x28	-	-	-
-0x000a64	0x38	provider	game_clear_save_call_and_return_at_000a64_uint32		0x0	-	-	-
+0x000a64	0x38	provider	game_clear_save_draw_view_tree_then_renderer		0x0	-	-	-
 0x000a9c	0x8	code	field_ro_actor_helpers_windows	i.field_ro_create_owned_05c180	0x0	-	-	-
 0x000aa4	0x8	code	field_ro_argument_frames_windows	i.field_ro_argument_frame_at_004528	0x4	-	-	-
 0x000aac	0x8	code	field_ro_animation_unregistration_windows	i.field_ro_unregister_animation_dispatch	0x78	-	-	-
@@ -759,7 +759,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001488	0x20	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_owned_block_07e504	0xc	0x14ac,0x14a4,0x2e8	-	-
 0x0014a8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
 0x0014ac	0x4	synthetic-pool	gameclearsave_records	.rodata.gameclearsave_records_synthetic_pool	0x8c	-	-	-
-0x0014b0	0x8	provider	game_clear_save_forward_adjusted_at_0014b0		0x0	-	-	-
+0x0014b0	0x8	provider	game_clear_save_get_current_date_into_member		0x0	-	-	-
 0x0014b8	0x20	provider	game_clear_save_initialize_and_forward_write_at_0014b8		0x0	-	-	-
 0x0014d8	0x1c	provider	game_clear_save_write_fields_return_at_0014d8		0x0	-	-	-
 0x0014f4	0x8	code	field_ro_actor_helpers_windows	i.field_ro_rotate_result_032ae0	0x20	0x1510,0x1514	-	-
@@ -767,11 +767,11 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001504	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_0269a8	0x0	-	-	-
 0x001508	0x8	code	zukan_component_groups_arguments_windows	i.zukan_write_component_group_at_012140	0x0	-	-	-
 0x001510	0x8	synthetic-pool	gameclearsave_records	.rodata.gameclearsave_records_synthetic_pool	0x90	-	-	-
-0x001518	0x8	provider	game_clear_save_add_constant		0x0	-	-	-
-0x001520	0x8	provider	game_clear_save_forward_adjusted_at_001520		0x0	-	-	-
-0x001528	0x8	provider	game_clear_save_forward_adjusted_at_001528		0x0	-	-	-
-0x001530	0x8	provider	game_clear_save_forward_adjusted_at_001530		0x0	-	-	-
-0x001538	0x8	provider	game_clear_save_forward_adjusted_at_001538		0x0	-	-	-
+0x001518	0x8	provider	game_clear_save_get_member_date		0x0	-	-	-
+0x001520	0x8	provider	game_clear_save_get_date_millisecond		0x0	-	-	-
+0x001528	0x8	provider	game_clear_save_get_date_hour		0x0	-	-	-
+0x001530	0x8	provider	game_clear_save_get_date_minute		0x0	-	-	-
+0x001538	0x8	provider	game_clear_save_get_date_second		0x0	-	-	-
 0x001540	0x8	provider	game_clear_save_return_constant		0x0	-	-	-
 0x001548	0x14	provider	game_clear_save_call_and_return_at_001548_uint32		0x0	-	-	-
 0x00155c	0x8	provider	game_clear_save_forward_adjusted_at_00155c		0x0	-	-	-

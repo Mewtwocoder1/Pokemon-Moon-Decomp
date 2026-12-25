@@ -2980,7 +2980,7 @@ sub_00151c:
 .type sub_001600, %function
 sub_001600:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_write_fields_return_at_001600, 0x2c
+    cpp_body battle_spot_initialize_game_process, 0x2c
     .set .Lloc_001628, sub_001600 + 0x28
 #else
     push {r4, lr}
@@ -3685,7 +3685,7 @@ sub_001d0c:
 .type sub_001d44, %function
 sub_001d44:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_call_and_return_at_001d44_uint32, 0x18
+    cpp_body battle_spot_lower_view_card_update_and_invoke_on_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -6429,7 +6429,7 @@ sub_003e8c:
 .type sub_003e9c, %function
 sub_003e9c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_forward_loaded_at_003e9c, 0xc
+    cpp_body battle_spot_lower_view_selection_get_resource_buffer, 0xc
 #else
     ldr r0, [r0, #172]
     ldr r0, [r0, #40]
@@ -12851,7 +12851,7 @@ sub_00836c:
 .type sub_00851c, %function
 sub_00851c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_indirect_dispatch_value_at_00851c, 0x2c
+    cpp_body battle_spot_frame_free_battle_matching_dispatch_nex, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -17055,7 +17055,7 @@ sub_00b418:
 .type sub_00b4b0, %function
 sub_00b4b0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_call_sequence_at_00b4b0_uint32, 0x98
+    cpp_body battle_spot_set_poke_parties, 0x98
 #else
     push {r4, lr}
     mov r4, r0
@@ -24513,7 +24513,7 @@ sub_010908:
 .type sub_010914, %function
 sub_010914:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_indirect_dispatch_value_at_010914, 0x2c
+    cpp_body battle_spot_frame_friend_battle_matching_dispatch_nex, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -25938,7 +25938,7 @@ sub_0118e8:
 .type sub_0118f4, %function
 sub_0118f4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_indirect_dispatch_value_at_0118f4, 0x2c
+    cpp_body battle_spot_frame_rating_battle_matching_dispatch_nex, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -26683,7 +26683,7 @@ sub_01213c:
 .type sub_0121b8, %function
 sub_0121b8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_indirect_dispatch_value_at_0121b8, 0x2c
+    cpp_body battle_spot_frame_rating_after_rule_select_dispatch_nex, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -27072,7 +27072,7 @@ sub_01258c:
 .type sub_0125d4, %function
 sub_0125d4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_indirect_dispatch_value_at_0125d4, 0x2c
+    cpp_body battle_spot_frame_update_disconnect_count_dispatch_nex, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -29084,7 +29084,7 @@ sub_013ce8:
 .type sub_013cf4, %function
 sub_013cf4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_indirect_dispatch_value_at_013cf4, 0x2c
+    cpp_body battle_spot_frame_internet_battle_matching_dispatch_nex, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -30230,7 +30230,7 @@ sub_014560:
 .type sub_014568, %function
 sub_014568:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_forward_at_014568, 0x4
+    cpp_body battle_spot_lower_view_qr_check_drawing, 0x4
 #else
     b import_veneer_000cb4
 #endif
@@ -30386,7 +30386,7 @@ sub_01469c:
 .type sub_0146e4, %function
 sub_0146e4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_indirect_dispatch_at_0146e4_uint32, 0x4c
+    cpp_body battle_spot_lower_view_selection_check_drawing, 0x4c
     .set .Lloc_014728, sub_0146e4 + 0x44
     .set .Lloc_01472c, sub_0146e4 + 0x48
 #else
@@ -30890,7 +30890,7 @@ sub_014b34:
 .type sub_014b3c, %function
 sub_014b3c:
 #ifdef CRO_USE_CPP
-    cpp_body battle_spot_forward_loaded_at_014b3c, 0xc
+    cpp_body battle_spot_get_network_resource_buffer, 0xc
 #else
     ldr r0, [r0, #4]
     ldr r0, [r0, #40]

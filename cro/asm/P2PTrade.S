@@ -1209,7 +1209,7 @@ sub_0009cc:
 .type sub_000a2c, %function
 sub_000a2c:
 #ifdef CRO_USE_CPP
-    cpp_body p2_p_trade_call_sequence_value_at_000a2c, 0x38
+    cpp_body p2_p_trade_get_parts_pane, 0x38
     .set .Lloc_000a60, sub_000a2c + 0x34
 #else
     push {r4, lr}
@@ -3112,7 +3112,7 @@ sub_001cf0:
 .type sub_001d70, %function
 sub_001d70:
 #ifdef CRO_USE_CPP
-    cpp_body p2_p_trade_write_fields_return_at_001d70, 0x2c
+    cpp_body p2_p_trade_initialize_network_application_system, 0x2c
     .set .Lloc_001d98, sub_001d70 + 0x28
 #else
     push {r4, lr}
@@ -4546,7 +4546,7 @@ sub_00286c:
 .type sub_002870, %function
 sub_002870:
 #ifdef CRO_USE_CPP
-    cpp_body p2_p_trade_call_and_return_at_002870_uint32, 0x34
+    cpp_body p2_p_trade_initialize_network_frame_from_work, 0x34
     .set .Lloc_0028a0, sub_002870 + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -4601,7 +4601,7 @@ sub_0028a4:
 .type sub_00290c, %function
 sub_00290c:
 #ifdef CRO_USE_CPP
-    cpp_body p2_p_trade_call_and_return_value_at_00290c, 0x1c
+    cpp_body p2_p_trade_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -4616,7 +4616,7 @@ sub_00290c:
 .type sub_002928, %function
 sub_002928:
 #ifdef CRO_USE_CPP
-    cpp_body p2_p_trade_call_and_return_value_at_002928, 0x1c
+    cpp_body p2_p_trade_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

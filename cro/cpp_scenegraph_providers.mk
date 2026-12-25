@@ -324,10 +324,10 @@ $(eval $(call register_cpp_scenegraph,FieldMenu,ariizumi_test,armcc, \
     field_menu_initialize_scenegraph_at_010aa0 \
     field_menu_initialize_scenegraph_at_012274))
 
-FIELD_NODE_SOURCES := $(wildcard src/FieldRo/scenegraph/*.cpp)
+FIELD_NODE_SOURCES := $(wildcard src/field_and_navigation/FieldRo/scenegraph/*.cpp)
 FIELD_NODE_OBJECTS := $(patsubst %.cpp,$(BUILD_DIR)/cpp/%.o,$(notdir $(FIELD_NODE_SOURCES)))
 FIELD_HASHES_OBJ := $(BUILD_DIR)/cpp/field_ro_nodes_hashes.o
-$(FIELD_NODE_OBJECTS): $(BUILD_DIR)/cpp/%.o: src/FieldRo/scenegraph/%.cpp src/FieldRo/scenegraph/field_ro_nodes.hpp src/scenegraph_initializer.hpp Makefile | $(BUILD_DIR)/cpp
+$(FIELD_NODE_OBJECTS): $(BUILD_DIR)/cpp/%.o: src/field_and_navigation/FieldRo/scenegraph/%.cpp src/field_and_navigation/FieldRo/scenegraph/field_ro_nodes.hpp src/scenegraph_initializer.hpp Makefile | $(BUILD_DIR)/cpp
 	$(compile_cpp)
 
 $(FIELD_HASHES_OBJ): private CRO_CPP_COMPILER := armcc

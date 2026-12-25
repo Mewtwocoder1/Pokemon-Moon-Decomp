@@ -851,7 +851,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00184c	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_023400	0x0	-	-	-
 0x001850	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x10	-	-	-
 0x001858	0x8	synthetic-pool	dendoudemo_records	.rodata.dendoudemo_records_synthetic_pool	0xa0	-	-	-
-0x001860	0x24	provider	dendou_demo_call_and_return_at_001860_uint32		0x0	-	-	-
+0x001860	0x24	provider	dendou_demo_create_graphics_system		0x0	-	-	-
 0x001884	0x8	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x0	-	-	-
 0x00188c	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_002c10	0x0	-	-	-
 0x001890	0xc	code	field_ro_group_lifetimes_windows	i.field_ro_advance_resource_shutdown	0x10	0x18bc	-	-

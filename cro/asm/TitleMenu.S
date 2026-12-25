@@ -1210,7 +1210,7 @@ sub_0009f8:
 .type sub_000a30, %function
 sub_000a30:
 #ifdef CRO_USE_CPP
-    cpp_body title_menu_forward_present_member_at_000a30, 0x14
+    cpp_body title_menu_update_menu_cursor_if_present, 0x14
     .set .Lloc_000a40, sub_000a30 + 0x10
 #else
     ldr r0, [r0, #8]
@@ -1328,7 +1328,7 @@ sub_000b20:
 .type sub_000b54, %function
 sub_000b54:
 #ifdef CRO_USE_CPP
-    cpp_body title_menu_bound_reference_at_000b54_uint32, 0x18
+    cpp_body title_menu_check_module_free, 0x18
     .set .Lloc_000b68, sub_000b54 + 0x14
 #else
     ldr r0, [r0, #16]
@@ -1927,7 +1927,7 @@ sub_001038:
 .type sub_001170, %function
 sub_001170:
 #ifdef CRO_USE_CPP
-    cpp_body title_menu_forward_present_member_at_001170, 0x14
+    cpp_body title_menu_frame_draw_view_tree, 0x14
     .set .Lloc_001180, sub_001170 + 0x10
 #else
     ldr r0, [r0, #80]
@@ -3483,7 +3483,7 @@ sub_0023fc:
 .type sub_002458, %function
 sub_002458:
 #ifdef CRO_USE_CPP
-    cpp_body title_menu_forward_loaded_at_002458, 0x8
+    cpp_body title_menu_get_view_button_manager, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_0004b0
@@ -3618,7 +3618,7 @@ sub_002554:
 .type sub_0025b8, %function
 sub_0025b8:
 #ifdef CRO_USE_CPP
-    cpp_body title_menu_call_and_return_at_0025b8_uint32, 0x40
+    cpp_body title_menu_set_pane_visible, 0x40
     .set .Lloc_0025e0, sub_0025b8 + 0x28
 #else
     push {r4, r5, r6, lr}
@@ -4611,7 +4611,7 @@ sub_002fec:
 .type sub_003008, %function
 sub_003008:
 #ifdef CRO_USE_CPP
-    cpp_body title_menu_forward_loaded_at_003008, 0x8
+    cpp_body title_menu_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #40]
     b import_veneer_0005c8
@@ -4733,7 +4733,7 @@ sub_00303c:
 .type sub_003108, %function
 sub_003108:
 #ifdef CRO_USE_CPP
-    cpp_body title_menu_call_sequence_at_003108_uint32, 0x30
+    cpp_body title_menu_update_renderer_and_draw_frame, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -5180,7 +5180,7 @@ sub_0034f4:
 .type sub_0034fc, %function
 sub_0034fc:
 #ifdef CRO_USE_CPP
-    cpp_body title_menu_forward_loaded_at_0034fc, 0x8
+    cpp_body title_menu_get_view_g2d_util, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_000310
@@ -5310,7 +5310,7 @@ sub_0035d4:
 .type sub_0035f0, %function
 sub_0035f0:
 #ifdef CRO_USE_CPP
-    cpp_body title_menu_forward_loaded_at_0035f0, 0x8
+    cpp_body title_menu_prepare_renderer_for_draw_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #36]
     b import_veneer_0005c8

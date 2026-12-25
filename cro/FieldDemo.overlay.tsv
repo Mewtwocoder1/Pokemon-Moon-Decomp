@@ -37,7 +37,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000284	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_001af0	0x0	-	-	-
 0x000288	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xc4	-	-	-
 0x00028c	0xc	code	field_ro_chained_predicates_00e968_windows	i.field_ro_chained_predicate_at_00e968	0x8	-	-	-
-0x000298	0x10	provider	field_demo_set_word_c0		0x0	-	-	-
+0x000298	0x10	provider	field_demo_reset_render_path_iteration		0x0	-	-	-
 0x0002a8	0x24	provider	field_demo_call_sequence_at_0002a8_uint32		0x0	-	-	-
 0x0002cc	0x20	provider	field_demo_call_and_return_at_0002cc_uint32		0x0	-	-	-
 0x0002ec	0x4	provider	field_demo_empty_callback_at_0002ec		0x0	-	-	-
@@ -77,7 +77,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0003f8	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00c694	0x0	-	-	-
 0x0003fc	0x4	code	fielddemo_groups	i.gts_group_011aac_0	0x0	-	-	-
 0x000400	0x8	code	field_ro_model_commands_windows	i.field_ro_model_byte_756	0x84	-	-	-
-0x000408	0x18	provider	field_demo_bound_reference_at_000408_uint32		0x0	-	-	-
+0x000408	0x18	provider	field_demo_prepare_sequence_for_draw		0x0	-	-	-
 0x000420	0x8	provider	field_demo_return_constant		0x0	-	-	-
 0x000428	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x000430	0x4	code	field_ro_live_member_queries_4_windows	i.field_ro_read_members_at_022c50	0x4	-	-	-
@@ -141,7 +141,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0005b0	0x4	code	zukan_member_writes_01059c_windows	i.zukan_write_at_012528	0x0	-	-	-
 0x0005b4	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x208	-	-
 0x0005bc	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_frame_counter	0x64	-	-	-
-0x0005c4	0x1c	provider	field_demo_bound_reference_at_0005c4_uint32		0x0	-	-	-
+0x0005c4	0x1c	provider	field_demo_draw_sequence		0x0	-	-	-
 0x0005e0	0xc	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_0019b4	0x0	-	-	-
 0x0005ec	0x8	code	field_ro_field_operations_windows	i.field_ro_release_script_buffer	0x14	-	-	-
 0x0005f4	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x8	-	-	-

@@ -462,7 +462,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000e94	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_0041ec	0x18	-	-	-
 0x000e98	0x8	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0207b0	0xc	-	-	-
 0x000ea0	0x8	code	field_ro_direct_exit_frames_windows	i.field_ro_pass_state_at_0312b0	0x24	0x288	-	-
-0x000ea8	0x18	provider	connection_call_and_return_at_000ea8_uint32		0x0	-	-	-
+0x000ea8	0x18	provider	connection_update_network_cursor_and_message_window		0x0	-	-	-
 0x000ec0	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_forward_at_00d94c	0x0	-	-	-
 0x000ec4	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_001be4	0x8	-	-	-
 0x000ec8	0x8	code	field_ro_field_operations_windows	i.field_ro_detach_edge_target	0xc	0x2a0	-	-
@@ -1651,7 +1651,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002a64	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0061e0	0x0	-	-	-
 0x002a68	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_0733c0	0x0	-	-	-
 0x002a6c	0x10	code	field_ro_model_service_calls_windows	i.field_ro_get_zone_resource	0x44	0x430	-	-
-0x002a7c	0x2c	provider	connection_write_fields_return_at_002a7c		0x0	-	-	-
+0x002a7c	0x2c	provider	connection_initialize_network_application_system		0x0	-	-	-
 0x002aa8	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x002ab0	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x2b28	-	-
 0x002ab4	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_025864	0x0	-	-	-
@@ -1966,7 +1966,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x003174	0x4	code	zukan_local_records_11_windows	i.zukan_local_record_at_0028ec	0x10	-	-	-
 0x003178	0xc	code	zukan_forward_frames_windows	i.zukan_save_4_args_1_locals_0_components	0x24	0x458,0x278	-	-
 0x003184	0x8	code	field_ro_argument_frames_windows	i.field_ro_argument_frame_at_061010	0x3c	-	-	-
-0x00318c	0x1c	provider	connection_call_sequence_at_00318c_uint32		0x0	-	-	-
+0x00318c	0x1c	provider	connection_get_picture_pane		0x0	-	-	-
 0x0031a8	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x0	-	-	-
 0x0031b0	0x8	code	field_ro_actor_helpers_windows	i.field_ro_update_resource_02ac58	0x4	0x468	-	-
 0x0031b8	0xc	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x200	0x31f4,0x470	-	-
@@ -2001,10 +2001,10 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00331c	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
 0x003320	0x48	provider	connection_call_sequence_at_003320_uint32		0x0	-	-	-
 0x003368	0x4	provider	connection_forward_at_003368		0x0	-	-	-
-0x00336c	0x34	provider	connection_call_and_return_at_00336c_uint32		0x0	-	-	-
-0x0033a0	0x1c	provider	connection_call_and_return_value_at_0033a0		0x0	-	-	-
-0x0033bc	0x1c	provider	connection_call_and_return_value_at_0033bc		0x0	-	-	-
-0x0033d8	0x24	provider	connection_call_sequence_value_at_0033d8		0x0	-	-	-
+0x00336c	0x34	provider	connection_initialize_network_frame_from_work		0x0	-	-	-
+0x0033a0	0x1c	provider	connection_push_second_subview		0x0	-	-	-
+0x0033bc	0x1c	provider	connection_push_first_subview		0x0	-	-	-
+0x0033d8	0x24	provider	connection_reset_both_subview_roots		0x0	-	-	-
 0x0033fc	0xc	code	field_ro_actor_helpers_windows	i.field_ro_update_resource_02ac58	0x0	0x4a0	-	-
 0x003408	0x8	code	field_ro_object_transitions_windows	i.field_ro_disable_model_edges	0x50	-	-	-
 0x003410	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-

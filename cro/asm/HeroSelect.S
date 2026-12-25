@@ -988,7 +988,7 @@ sub_00086c:
 .type sub_0008ac, %function
 sub_0008ac:
 #ifdef CRO_USE_CPP
-    cpp_body hero_select_forward_present_member_at_0008ac, 0x14
+    cpp_body hero_select_update_menu_cursor_if_present, 0x14
     .set .Lloc_0008bc, sub_0008ac + 0x10
 #else
     ldr r0, [r0, #8]
@@ -1670,7 +1670,7 @@ sub_000ec4:
 .type sub_000fdc, %function
 sub_000fdc:
 #ifdef CRO_USE_CPP
-    cpp_body hero_select_forward_present_member_at_000fdc, 0x14
+    cpp_body hero_select_frame_draw_view_tree, 0x14
     .set .Lloc_000fec, sub_000fdc + 0x10
 #else
     ldr r0, [r0, #72]
@@ -3093,7 +3093,7 @@ sub_001f08:
 .type sub_001f30, %function
 sub_001f30:
 #ifdef CRO_USE_CPP
-    cpp_body hero_select_call_and_return_at_001f30_uint32, 0x40
+    cpp_body hero_select_set_pane_visible, 0x40
     .set .Lloc_001f58, sub_001f30 + 0x28
 #else
     push {r4, r5, r6, lr}
@@ -3121,7 +3121,7 @@ sub_001f30:
 .type sub_001f70, %function
 sub_001f70:
 #ifdef CRO_USE_CPP
-    cpp_body hero_select_forward_loaded_at_001f70, 0x8
+    cpp_body hero_select_get_view_g2d_util, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_0002e0
@@ -3895,7 +3895,7 @@ sub_0026a0:
 .type sub_00276c, %function
 sub_00276c:
 #ifdef CRO_USE_CPP
-    cpp_body hero_select_call_sequence_at_00276c_uint32, 0x30
+    cpp_body hero_select_update_renderer_and_draw_frame, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

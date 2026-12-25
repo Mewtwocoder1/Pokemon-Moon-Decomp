@@ -7,7 +7,7 @@ extern "C" uint32_t cro_target_FieldGimmickJoinFesta_one_000188(uint32_t);
 extern "C" uint32_t cro_target_FieldGimmickJoinFesta_one_000190(uint32_t);
 
 // CRO file offset 0x338.
-extern "C" uint32_t field_gimmick_join_festa_call_sequence_at_000338_uint32(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
+extern "C" uint32_t field_gimmick_join_festa_update_components_after_ready(uint32_t word_0, uint32_t word_1, uint32_t word_2, uint32_t word_3)
 {
     uint32_t result_2 = cro_target_FieldGimmickJoinFesta_four_000780(word_0, word_1, word_2, word_3);
     if (result_2) {

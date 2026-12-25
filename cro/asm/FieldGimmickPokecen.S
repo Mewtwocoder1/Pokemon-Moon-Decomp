@@ -2562,7 +2562,7 @@ sub_001b30:
 .type sub_001b34, %function
 sub_001b34:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_pokecen_call_sequence_at_001b34_uint32, 0x30
+    cpp_body field_gimmick_pokecen_initialize_nested_bin_linker, 0x30
 #else
     push {r4, lr}
     mov r4, r0

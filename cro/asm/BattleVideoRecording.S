@@ -1508,7 +1508,7 @@ sub_000ec4:
 .type sub_000f08, %function
 sub_000f08:
 #ifdef CRO_USE_CPP
-    cpp_body battle_video_recording_forward_at_000f08, 0x4
+    cpp_body battle_video_recording_upp_root_view_update, 0x4
 #else
     b import_veneer_000210
 #endif
@@ -2631,7 +2631,7 @@ sub_001984:
 .type sub_001b28, %function
 sub_001b28:
 #ifdef CRO_USE_CPP
-    cpp_body battle_video_recording_forward_loaded_at_001b28, 0x8
+    cpp_body battle_video_recording_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #56]
     b import_veneer_000328

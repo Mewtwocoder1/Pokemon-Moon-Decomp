@@ -1910,7 +1910,7 @@ sub_0011f4:
 .type sub_0011f8, %function
 sub_0011f8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_profile_call_and_return_at_0011f8_uint32, 0x2c
+    cpp_body join_festa_profile_set_text_box_pane_string, 0x2c
     .set .Lloc_001220, sub_0011f8 + 0x28
 #else
     push {r4, lr}
@@ -2009,7 +2009,7 @@ sub_0012cc:
 .type sub_001310, %function
 sub_001310:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_profile_call_and_return_at_001310_uint32, 0x18
+    cpp_body join_festa_profile_lower_view_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -4263,7 +4263,7 @@ sub_002bac:
 .type sub_002bb0, %function
 sub_002bb0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_profile_call_sequence_at_002bb0_uint32, 0x28
+    cpp_body join_festa_profile_pop_second_subview_if_parent_present, 0x28
     .set .Lloc_002bd4, sub_002bb0 + 0x24
 #else
     push {r4, r5, r6, lr}
@@ -4285,7 +4285,7 @@ sub_002bb0:
 .type sub_002bd8, %function
 sub_002bd8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_profile_call_and_return_at_002bd8_uint32, 0x28
+    cpp_body join_festa_profile_push_and_enable_second_subview, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -4835,7 +4835,7 @@ sub_003128:
 .type sub_003190, %function
 sub_003190:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_profile_call_and_return_value_at_003190, 0x1c
+    cpp_body join_festa_profile_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -4850,7 +4850,7 @@ sub_003190:
 .type sub_0031ac, %function
 sub_0031ac:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_profile_call_and_return_value_at_0031ac, 0x1c
+    cpp_body join_festa_profile_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -4879,7 +4879,7 @@ sub_0031cc:
 .type sub_0031d0, %function
 sub_0031d0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_profile_call_and_return_at_0031d0_uint32, 0x34
+    cpp_body join_festa_profile_initialize_network_frame_from_work, 0x34
     .set .Lloc_003200, sub_0031d0 + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -4971,7 +4971,7 @@ sub_003290:
 .type sub_0032a8, %function
 sub_0032a8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_profile_call_sequence_at_0032a8_uint32, 0x48
+    cpp_body join_festa_profile_disable_input_for_five_views, 0x48
 #else
     push {r4, lr}
     mov r4, r0
@@ -5166,7 +5166,7 @@ sub_003488:
 .type sub_003508, %function
 sub_003508:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_profile_write_fields_return_at_003508, 0x2c
+    cpp_body join_festa_profile_initialize_network_application_system, 0x2c
     .set .Lloc_003530, sub_003508 + 0x28
 #else
     push {r4, lr}

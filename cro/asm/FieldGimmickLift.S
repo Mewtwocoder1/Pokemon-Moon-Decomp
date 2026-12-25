@@ -892,7 +892,7 @@ sub_000954:
 .type sub_000964, %function
 sub_000964:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_lift_advance_ready_state, 0x2c
+    cpp_body field_gimmick_lift_advance_ready_state_or_assert, 0x2c
     .set .Lloc_00098c, sub_000964 + 0x28
 #else
     ldrb r1, [r0, #24]

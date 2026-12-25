@@ -1432,7 +1432,7 @@ sub_0009c8:
 .type sub_0009d0, %function
 sub_0009d0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_video_player_forward_loaded_at_0009d0, 0xc
+    cpp_body battle_video_player_check_subview_exists, 0xc
 #else
     ldr r1, [r0, #68]
     ldr r0, [r0, #40]
@@ -2822,7 +2822,7 @@ sub_001ab0:
 .type sub_001af4, %function
 sub_001af4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_video_player_call_sequence_at_001af4_uint32, 0x2c
+    cpp_body battle_video_player_upp_root_view_update, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -6913,7 +6913,7 @@ sub_004b34:
 .type sub_004bc8, %function
 sub_004bc8:
 #ifdef CRO_USE_CPP
-    cpp_body battle_video_player_forward_at_004bc8, 0x4
+    cpp_body battle_video_player_upp_game_info_view_update, 0x4
 #else
     b import_veneer_000290
 #endif
@@ -9771,7 +9771,7 @@ sub_006d00:
 .type sub_006d10, %function
 sub_006d10:
 #ifdef CRO_USE_CPP
-    cpp_body battle_video_player_call_sequence_at_006d10_uint32, 0x2c
+    cpp_body battle_video_player_attach_subviews, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -12343,7 +12343,7 @@ sub_008b60:
 .type sub_008bf0, %function
 sub_008bf0:
 #ifdef CRO_USE_CPP
-    cpp_body battle_video_player_forward_at_008bf0, 0x4
+    cpp_body battle_video_player_upp_game_result_view_update, 0x4
 #else
     b import_veneer_000290
 #endif
@@ -14044,7 +14044,7 @@ sub_009fc4:
 .type sub_009fd4, %function
 sub_009fd4:
 #ifdef CRO_USE_CPP
-    cpp_body battle_video_player_forward_loaded_at_009fd4, 0x8
+    cpp_body battle_video_player_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #48]
     b import_veneer_000780

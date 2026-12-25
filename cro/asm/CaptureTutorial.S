@@ -5616,7 +5616,7 @@ sub_002d58:
 .type sub_003ca0, %function
 sub_003ca0:
 #ifdef CRO_USE_CPP
-    cpp_body capture_tutorial_forward_loaded_at_003ca0, 0x8
+    cpp_body capture_tutorial_register_pokemon_name_number, 0x8
 #else
     ldr r0, [r0, #2232]
     b import_veneer_000398

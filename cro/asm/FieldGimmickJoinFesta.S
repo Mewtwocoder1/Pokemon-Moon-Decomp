@@ -417,7 +417,7 @@ sub_000334:
 .type sub_000338, %function
 sub_000338:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_join_festa_call_sequence_at_000338_uint32, 0x30
+    cpp_body field_gimmick_join_festa_update_components_after_ready, 0x30
     .set .Lloc_00035c, sub_000338 + 0x24
 #else
     push {r4, lr}
@@ -549,7 +549,7 @@ sub_000430:
 .type sub_000434, %function
 sub_000434:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_join_festa_call_and_return_at_000434_uint32, 0x24
+    cpp_body field_gimmick_join_festa_refresh_component_parent_links_after_ready, 0x24
     .set .Lloc_000454, sub_000434 + 0x20
 #else
     push {r4, lr}
@@ -772,7 +772,7 @@ sub_0005f4:
 .type sub_0006a8, %function
 sub_0006a8:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_join_festa_call_sequence_value_at_0006a8, 0x48
+    cpp_body field_gimmick_join_festa_release_components_in_order, 0x48
     .set .Lloc_0006ec, sub_0006a8 + 0x44
 #else
     push {r4, lr}
@@ -802,7 +802,7 @@ sub_0006a8:
 .type sub_0006f0, %function
 sub_0006f0:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_join_festa_test_byte_4c, 20
+    cpp_body field_gimmick_join_festa_is_setup_complete, 20
 #else
     ldrb r0, [r0, #76]
     cmp r0, #6

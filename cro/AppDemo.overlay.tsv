@@ -62,9 +62,9 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000354	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0230e8	0x4	0x125c	-	-
 0x00035c	0x8	code	field_ro_conditional_updates_00272c_windows	i.field_ro_conditional_update_at_00bcb0	0x0	-	-	-
 0x000364	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
-0x00036c	0x8	provider	app_demo_get_word_24		0x0	-	-	-
+0x00036c	0x8	provider	app_demo_get_sequence_selection		0x0	-	-	-
 0x000374	0x4	provider	app_demo_empty_callback_at_000374		0x0	-	-	-
-0x000378	0x10	provider	app_demo_set_indirect_byte_20_via_28_at_000378		0x0	-	-	-
+0x000378	0x10	provider	app_demo_request_sequence_stop		0x0	-	-	-
 0x000388	0xc	code	field_ro_field_operations_windows	i.field_ro_refresh_state_code	0x0	-	-	-
 0x000394	0x8	code	field_ro_child_links_windows	i.field_ro_disable_children	0x28	-	-	-
 0x00039c	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x2c	0x3c4	-	-
@@ -287,7 +287,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000908	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
 0x00090c	0xc	code	field_ro_resource_parameters_windows	i.field_ro_release_resource_parameters	0x8	0x91c	-	-
 0x000918	0x8	code	field_ro_actor_helpers_windows	i.field_ro_switch_effect_03c680	0x28	0x258	-	-
-0x000920	0x34	provider	app_demo_write_fields_return_at_000920		0x0	-	-	-
+0x000920	0x34	provider	app_demo_initialize_utility		0x0	-	-	-
 0x000954	0x4	provider	app_demo_forward_at_000954		0x0	-	-	-
 0x000958	0x4	provider	app_demo_empty_callback_at_000374		0x0	-	-	-
 0x00095c	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x0	-	-	-
@@ -449,7 +449,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000d38	0x8	code	field_ro_member_update_constant_destination_r4_windows	i.field_ro_update_member_at_07e524	0x0	-	-	-
 0x000d40	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x10	-	-	-
 0x000d48	0x4	synthetic-pool	appdemo_records	.rodata.appdemo_records_synthetic_pool	0x64	-	-	-
-0x000d4c	0x10	provider	app_demo_field_access_at_000d4c_uint32		0x0	-	-	-
+0x000d4c	0x10	provider	app_demo_configure_second_intro_sequence		0x0	-	-	-
 0x000d5c	0xc	code	zukan_record_pair_assignments_windows	i.zukan_assign_pair_other_1_0	0x0	0x190	-	-
 0x000d68	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_model_header_0263dc	0x8	0xda8	-	-
 0x000d70	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_005af4	0x0	-	-	-
@@ -479,7 +479,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000e08	0x8	code	field_ro_member_update_constant_destination_r4_windows	i.field_ro_update_member_at_07e524	0x0	-	-	-
 0x000e10	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x10	-	-	-
 0x000e18	0x4	synthetic-pool	appdemo_records	.rodata.appdemo_records_synthetic_pool	0x74	-	-	-
-0x000e1c	0x20	provider	app_demo_call_and_return_value_at_000e1c		0x0	-	-	-
+0x000e1c	0x20	provider	app_demo_configure_evolution_sequence		0x0	-	-	-
 0x000e3c	0xc	code	zukan_record_pair_assignments_windows	i.zukan_assign_pair_other_1_0	0x0	0x190	-	-
 0x000e48	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_model_header_0263dc	0x8	0xe88	-	-
 0x000e50	0x4	code	appdemo_scalar	i.mysterygift_add_00e1b4	0x0	-	-	-
@@ -639,15 +639,15 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00122c	0x20	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_owned_block_07e504	0xc	0x1250,0x1248,0x198	-	-
 0x00124c	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
 0x001250	0x4	synthetic-pool	appdemo_records	.rodata.appdemo_records_synthetic_pool	0x9c	-	-	-
-0x001254	0x8	provider	app_demo_return_constant		0x0	-	-	-
-0x00125c	0x14	provider	app_demo_test_word_1c		0x0	-	-	-
+0x001254	0x8	provider	app_demo_get_default_heap_profile		0x0	-	-	-
+0x00125c	0x14	provider	app_demo_is_state_four		0x0	-	-	-
 0x001270	0x8	provider	app_demo_return_1_at_001270		0x0	-	-	-
-0x001278	0x8	provider	app_demo_return_2_at_001278		0x0	-	-	-
-0x001280	0x8	provider	app_demo_return_3_at_001280		0x0	-	-	-
+0x001278	0x8	provider	app_demo_get_gift_heap_profile		0x0	-	-	-
+0x001280	0x8	provider	app_demo_get_congrats_heap_profile		0x0	-	-	-
 0x001288	0x8	provider	app_demo_return_1_at_001270		0x0	-	-	-
 0x001290	0x8	provider	app_demo_return_1_at_001270		0x0	-	-	-
-0x001298	0x8	provider	app_demo_get_word_4		0x0	-	-	-
-0x0012a0	0x10	provider	app_demo_set_indirect_byte_20_via_8_at_0012a0		0x0	-	-	-
+0x001298	0x8	provider	app_demo_get_sequence_selection_from_secondary_base		0x0	-	-	-
+0x0012a0	0x10	provider	app_demo_request_sequence_stop_from_secondary_base		0x0	-	-	-
 0x0012b0	0x8	code	field_ro_method_table_members_windows	i.field_ro_release_node_attachments_08e8bc	0x0	-	-	-
 0x0012b8	0x4	code	appdemo_scalar	i.nbr_ldr_007910	0x0	-	-	-
 0x0012bc	0x14	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_owned_block_07e504	0xc	0x12e4,0x12d8,0x198	-	-
@@ -802,7 +802,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0016ac	0x8	code	field_ro_member_update_constant_destination_r4_windows	i.field_ro_update_member_at_07e524	0x0	-	-	-
 0x0016b4	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x10	-	-	-
 0x0016bc	0x4	synthetic-pool	appdemo_records	.rodata.appdemo_records_synthetic_pool	0xc8	-	-	-
-0x0016c0	0x10	provider	app_demo_field_access_at_0016c0_uint32		0x0	-	-	-
+0x0016c0	0x10	provider	app_demo_configure_second_intro_sequence_from_secondary_base		0x0	-	-	-
 0x0016d0	0x8	code	field_ro_method_table_members_windows	i.field_ro_release_node_attachments_08e8bc	0x0	-	-	-
 0x0016d8	0x4	code	appdemo_scalar	i.nbr_ldr_007910	0x0	-	-	-
 0x0016dc	0x14	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_owned_block_07e504	0xc	0x1704,0x16f8,0x198	-	-

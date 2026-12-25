@@ -996,7 +996,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001b20	0x8	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_01fd9c	0x8	-	-	-
 0x001b28	0x8	code	field_ro_actor_helpers_windows	i.field_ro_switch_effect_03c680	0x28	0x25c	-	-
 0x001b30	0x4	provider	field_gimmick_pokecen_empty_callback_at_0003e0		0x0	-	-	-
-0x001b34	0x30	provider	field_gimmick_pokecen_call_sequence_at_001b34_uint32		0x0	-	-	-
+0x001b34	0x30	provider	field_gimmick_pokecen_initialize_nested_bin_linker		0x0	-	-	-
 0x001b64	0xc	code	field_ro_call_frames_7_windows	i.field_ro_preserve_return_at_060c5c	0x0	-	-	-
 0x001b70	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
 0x001b74	0x8	code	field_ro_call_context_4_5_windows	i.field_ro_call_at_06a770	0xc	0x2fc	-	-

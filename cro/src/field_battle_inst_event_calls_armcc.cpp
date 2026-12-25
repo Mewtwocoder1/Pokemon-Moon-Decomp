@@ -4,7 +4,7 @@
 
 
 // CRO file offset 0x6cc.
-extern "C" uint32_t field_battle_inst_event_indirect_dispatch_value_at_0006cc(uint32_t word_0, uint32_t, uint32_t, uint32_t)
+extern "C" uint32_t field_battle_inst_event_release_connect_event_member(uint32_t word_0, uint32_t, uint32_t, uint32_t)
 {
     uint32_t loaded_2 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x1c);
     if (loaded_2 == 0u) {

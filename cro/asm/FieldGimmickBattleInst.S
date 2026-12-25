@@ -703,7 +703,7 @@ sub_0007f4:
 .type sub_00084c, %function
 sub_00084c:
 #ifdef CRO_USE_CPP
-    cpp_body field_gimmick_battle_inst_call_and_return_at_00084c_uint32, 0x3c
+    cpp_body field_gimmick_battle_inst_poll_selected_move_model_step, 0x3c
     .set .Lloc_000880, sub_00084c + 0x34
     .set .Lloc_000884, sub_00084c + 0x38
 #else

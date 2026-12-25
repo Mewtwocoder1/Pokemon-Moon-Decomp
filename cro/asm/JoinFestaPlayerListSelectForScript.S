@@ -2681,7 +2681,7 @@ sub_001ab8:
 .type sub_001b38, %function
 sub_001b38:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_for_script_write_fields_return_at_001b38, 0x2c
+    cpp_body join_festa_player_list_select_for_script_initialize_network_application_system, 0x2c
     .set .Lloc_001b60, sub_001b38 + 0x28
 #else
     push {r4, lr}
@@ -2920,7 +2920,7 @@ sub_001da4:
 .type sub_001da8, %function
 sub_001da8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_for_script_call_and_return_at_001da8_uint32, 0x34
+    cpp_body join_festa_player_list_select_for_script_initialize_network_frame_from_work, 0x34
     .set .Lloc_001dd8, sub_001da8 + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -2945,7 +2945,7 @@ sub_001da8:
 .type sub_001ddc, %function
 sub_001ddc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_for_script_call_and_return_value_at_001ddc, 0x1c
+    cpp_body join_festa_player_list_select_for_script_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -2960,7 +2960,7 @@ sub_001ddc:
 .type sub_001df8, %function
 sub_001df8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_for_script_call_and_return_value_at_001df8, 0x1c
+    cpp_body join_festa_player_list_select_for_script_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3032,7 +3032,7 @@ sub_001e14:
 .type sub_001ea0, %function
 sub_001ea0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_for_script_call_and_return_at_001ea0_uint32, 0x28
+    cpp_body join_festa_player_list_select_for_script_push_and_enable_second_subview, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3050,7 +3050,7 @@ sub_001ea0:
 .type sub_001ec8, %function
 sub_001ec8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_for_script_call_sequence_at_001ec8_uint32, 0x28
+    cpp_body join_festa_player_list_select_for_script_pop_second_subview_if_parent_present, 0x28
     .set .Lloc_001eec, sub_001ec8 + 0x24
 #else
     push {r4, r5, r6, lr}
@@ -3082,7 +3082,7 @@ sub_001ef0:
 .type sub_001f08, %function
 sub_001f08:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_player_list_select_for_script_call_sequence_at_001f08_uint32, 0x6c
+    cpp_body join_festa_player_list_select_for_script_set_view_inputs_enabled, 0x6c
 #else
     push {r4, lr}
     mov r4, r0

@@ -434,7 +434,7 @@ import_veneer_0003e8:
 .type sub_0003f0, %function
 sub_0003f0:
 #ifdef CRO_USE_CPP
-    cpp_body number_input_call_sequence_at_0003f0_uint32, 0x44
+    cpp_body number_input_is_either_layout_animation_running, 0x44
     .set .Lloc_00042c, sub_0003f0 + 0x3c
     .set .Lloc_000430, sub_0003f0 + 0x40
 #else
@@ -553,7 +553,7 @@ sub_0004bc:
 .type sub_000538, %function
 sub_000538:
 #ifdef CRO_USE_CPP
-    cpp_body number_input_bound_reference_at_000538_uint32, 0x18
+    cpp_body number_input_update_layout_if_enabled, 0x18
     .set .Lloc_00054c, sub_000538 + 0x14
 #else
     ldrb r1, [r0, #16]
@@ -859,7 +859,7 @@ sub_0008e0:
 .type sub_000940, %function
 sub_000940:
 #ifdef CRO_USE_CPP
-    cpp_body number_input_field_access_at_000940_uint32, 0x14
+    cpp_body number_input_initialize_layout_context, 0x14
 #else
     mov ip, #0
     str r1, [r0]
@@ -1522,7 +1522,7 @@ sub_001088:
 .type sub_0010fc, %function
 sub_0010fc:
 #ifdef CRO_USE_CPP
-    cpp_body number_input_bound_reference_at_0010fc_uint32, 0x24
+    cpp_body number_input_set_digit_text, 0x24
     .set .Lloc_001118, sub_0010fc + 0x1c
 #else
     add r1, r0, r1, lsl #2
@@ -1976,7 +1976,7 @@ sub_001560:
 .type sub_001604, %function
 sub_001604:
 #ifdef CRO_USE_CPP
-    cpp_body number_input_forward_loaded_at_001604, 0x10
+    cpp_body number_input_set_pane_visible, 0x10
 #else
     mov r2, r1
     ldr r1, [r0, #148]
@@ -1988,7 +1988,7 @@ sub_001604:
 .type sub_001614, %function
 sub_001614:
 #ifdef CRO_USE_CPP
-    cpp_body number_input_call_sequence_value_at_001614, 0x3c
+    cpp_body number_input_get_digit_character, 0x3c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -2602,7 +2602,7 @@ sub_001c3c:
 .type sub_001c44, %function
 sub_001c44:
 #ifdef CRO_USE_CPP
-    cpp_body number_input_forward_loaded_at_001c44, 0x8
+    cpp_body number_input_get_cursor_id, 0x8
 #else
     ldr r0, [r0, #24]
     b import_veneer_0003c8
@@ -2612,7 +2612,7 @@ sub_001c44:
 .type sub_001c4c, %function
 sub_001c4c:
 #ifdef CRO_USE_CPP
-    cpp_body number_input_forward_loaded_at_001c4c, 0x8
+    cpp_body number_input_get_held_button_id, 0x8
 #else
     ldr r0, [r0, #20]
     b import_veneer_0003d0
@@ -2622,7 +2622,7 @@ sub_001c4c:
 .type sub_001c54, %function
 sub_001c54:
 #ifdef CRO_USE_CPP
-    cpp_body number_input_clear_fields_at_001c54, 20
+    cpp_body number_input_clear_digit_group, 20
 #else
     mov r1, #0
     str r1, [r0]

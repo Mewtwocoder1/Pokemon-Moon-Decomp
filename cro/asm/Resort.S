@@ -9864,7 +9864,7 @@ sub_00584c:
 .type sub_0058f4, %function
 sub_0058f4:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_present_member_at_0058f4, 0x14
+    cpp_body resort_proc_prepare_draw, 0x14
     .set .Lloc_005904, sub_0058f4 + 0x10
 #else
     ldr r0, [r0, #772]
@@ -14014,7 +14014,7 @@ sub_0087fc:
 .type sub_008814, %function
 sub_008814:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_present_member_at_008814, 0x14
+    cpp_body resort_frame_set_input_enabled, 0x14
     .set .Lloc_008824, sub_008814 + 0x10
 #else
     ldr r0, [r0, #124]
@@ -17916,7 +17916,7 @@ sub_00b3c0:
 .type sub_00b470, %function
 sub_00b470:
 #ifdef CRO_USE_CPP
-    cpp_body resort_indirect_dispatch_value_at_00b470, 0x38
+    cpp_body resort_lower_farm_draw_update_view_input, 0x38
 #else
     push {r4, lr}
     mov r4, r0
@@ -19008,7 +19008,7 @@ sub_00bd3c:
 .type sub_00c0ac, %function
 sub_00c0ac:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_loaded_at_00c0ac, 0x8
+    cpp_body resort_get_bonus_level, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000728
@@ -19239,7 +19239,7 @@ sub_00c2fc:
 .type sub_00c374, %function
 sub_00c374:
 #ifdef CRO_USE_CPP
-    cpp_body resort_call_sequence_at_00c374_uint32, 0x40
+    cpp_body resort_spend_beans_and_set_bottle_service_time, 0x40
 #else
     push {r4, lr}
     mov r4, r0
@@ -23733,7 +23733,7 @@ sub_00f77c:
 .type sub_00f98c, %function
 sub_00f98c:
 #ifdef CRO_USE_CPP
-    cpp_body resort_call_and_return_at_00f98c_uint32, 0x2c
+    cpp_body resort_stop_view_animation, 0x2c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -23999,7 +23999,7 @@ sub_00fca4:
 .type sub_00fcd0, %function
 sub_00fcd0:
 #ifdef CRO_USE_CPP
-    cpp_body resort_bound_reference_at_00fcd0_uint32, 0x38
+    cpp_body resort_mark_update_and_set_adventure_time, 0x38
     .set .Lloc_00fcf8, sub_00fcd0 + 0x28
 #else
     mov r2, r0
@@ -24106,7 +24106,7 @@ sub_00fd78:
 .type sub_00fdd0, %function
 sub_00fdd0:
 #ifdef CRO_USE_CPP
-    cpp_body resort_indirect_dispatch_at_00fdd0_uint32, 0x54
+    cpp_body resort_get_resort_progress, 0x54
     .set .Lloc_00fe20, sub_00fdd0 + 0x50
 #else
     push {r4, lr}
@@ -24342,7 +24342,7 @@ sub_01001c:
 .type sub_010038, %function
 sub_010038:
 #ifdef CRO_USE_CPP
-    cpp_body resort_call_sequence_value_at_010038, 0x3c
+    cpp_body resort_release_scrollbar_and_pane_list, 0x3c
     .set .Lloc_010070, sub_010038 + 0x38
 #else
     push {r4, lr}
@@ -30219,7 +30219,7 @@ sub_0144c0:
 .type sub_014540, %function
 sub_014540:
 #ifdef CRO_USE_CPP
-    cpp_body resort_indirect_dispatch_at_014540_uint32, 0x7c
+    cpp_body resort_create_graphics_and_bind_input_listener, 0x7c
 #else
     push {r4, r5, r6, lr}
     mov r5, r1
@@ -31432,7 +31432,7 @@ sub_015388:
 .type sub_0153c0, %function
 sub_0153c0:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_loaded_at_0153c0, 0x8
+    cpp_body resort_get_view_button_manager, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_000548
@@ -34182,7 +34182,7 @@ sub_016fb0:
 .type sub_01709c, %function
 sub_01709c:
 #ifdef CRO_USE_CPP
-    cpp_body resort_call_and_return_at_01709c_uint32, 0x30
+    cpp_body resort_get_string_window_result, 0x30
     .set .Lloc_0170c4, sub_01709c + 0x28
     .set .Lloc_0170c8, sub_01709c + 0x2c
 #else
@@ -44878,7 +44878,7 @@ sub_01e7f4:
 .type sub_01e83c, %function
 sub_01e83c:
 #ifdef CRO_USE_CPP
-    cpp_body resort_indirect_dispatch_value_at_01e83c, 0x28
+    cpp_body resort_lower_beans_select_draw_set_input_enabled, 0x28
 #else
     push {r4, lr}
     mov r4, r0
@@ -47143,7 +47143,7 @@ sub_0200d8:
 .type sub_02011c, %function
 sub_02011c:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_at_02011c, 0x4
+    cpp_body resort_get_display_sex, 0x4
 #else
     b import_veneer_001100
 #endif
@@ -49425,7 +49425,7 @@ sub_021c10:
 .type sub_021cd8, %function
 sub_021cd8:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_at_021cd8, 0x4
+    cpp_body resort_upper_draw_update, 0x4
 #else
     b import_veneer_0004c8
 #endif
@@ -49734,7 +49734,7 @@ sub_021eac:
 .type sub_021eb4, %function
 sub_021eb4:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_adjusted_at_021eb4, 0x8
+    cpp_body resort_get_current_date_into_member, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000dc8
@@ -49990,7 +49990,7 @@ sub_02201c:
 .type sub_022024, %function
 sub_022024:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_adjusted_at_022024, 0x8
+    cpp_body resort_get_date_millisecond, 0x8
 #else
     add r0, r0, #8
     b import_veneer_001118
@@ -50000,7 +50000,7 @@ sub_022024:
 .type sub_02202c, %function
 sub_02202c:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_adjusted_at_02202c, 0x8
+    cpp_body resort_get_date_hour, 0x8
 #else
     add r0, r0, #8
     b import_veneer_001120
@@ -50010,7 +50010,7 @@ sub_02202c:
 .type sub_022034, %function
 sub_022034:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_adjusted_at_022034, 0x8
+    cpp_body resort_get_date_minute, 0x8
 #else
     add r0, r0, #8
     b import_veneer_001128
@@ -50020,7 +50020,7 @@ sub_022034:
 .type sub_02203c, %function
 sub_02203c:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_adjusted_at_02203c, 0x8
+    cpp_body resort_get_date_second, 0x8
 #else
     add r0, r0, #8
     b import_veneer_001130
@@ -50709,7 +50709,7 @@ sub_0225c0:
 .type sub_0225d8, %function
 sub_0225d8:
 #ifdef CRO_USE_CPP
-    cpp_body resort_forward_present_member_at_0225d8, 0x14
+    cpp_body resort_frame_set_input_enabled_from_secondary_base, 0x14
     .set .Lloc_0225e8, sub_0225d8 + 0x10
 #else
     ldr r0, [r0, #96]

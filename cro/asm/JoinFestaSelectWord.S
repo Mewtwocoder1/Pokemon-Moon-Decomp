@@ -1537,7 +1537,7 @@ sub_000dd0:
 .type sub_000e14, %function
 sub_000e14:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_select_word_call_and_return_at_000e14_uint32, 0x18
+    cpp_body join_festa_select_word_lower_view_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -3091,7 +3091,7 @@ sub_001da4:
 .type sub_001dfc, %function
 sub_001dfc:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_select_word_call_sequence_at_001dfc_uint32, 0x3c
+    cpp_body join_festa_select_word_setup_from_resource_buffers, 0x3c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3327,7 +3327,7 @@ sub_001fb0:
 .type sub_001fb4, %function
 sub_001fb4:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_select_word_call_and_return_at_001fb4_uint32, 0x28
+    cpp_body join_festa_select_word_push_and_enable_second_subview, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3964,7 +3964,7 @@ sub_002630:
 .type sub_0026b0, %function
 sub_0026b0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_select_word_write_fields_return_at_0026b0, 0x2c
+    cpp_body join_festa_select_word_initialize_network_application_system, 0x2c
     .set .Lloc_0026d8, sub_0026b0 + 0x28
 #else
     push {r4, lr}
@@ -4558,7 +4558,7 @@ sub_002a54:
 .type sub_002a58, %function
 sub_002a58:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_select_word_call_and_return_at_002a58_uint32, 0x34
+    cpp_body join_festa_select_word_initialize_network_frame_from_work, 0x34
     .set .Lloc_002a88, sub_002a58 + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -4583,7 +4583,7 @@ sub_002a58:
 .type sub_002a8c, %function
 sub_002a8c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_select_word_call_and_return_value_at_002a8c, 0x1c
+    cpp_body join_festa_select_word_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -4598,7 +4598,7 @@ sub_002a8c:
 .type sub_002aa8, %function
 sub_002aa8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_select_word_call_and_return_value_at_002aa8, 0x1c
+    cpp_body join_festa_select_word_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

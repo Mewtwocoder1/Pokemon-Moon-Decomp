@@ -697,7 +697,7 @@ sub_00055c:
 .type sub_000620, %function
 sub_000620:
 #ifdef CRO_USE_CPP
-    cpp_body super_training_write_fields_return_at_000620, 0x2c
+    cpp_body super_training_initialize_game_process, 0x2c
     .set .Lloc_000648, sub_000620 + 0x28
 #else
     push {r4, lr}
@@ -2993,7 +2993,7 @@ sub_001f3c:
 .type sub_001f40, %function
 sub_001f40:
 #ifdef CRO_USE_CPP
-    cpp_body super_training_call_and_return_at_001f40_uint32, 0x24
+    cpp_body super_training_set_view_inputs_enabled, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -4691,7 +4691,7 @@ sub_0030dc:
 .type sub_003154, %function
 sub_003154:
 #ifdef CRO_USE_CPP
-    cpp_body super_training_forward_loaded_at_003154, 0x8
+    cpp_body super_training_add_subview_to_second_view, 0x8
 #else
     ldr r0, [r0, #16]
     b import_veneer_000460
@@ -4701,7 +4701,7 @@ sub_003154:
 .type sub_00315c, %function
 sub_00315c:
 #ifdef CRO_USE_CPP
-    cpp_body super_training_forward_loaded_at_00315c, 0x8
+    cpp_body super_training_add_subview_to_first_view, 0x8
 #else
     ldr r0, [r0, #12]
     b import_veneer_000460
@@ -4711,7 +4711,7 @@ sub_00315c:
 .type sub_003164, %function
 sub_003164:
 #ifdef CRO_USE_CPP
-    cpp_body super_training_call_sequence_value_at_003164, 0x24
+    cpp_body super_training_reset_both_subview_roots, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -4728,7 +4728,7 @@ sub_003164:
 .type sub_003188, %function
 sub_003188:
 #ifdef CRO_USE_CPP
-    cpp_body super_training_call_and_return_at_003188_uint32, 0x20
+    cpp_body super_training_attach_subview_and_enable_input, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #16]

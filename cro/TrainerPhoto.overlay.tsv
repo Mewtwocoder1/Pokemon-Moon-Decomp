@@ -272,7 +272,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00095c	0x4	code	field_ro_group_lifetimes_windows	i.field_ro_reset_process_state	0x8c	-	-	-
 0x000960	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_013e04	0x4	0x1d0	-	-
 0x000968	0x8	code	field_ro_group_lifetimes_windows	i.field_ro_advance_resource_shutdown	0x80	-	-	-
-0x000970	0x8	provider	trainer_photo_forward_loaded_at_000970		0x0	-	-	-
+0x000970	0x8	provider	trainer_photo_prepare_renderer_for_draw		0x0	-	-	-
 0x000978	0x4	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_00388c	0x0	-	-	-
 0x00097c	0x8	code	field_ro_forwarding_frames_windows	i.field_ro_tail_values_forward_at_018fd8	0x4	-	-	-
 0x000984	0x4	code	field_ro_member_computations_5_6_7_windows	i.field_ro_compute_members_at_00ed00	0x0	-	-	-
@@ -1323,7 +1323,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00233c	0x4	code	trainerphoto_scalar	i.bag_ldr_012f30	0x0	-	-	-
 0x002340	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0095a0	0xc	0x480	-	-
 0x002348	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x002350	0x4	provider	trainer_photo_forward_at_002350		0x0	-	-	-
+0x002350	0x4	provider	trainer_photo_upp_root_view_update		0x0	-	-	-
 0x002354	0x10	provider	trainer_photo_call_and_return_value_at_002354		0x0	-	-	-
 0x002364	0x8	code	field_ro_call_frames_2_windows	i.field_ro_preserve_return_at_003a98	0x0	-	-	-
 0x00236c	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_008370	0x0	-	-	-
@@ -1651,7 +1651,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002b38	0x4	code	trainerphoto_scalar	i.resort_strb_0186cc	0x0	-	-	-
 0x002b3c	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_01dd5c	0x8	0x470	-	-
 0x002b44	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_001eb4	0x4	-	-	-
-0x002b48	0x28	provider	trainer_photo_call_sequence_at_002b48_uint32		0x0	-	-	-
+0x002b48	0x28	provider	trainer_photo_check_animation_end		0x0	-	-	-
 0x002b70	0xc	code	field_ro_field_operations_windows	i.field_ro_read_required_member	0x0	-	-	-
 0x002b7c	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_frame_counter	0x28	0x3bbc	-	-
 0x002b84	0x8	code	field_ro_object_transitions_windows	i.field_ro_enable_model_edges	0x50	-	-	-
@@ -2312,7 +2312,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x003a74	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00bf80	0x10	0x1cb4	-	-
 0x003a7c	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
 0x003a80	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
-0x003a84	0x10	provider	trainer_photo_forward_loaded_at_003a84		0x0	-	-	-
+0x003a84	0x10	provider	trainer_photo_shoot_confirm_frame_draw_view_tree		0x0	-	-	-
 0x003a94	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x003a9c	0x4	code	field_ro_live_member_queries_5_windows	i.field_ro_read_members_at_03e700	0x0	-	-	-
 0x003aa0	0x8	code	zukan_comparison_paths_5_001560_windows	i.zukan_compare_at_003758	0x0	0x3abc	-	-
@@ -2382,7 +2382,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x003c54	0x4	code	zukan_direct_requests_11_windows	i.zukan_direct_request_at_00b868	0x0	-	-	-
 0x003c58	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0095a0	0xc	0x480	-	-
 0x003c60	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x003c68	0x4	provider	trainer_photo_forward_at_003c68		0x0	-	-	-
+0x003c68	0x4	provider	trainer_photo_upp_shoot_frame_view_update		0x0	-	-	-
 0x003c6c	0x10	provider	trainer_photo_call_and_return_value_at_003c6c		0x0	-	-	-
 0x003c7c	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x003c84	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_001584	0x0	-	-	-

@@ -353,7 +353,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000b44	0x8	code	field_ro_model_service_calls_windows	i.field_ro_draw_view_for_frame	0x3c	-	-	-
 0x000b4c	0xc	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00d754	0x8	0x250	-	-
 0x000b58	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x000b60	0x4	provider	game_over_forward_at_000b60		0x0	-	-	-
+0x000b60	0x4	provider	game_over_update_view		0x0	-	-	-
 0x000b64	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x0	-	-	-
 0x000b6c	0x4	code	zukan_convert_components_windows	i.zukan_unsigned_to_float_direct_2	0x4	-	-	-
 0x000b70	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_0123d8	0x8	-	-	-
@@ -489,7 +489,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000e8c	0x4	code	field_ro_mixed_row_updates_windows	i.field_ro_accumulate_row_at_059a30_adjust	0x34	-	-	-
 0x000e90	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00bb08	0x8	-	-	-
 0x000e94	0x8	code	gameover_components	i.box_components_01420c_0	0x0	-	-	-
-0x000e9c	0x20	provider	game_over_call_and_return_value_at_000e9c		0x0	-	-	-
+0x000e9c	0x20	provider	game_over_disable_frame_view_input		0x0	-	-	-
 0x000ebc	0x4	code	zukan_frame_exits_windows	i.zukan_preserve_7_in_0_words_then_forward	0x10	-	-	-
 0x000ec0	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_01bf24	0x8	-	-	-
 0x000ec4	0x4	code	battle_bitmap_bit_tests_armcc	i.battle_next_enabled_choice_with_mask	0x0	-	-	-
@@ -501,7 +501,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000ef8	0x8	code	field_ro_field_operations_windows	i.field_ro_release_model_member	0x30	-	-	-
 0x000f00	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
 0x000f04	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
-0x000f08	0x8	provider	game_over_forward_loaded_at_000f08		0x0	-	-	-
+0x000f08	0x8	provider	game_over_draw_frame_cell_view_tree		0x0	-	-	-
 0x000f10	0x8	code	zukan_call_frames_2_windows	i.zukan_preserve_return_at_00c8a8	0x0	-	-	-
 0x000f18	0x8	code	field_ro_extended_initializers_windows	i.field_ro_initialize_transform_configuration	0x18	-	-	-
 0x000f20	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0x14	0x2b0	-	-
@@ -549,7 +549,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001024	0xc	synthetic-pool	gameover_records	.rodata.gameover_records_synthetic_pool	0x70	-	-	-
 0x001030	0x4	provider	game_over_forward_at_001030		0x0	-	-	-
 0x001034	0x4	provider	game_over_empty_callback_at_000370		0x0	-	-	-
-0x001038	0x14	provider	game_over_conditionally_set_byte_c		0x0	-	-	-
+0x001038	0x14	provider	game_over_advance_shutdown_state		0x0	-	-	-
 0x00104c	0x4	code	field_ro_field_operations_windows	i.field_ro_reset_state_if_present	0xc	-	-	-
 0x001050	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x0	-	-	-
 0x001054	0x4	code	zukan_conditional_comparisons_windows	i.zukan_conditional_comparison_at_00c5a4	0x4	-	-	-
@@ -743,7 +743,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0014b8	0x4	provider	game_over_forward_at_0014b8		0x0	-	-	-
 0x0014bc	0x4	provider	game_over_empty_callback_at_000370		0x0	-	-	-
 0x0014c0	0x4	provider	game_over_empty_callback_at_000370		0x0	-	-	-
-0x0014c4	0x10	provider	game_over_write_fields_return_at_0014c4		0x0	-	-	-
+0x0014c4	0x10	provider	game_over_initialize_frame_listener		0x0	-	-	-
 0x0014d4	0x4	provider	game_over_forward_at_0014d4		0x0	-	-	-
 0x0014d8	0x4	provider	game_over_empty_callback_at_000370		0x0	-	-	-
 0x0014dc	0x4	provider	game_over_empty_callback_at_000370		0x0	-	-	-
@@ -757,7 +757,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001548	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
 0x00154c	0x4	synthetic-pool	gameover_records	.rodata.gameover_records_synthetic_pool	0xb0	-	-	-
 0x001550	0x8	provider	game_over_return_0_at_001550		0x0	-	-	-
-0x001558	0x14	provider	game_over_test_byte_c		0x0	-	-	-
+0x001558	0x14	provider	game_over_is_shutdown_complete		0x0	-	-	-
 0x00156c	0x8	provider	game_over_return_1_at_000360		0x0	-	-	-
 0x001574	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001048	0x0	0x1588	-	-
 0x001578	0x8	code	field_ro_matrix_operations_windows	i.field_ro_read_position_xz	0x0	0x1584	-	-

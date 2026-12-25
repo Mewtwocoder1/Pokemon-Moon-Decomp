@@ -876,7 +876,7 @@ sub_00063c:
 .type sub_000700, %function
 sub_000700:
 #ifdef CRO_USE_CPP
-    cpp_body quick_match_write_fields_return_at_000700, 0x2c
+    cpp_body quick_match_initialize_game_process, 0x2c
     .set .Lloc_000728, sub_000700 + 0x28
 #else
     push {r4, lr}
@@ -1527,7 +1527,7 @@ sub_000df0:
 .type sub_000e50, %function
 sub_000e50:
 #ifdef CRO_USE_CPP
-    cpp_body quick_match_call_and_return_at_000e50_uint32, 0x18
+    cpp_body quick_match_lower_view_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -1963,7 +1963,7 @@ sub_00138c:
 .type sub_0013c4, %function
 sub_0013c4:
 #ifdef CRO_USE_CPP
-    cpp_body quick_match_forward_at_0013c4, 0x4
+    cpp_body quick_match_upper_view_update, 0x4
 #else
     b import_veneer_000298
 #endif
@@ -3696,7 +3696,7 @@ sub_0023e8:
 .type sub_002408, %function
 sub_002408:
 #ifdef CRO_USE_CPP
-    cpp_body quick_match_bound_reference_at_002408_uint32, 0x20
+    cpp_body quick_match_battle_tree_frame_set_input_enabled, 0x20
 #else
     mov r1, #1
     strb r1, [r0, #48]
@@ -4097,7 +4097,7 @@ sub_00275c:
 .type sub_0027e0, %function
 sub_0027e0:
 #ifdef CRO_USE_CPP
-    cpp_body quick_match_call_sequence_at_0027e0_uint32, 0x94
+    cpp_body quick_match_set_panes_visible, 0x94
 #else
     push {r4, lr}
     mov r4, r0
@@ -5098,7 +5098,7 @@ sub_003208:
 .type sub_00325c, %function
 sub_00325c:
 #ifdef CRO_USE_CPP
-    cpp_body quick_match_call_and_return_at_00325c_uint32, 0x1c
+    cpp_body quick_match_application_system_update_view_tree, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -5160,7 +5160,7 @@ sub_0032b0:
 .type sub_003314, %function
 sub_003314:
 #ifdef CRO_USE_CPP
-    cpp_body quick_match_bound_reference_at_003314_uint32, 0xc
+    cpp_body quick_match_store_context_and_build_application, 0xc
 #else
     str r1, [r0, #80]
     mov r1, r2
@@ -5171,7 +5171,7 @@ sub_003314:
 .type sub_003320, %function
 sub_003320:
 #ifdef CRO_USE_CPP
-    cpp_body quick_match_call_and_return_at_003320_uint32, 0x24
+    cpp_body quick_match_application_system_draw_view_tree, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

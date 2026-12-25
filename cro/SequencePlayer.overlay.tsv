@@ -482,8 +482,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000f9c	0x4	provider	sequence_player_empty_callback_at_000e64		0x0	-	-	-
 0x000fa0	0x4	provider	sequence_player_forward_at_000fa0		0x0	-	-	-
 0x000fa4	0x4	provider	sequence_player_empty_callback_at_000e64		0x0	-	-	-
-0x000fa8	0x10	provider	sequence_player_bound_reference_at_000fa8_uint32		0x0	-	-	-
-0x000fb8	0x8	provider	sequence_player_forward_loaded_at_000fb8		0x0	-	-	-
+0x000fa8	0x10	provider	sequence_player_free_heap_block_if_present		0x0	-	-	-
+0x000fb8	0x8	provider	sequence_player_allocate_aligned_heap_block		0x0	-	-	-
 0x000fc0	0x4	provider	sequence_player_forward_at_000fc0		0x0	-	-	-
 0x000fc4	0x4	provider	sequence_player_empty_callback_at_000e64		0x0	-	-	-
 0x000fc8	0x8	provider	sequence_player_get_word_68_at_000fc8		0x0	-	-	-
@@ -2453,7 +2453,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x003bd0	0x4	code	sequenceplayer_scalar	i.sequenceplayer_ldrb_003bd0	0x0	-	-	-
 0x003bd4	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004d20	0x0	-	-	-
 0x003bd8	0x8	code	sequenceplayer_scalar	i.sequenceplayer_strbne_003bd8	0x4	-	-	-
-0x003be0	0x1c	provider	sequence_player_bound_reference_at_003be0_uint32		0x0	-	-	-
+0x003be0	0x1c	provider	sequence_player_set_message_cursor_visibility		0x0	-	-	-
 0x003bfc	0x8	code	field_ro_actor_helpers_windows	i.field_ro_rotate_result_032ae0	0x20	0x3c28,0x3c2c	-	-
 0x003c04	0x4	code	zukan_pool_components_windows	i.zukan_pool_components_at_022db8	0x0	0x3c30	-	-
 0x003c08	0x4	code	zukan_component_groups_arguments_windows	i.zukan_write_component_group_at_00dad0	0x0	-	-	-
@@ -3594,7 +3594,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0055bc	0x4	code	zukan_member_computes_00bc0c_windows	i.zukan_compute_at_00e4fc	0x0	-	-	-
 0x0055c0	0x4	code	sequenceplayer_scalar	i.sequenceplayer_str_0055c0	0x0	-	-	-
 0x0055c4	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x55b4	-	-
-0x0055c8	0x14	provider	sequence_player_test_word_4		0x0	-	-	-
+0x0055c8	0x14	provider	sequence_player_is_state_four		0x0	-	-	-
 0x0055dc	0x8	code	field_ro_member_operations_windows	i.field_ro_forward_state_two	0xc	-	-	-
 0x0055e4	0xc	code	field_ro_chained_predicates_04def4_windows	i.field_ro_chained_predicate_at_04dfa0	0x8	-	-	-
 0x0055f0	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_001028	0x0	-	-	-
@@ -8533,7 +8533,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00c664	0x8	code	zukan_paired_values_windows	i.zukan_str_pair_sp_0_save_4	0x40	0x9e0	-	-
 0x00c66c	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_005258	0x0	-	-	-
 0x00c670	0x8	code	zukan_frame_exits_windows	i.zukan_preserve_2_in_2_words	0x1c	-	-	-
-0x00c678	0x8	provider	sequence_player_forward_arguments_at_00c678		0x0	-	-	-
+0x00c678	0x8	provider	sequence_player_request_bgm_end_with_fade_10		0x0	-	-	-
 0x00c680	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_forward_at_00d94c	0x0	-	-	-
 0x00c684	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_02e184	0x0	-	-	-
 0x00c688	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0042d8	0x10	-	-	-
@@ -9103,7 +9103,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00d3d8	0x4	code	sequenceplayer_scalar	i.sequenceplayer_strne_00eb38	0x4	-	-	-
 0x00d3dc	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_scene_parameters	0x194	-	-	-
 0x00d3e0	0x8	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_00120c	0x0	-	-	-
-0x00d3e8	0x18	provider	sequence_player_bound_reference_at_00d3e8_uint32		0x0	-	-	-
+0x00d3e8	0x18	provider	sequence_player_set_alpha_mask_texture		0x0	-	-	-
 0x00d400	0x4	code	zukan_argument_workspace_windows	i.zukan_resume_7_words	0x0	-	-	-
 0x00d404	0xc	code	field_ro_retained_sample_scales_windows	i.field_ro_scale_sample_component_at_059a84	0x4	-	-	-
 0x00d410	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_018fac	0x0	-	-	-
@@ -9281,7 +9281,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00d790	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_005b54	0x0	-	-	-
 0x00d794	0x4	code	sequenceplayer_scalar	i.sequenceplayer_strb_00d794	0x0	-	-	-
 0x00d798	0x8	code	field_ro_live_member_queries_arguments_windows	i.field_ro_read_members_at_07902c	0x0	-	-	-
-0x00d7a0	0x20	provider	sequence_player_call_and_return_at_00d7a0_uint32		0x0	-	-	-
+0x00d7a0	0x20	provider	sequence_player_get_name_string		0x0	-	-	-
 0x00d7c0	0x4	code	sequenceplayer_scalar	i.sequenceplayer_ldr_00d7c0	0x0	-	-	-
 0x00d7c4	0x8	code	field_ro_conditional_assignments_windows	i.field_ro_conditional_assignment_at_00383c	0x0	-	-	-
 0x00d7cc	0x8	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_00de74	0x4	-	-	-
@@ -12732,7 +12732,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x011f08	0x4	code	zukan_component_groups_arguments_windows	i.zukan_read_component_group_at_00939c	0x0	-	-	-
 0x011f0c	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0082e8	0x8	0xbc0	-	-
 0x011f14	0x4	code	zukan_call_frames_0_windows	i.zukan_preserve_return_at_013758	0x10	-	-	-
-0x011f18	0x24	provider	sequence_player_call_and_return_at_011f18_uint32		0x0	-	-	-
+0x011f18	0x24	provider	sequence_player_end_application_bgm_if_pushed		0x0	-	-	-
 0x011f3c	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_forward_at_00d94c	0x0	-	-	-
 0x011f40	0x4	code	zukan_member_computes_0159b4_windows	i.zukan_compute_at_02e184	0x0	-	-	-
 0x011f44	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0042d8	0x10	-	-	-
@@ -13768,7 +13768,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0136c8	0xc	code	field_ro_child_links_windows	i.field_ro_activate_child_0279f8	0x4c	0x13644	-	-
 0x0136d4	0x4	code	zukan_call_frames_7_windows	i.zukan_preserve_return_at_002238	0x28	-	-	-
 0x0136d8	0x48	provider	sequence_player_float_fields_at_0136d8_uint32		0x0	-	-	-
-0x013720	0x14	provider	sequence_player_forward_present_member_at_013720		0x0	-	-	-
+0x013720	0x14	provider	sequence_player_sequence_rendering_pipeline_remove_node		0x0	-	-	-
 0x013734	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x01373c	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_023d2c	0x0	-	-	-
 0x013740	0x4	code	field_ro_component_access_local_windows	i.field_ro_component_access_at_01be30	0x10	-	-	-
@@ -19026,7 +19026,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x01a8b0	0xc	code	field_ro_animation_cleanup_windows	i.field_ro_register_cleanup	0x14	-	-	-
 0x01a8bc	0xc	code	field_ro_child_links_windows	i.field_ro_activate_child_0279f8	0x4c	0x1a838	-	-
 0x01a8c8	0x4	code	zukan_call_frames_7_windows	i.zukan_preserve_return_at_002238	0x28	-	-	-
-0x01a8cc	0x14	provider	sequence_player_forward_present_member_at_01a8cc		0x0	-	-	-
+0x01a8cc	0x14	provider	sequence_player_sequence_rendering_pipeline_remove_node_from_secondary_base		0x0	-	-	-
 0x01a8e0	0x8	code	field_ro_model_modes_windows	i.field_ro_set_model_mode	0x0	-	-	-
 0x01a8e8	0x4	code	sequenceplayer_scalar	i.kawaigari_sub_022138	0x0	-	-	-
 0x01a8ec	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_00b5f0	0x0	-	-	-

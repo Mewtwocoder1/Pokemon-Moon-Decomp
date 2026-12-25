@@ -2615,7 +2615,7 @@ sub_0012e8:
 .type sub_001368, %function
 sub_001368:
 #ifdef CRO_USE_CPP
-    cpp_body mystery_gift_call_and_return_at_001368_uint32, 0x1c
+    cpp_body mystery_gift_frame_album_delete_gift_data, 0x1c
 #else
     push {r4, lr}
     mov r4, r1
@@ -9138,7 +9138,7 @@ sub_005810:
 .type sub_005818, %function
 sub_005818:
 #ifdef CRO_USE_CPP
-    cpp_body mystery_gift_forward_loaded_at_005818, 0x8
+    cpp_body mystery_gift_delivery_util_impl_update, 0x8
 #else
     ldr r0, [r0, #20]
     b import_veneer_0005c0
@@ -21532,7 +21532,7 @@ sub_00da7c:
 .type sub_00dab4, %function
 sub_00dab4:
 #ifdef CRO_USE_CPP
-    cpp_body mystery_gift_indirect_dispatch_value_at_00dab4, 0x2c
+    cpp_body mystery_gift_update_and_print_message, 0x2c
 #else
     push {r4, lr}
     mov r4, r0
@@ -21626,7 +21626,7 @@ sub_00db50:
 .type sub_00db94, %function
 sub_00db94:
 #ifdef CRO_USE_CPP
-    cpp_body mystery_gift_forward_at_00db94, 0x4
+    cpp_body mystery_gift_lower_view_selection_base_update, 0x4
 #else
     b import_veneer_0004c8
 #endif
@@ -21660,7 +21660,7 @@ sub_00db98:
 .type sub_00dbe0, %function
 sub_00dbe0:
 #ifdef CRO_USE_CPP
-    cpp_body mystery_gift_forward_loaded_at_00dbe0, 0x8
+    cpp_body mystery_gift_lower_view_select_instruction_set_input_enabled, 0x8
 #else
     ldr r0, [r0, #176]
     b import_veneer_0001d8
@@ -21719,7 +21719,7 @@ sub_00dbe8:
 .type sub_00dc60, %function
 sub_00dc60:
 #ifdef CRO_USE_CPP
-    cpp_body mystery_gift_forward_loaded_at_00dc60, 0xc
+    cpp_body mystery_gift_lower_view_select_instruction_get_resource_buffer, 0xc
 #else
     ldr r0, [r0, #168]
     ldr r0, [r0, #40]
@@ -23700,7 +23700,7 @@ sub_00ee28:
 .type sub_00ee30, %function
 sub_00ee30:
 #ifdef CRO_USE_CPP
-    cpp_body mystery_gift_call_and_return_at_00ee30_uint32, 0x10
+    cpp_body mystery_gift_frame_album_query_gift_count, 0x10
 #else
     push {r4, lr}
     bl sub_00cc34
@@ -23744,7 +23744,7 @@ sub_00ee7c:
 .type sub_00ee84, %function
 sub_00ee84:
 #ifdef CRO_USE_CPP
-    cpp_body mystery_gift_forward_at_00ee84, 0x4
+    cpp_body mystery_gift_delivery_util_impl_check_wlan_switch, 0x4
 #else
     b import_veneer_000bb0
 #endif
@@ -24516,7 +24516,7 @@ sub_00f604:
 .type sub_00f64c, %function
 sub_00f64c:
 #ifdef CRO_USE_CPP
-    cpp_body mystery_gift_forward_loaded_at_00f64c, 0xc
+    cpp_body mystery_gift_get_network_resource_buffer, 0xc
 #else
     ldr r0, [r0, #4]
     ldr r0, [r0, #40]
@@ -25698,7 +25698,7 @@ sub_010008:
 .type sub_010034, %function
 sub_010034:
 #ifdef CRO_USE_CPP
-    cpp_body mystery_gift_call_and_return_at_010034_uint32, 0x1c
+    cpp_body mystery_gift_frame_album_delete_gift_data_from_secondary_base, 0x1c
 #else
     push {r4, lr}
     mov r4, r1

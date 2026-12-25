@@ -744,7 +744,7 @@ import_veneer_0005d8:
 .type sub_0005e0, %function
 sub_0005e0:
 #ifdef CRO_USE_CPP
-    cpp_body lang_select_call_and_return_at_0005e0_uint32, 0x2c
+    cpp_body lang_select_stop_view_animation, 0x2c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -1065,7 +1065,7 @@ sub_0008e0:
 .type sub_000920, %function
 sub_000920:
 #ifdef CRO_USE_CPP
-    cpp_body lang_select_forward_present_member_at_000920, 0x14
+    cpp_body lang_select_update_menu_cursor_if_present, 0x14
     .set .Lloc_000930, sub_000920 + 0x10
 #else
     ldr r0, [r0, #8]
@@ -1974,7 +1974,7 @@ sub_001084:
 .type sub_0011a4, %function
 sub_0011a4:
 #ifdef CRO_USE_CPP
-    cpp_body lang_select_forward_present_member_at_0011a4, 0x14
+    cpp_body lang_select_frame_draw_view_tree, 0x14
     .set .Lloc_0011b4, sub_0011a4 + 0x10
 #else
     ldr r0, [r0, #84]
@@ -3417,7 +3417,7 @@ sub_001ed0:
 .type sub_00227c, %function
 sub_00227c:
 #ifdef CRO_USE_CPP
-    cpp_body lang_select_call_and_return_at_00227c_uint32, 0x24
+    cpp_body lang_select_get_animation_frame, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3639,7 +3639,7 @@ sub_0024ec:
 .type sub_002524, %function
 sub_002524:
 #ifdef CRO_USE_CPP
-    cpp_body lang_select_forward_loaded_at_002524, 0x8
+    cpp_body lang_select_get_view_button_manager, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_000390
@@ -3671,7 +3671,7 @@ sub_00252c:
 .type sub_002554, %function
 sub_002554:
 #ifdef CRO_USE_CPP
-    cpp_body lang_select_call_and_return_at_002554_uint32, 0x24
+    cpp_body lang_select_is_view_animation_finished, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3763,7 +3763,7 @@ sub_002610:
 .type sub_00263c, %function
 sub_00263c:
 #ifdef CRO_USE_CPP
-    cpp_body lang_select_call_and_return_at_00263c_uint32, 0x40
+    cpp_body lang_select_set_pane_visible, 0x40
     .set .Lloc_002664, sub_00263c + 0x28
 #else
     push {r4, r5, r6, lr}
@@ -5512,7 +5512,7 @@ sub_0038c4:
 .type sub_003974, %function
 sub_003974:
 #ifdef CRO_USE_CPP
-    cpp_body lang_select_call_sequence_at_003974_uint32, 0x30
+    cpp_body lang_select_update_renderer_and_draw_frame, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

@@ -663,7 +663,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0010ac	0x8	code	field_ro_event_factories_windows	i.field_ro_create_event_188	0x78	0x10bc,0x188	-	-
 0x0010b4	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
 0x0010b8	0x8	synthetic-pool	movielib_records	.rodata.movielib_records_synthetic_pool	0x54	-	-	-
-0x0010c0	0x2c	provider	movie_lib_call_and_return_value_at_0010c0		0x0	-	-	-
+0x0010c0	0x2c	provider	movie_lib_create_deblocker		0x0	-	-	-
 0x0010ec	0x4	code	field_ro_live_member_queries_arguments_windows	i.field_ro_read_members_at_0899ac	0x0	-	-	-
 0x0010f0	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_0258e0	0x0	-	-	-
 0x0010f4	0x4	code	movielib_fields	i.movielib_fields_0010f4_0	0x0	-	-	-
@@ -3038,7 +3038,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x004100	0x10	code	field_ro_actor_helpers_windows	i.field_ro_clear_owned_children	0x3c	0x4114	-	-
 0x004110	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_020bfc	0x0	-	-	-
 0x004114	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x28	-	-	-
-0x004118	0x1c	provider	movie_lib_call_and_return_value_at_004118		0x0	-	-	-
+0x004118	0x1c	provider	movie_lib_release_deblocker		0x0	-	-	-
 0x004134	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_5_words	0x0	-	-	-
 0x004138	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00652c	0xc	-	-	-
 0x00413c	0x4	code	movielib_scalar	i.gts_add_0197b8	0x0	-	-	-
@@ -4190,13 +4190,13 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0057d8	0x8	code	field_ro_asset_loader_groups_windows	i.field_ro_load_cached_resource_0475e4	0x138	0x440	-	-
 0x0057e0	0x8	code	zukan_argument_workspace_windows	i.zukan_resume_7_words	0x18	0x448	-	-
 0x0057e8	0x4	synthetic-pool	movielib_records	.rodata.movielib_records_synthetic_pool	0x19c	-	-	-
-0x0057ec	0x10	provider	movie_lib_call_and_return_value_at_0057ec		0x0	-	-	-
+0x0057ec	0x10	provider	movie_lib_check_y2r_conversion_busy		0x0	-	-	-
 0x0057fc	0xc	provider	movie_lib_read_value_return_at_0057fc		0x0	-	-	-
-0x005808	0x8	provider	movie_lib_forward_loaded_at_005808		0x0	-	-	-
-0x005810	0x8	provider	movie_lib_forward_loaded_at_005810		0x0	-	-	-
-0x005818	0x8	provider	movie_lib_forward_adjusted_at_005818		0x0	-	-	-
-0x005820	0x8	provider	movie_lib_forward_loaded_at_005820		0x0	-	-	-
-0x005828	0x8	provider	movie_lib_forward_loaded_at_005828		0x0	-	-	-
+0x005808	0x8	provider	movie_lib_imaadpcm_decoder_unpack_frame		0x0	-	-	-
+0x005810	0x8	provider	movie_lib_imaadpcm_decoder_print_statistics		0x0	-	-	-
+0x005818	0x8	provider	movie_lib_imaadpcm_decoder_create		0x0	-	-	-
+0x005820	0x8	provider	movie_lib_imaadpcm_decoder_release		0x0	-	-	-
+0x005828	0x8	provider	movie_lib_imaadpcm_decoder_get_frame		0x0	-	-	-
 0x005830	0x8	code	field_ro_method_table_members_windows	i.field_ro_destroy_animation_node_0067c8	0x0	0x5854	-	-
 0x005838	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x4	-	-	-
 0x00583c	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0011e4	0x0	-	-	-
@@ -4204,15 +4204,15 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x005848	0xc	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x30	0x478	-	-
 0x005854	0x4	synthetic-pool	movielib_records	.rodata.movielib_records_synthetic_pool	0x1a0	-	-	-
 0x005858	0x24	provider	movie_lib_write_fields_return_at_005858		0x0	-	-	-
-0x00587c	0x8	provider	movie_lib_forward_loaded_at_00587c		0x0	-	-	-
-0x005884	0x8	provider	movie_lib_forward_loaded_at_005884		0x0	-	-	-
-0x00588c	0x8	provider	movie_lib_forward_loaded_at_00588c		0x0	-	-	-
-0x005894	0x8	provider	movie_lib_forward_loaded_at_005894		0x0	-	-	-
+0x00587c	0x8	provider	movie_lib_mobiclip_decoder_unpack_frame		0x0	-	-	-
+0x005884	0x8	provider	movie_lib_mobiclip_decoder_print_statistics		0x0	-	-	-
+0x00588c	0x8	provider	movie_lib_mobiclip_decoder_get_nb_pushed_frame		0x0	-	-	-
+0x005894	0x8	provider	movie_lib_mobiclip_decoder_get_queue_capacity		0x0	-	-	-
 0x00589c	0x8	provider	movie_lib_return_2_at_00589c		0x0	-	-	-
-0x0058a4	0x8	provider	movie_lib_forward_adjusted_at_0058a4		0x0	-	-	-
-0x0058ac	0x8	provider	movie_lib_forward_loaded_at_0058ac		0x0	-	-	-
-0x0058b4	0x8	provider	movie_lib_forward_loaded_at_0058b4		0x0	-	-	-
-0x0058bc	0x8	provider	movie_lib_forward_loaded_at_0058bc		0x0	-	-	-
+0x0058a4	0x8	provider	movie_lib_mobiclip_decoder_create		0x0	-	-	-
+0x0058ac	0x8	provider	movie_lib_mobiclip_decoder_release		0x0	-	-	-
+0x0058b4	0x8	provider	movie_lib_mobiclip_decoder_get_frame		0x0	-	-	-
+0x0058bc	0x8	provider	movie_lib_mobiclip_decoder_pop_frame		0x0	-	-	-
 0x0058c4	0x8	code	field_ro_method_table_members_windows	i.field_ro_destroy_animation_node_0067c8	0x0	0x58e8	-	-
 0x0058cc	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x4	-	-	-
 0x0058d0	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0011e4	0x0	-	-	-
@@ -4220,11 +4220,11 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0058dc	0xc	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x30	0x478	-	-
 0x0058e8	0x4	synthetic-pool	movielib_records	.rodata.movielib_records_synthetic_pool	0x1a4	-	-	-
 0x0058ec	0x24	provider	movie_lib_write_fields_return_at_0058ec		0x0	-	-	-
-0x005910	0x8	provider	movie_lib_forward_loaded_at_005910		0x0	-	-	-
-0x005918	0x8	provider	movie_lib_forward_loaded_at_005918		0x0	-	-	-
-0x005920	0x8	provider	movie_lib_forward_adjusted_at_005920		0x0	-	-	-
-0x005928	0x8	provider	movie_lib_forward_loaded_at_005928		0x0	-	-	-
-0x005930	0x8	provider	movie_lib_forward_loaded_at_005930		0x0	-	-	-
+0x005910	0x8	provider	movie_lib_fastaudio_decoder_unpack_frame		0x0	-	-	-
+0x005918	0x8	provider	movie_lib_fastaudio_decoder_print_statistics		0x0	-	-	-
+0x005920	0x8	provider	movie_lib_fastaudio_decoder_create		0x0	-	-	-
+0x005928	0x8	provider	movie_lib_fastaudio_decoder_release		0x0	-	-	-
+0x005930	0x8	provider	movie_lib_fastaudio_decoder_get_frame		0x0	-	-	-
 0x005938	0x8	code	field_ro_method_table_members_windows	i.field_ro_destroy_animation_node_0067c8	0x0	0x595c	-	-
 0x005940	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x4	-	-	-
 0x005944	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0011e4	0x0	-	-	-
@@ -4238,7 +4238,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x005998	0x4	code	movielib_componentops	i.overlay_component_1096	0x0	-	-	-
 0x00599c	0x4	code	movielib_conditions	i.movielib_condition_008784_0_0	0x0	-	-	-
 0x0059a0	0x10	code	field_ro_field_parameter_copies_windows	i.field_ro_allocate_node_record	0x14	0x59ac,0x4f0	-	-
-0x0059b0	0x8	provider	movie_lib_forward_adjusted_at_0059b0		0x0	-	-	-
+0x0059b0	0x8	provider	movie_lib_file_input_stream_try_set_position		0x0	-	-	-
 0x0059b8	0x8	code	zukan_frame_addresses_windows	i.zukan_form_pointer_2_at_word_0	0x0	-	-	-
 0x0059c0	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_023274	0x8	-	-	-
 0x0059c4	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0091e0	0x8	-	-	-
@@ -4258,8 +4258,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x005a00	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x14	0x5a0c	-	-
 0x005a04	0x8	code	movielib_itemcheck	i.overlay_check_882	0x28	0x4f0	-	-
 0x005a0c	0x4	code	zukan_call_frames_0_windows	i.zukan_preserve_return_at_013758	0x10	-	-	-
-0x005a10	0x8	provider	movie_lib_forward_adjusted_at_005a10		0x0	-	-	-
-0x005a18	0x18	provider	movie_lib_call_and_return_value_at_005a18		0x0	-	-	-
+0x005a10	0x8	provider	movie_lib_file_input_stream_try_read		0x0	-	-	-
+0x005a18	0x18	provider	movie_lib_file_input_stream_try_seek		0x0	-	-	-
 0x005a30	0x8	code	field_ro_actor_helpers_windows	i.field_ro_create_owned_05c180	0x0	-	-	-
 0x005a38	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_00a46c	0x0	-	-	-
 0x005a3c	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_01d68c	0xc	-	-	-
@@ -5450,8 +5450,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00782c	0xc	code	field_ro_action_commands_windows	i.field_ro_wait_for_stick	0xc	0x783c,0x508	-	-
 0x007838	0xc	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_three_owned_models_070b5c	0x64	-	-	-
 0x007844	0xc	synthetic-pool	movielib_records	.rodata.movielib_records_synthetic_pool	0x470	-	-	-
-0x007850	0x4	provider	movie_lib_forward_at_007850		0x0	-	-	-
-0x007854	0x14	provider	movie_lib_initialize_and_forward_write_at_007854		0x0	-	-	-
+0x007850	0x4	provider	movie_lib_free_heap_block		0x0	-	-	-
+0x007854	0x14	provider	movie_lib_allocate_heap_block		0x0	-	-	-
 0x007868	0x8	code	field_ro_forwarding_frames_windows	i.field_ro_tail_values_forward_at_005ed0	0x0	-	-	-
 0x007870	0x4	code	movielib_scalar	i.movielib_add_007870	0x0	-	-	-
 0x007874	0x4	code	zukan_argument_workspace_windows	i.zukan_forward_1_words	0x4	-	-	-
@@ -6039,7 +6039,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x008738	0x4	provider	movie_lib_empty_callback_at_000788		0x0	-	-	-
 0x00873c	0x4	provider	movie_lib_empty_callback_at_000788		0x0	-	-	-
 0x008740	0x8	provider	movie_lib_return_1_at_006aa0		0x0	-	-	-
-0x008748	0x8	provider	movie_lib_forward_adjusted_at_008748		0x0	-	-	-
+0x008748	0x8	provider	movie_lib_file_input_stream_try_get_size		0x0	-	-	-
 0x008750	0x4	code	movielib_retained	i.overlay_pass_pair_2_0	0x0	-	-	-
 0x008754	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_001eb4	0x4	-	-	-
 0x008758	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_005694	0x0	-	-	-

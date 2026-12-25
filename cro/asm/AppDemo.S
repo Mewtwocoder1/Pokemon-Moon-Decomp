@@ -328,7 +328,7 @@ sub_000318:
 .type sub_00036c, %function
 sub_00036c:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_get_word_24, 8
+    cpp_body app_demo_get_sequence_selection, 8
 #else
     ldr r0, [r0, #36]
     bx lr
@@ -347,7 +347,7 @@ sub_000374:
 .type sub_000378, %function
 sub_000378:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_set_indirect_byte_20_via_28_at_000378, 16
+    cpp_body app_demo_request_sequence_stop, 16
 #else
     ldr r0, [r0, #40]
     mov r1, #1
@@ -893,7 +893,7 @@ sub_000904:
 .type sub_000920, %function
 sub_000920:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_write_fields_return_at_000920, 0x34
+    cpp_body app_demo_initialize_utility, 0x34
     .set .Lloc_000950, sub_000920 + 0x30
 #else
     ldr ip, .Lloc_000950
@@ -1324,7 +1324,7 @@ sub_000d18:
 .type sub_000d4c, %function
 sub_000d4c:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_field_access_at_000d4c_uint32, 0x10
+    cpp_body app_demo_configure_second_intro_sequence, 0x10
 #else
     ldr r2, [r0, #48]
     str r2, [r1, #1176]
@@ -1414,7 +1414,7 @@ sub_000de8:
 .type sub_000e1c, %function
 sub_000e1c:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_call_and_return_value_at_000e1c, 0x20
+    cpp_body app_demo_configure_evolution_sequence, 0x20
 #else
     mov r3, r1
     push {r4, lr}
@@ -1806,7 +1806,7 @@ sub_001220:
 .type sub_001254, %function
 sub_001254:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_return_constant, 8
+    cpp_body app_demo_get_default_heap_profile, 8
 #else
     mov r0, #0
     bx lr
@@ -1816,7 +1816,7 @@ sub_001254:
 .type sub_00125c, %function
 sub_00125c:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_test_word_1c, 20
+    cpp_body app_demo_is_state_four, 20
 #else
     ldr r0, [r0, #28]
     cmp r0, #4
@@ -1839,7 +1839,7 @@ sub_001270:
 .type sub_001278, %function
 sub_001278:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_return_2_at_001278, 8
+    cpp_body app_demo_get_gift_heap_profile, 8
 #else
     mov r0, #2
     bx lr
@@ -1849,7 +1849,7 @@ sub_001278:
 .type sub_001280, %function
 sub_001280:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_return_3_at_001280, 8
+    cpp_body app_demo_get_congrats_heap_profile, 8
 #else
     mov r0, #3
     bx lr
@@ -1879,7 +1879,7 @@ sub_001290:
 .type sub_001298, %function
 sub_001298:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_get_word_4, 8
+    cpp_body app_demo_get_sequence_selection_from_secondary_base, 8
 #else
     ldr r0, [r0, #4]
     bx lr
@@ -1889,7 +1889,7 @@ sub_001298:
 .type sub_0012a0, %function
 sub_0012a0:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_set_indirect_byte_20_via_8_at_0012a0, 16
+    cpp_body app_demo_request_sequence_stop_from_secondary_base, 16
 #else
     ldr r0, [r0, #8]
     mov r1, #1
@@ -2307,7 +2307,7 @@ sub_00168c:
 .type sub_0016c0, %function
 sub_0016c0:
 #ifdef CRO_USE_CPP
-    cpp_body app_demo_field_access_at_0016c0_uint32, 0x10
+    cpp_body app_demo_configure_second_intro_sequence_from_secondary_base, 0x10
 #else
     ldr r2, [r0, #16]
     str r2, [r1, #1176]

@@ -491,7 +491,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000e04	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0x8	-	-	-
 0x000e08	0x4	code	zukan_member_computes_00bc0c_windows	i.zukan_compute_at_00d9a0	0x0	-	-	-
 0x000e0c	0x8	code	field_ro_direct_exit_frames_windows	i.field_ro_pass_state_at_0312b0	0x24	0x270	-	-
-0x000e14	0x18	provider	join_festa_select_word_call_and_return_at_000e14_uint32		0x0	-	-	-
+0x000e14	0x18	provider	join_festa_select_word_lower_view_update		0x0	-	-	-
 0x000e2c	0x8	code	field_ro_forwarding_frames_windows	i.field_ro_tail_values_forward_at_043bd4	0x0	-	-	-
 0x000e34	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0xc	-	-	-
 0x000e38	0x4	code	field_ro_live_member_queries_arguments_windows	i.field_ro_read_members_at_02a9dc	0x0	-	-	-
@@ -1172,7 +1172,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001de4	0x8	code	field_ro_object_transitions_windows	i.field_ro_release_view_heap	0x64	-	-	-
 0x001dec	0xc	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x30	0x2a54	-	-
 0x001df8	0x4	synthetic-pool	joinfestaselectword_records	.rodata.joinfestaselectword_records_synthetic_pool	0xbc	-	-	-
-0x001dfc	0x3c	provider	join_festa_select_word_call_sequence_at_001dfc_uint32		0x0	-	-	-
+0x001dfc	0x3c	provider	join_festa_select_word_setup_from_resource_buffers		0x0	-	-	-
 0x001e38	0x4	code	joinfestaselectword_scalar	i.nbr_mov_000f88	0x0	-	-	-
 0x001e3c	0x4	code	joinfestaselectword_scalar	i.regulationselect_mov_000f4c	0x0	-	-	-
 0x001e40	0x10	code	field_ro_member_table_setup_windows	i.field_ro_initialize_nested_view_03d2b8	0x0	0x3e0,0x1e78	-	-
@@ -1224,7 +1224,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001fa8	0x4	synthetic-pool	joinfestaselectword_records	.rodata.joinfestaselectword_records_synthetic_pool	0xc8	-	-	-
 0x001fac	0x4	provider	join_festa_select_word_forward_at_001fac		0x0	-	-	-
 0x001fb0	0x4	provider	join_festa_select_word_empty_callback_at_000500		0x0	-	-	-
-0x001fb4	0x28	provider	join_festa_select_word_call_and_return_at_001fb4_uint32		0x0	-	-	-
+0x001fb4	0x28	provider	join_festa_select_word_push_and_enable_second_subview		0x0	-	-	-
 0x001fdc	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_013220	0x4	-	-	-
 0x001fe0	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
 0x001fe4	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
@@ -1464,7 +1464,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002698	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0061e0	0x0	-	-	-
 0x00269c	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_0733c0	0x0	-	-	-
 0x0026a0	0x10	code	field_ro_model_service_calls_windows	i.field_ro_get_zone_resource	0x44	0x440	-	-
-0x0026b0	0x2c	provider	join_festa_select_word_write_fields_return_at_0026b0		0x0	-	-	-
+0x0026b0	0x2c	provider	join_festa_select_word_initialize_network_application_system		0x0	-	-	-
 0x0026dc	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x0026e4	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x2768	-	-
 0x0026e8	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00fda8	0x0	-	-	-
@@ -1594,9 +1594,9 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002a44	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_release_resource_pair_036404	0x2c	0x248	-	-
 0x002a4c	0x8	code	field_ro_model_commands_windows	i.field_ro_model_byte_756	0x84	-	-	-
 0x002a54	0x4	provider	join_festa_select_word_forward_at_002a54		0x0	-	-	-
-0x002a58	0x34	provider	join_festa_select_word_call_and_return_at_002a58_uint32		0x0	-	-	-
-0x002a8c	0x1c	provider	join_festa_select_word_call_and_return_value_at_002a8c		0x0	-	-	-
-0x002aa8	0x1c	provider	join_festa_select_word_call_and_return_value_at_002aa8		0x0	-	-	-
+0x002a58	0x34	provider	join_festa_select_word_initialize_network_frame_from_work		0x0	-	-	-
+0x002a8c	0x1c	provider	join_festa_select_word_push_second_subview		0x0	-	-	-
+0x002aa8	0x1c	provider	join_festa_select_word_push_first_subview		0x0	-	-	-
 0x002ac4	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x002ad0	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00ee44	0x8	-	-	-
 0x002ad4	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00b880	0x0	0x2b0c	-	-

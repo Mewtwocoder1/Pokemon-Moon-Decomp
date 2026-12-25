@@ -318,7 +318,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0008e0	0x8	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_01475c	0x38	-	-	-
 0x0008e8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_00e75c	0x28	-	-	-
 0x0008ec	0x18	code	field_ro_model_modes_windows	i.field_ro_set_model_mode	0x130	0x194	-	-
-0x000904	0x8	provider	rader_chart_add_constant_at_000904		0x0	-	-	-
+0x000904	0x8	provider	rader_chart_get_render_path_matrix		0x0	-	-	-
 0x00090c	0x4	code	zukan_argument_workspace_windows	i.zukan_resume_7_words	0x0	-	-	-
 0x000910	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_0042d8	0x10	-	-	-
 0x000914	0x4	code	raderchart_scalar	i.fieldmenu_ldrb_0062f8	0x0	-	-	-
@@ -383,7 +383,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000a78	0x4	code	zukan_argument_workspace_windows	i.zukan_resume_7_words	0x18	-	-	-
 0x000a7c	0x10	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_0011a0	0x0	-	-	-
 0x000a8c	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x194	-	-
-0x000a90	0x8	provider	rader_chart_add_constant_at_000a90		0x0	-	-	-
+0x000a90	0x8	provider	rader_chart_get_drawable_node_override		0x0	-	-	-
 0x000a98	0x4	provider	rader_chart_empty_callback_at_000a98		0x0	-	-	-
 0x000a9c	0xc	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_008830	0x0	-	-	-
 0x000aa8	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_000fd8	0x0	-	-	-
@@ -1138,7 +1138,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001ccc	0x4	code	field_ro_initialize_mesh_actor_windows	i.field_ro_initialize_mesh_actor_03f7ec	0x174	-	-	-
 0x001cd0	0xc	code	field_ro_saved_float_local_windows	i.field_ro_store_local_components_at_012e7c	0x34	-	-	-
 0x001cdc	0xc	synthetic-pool	raderchart_records	.rodata.raderchart_records_synthetic_pool	0xf8	-	-	-
-0x001ce8	0xc	provider	rader_chart_indirect_dispatch_value_at_001ce8		0x0	-	-	-
+0x001ce8	0xc	provider	rader_chart_forward_render_path_execution		0x0	-	-	-
 0x001cf4	0x4	provider	rader_chart_empty_callback_at_000a98		0x0	-	-	-
 0x001cf8	0x8	provider	rader_chart_return_constant		0x0	-	-	-
 0x001d00	0x8	code	field_ro_model_lifetime_tables_windows	i.field_ro_initialize_member_array_01cc48	0x0	0x1dac	-	-
@@ -1201,7 +1201,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001f08	0x1c	code	field_ro_model_commands_windows	i.field_ro_model_query_756	0x44	0x194	-	-
 0x001f24	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_action_counter	0x40	-	-	-
 0x001f2c	0xc	provider	rader_chart_float_fields_at_001f2c_float		0x0	-	-	-
-0x001f38	0x14	provider	rader_chart_test_byte_4		0x0	-	-	-
+0x001f38	0x14	provider	rader_chart_is_state_two		0x0	-	-	-
 0x001f4c	0x4	code	zukan_frame_exits_windows	i.zukan_snapshot_9_words_0_components	0x0	-	-	-
 0x001f50	0x4	code	raderchart_scalar	i.raderchart_add_001f50	0x0	-	-	-
 0x001f54	0x4	code	raderchart_scalar	i.raderchart_add_001f54	0x0	-	-	-

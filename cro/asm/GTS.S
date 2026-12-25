@@ -5190,7 +5190,7 @@ sub_002724:
 .type sub_002768, %function
 sub_002768:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_sequence_at_002768_uint32, 0x20
+    cpp_body gts_scroll_menu_lower_view_update, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -5511,7 +5511,7 @@ sub_002b2c:
 .type sub_002b30, %function
 sub_002b30:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_002b30, 0x8
+    cpp_body gts_one_select_menu_lower_view_hide_cursor_on_child_added, 0x8
 #else
     mov r1, #0
     b import_veneer_000394
@@ -5576,7 +5576,7 @@ sub_002b38:
 .type sub_002bec, %function
 sub_002bec:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_002bec, 0x8
+    cpp_body gts_one_select_menu_lower_view_show_cursor_on_child_removed, 0x8
 #else
     mov r1, #1
     b import_veneer_000394
@@ -5586,7 +5586,7 @@ sub_002bec:
 .type sub_002bf4, %function
 sub_002bf4:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_002bf4, 0x8
+    cpp_body gts_one_select_menu_lower_view_show_cursor_when_attached_to_parent, 0x8
 #else
     mov r1, #1
     b import_veneer_000394
@@ -5645,7 +5645,7 @@ sub_002bfc:
 .type sub_002c74, %function
 sub_002c74:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_002c74, 0x8
+    cpp_body gts_one_select_menu_lower_view_hide_cursor_when_detached_from_parent, 0x8
 #else
     mov r1, #0
     b import_veneer_000394
@@ -6948,7 +6948,7 @@ sub_003b00:
 .type sub_003b0c, %function
 sub_003b0c:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_and_return_at_003b0c_uint32, 0x30
+    cpp_body gts_state_confirm_frame_show_message_2_and_enable_input, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -6968,7 +6968,7 @@ sub_003b0c:
 .type sub_003b3c, %function
 sub_003b3c:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_and_return_at_003b3c_uint32, 0x30
+    cpp_body gts_state_confirm_frame_show_message_4_and_enable_input, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -8634,7 +8634,7 @@ sub_004de8:
 .type sub_004e20, %function
 sub_004e20:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_004e20, 0x8
+    cpp_body gts_search_pokemon_lower_view_hide_cursor_on_child_added, 0x8
 #else
     mov r1, #0
     b import_veneer_000394
@@ -8790,7 +8790,7 @@ sub_004e28:
 .type sub_005018, %function
 sub_005018:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_005018, 0x8
+    cpp_body gts_search_pokemon_lower_view_show_cursor_on_child_removed, 0x8
 #else
     mov r1, #1
     b import_veneer_000394
@@ -8830,7 +8830,7 @@ sub_005020:
 .type sub_005088, %function
 sub_005088:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_005088, 0x8
+    cpp_body gts_search_pokemon_lower_view_show_cursor_when_attached_to_parent, 0x8
 #else
     mov r1, #1
     b import_veneer_000394
@@ -9110,7 +9110,7 @@ sub_005378:
 .type sub_00539c, %function
 sub_00539c:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_00539c, 0x8
+    cpp_body gts_search_pokemon_lower_view_hide_cursor_when_detached_from_parent, 0x8
 #else
     mov r1, #0
     b import_veneer_000394
@@ -10346,7 +10346,7 @@ sub_00616c:
 .type sub_0061d8, %function
 sub_0061d8:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_0061d8, 0x8
+    cpp_body gts_upload_pokemon_lower_view_hide_cursor_on_child_added, 0x8
 #else
     mov r1, #0
     b import_veneer_000394
@@ -10512,7 +10512,7 @@ sub_0061e0:
 .type sub_0063ec, %function
 sub_0063ec:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_0063ec, 0x8
+    cpp_body gts_upload_pokemon_lower_view_show_cursor_on_child_removed, 0x8
 #else
     mov r1, #1
     b import_veneer_000394
@@ -10552,7 +10552,7 @@ sub_0063f4:
 .type sub_00645c, %function
 sub_00645c:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_00645c, 0x8
+    cpp_body gts_upload_pokemon_lower_view_show_cursor_when_attached_to_parent, 0x8
 #else
     mov r1, #1
     b import_veneer_000394
@@ -10812,7 +10812,7 @@ sub_006708:
 .type sub_00672c, %function
 sub_00672c:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_00672c, 0x8
+    cpp_body gts_upload_pokemon_lower_view_hide_cursor_when_detached_from_parent, 0x8
 #else
     mov r1, #0
     b import_veneer_000394
@@ -11598,7 +11598,7 @@ sub_00703c:
 .type sub_007080, %function
 sub_007080:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_and_return_at_007080_uint32, 0x18
+    cpp_body gts_upload_message_select_lower_view_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -15374,7 +15374,7 @@ sub_009ac8:
 .type sub_009ad4, %function
 sub_009ad4:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_sequence_value_at_009ad4, 0x3c
+    cpp_body gts_save_serialized_upload_key, 0x3c
 #else
     push {r4, lr}
     mov r4, r0
@@ -20854,7 +20854,7 @@ sub_00d544:
 .type sub_00d984, %function
 sub_00d984:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_sequence_at_00d984_uint32, 0x94
+    cpp_body gts_detach_subviews, 0x94
 #else
     push {r4, lr}
     mov r4, r0
@@ -21569,7 +21569,7 @@ sub_00e0d4:
 .type sub_00e12c, %function
 sub_00e12c:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_and_return_at_00e12c_uint32, 0x34
+    cpp_body gts_application_system_remove_models, 0x34
 #else
     push {r4, lr}
     ldr r2, [r0, #116]
@@ -22201,7 +22201,7 @@ sub_00e6f8:
 .type sub_00e968, %function
 sub_00e968:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_and_return_at_00e968_uint32, 0x24
+    cpp_body gts_application_system_draw_view_tree, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -26683,7 +26683,7 @@ sub_011e08:
 .type sub_011e74, %function
 sub_011e74:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_sequence_value_at_011e74, 0x2c
+    cpp_body gts_disable_and_attach_subview_via_member_2c, 0x2c
 #else
     push {r4, r5, r6, lr}
     mov r5, r1
@@ -27663,7 +27663,7 @@ sub_0128e0:
 .type sub_01296c, %function
 sub_01296c:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_sequence_value_at_01296c, 0x2c
+    cpp_body gts_disable_and_attach_subview_via_member_30, 0x2c
 #else
     push {r4, r5, r6, lr}
     mov r5, r1
@@ -27902,7 +27902,7 @@ sub_012bf0:
 .type sub_012bf4, %function
 sub_012bf4:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_at_012bf4, 0x4
+    cpp_body gts_slc_lower_view_base_update, 0x4
 #else
     b import_veneer_000c2c
 #endif
@@ -27932,7 +27932,7 @@ sub_012bf8:
 .type sub_012c3c, %function
 sub_012c3c:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_at_012c3c, 0x4
+    cpp_body gts_slc_lower_view_base_draw, 0x4
 #else
     b import_veneer_000c34
 #endif
@@ -30996,7 +30996,7 @@ sub_014b5c:
 .type sub_014cec, %function
 sub_014cec:
 #ifdef CRO_USE_CPP
-    cpp_body gts_bound_reference_at_014cec_uint32, 0x24
+    cpp_body gts_trade_person_select_lower_view_set_input_enabled, 0x24
     .set .Lloc_014d0c, sub_014cec + 0x20
 #else
     ldrb r2, [r0, #349]
@@ -31236,7 +31236,7 @@ sub_014f38:
 .type sub_014f7c, %function
 sub_014f7c:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_and_return_at_014f7c_uint32, 0x18
+    cpp_body gts_trade_person_select_lower_view_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -32532,7 +32532,7 @@ sub_015e68:
 .type sub_015e88, %function
 sub_015e88:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_015e88, 0x8
+    cpp_body gts_trade_person_refine_search_lower_view_hide_cursor_on_child_added, 0x8
 #else
     mov r1, #0
     b import_veneer_000394
@@ -32652,7 +32652,7 @@ sub_015e90:
 .type sub_016008, %function
 sub_016008:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_016008, 0x8
+    cpp_body gts_trade_person_refine_search_lower_view_show_cursor_on_child_removed, 0x8
 #else
     mov r1, #1
     b import_veneer_000394
@@ -32662,7 +32662,7 @@ sub_016008:
 .type sub_016010, %function
 sub_016010:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_016010, 0x8
+    cpp_body gts_trade_person_refine_search_lower_view_show_cursor_when_attached_to_parent, 0x8
 #else
     mov r1, #1
     b import_veneer_000394
@@ -32857,7 +32857,7 @@ sub_01619c:
 .type sub_016270, %function
 sub_016270:
 #ifdef CRO_USE_CPP
-    cpp_body gts_forward_arguments_at_016270, 0x8
+    cpp_body gts_trade_person_refine_search_lower_view_hide_cursor_when_detached_from_parent, 0x8
 #else
     mov r1, #0
     b import_veneer_000394
@@ -35888,7 +35888,7 @@ sub_018524:
 .type sub_01855c, %function
 sub_01855c:
 #ifdef CRO_USE_CPP
-    cpp_body gts_call_and_return_at_01855c_uint32, 0x18
+    cpp_body gts_request_info_window_upper_view_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -36399,7 +36399,7 @@ sub_0189cc:
 .type sub_018abc, %function
 sub_018abc:
 #ifdef CRO_USE_CPP
-    cpp_body gts_write_fields_return_at_018abc, 0x2c
+    cpp_body gts_initialize_game_process, 0x2c
     .set .Lloc_018ae4, sub_018abc + 0x28
 #else
     push {r4, lr}

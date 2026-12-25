@@ -1,8 +1,36 @@
 # Zukan.cro
 
-The Pokédex overlay builds from C++ and generated container metadata.
-The isolated build matches **299,008 of 299,008 bytes** with **zero
-assembled instruction bytes**. The RomFS file is used only for comparison.
+**Pokédex**
+
+Encyclopedia and party · [`cro/src/encyclopedia_and_party/Zukan/`](../encyclopedia_and_party/Zukan/)
+
+Shared declarations in [town_map_parts_imports.hpp](../town_map_parts_imports.hpp).
+
+## Current coverage
+
+The isolated build matches all **299,008 bytes** with **0 assembly bytes**.
+All 208 compilation units use [ARMCC 4.1 b1049](../../../docs/COMPILER_EVIDENCE.md).
+Legacy b902 overrides are retired (0 active). Byte equivalence was verified with this build of ARMCC 4.1.
+
+| Measure | Verified count |
+| --- | ---: |
+| Switch tables / ordered destinations | 43 / 321 |
+| Import / internal patches | 1,240 / 1,469 |
+| Total patches | 2,709 |
+| Entries | 1,458 |
+| `T1-whole` | 152 |
+| `T2-split` | 868 |
+| `T3-shim` | 438 |
+| `synthetic-pool` ranges | 1,140 |
+| `raw-rodata-blob` ranges | 1 |
+
+Only T1 entries count as whole functions. Both data tags mark
+[quarantined ranges](../../../docs/CRO_PROVENANCE.md) excluded from naming.
+
+Image SHA-256 `22b97c87ca62aa44f9949e810864f67b938b292dc9f6b854713654e3367c12c4`
+
+From the repository root, run `make -C cro verify-Zukan` to check this image
+or `make -C cro verify-no-asm` for a fresh isolated build of all overlays.
 
 ## Verification
 
@@ -34,14 +62,6 @@ and audits the placement labels against the layout and instruction mapping
 symbols. After editing the provider labels, run `make -C cro zukan-sync`,
 review the manifest diff and repeat all three checks.
 
-## Byte coverage and whole functions
-
-All 182,840 instruction bytes come from compiled code and linked veneers.
-Of 1,020 typed entries in the baseline, 259 have direct C++ bodies.
-The other 761 still use ranges from compiled C++ functions. Entries may
-share code or point inside a larger routine. The [blocker log](../../zukan_blockers.tsv)
-tracks five whole-body register or store-order differences.
-
 The guarded helpers model the operands live at each placement. The build
 enables `NON_MATCHING` for those translation units and extracts only the
 verified ranges. Of the 34,599 placements, 28,570 select a single
@@ -50,20 +70,6 @@ first file offset identifies one use. The [branch manifest](../../cpp_branch_sit
 records offsets into the compiler output and the [layout](../../zukan_layout.tsv)
 records each use in the image. Unplaced helper code and declarations used
 to model the calling convention do not ship.
-
-The first code batch adds ten complete routines (232 bytes) for state checks,
-a saturating index decrement, a linked word, a bit set lookup and a nine-word
-row lookup. The 1,140 new inline data placements cover 5,316 bytes, including
-840 loader slots. These placements were checked against the data ranges in
-the baseline and earn no instruction credit.
-
-New providers use [ARMCC 4.1 b1049](../../zukan_profiles.tsv) with the project
-flags. Earlier sources include [zukan.cpp](../zukan.cpp),
-[zukan_calls_armcc.cpp](../zukan_calls_armcc.cpp) and
-[zukan_literals_gcc.cpp](../zukan_literals_gcc.cpp). All names and offsets
-in this batch come from the local assembly, loader records and existing
-providers. Text addresses are relative to the loaded text base plus the
-file offset minus 0x180.
 
 ## Recovery batches
 
@@ -75,7 +81,7 @@ added one more direct body.
 
 | Batch | New bytes | New placements | Remaining assembly |
 | --- | ---: | ---: | ---: |
-| Direct calls, shared exits, idle slots and [defaults](core/zukan_defaults.cpp) | 43,952 | 7,015 | 115,412 |
+| Direct calls, shared exits, idle slots and [defaults](../encyclopedia_and_party/Zukan/core/zukan_defaults.cpp) | 43,952 | 7,015 | 115,412 |
 | Conditional paths, indirect calls and member accesses | 45,912 | 9,744 | 69,500 |
 | Arithmetic, register transfers, call frames and stack records | 40,592 | 9,203 | 28,908 |
 | Conditions, literal loads, switches and grouped transfers | 20,188 | 4,650 | 8,720 |

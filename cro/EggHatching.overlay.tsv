@@ -269,7 +269,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00088c	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_007868	0x0	-	-	-
 0x000890	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_007640	0xc	0x1f0	-	-
 0x000898	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x0008a0	0x18	provider	egg_hatching_call_and_return_at_0008a0_uint32		0x0	-	-	-
+0x0008a0	0x18	provider	egg_hatching_upper_view_demo_update_window		0x0	-	-	-
 0x0008b8	0x4	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_00388c	0x0	-	-	-
 0x0008bc	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_025fb0	0x8	-	-	-
 0x0008c0	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0xc	-	-	-
@@ -415,7 +415,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000c10	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_014afc	0x4	-	-	-
 0x000c14	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_011bf0	0x14	-	-	-
 0x000c18	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
-0x000c20	0x2c	provider	egg_hatching_write_fields_return_at_000c20		0x0	-	-	-
+0x000c20	0x2c	provider	egg_hatching_initialize_game_process		0x0	-	-	-
 0x000c4c	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x000c54	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0xc80	-	-
 0x000c58	0x14	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_00527c	0xc	0xc74,0x180	-	-
@@ -471,7 +471,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000dc4	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00bf80	0x10	0x298	-	-
 0x000dcc	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0012d0	0x0	-	-	-
 0x000dd0	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x18	-	-	-
-0x000dd8	0x30	provider	egg_hatching_call_and_return_at_000dd8_uint32		0x0	-	-	-
+0x000dd8	0x30	provider	egg_hatching_application_system_load_from_resource_buffer		0x0	-	-	-
 0x000e08	0x8	code	field_ro_dispatch_requests_windows	i.field_ro_dispatch_requests_create_053534	0x0	-	-	-
 0x000e10	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_022110	0x0	-	-	-
 0x000e14	0x4	code	field_ro_scalar_stack_records_4_5_windows	i.field_ro_prepare_stack_record_at_05a878	0x0	-	-	-
@@ -571,7 +571,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001060	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_007fb0	0x4	-	-	-
 0x001064	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x3c	0x1044	-	-
 0x00106c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_001eb4	0x4	-	-	-
-0x001070	0xc	provider	egg_hatching_forward_loaded_at_001070		0x0	-	-	-
+0x001070	0xc	provider	egg_hatching_lower_view_selection_get_resource_buffer		0x0	-	-	-
 0x00107c	0x8	code	zukan_sample_history_windows	i.zukan_append_1_of_2_while_ready	0x0	-	-	-
 0x001084	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_0089c0	0x10	0x2e0	-	-
 0x00108c	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_001f38	0x4	0x1144	-	-
@@ -857,7 +857,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00179c	0x4	code	zukan_member_writes_01e4e0_windows	i.zukan_write_at_01e5a0	0x0	-	-	-
 0x0017a0	0xc	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x30	0x258	-	-
 0x0017ac	0x4	synthetic-pool	egghatching_records	.rodata.egghatching_records_synthetic_pool	0x7c	-	-	-
-0x0017b0	0xc	provider	egg_hatching_forward_loaded_at_0017b0		0x0	-	-	-
+0x0017b0	0xc	provider	egg_hatching_get_network_resource_buffer		0x0	-	-	-
 0x0017bc	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x1820	-	-
 0x0017c0	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
 0x0017c4	0x4	code	egghatching_scalar	i.gts_sub_01a584	0x0	-	-	-

@@ -1663,7 +1663,7 @@ sub_000ff8:
 .type sub_001040, %function
 sub_001040:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_call_and_return_at_001040_uint32, 0x34
+    cpp_body join_festa_attraction_list_select_remove_personal_packet_listener, 0x34
 #else
     push {r4, lr}
     mov r4, r0
@@ -2154,7 +2154,7 @@ sub_0011e0:
 .type sub_0015f0, %function
 sub_0015f0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_forward_loaded_at_0015f0, 0x10
+    cpp_body join_festa_attraction_list_select_hide_player_list_update_button, 0x10
 #else
     ldr r0, [r0, #44]
     mov r1, #0
@@ -2819,7 +2819,7 @@ sub_001bf8:
 .type sub_001c24, %function
 sub_001c24:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_call_and_return_at_001c24_uint32, 0x1c
+    cpp_body join_festa_attraction_list_select_update_both_view_trees, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -3388,7 +3388,7 @@ sub_0021cc:
 .type sub_0021f4, %function
 sub_0021f4:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_call_and_return_at_0021f4_uint32, 0x20
+    cpp_body join_festa_attraction_list_select_application_system_update_entry_time_limit, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -3540,7 +3540,7 @@ sub_0023b4:
 .type sub_0023b8, %function
 sub_0023b8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_call_and_return_at_0023b8_uint32, 0x34
+    cpp_body join_festa_attraction_list_select_initialize_network_frame_from_work, 0x34
     .set .Lloc_0023e8, sub_0023b8 + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -3565,7 +3565,7 @@ sub_0023b8:
 .type sub_0023ec, %function
 sub_0023ec:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_call_and_return_value_at_0023ec, 0x1c
+    cpp_body join_festa_attraction_list_select_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3580,7 +3580,7 @@ sub_0023ec:
 .type sub_002408, %function
 sub_002408:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_call_and_return_value_at_002408, 0x1c
+    cpp_body join_festa_attraction_list_select_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3652,7 +3652,7 @@ sub_002424:
 .type sub_0024b0, %function
 sub_0024b0:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_call_and_return_at_0024b0_uint32, 0x28
+    cpp_body join_festa_attraction_list_select_push_and_enable_second_subview, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3670,7 +3670,7 @@ sub_0024b0:
 .type sub_0024d8, %function
 sub_0024d8:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_call_sequence_at_0024d8_uint32, 0x28
+    cpp_body join_festa_attraction_list_select_pop_second_subview_if_parent_present, 0x28
     .set .Lloc_0024fc, sub_0024d8 + 0x24
 #else
     push {r4, r5, r6, lr}
@@ -3702,7 +3702,7 @@ sub_002500:
 .type sub_002518, %function
 sub_002518:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_call_sequence_at_002518_uint32, 0x54
+    cpp_body join_festa_attraction_list_select_set_view_inputs_enabled, 0x54
 #else
     push {r4, lr}
     mov r4, r0
@@ -3731,7 +3731,7 @@ sub_002518:
 .type sub_00256c, %function
 sub_00256c:
 #ifdef CRO_USE_CPP
-    cpp_body join_festa_attraction_list_select_write_fields_return_at_00256c, 0x2c
+    cpp_body join_festa_attraction_list_select_initialize_network_application_system, 0x2c
     .set .Lloc_002594, sub_00256c + 0x28
 #else
     push {r4, lr}

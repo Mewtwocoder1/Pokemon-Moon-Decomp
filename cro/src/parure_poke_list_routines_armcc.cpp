@@ -6,7 +6,7 @@ extern "C" uint32_t cro_target_ParurePokeList_two_000450(uint32_t, uint32_t);
 extern "C" unsigned char cro_address_ParurePokeList_002160[];
 
 // CRO file offset 0x1928.
-extern "C" uint32_t parure_poke_list_call_and_return_at_001928_uint32(uint32_t word_0, uint32_t, uint32_t word_2, uint32_t word_3)
+extern "C" uint32_t parure_poke_list_draw_frame_then_renderer(uint32_t word_0, uint32_t, uint32_t word_2, uint32_t word_3)
 {
     uint32_t loaded_2 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 0x50);
     cro_target_ParurePokeList_four_000448(loaded_2, word_2, word_2, word_3);
@@ -15,7 +15,7 @@ extern "C" uint32_t parure_poke_list_call_and_return_at_001928_uint32(uint32_t w
 }
 
 // CRO file offset 0x211c.
-extern "C" uint32_t parure_poke_list_bound_reference_at_00211c_uint32(uint32_t word_0)
+extern "C" uint32_t parure_poke_list_initialize_frame(uint32_t word_0)
 {
     cro::field<uint32_t>(reinterpret_cast<void *>(word_0), 4) = 0u;
     cro::field<uint8_t>(reinterpret_cast<void *>(word_0), 8) = 0u;

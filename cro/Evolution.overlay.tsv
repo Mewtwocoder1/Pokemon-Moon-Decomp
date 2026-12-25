@@ -197,7 +197,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00078c	0x4	code	zukan_conditional_updates_windows	i.zukan_conditional_transfer_at_014afc	0x4	-	-	-
 0x000790	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_011bf0	0x14	-	-	-
 0x000794	0x8	code	field_ro_field_operations_windows	i.field_ro_reset_and_release_member	0x3c	-	-	-
-0x00079c	0x2c	provider	evolution_write_fields_return_at_00079c		0x0	-	-	-
+0x00079c	0x2c	provider	evolution_initialize_game_process		0x0	-	-	-
 0x0007c8	0x8	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x0	-	-	-
 0x0007d0	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_00108c	0x4	0x7fc	-	-
 0x0007d4	0x14	code	field_ro_object_lifetimes_windows	i.field_ro_destroy_derived_00527c	0xc	0x7f0,0x180	-	-
@@ -396,7 +396,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x000d3c	0x4	code	zukan_member_reads_000ff0_windows	i.zukan_read_at_007868	0x0	-	-	-
 0x000d40	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_007640	0xc	0x238	-	-
 0x000d48	0x8	code	field_ro_actor_helpers_windows	i.field_ro_start_effect_03a5b8	0x34	-	-	-
-0x000d50	0x18	provider	evolution_call_and_return_at_000d50_uint32		0x0	-	-	-
+0x000d50	0x18	provider	evolution_upper_view_demo_update_window		0x0	-	-	-
 0x000d68	0x4	code	zukan_call_frames_6_windows	i.zukan_preserve_return_at_00388c	0x0	-	-	-
 0x000d6c	0x4	code	zukan_adjacent_words_001eb4_windows	i.zukan_adjacent_words_at_002790	0xc	-	-	-
 0x000d70	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_025fb0	0x8	-	-	-
@@ -809,7 +809,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001618	0x8	code	zukan_direct_requests_4_5_windows	i.zukan_direct_request_at_00bf80	0x10	0x318	-	-
 0x001620	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_0012d0	0x0	-	-	-
 0x001624	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x18	-	-	-
-0x00162c	0x30	provider	evolution_call_and_return_at_00162c_uint32		0x0	-	-	-
+0x00162c	0x30	provider	evolution_application_system_load_from_resource_buffer		0x0	-	-	-
 0x00165c	0x8	code	field_ro_dispatch_requests_windows	i.field_ro_dispatch_requests_create_053534	0x0	-	-	-
 0x001664	0x4	code	zukan_member_reads_016350_windows	i.zukan_read_at_022110	0x0	-	-	-
 0x001668	0x4	code	field_ro_scalar_stack_records_4_5_windows	i.field_ro_prepare_stack_record_at_05a878	0x0	-	-	-
@@ -1601,7 +1601,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002914	0x10	code	zukan_virtual_dispatch_4_windows	i.zukan_invoke_method_at_00a7e8	0x8	-	-	-
 0x002924	0x4	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_001b7c	0x4	-	-	-
 0x002928	0xc	code	field_ro_field_operations_windows	i.field_ro_reset_two_states	0x28	0x440	-	-
-0x002934	0x8	provider	evolution_forward_loaded_at_002934		0x0	-	-	-
+0x002934	0x8	provider	evolution_check_alola_species		0x0	-	-	-
 0x00293c	0x30	provider	evolution_call_and_return_at_00293c_uint32		0x0	-	-	-
 0x00296c	0xc	code	field_ro_member_operations_windows	i.field_ro_advance_pending_state	0x4	0x29a8	-	-
 0x002978	0x4	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x2c	0x29a4	-	-

@@ -643,7 +643,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00112c	0xc	code	field_ro_resource_controls_windows	i.field_ro_random_switch_action	0x34	0x1f8	-	-
 0x001138	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_005094	0x20	-	-	-
 0x00113c	0x4	synthetic-pool	teamselect_records	.rodata.teamselect_records_synthetic_pool	0x20	-	-	-
-0x001140	0x8	provider	team_select_forward_loaded_at_001140		0x0	-	-	-
+0x001140	0x8	provider	team_select_proc_prepare_draw		0x0	-	-	-
 0x001148	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x001150	0x4	code	field_ro_live_member_queries_5_windows	i.field_ro_read_members_at_03e700	0x0	-	-	-
 0x001154	0x8	code	zukan_comparison_paths_5_001560_windows	i.zukan_compare_at_003758	0x0	0x1180	-	-
@@ -1497,7 +1497,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002624	0x4	code	zukan_frame_exits_windows	i.zukan_preserve_6_in_0_words_then_forward	0x20	-	-	-
 0x002628	0x4	code	zukan_argument_products_windows	i.zukan_multiply_0_by_1_for_argument_2	0x4	0x418	-	-
 0x00262c	0x8	synthetic-pool	teamselect_records	.rodata.teamselect_records_synthetic_pool	0x38	-	-	-
-0x002634	0x50	provider	team_select_call_sequence_at_002634_uint32		0x0	-	-	-
+0x002634	0x50	provider	team_select_low_root_view_handle_selection_trigger		0x0	-	-	-
 0x002684	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x0	-	-	-
 0x002688	0x4	code	teamselect_scalar	i.teamselect_ldrb_007c2c	0x0	-	-	-
 0x00268c	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004d20	0x0	-	-	-
@@ -1509,7 +1509,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0026a8	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_matrix_parameters	0x140	-	-	-
 0x0026ac	0xc	code	field_ro_resource_lifetimes_windows	i.field_ro_initialize_edge_rendering	0x30	0x430	-	-
 0x0026b8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
-0x0026bc	0x38	provider	team_select_call_sequence_at_0026bc_uint32		0x0	-	-	-
+0x0026bc	0x38	provider	team_select_update_pane_visibility		0x0	-	-	-
 0x0026f4	0x4	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_004bc8	0x0	-	-	-
 0x0026f8	0x4	code	zukan_direct_requests_10_windows	i.zukan_direct_request_at_0087d4	0x0	-	-	-
 0x0026fc	0xc	code	field_ro_matrix_operations_windows	i.field_ro_advance_model_state	0xc	0x2714,0x2718	-	-
@@ -3698,7 +3698,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x005e68	0x8	code	field_ro_actor_helpers_windows	i.field_ro_destroy_effect_03a054	0x30	-	-	-
 0x005e70	0x8	code	zukan_direct_requests_4_windows	i.zukan_direct_request_at_01dd5c	0x8	0x430	-	-
 0x005e78	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
-0x005e7c	0x34	provider	team_select_call_and_return_at_005e7c_uint32		0x0	-	-	-
+0x005e7c	0x34	provider	team_select_set_button_visibility		0x0	-	-	-
 0x005eb0	0x8	code	field_ro_script_wait_commands_windows	i.field_ro_wait_dynamic_animation_00d7dc	0x0	-	-	-
 0x005eb8	0x8	code	field_ro_actor_helpers_windows	i.field_ro_update_resource_02ac58	0x4	0x3a0	-	-
 0x005ec0	0x4	code	field_ro_live_member_queries_4_windows	i.field_ro_read_members_at_06e6fc	0x0	-	-	-

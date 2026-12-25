@@ -1176,7 +1176,7 @@ sub_000a60:
 .type sub_000b50, %function
 sub_000b50:
 #ifdef CRO_USE_CPP
-    cpp_body shop_call_sequence_at_000b50_uint32, 0x34
+    cpp_body shop_set_panes_visible, 0x34
 #else
     push {r4, lr}
     bl import_veneer_000180
@@ -1334,7 +1334,7 @@ sub_000d10:
 .type sub_000d3c, %function
 sub_000d3c:
 #ifdef CRO_USE_CPP
-    cpp_body shop_call_sequence_at_000d3c_uint32, 0x4c
+    cpp_body shop_expand_registered_item_name, 0x4c
 #else
     push {r4, r5, r6, r7, r8, lr}
     mov r4, r1
@@ -4564,7 +4564,7 @@ sub_0030ec:
 .type sub_003354, %function
 sub_003354:
 #ifdef CRO_USE_CPP
-    cpp_body shop_forward_present_member_at_003354, 0x14
+    cpp_body shop_frame_draw_view_tree, 0x14
     .set .Lloc_003364, sub_003354 + 0x10
 #else
     ldr r0, [r0, #92]

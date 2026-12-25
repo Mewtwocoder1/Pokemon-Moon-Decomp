@@ -1,0 +1,12 @@
+subsystem	modules
+Battle and model sequences	Battle CaptureTutorial SequencePlayer Object Kawaigari DendouDemo MovieLib
+Field and navigation	FieldRo FieldMenu Finder FinderMenu TownMapParts JoinFesta
+Encyclopedia and party	Zukan Box BoxSearch Status WazaOshie WazaOmoidasi Bag FieldBag Shop Resort
+Battle matchmaking and trade	BattleSpot Live NBR GTS MiracleTrade MysteryGift QRReader QuickMatch
+Festival and regulation menus	RegulationSelect JoinFestaGlobalAttraction JoinFestaProfile JoinFestaSelectWord JoinFestaBeacon JoinFestaSubScreen
+Festival player lists	JoinFestaAttractionListSelect JoinFestaAttractionResult JoinFestaOpenList JoinFestaPlayerListSelect JoinFestaPlayerListSelectForScript JoinFestaPlayerListSelectMulti JoinFestaPlayerListShow JoinFestaPlayerDetail
+Network sessions	Connection GameSync P2PTrade
+Recording and settings	BattleVideoPlayer BattleVideoRecording TeamSelect Config
+Trainer and title screens	TrainerPhoto Kisekae HeroSelect TitleMenu TrainerPass LangSelect StrInput
+Results and training	BattleTree SuperTraining BattleRoyalResult Staffroll
+Evolution sequences	Evolution EggHatching

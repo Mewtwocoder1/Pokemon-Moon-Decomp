@@ -1808,7 +1808,7 @@ sub_000ce0:
 .type sub_000d10, %function
 sub_000d10:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_forward_present_member_at_000d10, 0x14
+    cpp_body nbr_application_system_update_view_tree, 0x14
     .set .Lloc_000d20, sub_000d10 + 0x10
 #else
     ldr r0, [r0, #80]
@@ -1908,7 +1908,7 @@ sub_000dc8:
 .type sub_000e24, %function
 sub_000e24:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_forward_present_member_at_000e24, 0x14
+    cpp_body nbr_application_system_draw_view_tree, 0x14
     .set .Lloc_000e34, sub_000e24 + 0x10
 #else
     ldr r0, [r0, #80]
@@ -1934,7 +1934,7 @@ sub_000e38:
 .type sub_000e3c, %function
 sub_000e3c:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_forward_present_member_at_000e3c, 0x14
+    cpp_body nbr_application_system_update, 0x14
     .set .Lloc_000e4c, sub_000e3c + 0x10
 #else
     ldr r0, [r0, #84]
@@ -2630,7 +2630,7 @@ sub_001498:
 .type sub_0014ec, %function
 sub_0014ec:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_forward_at_0014ec, 0x4
+    cpp_body nbr_parent_view_update, 0x4
 #else
     b import_veneer_000268
 #endif
@@ -6004,7 +6004,7 @@ sub_003c4c:
 .type sub_003c5c, %function
 sub_003c5c:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_at_003c5c_void, 0x48
+    cpp_body nbr_continue_frame_register_receive_listener_and_commands, 0x48
 #else
     push {r4, lr}
     mov r4, r0
@@ -6030,7 +6030,7 @@ sub_003c5c:
 .type sub_003ca4, %function
 sub_003ca4:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_003ca4, 0x30
+    cpp_body nbr_continue_frame_unregister_receive_listener_and_clear_commands, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -6470,7 +6470,7 @@ sub_0040f0:
 .type sub_0040f4, %function
 sub_0040f4:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_at_0040f4_void, 0x48
+    cpp_body nbr_team_select_frame_register_receive_listener_and_commands, 0x48
 #else
     push {r4, lr}
     mov r4, r0
@@ -6496,7 +6496,7 @@ sub_0040f4:
 .type sub_00413c, %function
 sub_00413c:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_00413c, 0x30
+    cpp_body nbr_team_select_frame_unregister_receive_listener_and_clear_commands, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -7557,7 +7557,7 @@ sub_004c90:
 .type sub_004c94, %function
 sub_004c94:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_and_return_at_004c94_uint32, 0x24
+    cpp_body nbr_register_receive_listener_for_command_51, 0x24
 #else
     push {r4, lr}
     mov r4, r0
@@ -7574,7 +7574,7 @@ sub_004c94:
 .type sub_004cb8, %function
 sub_004cb8:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_and_return_at_004cb8_uint32, 0x1c
+    cpp_body nbr_unregister_receive_listener_and_clear_commands, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -8025,7 +8025,7 @@ sub_00510c:
 .type sub_005110, %function
 sub_005110:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_at_005110_void, 0x78
+    cpp_body nbr_rule_select_wait_frame_register_receive_listener_and_commands, 0x78
 #else
     push {r4, lr}
     mov r4, r0
@@ -8063,7 +8063,7 @@ sub_005110:
 .type sub_005188, %function
 sub_005188:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_005188, 0x30
+    cpp_body nbr_rule_select_wait_frame_unregister_receive_listener_and_clear_commands, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -8712,7 +8712,7 @@ sub_005880:
 .type sub_005884, %function
 sub_005884:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_at_005884_void, 0x54
+    cpp_body nbr_team_select_wait_frame_register_receive_listener_and_commands, 0x54
 #else
     push {r4, lr}
     mov r4, r0
@@ -8741,7 +8741,7 @@ sub_005884:
 .type sub_0058d8, %function
 sub_0058d8:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_0058d8, 0x30
+    cpp_body nbr_team_select_wait_frame_unregister_receive_listener_and_clear_commands, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -9314,7 +9314,7 @@ sub_005e7c:
 .type sub_005eb8, %function
 sub_005eb8:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_at_005eb8_void, 0x54
+    cpp_body nbr_multi_parent_wait_frame_register_receive_listener_and_commands, 0x54
 #else
     push {r4, lr}
     mov r4, r0
@@ -9343,7 +9343,7 @@ sub_005eb8:
 .type sub_005f0c, %function
 sub_005f0c:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_005f0c, 0x30
+    cpp_body nbr_multi_parent_wait_frame_unregister_receive_listener_and_clear_commands, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -9603,7 +9603,7 @@ sub_0061b8:
 .type sub_0061bc, %function
 sub_0061bc:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_at_0061bc_void, 0x54
+    cpp_body nbr_rule_select_app_end_frame_register_receive_listener_and_commands, 0x54
 #else
     push {r4, lr}
     mov r4, r0
@@ -9632,7 +9632,7 @@ sub_0061bc:
 .type sub_006210, %function
 sub_006210:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_006210, 0x30
+    cpp_body nbr_rule_select_app_end_frame_unregister_receive_listener_and_clear_commands, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -10143,7 +10143,7 @@ sub_00666c:
 .type sub_006670, %function
 sub_006670:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_006670, 0x3c
+    cpp_body nbr_multi_player_select_frame_register_receive_listener_and_commands, 0x3c
 #else
     push {r4, lr}
     mov r4, r0
@@ -10166,7 +10166,7 @@ sub_006670:
 .type sub_0066ac, %function
 sub_0066ac:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_0066ac, 0x30
+    cpp_body nbr_multi_player_select_frame_unregister_receive_listener_and_clear_commands, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -11894,7 +11894,7 @@ sub_007944:
 .type sub_0079d4, %function
 sub_0079d4:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_forward_adjusted_at_0079d4, 0xc
+    cpp_body nbr_check_timeout, 0xc
 #else
     mov r1, #0
     add r0, r0, #56
@@ -11905,7 +11905,7 @@ sub_0079d4:
 .type sub_0079e0, %function
 sub_0079e0:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_forward_adjusted_at_0079e0, 0x8
+    cpp_body nbr_start_timeout, 0x8
 #else
     add r0, r0, #56
     b import_veneer_000620
@@ -12078,7 +12078,7 @@ sub_007b7c:
 .type sub_007bc0, %function
 sub_007bc0:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_at_007bc0_uint32, 0x4c
+    cpp_body nbr_set_text_message_and_pane_visibility, 0x4c
 #else
     mov r3, r1
     push {r4, lr}
@@ -13681,7 +13681,7 @@ sub_008dcc:
 .type sub_008dd0, %function
 sub_008dd0:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_at_008dd0_void, 0x54
+    cpp_body nbr_rule_selector_decide_frame_register_receive_listener_and_commands, 0x54
 #else
     push {r4, lr}
     mov r4, r0
@@ -13710,7 +13710,7 @@ sub_008dd0:
 .type sub_008e24, %function
 sub_008e24:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_008e24, 0x30
+    cpp_body nbr_rule_selector_decide_frame_unregister_receive_listener_and_clear_commands, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -14045,7 +14045,7 @@ sub_0091ac:
 .type sub_0091b0, %function
 sub_0091b0:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_0091b0, 0x3c
+    cpp_body nbr_rule_selector_priority_frame_register_receive_listener_and_commands, 0x3c
 #else
     push {r4, lr}
     mov r4, r0
@@ -14068,7 +14068,7 @@ sub_0091b0:
 .type sub_0091ec, %function
 sub_0091ec:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_0091ec, 0x28
+    cpp_body nbr_rule_selector_priority_frame_unregister_receive_listener_and_clear_commands, 0x28
 #else
     push {r4, lr}
     mov r4, r0
@@ -14353,7 +14353,7 @@ sub_009460:
 .type sub_009464, %function
 sub_009464:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_009464, 0x30
+    cpp_body nbr_rule_select_app_end_cancel_frame_register_receive_listener_and_commands, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -14373,7 +14373,7 @@ sub_009464:
 .type sub_009494, %function
 sub_009494:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_call_sequence_void_at_009494, 0x28
+    cpp_body nbr_rule_select_app_end_cancel_frame_unregister_receive_listener_and_clear_commands, 0x28
 #else
     push {r4, lr}
     mov r4, r0
@@ -14751,7 +14751,7 @@ sub_0096e4:
 .type sub_009888, %function
 sub_009888:
 #ifdef CRO_USE_CPP
-    cpp_body nbr_write_fields_return_at_009888, 0x2c
+    cpp_body nbr_initialize_game_process, 0x2c
     .set .Lloc_0098b0, sub_009888 + 0x28
 #else
     push {r4, lr}

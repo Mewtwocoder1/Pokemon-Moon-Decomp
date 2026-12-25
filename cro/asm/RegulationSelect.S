@@ -1240,7 +1240,7 @@ sub_000834:
 .type sub_0008ac, %function
 sub_0008ac:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_forward_at_0008ac, 0x4
+    cpp_body regulation_select_cancel_request, 0x4
 #else
     b import_veneer_0001b8
 #endif
@@ -2758,7 +2758,7 @@ sub_001724:
 .type sub_00174c, %function
 sub_00174c:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_call_and_return_at_00174c_uint32, 0x1c
+    cpp_body regulation_select_application_system_update_view_tree, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -3061,7 +3061,7 @@ sub_001a70:
 .type sub_001b1c, %function
 sub_001b1c:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_call_and_return_at_001b1c_uint32, 0x24
+    cpp_body regulation_select_application_system_draw_view_tree, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -3078,7 +3078,7 @@ sub_001b1c:
 .type sub_001b40, %function
 sub_001b40:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_write_fields_return_at_001b40, 0x2c
+    cpp_body regulation_select_initialize_network_application_system, 0x2c
     .set .Lloc_001b68, sub_001b40 + 0x28
 #else
     push {r4, lr}
@@ -4035,7 +4035,7 @@ sub_0022ac:
 .type sub_002628, %function
 sub_002628:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_forward_loaded_at_002628, 0x10
+    cpp_body regulation_select_main_lower_view_show_cursor, 0x10
 #else
     ldr r0, [r0, #240]
     mov r2, #3
@@ -4260,7 +4260,7 @@ sub_002888:
 .type sub_00288c, %function
 sub_00288c:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_forward_loaded_at_00288c, 0x10
+    cpp_body regulation_select_main_lower_view_hide_cursor, 0x10
 #else
     ldr r0, [r0, #240]
     mov r2, #3
@@ -4365,7 +4365,7 @@ sub_00296c:
 .type sub_0029b0, %function
 sub_0029b0:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_call_and_return_at_0029b0_uint32, 0x18
+    cpp_body regulation_select_main_lower_view_update, 0x18
 #else
     push {r4, lr}
     mov r4, r0
@@ -4636,7 +4636,7 @@ sub_002c6c:
 .type sub_002d18, %function
 sub_002d18:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_forward_adjusted_at_002d18, 0x8
+    cpp_body regulation_select_reset_regulation_draw_info, 0x8
 #else
     add r0, r0, #164
     b import_veneer_0004e8
@@ -4969,7 +4969,7 @@ sub_00301c:
 .type sub_0030c0, %function
 sub_0030c0:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_call_sequence_at_0030c0_uint32, 0x48
+    cpp_body regulation_select_message_menu_lower_view_queue_layout_for_one_frame, 0x48
     .set .Lloc_003100, sub_0030c0 + 0x40
 #else
     push {r4, r5, lr}
@@ -5276,7 +5276,7 @@ sub_003408:
 .type sub_003444, %function
 sub_003444:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_call_and_return_at_003444_uint32, 0x30
+    cpp_body regulation_select_regulation_dl_load_frame_update_view_input, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -5900,7 +5900,7 @@ sub_003aa8:
 .type sub_003ab0, %function
 sub_003ab0:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_forward_adjusted_at_003ab0, 0x8
+    cpp_body regulation_select_regulation_detail_frame_update, 0x8
 #else
     add r0, r0, #64
     b import_veneer_000560
@@ -8075,7 +8075,7 @@ sub_0052f8:
 .type sub_005334, %function
 sub_005334:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_call_and_return_at_005334_uint32, 0x30
+    cpp_body regulation_select_load_frame_update_view_input, 0x30
 #else
     push {r4, lr}
     mov r4, r0
@@ -8791,7 +8791,7 @@ sub_0059c0:
 .type sub_005b00, %function
 sub_005b00:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_forward_loaded_at_005b00, 0x10
+    cpp_body regulation_select_set_regulation_draw_info, 0x10
 #else
     ldr r2, [r0, #160]
     add r0, r0, #164
@@ -8959,7 +8959,7 @@ sub_005c54:
 .type sub_005cb8, %function
 sub_005cb8:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_call_sequence_at_005cb8_uint32, 0x28
+    cpp_body regulation_select_detach_from_superview, 0x28
     .set .Lloc_005cdc, sub_005cb8 + 0x24
 #else
     push {r4, r5, r6, lr}
@@ -9193,7 +9193,7 @@ sub_005f20:
 .type sub_005f4c, %function
 sub_005f4c:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_call_sequence_value_at_005f4c, 0x2c
+    cpp_body regulation_select_disable_and_attach_subview, 0x2c
 #else
     push {r4, r5, r6, lr}
     mov r5, r1
@@ -9252,7 +9252,7 @@ sub_005fe0:
 .type sub_005ff8, %function
 sub_005ff8:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_call_sequence_at_005ff8_uint32, 0x48
+    cpp_body regulation_select_disable_input_for_five_views, 0x48
 #else
     push {r4, lr}
     mov r4, r0
@@ -9532,7 +9532,7 @@ sub_00622c:
 .type sub_0062e8, %function
 sub_0062e8:
 #ifdef CRO_USE_CPP
-    cpp_body regulation_select_call_sequence_at_0062e8_uint32, 0x34
+    cpp_body regulation_select_detach_five_views, 0x34
 #else
     push {r4, lr}
     mov r4, r0

@@ -1,13 +1,15 @@
+#include "rader_chart_imports.hpp"
+
 #include "leaf_fields.hpp"
 
 // CRO file offset 0x0904.
-extern "C" uint32_t rader_chart_add_constant_at_000904(uint32_t value)
+extern "C" uint32_t rader_chart_get_render_path_matrix(uint32_t value)
 {
     return value + 0x64;
 }
 
 // CRO file offset 0x0a90.
-extern "C" uint32_t rader_chart_add_constant_at_000a90(uint32_t value)
+extern "C" uint32_t rader_chart_get_drawable_node_override(uint32_t value)
 {
     return value + 0x38;
 }
@@ -19,7 +21,7 @@ extern "C" uint32_t rader_chart_return_constant()
 }
 
 // CRO file offset 0x1f38.
-extern "C" uint32_t rader_chart_test_byte_4(const void *object)
+extern "C" uint32_t rader_chart_is_state_two(const void *object)
 {
     return (cro::field<uint8_t>(object, 4) == 2);
 }

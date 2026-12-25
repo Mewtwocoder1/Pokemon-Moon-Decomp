@@ -1068,7 +1068,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001bac	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_016ce0	0x8	-	-	-
 0x001bb0	0x4	code	joinfestaglobalattraction_scalar	i.gts_add_00e2b8	0x0	-	-	-
 0x001bb4	0x8	code	field_ro_direct_exit_frames_windows	i.field_ro_pass_state_at_0312b0	0x24	0x3e8	-	-
-0x001bbc	0x18	provider	join_festa_global_attraction_call_and_return_at_001bbc_uint32		0x0	-	-	-
+0x001bbc	0x18	provider	join_festa_global_attraction_select_list_lower_view_update		0x0	-	-	-
 0x001bd4	0x4	code	zukan_argument_workspace_windows	i.zukan_return_if_empty	0x0	-	-	-
 0x001bd8	0x4	code	field_ro_extended_initializers_windows	i.field_ro_initialize_extended_01df08	0xf0	-	-	-
 0x001bdc	0x4	code	zukan_conditional_comparisons_windows	i.zukan_conditional_comparison_at_008008	0x4	-	-	-
@@ -1344,7 +1344,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0021c0	0x4	provider	join_festa_global_attraction_empty_callback_at_0005b0		0x0	-	-	-
 0x0021c4	0x4	provider	join_festa_global_attraction_forward_at_0021c4		0x0	-	-	-
 0x0021c8	0x4	provider	join_festa_global_attraction_empty_callback_at_0005b0		0x0	-	-	-
-0x0021cc	0x34	provider	join_festa_global_attraction_call_and_return_at_0021cc_uint32		0x0	-	-	-
+0x0021cc	0x34	provider	join_festa_global_attraction_initialize_network_frame_from_work		0x0	-	-	-
 0x002200	0x10	provider	join_festa_global_attraction_release_result_at_002200		0x0	-	-	-
 0x002210	0x4	code	field_ro_group_lifetimes_windows	i.field_ro_has_model_fields	0x4	-	-	-
 0x002214	0x4	code	zukan_intermediate_values_windows	i.zukan_intermediate_at_0107a4	0x0	-	-	-
@@ -2219,9 +2219,9 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x003560	0x8	code	field_ro_animation_case_windows	i.field_ro_animation_case_060854	0x40	0x450	-	-
 0x003568	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0023b8	0x0	-	-	-
 0x00356c	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_002314	0x20	-	-	-
-0x003570	0x28	provider	join_festa_global_attraction_call_and_return_at_003570_uint32		0x0	-	-	-
-0x003598	0x1c	provider	join_festa_global_attraction_call_and_return_value_at_003598		0x0	-	-	-
-0x0035b4	0x1c	provider	join_festa_global_attraction_call_and_return_value_at_0035b4		0x0	-	-	-
+0x003570	0x28	provider	join_festa_global_attraction_push_and_enable_second_subview		0x0	-	-	-
+0x003598	0x1c	provider	join_festa_global_attraction_push_second_subview		0x0	-	-	-
+0x0035b4	0x1c	provider	join_festa_global_attraction_push_first_subview		0x0	-	-	-
 0x0035d0	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x0035dc	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00ee44	0x8	-	-	-
 0x0035e0	0x8	code	zukan_comparison_paths_arguments_001084_windows	i.zukan_compare_at_00b880	0x0	0x3618	-	-
@@ -2245,7 +2245,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00365c	0xc	code	field_ro_actor_helpers_windows	i.field_ro_update_resource_02ac58	0x0	0x4f0	-	-
 0x003668	0x8	code	field_ro_object_transitions_windows	i.field_ro_disable_model_edges	0x50	-	-	-
 0x003670	0x4	code	control_legacy_noop	i.control_legacy_noop	0x0	-	-	-
-0x003674	0x54	provider	join_festa_global_attraction_call_sequence_at_003674_uint32		0x0	-	-	-
+0x003674	0x54	provider	join_festa_global_attraction_set_view_inputs_enabled		0x0	-	-	-
 0x0036c8	0x8	code	field_ro_actor_helpers_windows	i.field_ro_create_owned_05c180	0x0	-	-	-
 0x0036d0	0x4	code	field_ro_call_context_arguments_windows	i.field_ro_call_at_021b94	0x4	-	-	-
 0x0036d4	0xc	code	field_ro_script_operands_windows	i.field_ro_script_action_default	0x4	0x388	-	-
@@ -2718,7 +2718,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x004218	0x4	code	zukan_member_writes_001054_windows	i.zukan_write_at_0061e0	0x0	-	-	-
 0x00421c	0x4	code	field_ro_member_computations_6_windows	i.field_ro_compute_members_at_0733c0	0x0	-	-	-
 0x004220	0x10	code	field_ro_model_service_calls_windows	i.field_ro_get_zone_resource	0x44	0x558	-	-
-0x004230	0x2c	provider	join_festa_global_attraction_write_fields_return_at_004230		0x0	-	-	-
+0x004230	0x2c	provider	join_festa_global_attraction_initialize_network_application_system		0x0	-	-	-
 0x00425c	0x8	code	zukan_call_frames_3_windows	i.zukan_preserve_forward_at_001940	0x0	-	-	-
 0x004264	0x4	code	zukan_pool_addresses_windows	i.zukan_pool_addresses_at_006230	0x4	0x42e8	-	-
 0x004268	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_00fda8	0x0	-	-	-

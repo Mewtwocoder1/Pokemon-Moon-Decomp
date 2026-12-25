@@ -904,8 +904,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x00171c	0x10	synthetic-pool	parurepokelist_records	.rodata.parurepokelist_records_synthetic_pool	0x38	-	-	-
 0x00172c	0x10	provider	parure_poke_list_release_result_at_00172c		0x0	-	-	-
 0x00173c	0x4	provider	parure_poke_list_forward_at_00173c		0x0	-	-	-
-0x001740	0x2c	provider	parure_poke_list_call_sequence_value_at_001740		0x0	-	-	-
-0x00176c	0x8	provider	parure_poke_list_forward_loaded_at_00176c		0x0	-	-	-
+0x001740	0x2c	provider	parure_poke_list_run_frame_and_update_renderer		0x0	-	-	-
+0x00176c	0x8	provider	parure_poke_list_prepare_renderer_for_draw		0x0	-	-	-
 0x001774	0x4	code	zukan_call_frames_8_windows	i.zukan_preserve_return_at_003154	0x0	-	-	-
 0x001778	0x4	code	zukan_direct_requests_4_5_6_7_8_9_10_11_windows	i.zukan_direct_request_at_00652c	0xc	-	-	-
 0x00177c	0x4	code	zukan_argument_workspace_windows	i.zukan_argument_workspace	0x4	-	-	-
@@ -971,7 +971,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001910	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x3d8	-	-
 0x001918	0x8	code	field_ro_action_commands_windows	i.field_ro_advance_action_counter	0x40	-	-	-
 0x001920	0x8	code	field_ro_action_commands_windows	i.field_ro_move_ready	0x30	-	-	-
-0x001928	0x28	provider	parure_poke_list_call_and_return_at_001928_uint32		0x0	-	-	-
+0x001928	0x28	provider	parure_poke_list_draw_frame_then_renderer		0x0	-	-	-
 0x001950	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x00195c	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_02698c	0x4	-	-	-
 0x001960	0x14	code	field_ro_group_lifetimes_windows	i.field_ro_advance_resource_shutdown	0x10	0x1974,0x1a6c,0x19d8	-	-
@@ -1174,7 +1174,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001ebc	0x8	code	zukan_chain_components_windows	i.zukan_chain_sum_0_5_2	0x18	0x4a0	-	-
 0x001ec4	0x4	code	zukan_direct_requests_arguments_windows	i.zukan_direct_request_at_00f0b0	0x0	-	-	-
 0x001ec8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
-0x001ecc	0x8	provider	parure_poke_list_forward_loaded_at_001ecc		0x0	-	-	-
+0x001ecc	0x8	provider	parure_poke_list_draw_member_view_tree		0x0	-	-	-
 0x001ed4	0xc	code	field_ro_child_links_windows	i.field_ro_detach_list_062944	0x0	-	-	-
 0x001ee0	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_01750c	0x8	-	-	-
 0x001ee4	0xc	code	field_ro_group_lifetimes_windows	i.field_ro_advance_resource_shutdown	0x10	0x1f08	-	-
@@ -1258,7 +1258,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x002108	0x8	code	field_ro_scalar_stack_records_5_6_windows	i.field_ro_prepare_stack_record_at_078984	0x8	-	-	-
 0x002110	0x4	code	zukan_frame_exits_windows	i.zukan_snapshot_2_words_17_components	0x14	-	-	-
 0x002114	0x8	code	parurepokelist_scalar	i.parurepokelist_strh_002114	0x0	-	-	-
-0x00211c	0x48	provider	parure_poke_list_bound_reference_at_00211c_uint32		0x0	-	-	-
+0x00211c	0x48	provider	parure_poke_list_initialize_frame		0x0	-	-	-
 0x002164	0x4	provider	parure_poke_list_forward_at_002164		0x0	-	-	-
 0x002168	0x4	provider	parure_poke_list_empty_callback_at_002168		0x0	-	-	-
 0x00216c	0x8	provider	parure_poke_list_return_1_at_00216c		0x0	-	-	-

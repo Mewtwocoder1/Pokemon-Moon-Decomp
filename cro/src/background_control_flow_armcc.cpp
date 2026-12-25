@@ -6,7 +6,7 @@ extern "C" unsigned char cro_address_Background_001ac4;
 extern "C" uint32_t cro_target_Background_four_000198(uint32_t, uint32_t, uint32_t, uint32_t);
 
 // CRO file offset 0x420.
-extern "C" uint32_t background_bound_reference_at_000420_uint32(uint32_t word_0, uint32_t word_1, uint32_t, uint32_t word_3)
+extern "C" uint32_t background_set_drawable_visibility_if_present(uint32_t word_0, uint32_t word_1, uint32_t, uint32_t word_3)
 {
     uint32_t loaded_0 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 8);
     if (loaded_0 == 0u) {
@@ -18,7 +18,7 @@ extern "C" uint32_t background_bound_reference_at_000420_uint32(uint32_t word_0,
 }
 
 // CRO file offset 0x1a84.
-extern "C" uint32_t background_call_and_return_at_001a84_uint32(uint32_t word_0, uint32_t word_1, uint32_t, uint32_t word_3)
+extern "C" uint32_t background_check_material_slot_flag(uint32_t word_0, uint32_t word_1, uint32_t, uint32_t word_3)
 {
     uint32_t loaded_1 = cro::field<uint32_t>(reinterpret_cast<const void *>(word_0), 8);
     if (loaded_1 == 0u) {

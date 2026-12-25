@@ -1,6 +1,8 @@
+#include "seq_editor_imports.hpp"
+
 #include "leaf_fields.hpp"
 
-namespace {
+namespace cro { namespace seq_editor {
 
 struct ReadState {
     uint8_t *base;
@@ -12,10 +14,12 @@ struct ReadState {
     uint8_t byte_15;
 };
 
-} // namespace
+} }
+
+using cro::seq_editor::ReadState;
 
 // CRO file offset 0x0390.
-extern "C" void seq_editor_reset_read_state(ReadState *state)
+extern "C" void seq_editor_reset_cursor_after_header(ReadState *state)
 {
     uint8_t *base = state->base;
     __schedule_barrier();

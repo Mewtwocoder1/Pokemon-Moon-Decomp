@@ -1701,7 +1701,7 @@ sub_001018:
 .type sub_00105c, %function
 sub_00105c:
 #ifdef CRO_USE_CPP
-    cpp_body game_sync_forward_at_00105c, 0x4
+    cpp_body game_sync_two_select_menu_lower_view_update, 0x4
 #else
     b import_veneer_000240
 #endif
@@ -2144,7 +2144,7 @@ sub_001590:
 .type sub_0015d4, %function
 sub_0015d4:
 #ifdef CRO_USE_CPP
-    cpp_body game_sync_forward_at_0015d4, 0x4
+    cpp_body game_sync_three_select_menu_lower_view_update, 0x4
 #else
     b import_veneer_000240
 #endif
@@ -4566,7 +4566,7 @@ sub_002e98:
 .type sub_002f18, %function
 sub_002f18:
 #ifdef CRO_USE_CPP
-    cpp_body game_sync_write_fields_return_at_002f18, 0x2c
+    cpp_body game_sync_initialize_network_application_system, 0x2c
     .set .Lloc_002f40, sub_002f18 + 0x28
 #else
     push {r4, lr}
@@ -4699,7 +4699,7 @@ sub_003058:
 .type sub_00305c, %function
 sub_00305c:
 #ifdef CRO_USE_CPP
-    cpp_body game_sync_call_and_return_at_00305c_uint32, 0x34
+    cpp_body game_sync_initialize_network_frame_from_work, 0x34
     .set .Lloc_00308c, sub_00305c + 0x30
 #else
     push {r4, r5, r6, lr}
@@ -4724,7 +4724,7 @@ sub_00305c:
 .type sub_003090, %function
 sub_003090:
 #ifdef CRO_USE_CPP
-    cpp_body game_sync_call_and_return_value_at_003090, 0x1c
+    cpp_body game_sync_push_second_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -4872,7 +4872,7 @@ sub_0030ac:
 .type sub_0032b0, %function
 sub_0032b0:
 #ifdef CRO_USE_CPP
-    cpp_body game_sync_call_sequence_at_0032b0_uint32, 0x1c
+    cpp_body game_sync_get_picture_pane, 0x1c
 #else
     push {r4, lr}
     bl import_veneer_0001a8
@@ -4893,7 +4893,7 @@ sub_0032cc:
 .type sub_0032d4, %function
 sub_0032d4:
 #ifdef CRO_USE_CPP
-    cpp_body game_sync_call_sequence_at_0032d4_uint32, 0x28
+    cpp_body game_sync_pop_second_subview_if_parent_present, 0x28
     .set .Lloc_0032f8, sub_0032d4 + 0x24
 #else
     push {r4, r5, r6, lr}
@@ -5414,7 +5414,7 @@ sub_003850:
 .type sub_0039dc, %function
 sub_0039dc:
 #ifdef CRO_USE_CPP
-    cpp_body game_sync_call_and_return_at_0039dc_uint32, 0x28
+    cpp_body game_sync_push_and_enable_second_subview, 0x28
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -5432,7 +5432,7 @@ sub_0039dc:
 .type sub_003a04, %function
 sub_003a04:
 #ifdef CRO_USE_CPP
-    cpp_body game_sync_call_and_return_value_at_003a04, 0x1c
+    cpp_body game_sync_push_first_subview, 0x1c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0

@@ -2226,7 +2226,7 @@ sub_0012d0:
 .type sub_00131c, %function
 sub_00131c:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_sequence_value_at_00131c, 0x3c
+    cpp_body status_get_move_count_in_fast_mode, 0x3c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -4072,7 +4072,7 @@ sub_0024b8:
 .type sub_002788, %function
 sub_002788:
 #ifdef CRO_USE_CPP
-    cpp_body status_forward_present_member_at_002788, 0x14
+    cpp_body status_frame_draw_view_tree, 0x14
     .set .Lloc_002798, sub_002788 + 0x10
 #else
     ldr r0, [r0, #116]
@@ -7348,7 +7348,7 @@ sub_004ed0:
 .type sub_004ee4, %function
 sub_004ee4:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_and_return_at_004ee4_uint32, 0x1c
+    cpp_body status_lower_main_draw_setup_numeric_layout_font, 0x1c
 #else
     push {r4, lr}
     ldr r0, [r0, #152]
@@ -7363,7 +7363,7 @@ sub_004ee4:
 .type sub_004f00, %function
 sub_004f00:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_and_return_at_004f00_uint32, 0x30
+    cpp_body status_lower_main_draw_update_active_and_passive_buttons, 0x30
     .set .Lloc_004f28, sub_004f00 + 0x28
 #else
     push {r4, lr}
@@ -7541,7 +7541,7 @@ sub_0050d8:
 .type sub_0050f4, %function
 sub_0050f4:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_and_return_at_0050f4_uint32, 0x20
+    cpp_body status_lower_main_draw_update_button_input, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #188]
@@ -8102,7 +8102,7 @@ sub_005578:
 .type sub_00578c, %function
 sub_00578c:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_and_return_value_at_00578c, 0x1c
+    cpp_body status_lower_main_draw_set_input_enabled, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -8419,7 +8419,7 @@ sub_005ab0:
 .type sub_005b74, %function
 sub_005b74:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_and_return_at_005b74_uint32, 0x24
+    cpp_body status_is_view_animation_finished, 0x24
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -8659,7 +8659,7 @@ sub_005e60:
 .type sub_005e74, %function
 sub_005e74:
 #ifdef CRO_USE_CPP
-    cpp_body status_forward_present_member_at_005e74, 0x14
+    cpp_body status_update_menu_cursor_if_present, 0x14
     .set .Lloc_005e84, sub_005e74 + 0x10
 #else
     ldr r0, [r0, #8]
@@ -8944,7 +8944,7 @@ sub_0060e0:
 .type sub_006140, %function
 sub_006140:
 #ifdef CRO_USE_CPP
-    cpp_body status_forward_present_member_at_006140, 0x14
+    cpp_body status_set_key_input_enabled, 0x14
     .set .Lloc_006150, sub_006140 + 0x10
 #else
     ldr r0, [r0, #20]
@@ -9435,7 +9435,7 @@ sub_006600:
 .type sub_0066b8, %function
 sub_0066b8:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_and_return_at_0066b8_uint32, 0x2c
+    cpp_body status_stop_view_animation, 0x2c
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -9478,7 +9478,7 @@ sub_0066e4:
 .type sub_006728, %function
 sub_006728:
 #ifdef CRO_USE_CPP
-    cpp_body status_forward_loaded_at_006728, 0x8
+    cpp_body status_get_view_button_manager, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_000650
@@ -11483,7 +11483,7 @@ sub_007d18:
 .type sub_007d50, %function
 sub_007d50:
 #ifdef CRO_USE_CPP
-    cpp_body status_forward_loaded_at_007d50, 0x8
+    cpp_body status_get_view_g2d_util, 0x8
 #else
     ldr r0, [r0]
     b import_veneer_000538
@@ -12257,7 +12257,7 @@ sub_008568:
 .type sub_0085d8, %function
 sub_0085d8:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_and_return_value_at_0085d8, 0x20
+    cpp_body status_upper_memo_draw_update, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -12898,7 +12898,7 @@ sub_008cd8:
 .type sub_008cec, %function
 sub_008cec:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_and_return_at_008cec_uint32, 0x20
+    cpp_body status_copy_party_member_data, 0x20
 #else
     push {r4, lr}
     ldr r0, [r0, #36]
@@ -13054,7 +13054,7 @@ sub_008e58:
 .type sub_008e74, %function
 sub_008e74:
 #ifdef CRO_USE_CPP
-    cpp_body status_forward_loaded_at_008e74, 0x8
+    cpp_body status_prepare_renderer_for_draw, 0x8
 #else
     ldr r0, [r0, #40]
     b import_veneer_0007d0
@@ -13176,7 +13176,7 @@ sub_008ea8:
 .type sub_008f74, %function
 sub_008f74:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_sequence_at_008f74_uint32, 0x30
+    cpp_body status_update_renderer_and_draw_frame, 0x30
 #else
     push {r4, r5, r6, lr}
     mov r4, r0
@@ -14591,7 +14591,7 @@ sub_009f0c:
 .type sub_00a064, %function
 sub_00a064:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_sequence_value_at_00a064, 0x48
+    cpp_body status_get_capture_ball_in_fast_mode, 0x48
     .set .Lloc_00a0a8, sub_00a064 + 0x44
 #else
     push {r4, r5, r6, lr}
@@ -15328,7 +15328,7 @@ sub_00a6d4:
 .type sub_00a87c, %function
 sub_00a87c:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_sequence_value_at_00a87c, 0x44
+    cpp_body status_start_loading_simple_parameters, 0x44
     .set .Lloc_00a8bc, sub_00a87c + 0x40
 #else
     push {r4, r5, r6, lr}
@@ -15853,7 +15853,7 @@ sub_00abdc:
 .type sub_00ac18, %function
 sub_00ac18:
 #ifdef CRO_USE_CPP
-    cpp_body status_call_and_return_at_00ac18_uint32, 0x1c
+    cpp_body status_get_layout_resource, 0x1c
 #else
     push {r4, lr}
     mov r4, r0
@@ -16944,7 +16944,7 @@ sub_00b6a8:
 .type sub_00b6c4, %function
 sub_00b6c4:
 #ifdef CRO_USE_CPP
-    cpp_body status_forward_loaded_at_00b6c4, 0x8
+    cpp_body status_prepare_renderer_for_draw_from_secondary_base, 0x8
 #else
     ldr r0, [r0, #36]
     b import_veneer_0007d0

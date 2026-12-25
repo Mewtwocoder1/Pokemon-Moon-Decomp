@@ -1086,7 +1086,7 @@ sub_0009ac:
 .type sub_000a64, %function
 sub_000a64:
 #ifdef CRO_USE_CPP
-    cpp_body game_clear_save_call_and_return_at_000a64_uint32, 0x38
+    cpp_body game_clear_save_draw_view_tree_then_renderer, 0x38
     .set .Lloc_000a98, sub_000a64 + 0x34
 #else
     push {r4, r5, r6, lr}
@@ -2064,7 +2064,7 @@ sub_00147c:
 .type sub_0014b0, %function
 sub_0014b0:
 #ifdef CRO_USE_CPP
-    cpp_body game_clear_save_forward_adjusted_at_0014b0, 0x8
+    cpp_body game_clear_save_get_current_date_into_member, 0x8
 #else
     add r0, r0, #8
     b import_veneer_000228
@@ -2132,7 +2132,7 @@ sub_0014f4:
 .type sub_001518, %function
 sub_001518:
 #ifdef CRO_USE_CPP
-    cpp_body game_clear_save_add_constant, 8
+    cpp_body game_clear_save_get_member_date, 8
 #else
     add r0, r0, #8
     bx lr
@@ -2142,7 +2142,7 @@ sub_001518:
 .type sub_001520, %function
 sub_001520:
 #ifdef CRO_USE_CPP
-    cpp_body game_clear_save_forward_adjusted_at_001520, 0x8
+    cpp_body game_clear_save_get_date_millisecond, 0x8
 #else
     add r0, r0, #8
     b import_veneer_0003e0
@@ -2152,7 +2152,7 @@ sub_001520:
 .type sub_001528, %function
 sub_001528:
 #ifdef CRO_USE_CPP
-    cpp_body game_clear_save_forward_adjusted_at_001528, 0x8
+    cpp_body game_clear_save_get_date_hour, 0x8
 #else
     add r0, r0, #8
     b import_veneer_0003e8
@@ -2162,7 +2162,7 @@ sub_001528:
 .type sub_001530, %function
 sub_001530:
 #ifdef CRO_USE_CPP
-    cpp_body game_clear_save_forward_adjusted_at_001530, 0x8
+    cpp_body game_clear_save_get_date_minute, 0x8
 #else
     add r0, r0, #8
     b import_veneer_0003f0
@@ -2172,7 +2172,7 @@ sub_001530:
 .type sub_001538, %function
 sub_001538:
 #ifdef CRO_USE_CPP
-    cpp_body game_clear_save_forward_adjusted_at_001538, 0x8
+    cpp_body game_clear_save_get_date_second, 0x8
 #else
     add r0, r0, #8
     b import_veneer_0003f8

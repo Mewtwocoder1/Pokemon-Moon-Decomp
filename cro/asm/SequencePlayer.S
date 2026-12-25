@@ -2305,7 +2305,7 @@ sub_000fa4:
 .type sub_000fa8, %function
 sub_000fa8:
 #ifdef CRO_USE_CPP
-    cpp_body sequence_player_bound_reference_at_000fa8_uint32, 0x10
+    cpp_body sequence_player_free_heap_block_if_present, 0x10
     .set .Lloc_000fb4, sub_000fa8 + 0xc
 #else
     movs r0, r1
@@ -2321,7 +2321,7 @@ sub_000fa8:
 .type sub_000fb8, %function
 sub_000fb8:
 #ifdef CRO_USE_CPP
-    cpp_body sequence_player_forward_loaded_at_000fb8, 0x8
+    cpp_body sequence_player_allocate_aligned_heap_block, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_0001a0
@@ -6322,7 +6322,7 @@ sub_003bd0:
 .type sub_003be0, %function
 sub_003be0:
 #ifdef CRO_USE_CPP
-    cpp_body sequence_player_bound_reference_at_003be0_uint32, 0x1c
+    cpp_body sequence_player_set_message_cursor_visibility, 0x1c
     .set .Lloc_003bf8, sub_003be0 + 0x18
 #else
     ldr r0, [r0, #1472]
@@ -8611,7 +8611,7 @@ sub_005594:
 .type sub_0055c8, %function
 sub_0055c8:
 #ifdef CRO_USE_CPP
-    cpp_body sequence_player_test_word_4, 20
+    cpp_body sequence_player_is_state_four, 20
 #else
     ldr r0, [r0, #4]
     cmp r0, #4
@@ -18328,7 +18328,7 @@ sub_00c5fc:
 .type sub_00c678, %function
 sub_00c678:
 #ifdef CRO_USE_CPP
-    cpp_body sequence_player_forward_arguments_at_00c678, 0x8
+    cpp_body sequence_player_request_bgm_end_with_fade_10, 0x8
 #else
     mov r0, #10
     b import_veneer_0009e8
@@ -19895,7 +19895,7 @@ sub_00d2f4:
 .type sub_00d3e8, %function
 sub_00d3e8:
 #ifdef CRO_USE_CPP
-    cpp_body sequence_player_bound_reference_at_00d3e8_uint32, 0x18
+    cpp_body sequence_player_set_alpha_mask_texture, 0x18
     .set .Lloc_00d3fc, sub_00d3e8 + 0x14
 #else
     ldrb r2, [r0, #694]
@@ -20231,7 +20231,7 @@ sub_00d760:
 .type sub_00d7a0, %function
 sub_00d7a0:
 #ifdef CRO_USE_CPP
-    cpp_body sequence_player_call_and_return_at_00d7a0_uint32, 0x20
+    cpp_body sequence_player_get_name_string, 0x20
     .set .Lloc_00d7bc, sub_00d7a0 + 0x1c
 #else
     add r0, r0, r2, lsl #2
@@ -25991,7 +25991,7 @@ sub_011ef8:
 .type sub_011f18, %function
 sub_011f18:
 #ifdef CRO_USE_CPP
-    cpp_body sequence_player_call_and_return_at_011f18_uint32, 0x24
+    cpp_body sequence_player_end_application_bgm_if_pushed, 0x24
     .set .Lloc_011f38, sub_011f18 + 0x20
 #else
     push {r4, lr}
@@ -28461,7 +28461,7 @@ sub_0136d8:
 .type sub_013720, %function
 sub_013720:
 #ifdef CRO_USE_CPP
-    cpp_body sequence_player_forward_present_member_at_013720, 0x14
+    cpp_body sequence_player_sequence_rendering_pipeline_remove_node, 0x14
     .set .Lloc_013730, sub_013720 + 0x10
 #else
     ldr r0, [r0, #512]
@@ -37523,7 +37523,7 @@ sub_01a820:
 .type sub_01a8cc, %function
 sub_01a8cc:
 #ifdef CRO_USE_CPP
-    cpp_body sequence_player_forward_present_member_at_01a8cc, 0x14
+    cpp_body sequence_player_sequence_rendering_pipeline_remove_node_from_secondary_base, 0x14
     .set .Lloc_01a8dc, sub_01a8cc + 0x10
 #else
     ldr r0, [r0, #384]

@@ -2,8 +2,34 @@
 
 **Upper-screen status display**
 
-The default build matches all 28,672 bytes. The C++ providers use ARMCC 4.1 b1049. The remaining code and container layout come from [StatusUpper.S](../../asm/StatusUpper.S). The routine census counts 21 assembly-backed entries.
+In place under [`cro/src/`](../). No subsystem was assigned.
 
-Key C++ sources include [status_upper.cpp](../status_upper.cpp), [status_upper_branches_armcc.cpp](../status_upper_branches_armcc.cpp), [status_upper_control_flow_armcc.cpp](../status_upper_control_flow_armcc.cpp). See the [provider manifests](../../README.md#providers) for section placement.
+Shared declarations in [rader_chart_imports.hpp](../rader_chart_imports.hpp).
 
-Run `make -C cro verify-StatusUpper` from the repository root to compare the image with the [RomFS reference](../../README.md#verification).
+## Current coverage
+
+The isolated build matches all **28,672 bytes** with **0 assembly bytes**.
+All 184 compilation units use [ARMCC 4.1 b1049](../../../docs/COMPILER_EVIDENCE.md).
+Legacy b902 overrides are retired (0 active). Byte equivalence was verified with this build of ARMCC 4.1.
+
+| Measure | Verified count |
+| --- | ---: |
+| Switch tables / ordered destinations | 1 / 5 |
+| Import / internal patches | 128 / 38 |
+| Total patches | 166 |
+| Entries | 110 |
+| `T1-whole` | 4 |
+| `T2-split` | 32 |
+| `T3-shim` | 74 |
+| `synthetic-pool` ranges | 9 |
+| `raw-rodata-blob` ranges | 1 |
+
+Only T1 entries count as whole functions. Both data tags mark
+[quarantined ranges](../../../docs/CRO_PROVENANCE.md) excluded from naming.
+
+Image SHA-256 `2c6811e0cf350c10ecc2e11ab028b2b724114de1be0e1776aeee5417a51e87f4`
+
+From the repository root, run `make -C cro verify-StatusUpper` to check this image
+or `make -C cro verify-no-asm` for a fresh isolated build of all overlays.
+
+Source examples include [status_upper.cpp](../status_upper.cpp), [status_upper_branches_armcc.cpp](../status_upper_branches_armcc.cpp), [status_upper_control_flow_armcc.cpp](../status_upper_control_flow_armcc.cpp).

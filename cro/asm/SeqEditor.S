@@ -261,7 +261,7 @@ sub_00035c:
 .type sub_000390, %function
 sub_000390:
 #ifdef CRO_USE_CPP
-    cpp_body seq_editor_reset_read_state, 0x20
+    cpp_body seq_editor_reset_cursor_after_header, 0x20
 #else
     ldr r2, [r0]
     mov r1, #0

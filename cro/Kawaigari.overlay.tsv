@@ -1083,7 +1083,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x001ce4	0x4	code	zukan_call_frames_4_windows	i.zukan_preserve_return_at_0131ec	0x24	-	-	-
 0x001ce8	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_forward_at_00121c	0x8	-	-	-
 0x001cec	0x4	code	zukan_argument_workspace_windows	i.zukan_argument_workspace	0x30	-	-	-
-0x001cf0	0x18	provider	kawaigari_bound_reference_at_001cf0_uint32		0x0	-	-	-
+0x001cf0	0x18	provider	kawaigari_cure_status_condition		0x0	-	-	-
 0x001d08	0xc	code	field_ro_field_operations_windows	i.field_ro_check_empty_member_0	0x0	-	-	-
 0x001d14	0xc	code	field_ro_field_operations_windows	i.field_ro_check_empty_member_16	0x8	0x1d44	-	-
 0x001d20	0xc	code	field_ro_actor_setup_windows	i.field_ro_actor_setup_03a0d0	0x44	0x328,0x1d44	-	-
@@ -1315,7 +1315,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x0021e4	0x4	code	kawaigari_scalar	i.kawaigari_strb_0021e4	0x0	-	-	-
 0x0021e8	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_return_at_000fd0	0x28	-	-	-
 0x0021ec	0x4	synthetic-pool	kawaigari_records	.rodata.kawaigari_records_synthetic_pool	0x70	-	-	-
-0x0021f0	0x1c	provider	kawaigari_bound_reference_at_0021f0_uint32		0x0	-	-	-
+0x0021f0	0x1c	provider	kawaigari_remove_dirt_position		0x0	-	-	-
 0x00220c	0x4	code	zukan_call_frames_7_windows	i.zukan_preserve_forward_at_00b5c4	0x0	-	-	-
 0x002210	0x8	code	field_ro_scalar_arguments_4_5_7_windows	i.field_ro_save_inputs_at_01fda0	0x0	-	-	-
 0x002218	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_01f09c	0x0	-	-	-
@@ -3289,7 +3289,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x004f58	0x4	code	zukan_component_comparisons_windows	i.zukan_compare_component_0_to_15	0xc	-	-	-
 0x004f5c	0x4	code	zukan_comparison_paths_4_0012d8_windows	i.zukan_compare_at_006f58	0x4	0x4e74	-	-
 0x004f60	0x4	code	zukan_call_frames_3_windows	i.zukan_preserve_return_at_00188c	0x1c	-	-	-
-0x004f64	0x1c	provider	kawaigari_call_sequence_at_004f64_uint32		0x0	-	-	-
+0x004f64	0x1c	provider	kawaigari_check_touch_released		0x0	-	-	-
 0x004f80	0x8	code	field_ro_actor_helpers_windows	i.field_ro_create_owned_05c180	0x0	-	-	-
 0x004f88	0x4	code	kawaigari_scalar	i.kawaigari_sub_004f88	0x0	-	-	-
 0x004f8c	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_00e75c	0x8	-	-	-
@@ -21071,7 +21071,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x01e260	0x8	code	zukan_outgoing_records_windows	i.zukan_pass_record_at_00b964	0xc	0xa58	-	-
 0x01e268	0x8	code	field_ro_call_frames_4_windows	i.field_ro_preserve_return_at_002fdc	0x38	-	-	-
 0x01e270	0xc	synthetic-pool	kawaigari_records	.rodata.kawaigari_records_synthetic_pool	0x118c	-	-	-
-0x01e27c	0x20	provider	kawaigari_call_sequence_at_01e27c_uint32		0x0	-	-	-
+0x01e27c	0x20	provider	kawaigari_edge_id_render_path_update_camera_and_drawable_node		0x0	-	-	-
 0x01e29c	0xc	code	field_ro_scene_allocator_windows	i.field_ro_initialize_scene_allocator	0x0	-	-	-
 0x01e2a8	0x4	code	field_ro_call_context_4_5_windows	i.field_ro_call_at_06a6d8	0xc	-	-	-
 0x01e2ac	0x4	code	zukan_member_reads_00b5b4_windows	i.zukan_read_at_010074	0x0	-	-	-
@@ -21351,7 +21351,7 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x01e9bc	0x4	code	zukan_member_computes_00104c_windows	i.zukan_compute_at_0014f4	0x0	-	-	-
 0x01e9c0	0x4	code	zukan_call_frames_1_windows	i.zukan_preserve_return_at_002f24	0x14	-	-	-
 0x01e9c4	0x24	provider	kawaigari_call_and_return_value_at_01e9c4		0x0	-	-	-
-0x01e9e8	0x40	provider	kawaigari_call_and_return_value_at_01e9e8		0x0	-	-	-
+0x01e9e8	0x40	provider	kawaigari_check_archive_data_load_complete		0x0	-	-	-
 0x01ea28	0x4	code	zukan_call_frames_5_windows	i.zukan_preserve_forward_at_00d94c	0x0	-	-	-
 0x01ea2c	0x8	code	field_ro_call_frames_1_windows	i.field_ro_preserve_return_at_003854	0x4	-	-	-
 0x01ea34	0x4	code	zukan_member_transfers_000fd8_windows	i.zukan_transfer_at_001050	0x0	-	-	-
@@ -23426,8 +23426,8 @@ file	size	kind	unit	section	offset	targets	registers	address_unit
 0x021980	0x4	synthetic-pool	kawaigari_records	.rodata.kawaigari_records_synthetic_pool	0x12c4	-	-	-
 0x021984	0x4	provider	kawaigari_forward_at_021984		0x0	-	-	-
 0x021988	0x4	provider	kawaigari_empty_callback_at_003b90		0x0	-	-	-
-0x02198c	0x10	provider	kawaigari_bound_reference_at_02198c_uint32		0x0	-	-	-
-0x02199c	0x8	provider	kawaigari_forward_loaded_at_02199c		0x0	-	-	-
+0x02198c	0x10	provider	kawaigari_free_heap_block_if_present		0x0	-	-	-
+0x02199c	0x8	provider	kawaigari_allocate_aligned_heap_block		0x0	-	-	-
 0x0219a4	0x4	provider	kawaigari_forward_at_0219a4		0x0	-	-	-
 0x0219a8	0x4	provider	kawaigari_empty_callback_at_003b90		0x0	-	-	-
 0x0219ac	0xc	provider	kawaigari_get_signed_byte_294		0x0	-	-	-

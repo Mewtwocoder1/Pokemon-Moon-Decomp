@@ -3095,7 +3095,7 @@ sub_001b78:
 .type sub_001cf0, %function
 sub_001cf0:
 #ifdef CRO_USE_CPP
-    cpp_body kawaigari_bound_reference_at_001cf0_uint32, 0x18
+    cpp_body kawaigari_cure_status_condition, 0x18
     .set .Lloc_001d04, sub_001cf0 + 0x14
 #else
     ldr r0, [r0]
@@ -3510,7 +3510,7 @@ sub_0020c4:
 .type sub_0021f0, %function
 sub_0021f0:
 #ifdef CRO_USE_CPP
-    cpp_body kawaigari_bound_reference_at_0021f0_uint32, 0x1c
+    cpp_body kawaigari_remove_dirt_position, 0x1c
     .set .Lloc_002208, sub_0021f0 + 0x18
 #else
     ldr r0, [r0]
@@ -7339,7 +7339,7 @@ sub_004d60:
 .type sub_004f64, %function
 sub_004f64:
 #ifdef CRO_USE_CPP
-    cpp_body kawaigari_call_sequence_at_004f64_uint32, 0x1c
+    cpp_body kawaigari_check_touch_released, 0x1c
 #else
     push {r4, lr}
     bl import_veneer_000188
@@ -42657,7 +42657,7 @@ sub_01e1f4:
 .type sub_01e27c, %function
 sub_01e27c:
 #ifdef CRO_USE_CPP
-    cpp_body kawaigari_call_sequence_at_01e27c_uint32, 0x20
+    cpp_body kawaigari_edge_id_render_path_update_camera_and_drawable_node, 0x20
 #else
     push {r4, lr}
     mov r4, r0
@@ -43309,7 +43309,7 @@ sub_01e9c4:
 .type sub_01e9e8, %function
 sub_01e9e8:
 #ifdef CRO_USE_CPP
-    cpp_body kawaigari_call_and_return_value_at_01e9e8, 0x40
+    cpp_body kawaigari_check_archive_data_load_complete, 0x40
     .set .Lloc_01ea24, sub_01e9e8 + 0x3c
 #else
     push {r4, lr}
@@ -47950,7 +47950,7 @@ sub_021988:
 .type sub_02198c, %function
 sub_02198c:
 #ifdef CRO_USE_CPP
-    cpp_body kawaigari_bound_reference_at_02198c_uint32, 0x10
+    cpp_body kawaigari_free_heap_block_if_present, 0x10
     .set .Lloc_021998, sub_02198c + 0xc
 #else
     movs r0, r1
@@ -47966,7 +47966,7 @@ sub_02198c:
 .type sub_02199c, %function
 sub_02199c:
 #ifdef CRO_USE_CPP
-    cpp_body kawaigari_forward_loaded_at_02199c, 0x8
+    cpp_body kawaigari_allocate_aligned_heap_block, 0x8
 #else
     ldr r0, [r0, #4]
     b import_veneer_000ae0
