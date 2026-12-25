@@ -74,15 +74,6 @@ static __forceinline double capture_fixed_to_double(int value)
     double fractional = fraction ? static_cast<double>(fraction) * 0.000244140625 : 0.0;
     return static_cast<double>(integer) + fractional;
 }
-static __forceinline int capture_double_to_fixed(double value)
-{
-    return static_cast<int>(value > 0.0 ? value * 4096.0 + 0.5 : value * 4096.0 - 0.5);
-}
-static __forceinline int capture_float_to_fixed(float value)
-{
-    return static_cast<int>(value > 0.0f ? value * 4096.0f + 0.5f : value * 4096.0f - 0.5f);
-}
-
 extern "C" int battle_capture_shake_rounding_full(CaptureDispatcher *dispatcher, CaptureState *state,
     CaptureActor *source, CaptureActor *target, unsigned ball, Byte *shakes, Byte *critical)
 {

@@ -11,11 +11,6 @@ static __forceinline void set_next_handler_pair_3(CommandState *state, const Sce
     state->next = next;
 }
 
-static __forceinline void copy_handler_pair_3(CommandState *state, const SceneHandler &handler)
-{
-    *reinterpret_cast<HandlerWord *>(&state->handler) = *reinterpret_cast<const HandlerWord *>(&handler);
-}
-
 // CRO file offset 0x2504.
 extern "C" unsigned battle_select_participant_item_handler_pair_3(CommandState *state,unsigned *phase)
 {

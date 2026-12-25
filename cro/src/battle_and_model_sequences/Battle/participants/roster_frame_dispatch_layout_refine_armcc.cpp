@@ -178,5 +178,4 @@ extern "C" int battle_roster_frame_load_layout_fields_049420(void *state)
         return 2;
     }
     field<int>(state,4)=stage;return 0;
-    __schedule_barrier();
 }

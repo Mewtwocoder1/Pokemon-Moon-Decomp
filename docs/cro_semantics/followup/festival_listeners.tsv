@@ -1,0 +1,15 @@
+module	primary	primary_slot	secondary	listener_slot	offset_to_top	register	remove	dispatch_va	main_file_offset	observed_path	proposed_name	status
+JoinFestaAttractionListSelect.cro	0x1600	17	0x27cc	0	-48	0x103c	0x1070	0x46ac80	0x36ac80	lookup_miss	join_festa_attraction_list_select_refresh_wlan_on_lookup_miss	review
+JoinFestaAttractionListSelect.cro	0x1624	19	0x27f0	2	-48	0x103c	0x1070	0x4b3ed4	0x3b3ed4	list_eviction	join_festa_attraction_list_select_refresh_wlan_on_list_eviction	review
+JoinFestaAttractionListSelect.cro	0x1648	18	0x2814	1	-48	0x103c	0x1070	0x46ace8	0x36ace8	existing_record	join_festa_attraction_list_select_refresh_wlan_on_existing_record	review
+JoinFestaOpenList.cro	0x8fc	17	0x1f84	0	-48	0x728	0x75c	0x46ac80	0x36ac80	lookup_miss	join_festa_open_list_refresh_wlan_on_lookup_miss	review
+JoinFestaOpenList.cro	0xbd0	19	0x1fa8	2	-48	0x728	0x75c	0x4b3ed4	0x3b3ed4	list_eviction	join_festa_open_list_refresh_wlan_on_list_eviction	review
+JoinFestaOpenList.cro	0xbf4	18	0x1fcc	1	-48	0x728	0x75c	0x46ace8	0x36ace8	existing_record	join_festa_open_list_refresh_wlan_on_existing_record	review
+JoinFestaPlayerListSelect.cro	0xa98	17	0x1774	0	-48	0x6b8	0x6ec	0x46ac80	0x36ac80	lookup_miss	join_festa_player_list_select_refresh_wlan_on_lookup_miss	review
+JoinFestaPlayerListSelect.cro	0xabc	19	0x1798	2	-48	0x6b8	0x6ec	0x4b3ed4	0x3b3ed4	list_eviction	join_festa_player_list_select_refresh_wlan_on_list_eviction	review
+JoinFestaPlayerListSelect.cro	0xae0	18	0x17bc	1	-48	0x6b8	0x6ec	0x46ace8	0x36ace8	existing_record	join_festa_player_list_select_refresh_wlan_on_existing_record	review
+JoinFestaPlayerListSelectMulti.cro	0xfc8	17	0x2468	0	-48	0xacc	0xb00	0x46ac80	0x36ac80	lookup_miss	join_festa_player_list_select_multi_refresh_wlan_on_lookup_miss	review
+JoinFestaPlayerListSelectMulti.cro	0xfec	19	0x248c	2	-48	0xacc	0xb00	0x4b3ed4	0x3b3ed4	list_eviction	join_festa_player_list_select_multi_refresh_wlan_on_list_eviction	review
+JoinFestaPlayerListSelectMulti.cro	0x1010	18	0x24b0	1	-48	0xacc	0xb00	0x46ace8	0x36ace8	existing_record	join_festa_player_list_select_multi_refresh_wlan_on_existing_record	review
+JoinFestaPlayerListShow.cro	0x1264	19	0x2928	2	-48	0xb64	0xb98	0x4b3ed4	0x3b3ed4	list_eviction	join_festa_player_list_show_refresh_wlan_on_list_eviction	review
+JoinFestaPlayerListShow.cro	0x1294	18	0x2958	1	-48	0xb64	0xb98	0x46ace8	0x36ace8	existing_record	join_festa_player_list_show_refresh_wlan_on_existing_record	review

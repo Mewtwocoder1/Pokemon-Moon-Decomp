@@ -36,11 +36,6 @@ struct ActorPanelScratch {
 };
 typedef char ActorPanelScratchSize[sizeof(ActorPanelScratch)==696 ? 1 : -1];
 struct ActorDrawPrefix { unsigned words[8]; };
-static __forceinline void copy_actor_draw_parameters(ScenePanelDrawParameters &out, const ScenePanelDrawParameters &in)
-{
-    field<ActorDrawPrefix>(&out,0) = field<ActorDrawPrefix>(&in,0);
-    out.words[8] = in.words[8];
-}
 static __forceinline void copy_actor_draw_parameters_staged(ScenePanelDrawParameters &out, const ScenePanelDrawParameters &in)
 {
     field<ActorDrawPrefix>(&out,0) = field<ActorDrawPrefix>(&in,0);

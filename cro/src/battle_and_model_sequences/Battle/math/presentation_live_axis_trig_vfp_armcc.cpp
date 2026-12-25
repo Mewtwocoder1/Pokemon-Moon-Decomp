@@ -54,3 +54,4 @@ extern "C" void battle_axis_matrix_y_diagonal_from_trig(AxisRotationMatrix *matr
     matrix->elements[10] = diagonal_z;
     matrix->elements[11] = zero_z;
 }
+#pragma pop

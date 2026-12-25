@@ -8,19 +8,6 @@ template<class T> static inline T &window_field(void *base,int offset)
 {
     return *reinterpret_cast<T *>(static_cast<unsigned char *>(base)+offset);
 }
-static inline unsigned window_float_bits(float value)
-{
-    union { float value; unsigned bits; } word;
-    word.value=value;
-    return word.bits;
-}
-static inline float window_float_from_bits(unsigned value)
-{
-    union { float value; unsigned bits; } word;
-    word.bits=value;
-    return word.value;
-}
-
 struct BattleFloatMatrix;
 struct BattleFloatVector;
 struct BattleMatrixWords;

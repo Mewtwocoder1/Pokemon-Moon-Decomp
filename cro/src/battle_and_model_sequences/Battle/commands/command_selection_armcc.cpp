@@ -5395,7 +5395,7 @@ extern "C" void battle_sequence_lookup_command_callback(SceneHandler *incoming_r
 {
     SceneHandler *result = incoming_result;
     __schedule_barrier();
-    unsigned unused = incoming_unused;
+    (void)incoming_unused;
     __schedule_barrier();
     unsigned command = incoming_command;
     __schedule_barrier();

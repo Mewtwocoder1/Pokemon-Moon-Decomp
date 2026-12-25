@@ -1,0 +1,51 @@
+module	status	proposed_cluster	named_peer	peer_score	support	direct_links
+AnaiTest.cro	loader-only		-	0.0000		
+AppDemo.cro	review	Battle and model sequences	FieldDemo.cro	28.6950	Battle and model sequences (16) | Evolution sequences (12)	EggHatching.cro (6) | Evolution.cro (6) | SequencePlayer.cro (16)
+ArakiTest.cro	loader-only		-	0.0000		
+AriizumiTest.cro	in-place		FieldDebug.cro	0.6404		
+Background.cro	review	Battle and model sequences	Object.cro	24.5514	Battle and model sequences (39)	Battle.cro (21) | Kawaigari.cro (18)
+CharaViewer.cro	loader-only		-	0.0000		
+DebugBattle.cro	loader-only		-	0.0000		
+DebugItemMake.cro	loader-only		-	0.0000		
+DebugKeyboard.cro	loader-only		-	0.0000		
+DebugNumInput.cro	loader-only		-	0.0000		
+DebugPokeMake.cro	loader-only		-	0.0000		
+DebugWordSet.cro	loader-only		-	0.0000		
+DrawUtilTextTest.cro	loader-only		-	0.0000		
+EndRoll.cro	in-place		BattleRoyalResult.cro	36.6522		
+FieldBattleInstEvent.cro	review	Field and navigation	MiracleTrade.cro	14.9094	Field and navigation (4)	FieldRo.cro (4)
+FieldDebug.cro	in-place		JoinFesta.cro	5.0229		
+FieldDemo.cro	review	Battle and model sequences	AppDemo.cro	28.6950	Battle and model sequences (8)	SequencePlayer.cro (8)
+FieldGimmickBattleInst.cro	review	Field and navigation	JoinFesta.cro	18.6666	Field and navigation (17)	FieldRo.cro (17)
+FieldGimmickJoinFesta.cro	review	Field and navigation	FieldGimmickJoinFestaRoom.cro	83.8050	Field and navigation (23)	FieldRo.cro (4) | JoinFesta.cro (19)
+FieldGimmickJoinFestaRoom.cro	review	Field and navigation	FieldGimmickJoinFesta.cro	83.8050	Field and navigation (19)	FieldRo.cro (1) | JoinFesta.cro (18)
+FieldGimmickLift.cro	review	Field and navigation	FieldGimmickBattleInst.cro	12.4474	Field and navigation (5)	FieldRo.cro (5)
+FieldGimmickPokecen.cro	review	Field and navigation	FieldRo.cro	15.8671	Field and navigation (11)	FieldRo.cro (11)
+FontViewer.cro	loader-only		-	0.0000		
+FukushimaTest.cro	loader-only		-	0.0000		
+GameClearSave.cro	in-place		FieldMenu.cro	19.3492		
+GameOver.cro	in-place		Title.cro	25.7184		
+IshiguroTest.cro	loader-only		-	0.0000		
+IslandTest.cro	loader-only		-	0.0000		
+KawadaTest.cro	loader-only		-	0.0000		
+KisekaeData.cro	review	Field and navigation	Kisekae.cro	5.1460	Field and navigation (6) | Trainer and title screens (5)	JoinFesta.cro (6) | Kisekae.cro (5)
+LayoutArcTest.cro	loader-only		-	0.0000		
+MenuFrameTest.cro	loader-only		-	0.0000		
+MutoTest.cro	loader-only		-	0.0000		
+NakahiroTest.cro	loader-only		-	0.0000		
+NumberInput.cro	in-place		StrInput.cro	60.6273	Battle matchmaking and trade (3) | Recording and settings (3)	BattleVideoPlayer.cro (3) | MysteryGift.cro (3)
+ObataTest.cro	loader-only		-	0.0000		
+ParurePokeList.cro	in-place		WazaOmoidasi.cro	23.9688		
+PeteTest.cro	loader-only		-	0.0000		
+PokeIconView.cro	loader-only		-	0.0000		
+PokeViewer.cro	loader-only		-	0.0000		
+RaderChart.cro	review	Encyclopedia and party	FieldGimmickPokecen.cro	14.7906	Encyclopedia and party (26)	Box.cro (11) | StatusUpper.cro (15) | WazaOmoidasi.cro (15)
+RoTest.cro	loader-only		-	0.0000		
+SeqEditor.cro	review	Battle and model sequences	Battle.cro	13.5212	Battle and model sequences (22)	Battle.cro (11) | SequencePlayer.cro (11)
+SimpleAppTest.cro	loader-only		-	0.0000		
+SoundTest.cro	loader-only		-	0.0000		
+StatusUpper.cro	in-place		WazaOmoidasi.cro	37.9918	Encyclopedia and party (6) | Results and training (6)	RaderChart.cro (15) | Status.cro (6) | SuperTraining.cro (6)
+TakedaTest.cro	loader-only		-	0.0000		
+Title.cro	in-place		GameOver.cro	25.7184		
+TownMap.cro	review	Field and navigation	TitleMenu.cro	22.1315	Field and navigation (13)	TownMapParts.cro (13)
+UIUnitTest.cro	loader-only		-	0.0000		

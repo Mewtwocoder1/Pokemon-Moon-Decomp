@@ -6,8 +6,10 @@ extern "C" unsigned battle_find_handoff_button_index(unsigned index, unsigned co
     const unsigned *entries;
     if (count > index)
         entries = buttons->entries;
+    else
+        return 0;
     __schedule_barrier();
-    for (; index < count; ++index) {
+    for (; count > index; ++index) {
         if ((entries[index] & 1023u) == requested)
             return index;
     }

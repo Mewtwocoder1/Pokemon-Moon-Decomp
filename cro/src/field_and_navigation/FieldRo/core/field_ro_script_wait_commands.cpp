@@ -60,10 +60,12 @@ struct CommandParams {
     void *allocator;
 };
 
+#ifdef NON_MATCHING
 static __forceinline GameState *system_of(void *context)
 {
     return field<GameState *>(field<void *>(context, 68), 148);
 }
+#endif
 }
 
 extern "C" {

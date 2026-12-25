@@ -1,0 +1,14 @@
+module	address	file_offset	owner	field_offset	width	access	observed_type	evidence
+main	0x3f0a80	0x2f0a80	GameEventManager	0x0	4	load	GameEvent*	ChangeEvent reads the previous event before copying its +4 word
+main	0x3f0a8c	0x2f0a8c	GameEvent	0x4	4	store	word	Conditional copy from previous event +4. Meaning unknown
+main	0x3f0aa8	0x2f0aa8	GameEventManager	0x8	4	store	GameEvent*	ChangeEvent stores its argument here. FieldBattleInstEvent +0x488, +0x9a4, +0xdbc
+main	0x3f31e4	0x2f31e4	GameData	0x48	4	store	CtrHeapBase*	SaveStart saves its heap argument. GameClearSave +0x844
+main	0x3f315c	0x2f315c	GameData	0x8	4	load	pointer	SaveMain tests for null before dispatch through virtual offset +0x24
+GameClearSave.cro	0x894	0x894	save caller	0x4d	1	store	u8	SaveMain result. 1 polls again, 0 skips PopSaveTime, 6 reaches PopSaveTime
+main	0x472f10	0x372f10	JoinFestaPacketManager	0x14	4	store	JoinFestaPersonalDataManager*	Singleton result passed in r2 by 0x3d2474
+main	0x472f28	0x372f28	JoinFestaPersonalDataManager	0x27c	4	store	JoinFestaPersonalListener*	Packet manager +8. Eviction dispatch reads this at 0x473458
+main	0x46aa68	0x36aa68	JoinFestaPacketManager	0x24	4	store	JoinFestaPersonalListener*	RegistPersonalListener stores the registered listener in the first empty slot
+main	0x46aa78	0x36aa78	JoinFestaPacketManager	0x28	4	store	JoinFestaPersonalListener*	RegistPersonalListener stores the registered listener in the first empty slot
+Battle.cro	0xdde68	0xdde68	getter receiver	0x0	4	load	CoreParam-compatible pointer	CaptureTutorial +0x36b8 passes the return value to GetHp
+Object.cro	0x300c	0x300c	getter receiver	0xa4	4	load	BaseModel-compatible pointer	Battle +0x3f194 passes the return value to GetMaterialCount
+Object.cro	0x30c0	0x30c0	receiver->field_a4	0x4	4	load	ModelInstanceNode-compatible pointer	Battle +0x49c58 passes the return value to CopyMaterialDepthStencilStateToStateObject

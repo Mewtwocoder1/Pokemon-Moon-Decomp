@@ -1,6 +1,10 @@
 #include "actor_panel_scratch_armcc.cpp"
 
-// CRO file offset 0x9ffac.
+static __forceinline void copy_actor_draw_parameters(ScenePanelDrawParameters &out, const ScenePanelDrawParameters &in)
+{
+    field<ActorDrawPrefix>(&out,0) = field<ActorDrawPrefix>(&in,0);
+    out.words[8] = in.words[8];
+}
 
 // CRO file offset 0x9ffac.
 extern "C" void battle_copy_actor_draw_records_11_4(unsigned draw_count, void *handle, void *entry, SceneActorPanel *view, void *input_archive, void *input_panel)

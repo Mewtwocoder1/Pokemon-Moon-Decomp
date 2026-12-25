@@ -191,7 +191,7 @@ extern "C" MoveChoiceView *battle_construct_move_choice_view_volatile_member_lay
     view_field<volatile unsigned>(owner, 1092) = invalid;
     view_field<volatile unsigned>(owner, 1088) = outer_zero;
     view_field<volatile unsigned>(owner, 1096) = invalid;
-    view_field<volatile unsigned char>(owner, 1084) = invalid;
+    view_field<volatile unsigned char>(owner, 1084) = static_cast<unsigned char>(invalid);
     view_field<volatile unsigned>(owner, 1112) = outer_zero;
     view_field<volatile unsigned>(owner, 1104) = invalid;
     view_field<volatile unsigned>(owner, 1116) = outer_zero;
@@ -202,7 +202,7 @@ extern "C" MoveChoiceView *battle_construct_move_choice_view_volatile_member_lay
     view_field<volatile unsigned>(owner, 1152) = invalid;
     if (!owner) cro_target_Battle_assert_0001b8(0, 0, 0);
     unsigned char *selection = reinterpret_cast<unsigned char *>(owner) + 1140;
-    view_field<volatile unsigned char>(selection, 0) = invalid;
+    view_field<volatile unsigned char>(selection, 0) = static_cast<unsigned char>(invalid);
     view_field<volatile unsigned>(selection, 28) = outer_zero;
     view_field<volatile unsigned>(selection, 20) = invalid;
     view_field<volatile unsigned>(selection, 32) = outer_zero;
@@ -438,7 +438,7 @@ extern "C" MoveChoiceView *battle_construct_move_choice_view_absolute_layout(Mov
     view_field<volatile unsigned>(owner, 1092) = invalid;
     view_field<volatile unsigned>(owner, 1088) = outer_zero;
     view_field<volatile unsigned>(owner, 1096) = invalid;
-    view_field<volatile unsigned char>(owner, 1084) = invalid;
+    view_field<volatile unsigned char>(owner, 1084) = static_cast<unsigned char>(invalid);
     view_field<volatile unsigned>(owner, 1112) = outer_zero;
     view_field<volatile unsigned>(owner, 1104) = invalid;
     view_field<volatile unsigned>(owner, 1116) = outer_zero;
@@ -449,7 +449,7 @@ extern "C" MoveChoiceView *battle_construct_move_choice_view_absolute_layout(Mov
     view_field<volatile unsigned>(owner, 1152) = invalid;
     if (!owner) cro_target_Battle_assert_0001b8(0, 0, 0);
     unsigned char *selection = reinterpret_cast<unsigned char *>(owner) + 1140;
-    view_field<volatile unsigned char>(selection, 0) = invalid;
+    view_field<volatile unsigned char>(selection, 0) = static_cast<unsigned char>(invalid);
     view_field<volatile unsigned>(selection, 28) = outer_zero;
     view_field<volatile unsigned>(selection, 20) = invalid;
     view_field<volatile unsigned>(selection, 32) = outer_zero;

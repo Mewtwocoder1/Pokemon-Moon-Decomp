@@ -111,9 +111,6 @@ extern "C" void battle_camera_mode1_grouped(void *scene,Vec3 *position,Vec3 *rot
     const float camera_negative_20 = -20.0f;
     const float camera_0 = 0.0f;
     const float camera_30 = 30.0f;
-    const float camera_50 = 50.0f;
-    const float camera_56 = 56.0f;
-    const float camera_62 = 62.0f;
     const float camera_70 = 70.0f;
     const float camera_80 = 80.0f;
     const float camera_130 = 130.0f;
@@ -207,9 +204,6 @@ extern "C" void battle_camera_mode1_scheduled(void *scene,Vec3 *position,Vec3 *r
     const float camera_negative_20 = -20.0f;
     const float camera_0 = 0.0f;
     const float camera_30 = 30.0f;
-    const float camera_50 = 50.0f;
-    const float camera_56 = 56.0f;
-    const float camera_62 = 62.0f;
     const float camera_70 = 70.0f;
     const float camera_80 = 80.0f;
     const float camera_130 = 130.0f;
@@ -346,12 +340,10 @@ extern "C" void battle_camera_mode0_scalar_scheduled(void *scene,Vec3 *position,
     unsigned second=cro_target_Battle_group_076c54(scene,1);
     *distance=30.0f;
     unsigned mode=method<ValueQuery>(scene,124)(scene);
-    const float camera_negative_100 = -100.0f;
     const float camera_negative_50 = -50.0f;
     const float camera_negative_40 = -40.0f;
     const float camera_negative_20 = -20.0f;
     const float camera_0 = 0.0f;
-    const float camera_30 = 30.0f;
     const float camera_50 = 50.0f;
     const float camera_56 = 56.0f;
     const float camera_62 = 62.0f;
@@ -360,7 +352,6 @@ extern "C" void battle_camera_mode0_scalar_scheduled(void *scene,Vec3 *position,
     const float camera_130 = 130.0f;
     const float camera_220 = 220.0f;
     const float camera_260 = 260.0f;
-    const float camera_300 = 300.0f;
     const float camera_360 = 360.0f;
     const float camera_380 = 380.0f;
     const float camera_400 = 400.0f;
